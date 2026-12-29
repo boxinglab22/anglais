@@ -1,0 +1,81 @@
+# @anglais tel que dans mots.txt ; s: dessin du mot ; c: dessin contraire (pour « choisis l'image ») > légende juste > légende contraire
+# d: deux sens faux pour « devine le mot » ; n: ce qu'il faut retenir ; q: perso Question à laquelle répond la première phrase
+@make a decision
+s: nora.think arrow-left arrow
+c: nora.sign paper(sign) > elle hésite, puis choisit : elle doit prendre une décision > elle signe : la décision est déjà prise
+d: faire une erreur ; donner un conseil
+n: On dit make a decision, avec make. Do a decision n'existe pas.
+q: webb Which flat do you want?
+I need more time to [make a decision]. / do a decision:On ne fait pas une décision avec do : c'est make. / make a mistake:Make a mistake veut dire « faire une erreur ». = J'ai besoin de plus de temps pour prendre une décision. @ sam.think^q door(1) door(2)
+The judge will [make a decision] on Friday. / give a decide:Decide est un verbe. Le nom, c'est decision, et il va avec make. / do a decision:C'est make qui va avec decision. = Le juge prendra une décision vendredi. @ judge.think gavel cal(FRI)
+We made the right [decision]: the new gym is full. / decide:Decide est un verbe : après the right, il faut le nom, decision. / invitation:Invitation veut dire « invitation ». = Nous avons pris la bonne décision : la nouvelle salle est pleine. @ max.grin gym ok
+
+@miss the train
+s: sam.run.wow train
+c: sam.grin.wave train > il court trop tard : il rate le train > il est à bord : il a eu son train
+d: prendre le train ; attendre le train
+n: Miss, pour un train, un bus ou un avion : arriver trop tard. Lose veut dire « perdre » un objet.
+q: nora Why are you running?
+Hurry up, or we'll [miss the train]! / lose the train:Lose, c'est perdre un objet, comme ses clés. Pour un train, c'est miss. / catch the train:Catch the train veut dire « attraper le train » : c'est le contraire. = Dépêche-toi, ou nous allons rater le train ! @ nora.run sam.run train
+She [missed] her flight because of the traffic. / lost:On ne perd pas un vol avec lose : on le rate, miss. / caught:Caught vient de catch : elle l'aurait eu. = Elle a raté son vol à cause des bouchons. @ nora.sad.case ~plane car
+If you leave now, you won't [miss] the last bus. / lose:Lose veut dire « perdre » un objet. / fail:Fail, c'est échouer, à un examen par exemple. = Si tu pars maintenant, tu ne rateras pas le dernier bus. @ sam.walk bus moon
+
+@do the washing-up
+s: sam table tea water
+c: ravi.pizza table > il lave les assiettes : il fait la vaisselle > il sert à manger : la vaisselle, ce sera après
+d: faire la lessive ; faire les courses
+n: On dit do the washing-up, avec do. Les Américains disent do the dishes.
+q: webb Can I help you in the kitchen?
+You cooked, so I'll [do the washing-up]. / make the washing-up:Les tâches ménagères vont avec do, pas avec make. / do the shopping:Do the shopping veut dire « faire les courses ». = Tu as cuisiné, donc je ferai la vaisselle. @ sam.wave table tea
+Whose turn is it to do the [washing-up]? / washing machine:The washing machine, c'est la machine à laver. / shopping:The shopping, ce sont les courses. = C'est à qui de faire la vaisselle ? @ nora"Whose_turn?" sam.flat tea
+He never [does] the washing-up after dinner. / makes:Avec les tâches ménagères, on emploie do : he does. / takes:Take veut dire « prendre ». = Il ne fait jamais la vaisselle après le dîner. @ nora.mad table sam
+
+@catch a cold
+s: sam.sad snow doctor
+c: sam.grin sun tree > il a froid, il éternue : il attrape un rhume > il fait beau, il est en forme : pas de rhume
+d: avoir froid ; prendre froid volontairement
+n: A cold, c'est un rhume. I'm cold, sans a, veut dire « j'ai froid ».
+q: nora Why must I take my coat?
+Put your coat on, or you'll [catch a cold]. / catch cold weather:Cold weather, c'est le temps froid. Le rhume, c'est a cold. / take a cold:Un rhume s'attrape : catch, pas take. = Mets ton manteau, ou tu vas attraper un rhume. @ nora.point coat snow
+I [caught] a cold on the plane last week. / took:Pour une maladie, on emploie catch, dont le passé est caught. / catched:Catch est irrégulier : catch, caught, caught. = J'ai attrapé un rhume dans l'avion la semaine dernière. @ sam.sad plane
+Half the team has a [cold], so training is cancelled. / flight:A flight, c'est un vol en avion. / cool:Cool veut dire « frais ». Le rhume, c'est a cold. = La moitié de l'équipe a un rhume, donc l'entraînement est annulé. @ max.sad gym sign(CANCELLED)
+
+@can't afford
+s: sam.sad^~money car(red)
+c: webb.money.grin car(red) > pas assez d'argent : il ne peut pas se l'offrir > elle a l'argent : she can afford it
+d: ne pas aimer ; ne pas avoir le temps de
+n: Afford suit toujours can, can't ou could. On ajoute ce qu'on achète, ou to + forme de base.
+q: webb Do you want to buy the flat?
+I love it, but I [can't afford] it. / don't afford:Afford s'emploie avec can ou can't, pas avec don't. / can't offer:Offer veut dire « offrir » à quelqu'un, ou « proposer ». = Je l'adore, mais je n'ai pas les moyens. @ sam.sad^~money building
+They can't [afford] to rent an office in Paris. / effort:An effort, c'est un effort. / allow:Allow veut dire « autoriser ». = Ils n'ont pas les moyens de louer un bureau à Paris. @ nora.flat sam.flat building arrow-up
+We can finally [afford] a holiday this year. / offer:Offer veut dire « proposer » ou « offrir », pas « avoir les moyens ». / cost:C'est la chose qui coûte (cost). La personne, elle, can afford it. = Nous avons enfin les moyens de prendre des vacances cette année. @ sam.grin money plane
+
+@be worried about
+s: nora.worry phone clock(9:00)
+c: nora.grin phone > pas de nouvelles : elle est inquiète > elle a reçu un message : elle est rassurée
+d: être fâché contre ; être surpris par
+n: Worried s'emploie avec about : worried about you. Le français dit « pour ».
+q: nora Why are you calling him again?
+I'm [worried about] him: he isn't answering. / worried for:Après worried, l'anglais met about là où le français dit « pour ». / worry about:Avec I'm, il faut worried, comme un adjectif. = Je suis inquiet pour lui : il ne répond pas. @ sam.worry phone ~max
+She is worried [about] her exam. / of:On dit afraid of, mais worried about. / for:Le français dit « pour », l'anglais dit about. = Elle est inquiète pour son examen. @ kid.worry book school
+Don't be [worried]: the doctor says it's nothing. / worry:Après be, il faut worried : don't be worried. / tired:Tired veut dire « fatigué ». = Ne sois pas inquiet : le médecin dit que ce n'est rien. @ doctor sam.worry ok
+
+@How's it going?
+s: ravi.wave"Hi!" sam.wave
+c: ravi.case ~sam door > ils se croisent et prennent des nouvelles : ça va ? > il s'en va : ce serait plutôt Goodbye
+d: Où vas-tu ? ; Comment on y va ?
+n: C'est une façon détendue de dire « ça va ? ». On répond Good, thanks, ou Not bad. Rien à voir avec un trajet.
+q: ravi Hello, Nora! Long time no see.
+Hi, Ravi! [How's it going]? / Where's it going:Where demande un lieu : « où est-ce que ça va ? » / How it goes:À la question, is passe devant it : how's it going? = Salut, Ravi ! Ça va ? @ nora.wave ravi.wave
+“How's it going?” “[Not bad], thanks. And you?” / Not badly:La réponse toute faite est not bad. / By bus:By bus répond à « comment y vas-tu ? », pas à « ça va ? ». = « Ça va ? » « Pas mal, merci. Et toi ? » @ sam.wave max.grin
+How's it [going] with the new job? / walking:Going est le seul mot possible dans cette expression. / doing:On dit how are you doing, mais how's it going. = Comment ça se passe, le nouveau travail ? @ webb"New_job?" nora.case building
+
+@warm up
+s: max.run gym sun
+c: max.gloves.mad ring > il trottine avant l'effort : il s'échauffe > le combat a commencé : l'échauffement est fini
+d: se refroidir ; se peser
+n: Warm up, en deux mots, c'est le verbe. A warm-up, avec un trait d'union, c'est l'échauffement.
+q: sam Can we start the fight now?
+No, we must [warm up] first. / warm:Sans up, warm veut dire « chauffer » quelque chose. / heat:Heat, c'est chauffer un plat ou une pièce. = Non, nous devons d'abord nous échauffer. @ max.stop kid.gloves ring
+Always [warm up] before you lift weights. / cool down:Cool down, c'est le retour au calme, après l'effort. / wake up:Wake up veut dire « se réveiller ». = Échauffe-toi toujours avant de soulever des poids. @ max.point gym
+Max [warmed up] for ten minutes and then got into the ring. / warmed:Il manque up : c'est warm up qui veut dire « s'échauffer ». / worked up:Worked up veut dire « énervé ». = Max s'est échauffé pendant dix minutes, puis il est monté sur le ring. @ max.gloves clock(NOW) ring

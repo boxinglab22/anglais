@@ -1,0 +1,290 @@
+@em7
+k: so + adjectif, ou such, en tête : on échange
+F: so great was the noise that=si grand était le bruit que ; such was the noise that=tel était le bruit que ; so tired was he that=il était si fatigué que
+r: Un bruit énorme. Tout le monde est sorti. > music nora.wow sam.run
+r: *So great was* the noise that… > So + adjectif en tête : le verbe passe devant le sujet. > music nora.wow |w *So great|*was|the noise
+r: *Such was* the noise that… > Such tout seul : la même force. > music nora.wow |w *Such|*was|the noise|that
+a: Quand so ou such ouvre la phrase, le verbe passe devant le sujet.
+b: Devant un adjectif : so. Tout seul, ou devant un nom : such.
+c: La conséquence commence par that.
+1: music nora.wow sam.run
+2: sam.sad bed
+3: house rain cloud
+1 So great [was the noise] that everyone left. / the noise was:a / was that noise so:a = Le bruit était si fort que tout le monde est parti.
+2 So tired [was he] that he slept in his coat. / he was:a / did he be:a = Il était si fatigué qu'il a dormi avec son manteau.
+3 [Such] was the storm that trees fell. / So:b / So much great:b = L'orage était tel que des arbres sont tombés.
+1 | [So | loud] | was | the music | that I left. / Such loud:b / Such a loud:b = La musique était si forte que je suis parti.
+2 Such [was his anger] that he couldn't speak. / his anger was:a / did his anger:a = Sa colère était telle qu'il ne pouvait plus parler.
+3 So heavy was the rain [that] we stopped. / than:c / as:c = La pluie était si forte que nous nous sommes arrêtés.
+1 So rare [are these books] that few people own one. / these books are:a / do these books:a = Ces livres sont si rares que peu de gens en possèdent un.
+2 [Such] was her fear that she didn't move. / So:b / So much a:b = Sa peur était telle qu'elle n'a pas bougé.
+3 | So strong | [was | the wind] | that the boat turned back. / the wind was:a / did the wind:a = Le vent était si fort que le bateau a fait demi-tour.
+1 [So] popular was the show that they added a night. / Such:b / Such a:b = Le spectacle a eu tant de succès qu'ils ont ajouté une soirée.
+2 So sure [was she] of winning that she stopped training. / she was:a / did she be:a = Elle était si sûre de gagner qu'elle a arrêté de s'entraîner.
+3 Such was the damage [that] nobody could live there. / than:c / what:c = Les dégâts étaient tels que personne ne pouvait y vivre.
+i: 0 > kid.sleep moon > so great was the noise : insupportable > le silence complet
+q: 0 max Why did everyone leave?
+q: 1 nora Is it true that Sam slept in his coat?
+
+@em8
+k: only then, only when… en tête : on échange dans la suite
+F: only then did I understand=c'est alors seulement que j'ai compris ; only when he left did I=c'est seulement quand il est parti que je ; only by working can you=ce n'est qu'en travaillant que tu
+r: Il lit la lettre. Et là, il comprend. > sam.wow letter lamp
+r: Only then *did I* understand. > Only en tête : on échange, avec did. > sam.wow letter lamp |w Only then|*did I|understand
+r: Only when he left *did I* understand. > Pas d'échange après when, mais dans la deuxième partie. > sam.wow ~webb |w Only when|he left|*did I|understand
+a: Only en tête : on échange, comme dans une question.
+b: Après when, after ou if, l'ordre reste normal : c'est la suite qui s'échange.
+c: Did porte le passé : le verbe revient à la forme de base.
+d: Si only est le sujet (only Nora), pas d'échange.
+1: sam.wow letter lamp
+2: sam.wow door webb.walk
+3: max.gloves bag trophy
+1 Only then [did I understand]. / I understood:a / did I understood:c = C'est alors seulement que j'ai compris.
+2 Only when [he left] did I see the letter. / did he leave:b / left he:b = Ce n'est que quand il est parti que j'ai vu la lettre.
+3 Only by training [can you] win. / you can:a / do you can:a = Ce n'est qu'en s'entraînant qu'on peut gagner.
+1 Only later | [did she | realise] | her mistake. / she realised:a / did she realised:c = Ce n'est que plus tard qu'elle s'est rendu compte de son erreur.
+2 Only after the trial [did he speak]. / he spoke:a / did he spoke:c = Il n'a parlé qu'après le procès.
+3 Only once [have I] lost to him. / I have:a / did I have:a = Je n'ai perdu qu'une fois contre lui.
+1 Only Nora [knew] the truth. / did know:d / did Nora know:d = Seule Nora connaissait la vérité.
+2 Only if you sign [will they] pay. / they will:a / do they will:a = Ils ne paieront que si vous signez.
+3 | Only in this way | [can we | save] | the club. / we can save:a / can we to save:a = C'est la seule façon de sauver le club.
+1 Only yesterday [did we hear] the news. / we heard:a / did we heard:c = Nous n'avons appris la nouvelle qu'hier.
+2 Only when it's dark [do they] come out. / they do:a / they are:a = Ils ne sortent que quand il fait nuit.
+3 Only [a doctor can] decide that. / can a doctor:d / does a doctor can:d = Seul un médecin peut en décider.
+i: 0 > sam.think q > only then did I understand : le déclic > il cherche encore
+q: 0 nora When did you know the truth?
+q: 1 max Did you see the letter straight away?
+
+@li13
+k: if so, if not, if need be, when in doubt : une condition en deux mots
+F: if so=si oui ; if not=sinon ; if need be=au besoin ; when in doubt=dans le doute ; if anything=plutôt l'inverse
+r: « Êtes-vous propriétaire ? Si oui… » > webb"?" house
+r: *If so*, sign here. > So remplace toute la phrase d'avant. > sam.sign paper |w *If so,|sign here
+r: *If not*, go to page two. *If need be*, call me. > Des formules figées, sans conjuguer. > paper nora.phone |w *If need be,|call me
+a: « Si oui » : if so.
+b: « Sinon, si non » : if not.
+c: « Au besoin » : if need be, invariable.
+d: La formule est figée : {a}.
+1: webb"?" sam.sign house
+2: paper nora.phone
+3: sam.think q lamp
+1 Do you own the house? [If so], sign here. / If yes so:a / If it:a = Êtes-vous propriétaire ? Si oui, signez ici.
+2 Are you ready? [If not], tell me. / If no so:b / If don't:b = Es-tu prêt ? Sinon, dis-le-moi.
+3 When [in doubt], ask a lawyer. / on doubt:d / in the doubt:d = Dans le doute, demande à un avocat.
+1 Is he guilty, | and | [if | so], | why? / if yes so:a / if it:a = Est-il coupable, et si oui, pourquoi ?
+2 I'll stay all night, [if need be]. / if needs be to:c / if need is:c = Je resterai toute la nuit, s'il le faut.
+3 He isn't lazy. [If anything], he works too much. / If something:d / If any things:d = Il n'est pas paresseux. Au contraire, il travaille trop.
+1 Few people, [if any], knew about it. / if some:d / if anys:d = Peu de gens, voire aucun, étaient au courant.
+2 | We'll sell | the car, | [if | necessary]. / if it necessary:d / if necessity:d = Nous vendrons la voiture, si nécessaire.
+3 She rarely, [if ever], complains. / if never:d / if always:d = Elle ne se plaint que rarement, voire jamais.
+1 Has the rent been paid? [If so], when? / If yes so:a / If it:a = Le loyer a-t-il été payé ? Si oui, quand ?
+2 Come before noon, [if possible]. / if it possible:d / if possibly it:d = Viens avant midi, si possible.
+3 It was a good fight, [if not] the best. / if no:b / if don't:b = C'était un bon combat, sinon le meilleur.
+i: 0 > ~house sam.sad > if so : oui, il est propriétaire > il n'a pas de maison
+q: 0 sam What do I have to do with this form?
+q: 2 max I'm not sure this clause is legal.
+
+@em9
+k: do so, in so doing : so remplace toute l'action
+F: he refused to do so=il a refusé de le faire ; in so doing=ce faisant ; if they do so=s'ils le font
+r: Payer, oui ou non ? > sam.money webb
+r: He refused to *do so*. > Do so reprend tout : « payer le loyer ». > sam.stop money |w He refused|to|*do so
+r: *In so doing*, he broke the contract. > « Ce faisant » : in so doing. > sam.stop paper(torn) |w *In so doing,|he broke|the contract
+a: Do so reprend une action volontaire, sans it.
+b: La formule est figée : in so doing.
+c: Do se conjugue ; so ne bouge pas.
+1: sam.stop money
+2: sam paper(torn)
+3: nora.sign paper
+1 I asked him to pay, but he refused [to do so]. / to do so it:a / doing it so:a = Je lui ai demandé de payer, mais il a refusé de le faire.
+2 He left early and, [in so doing], broke the contract. / in doing it so:b / by so do:b = Il est parti plus tôt et, ce faisant, a rompu le contrat.
+3 You may appeal, but you must [do so] within a month. / so do:c / do so it:a = Vous pouvez faire appel, mais vous devez le faire sous un mois.
+1 | If you wish | to leave, | [please | do | so] | quietly. / please do so it:a / please so do:c = Si vous voulez partir, faites-le sans bruit.
+2 By [doing so], she saved the firm. / do so:c / doing it so:a = En agissant ainsi, elle a sauvé l'entreprise.
+3 They can sign now, or [do so] later. / so do:c / to do so it:a = Ils peuvent signer maintenant, ou le faire plus tard.
+1 He promised to call, but never [did so]. / so did:c / did it so:a = Il a promis d'appeler, mais ne l'a jamais fait.
+2 She spoke first, and [in so doing] lost the case. / in to do so:b / by so doing it:b = Elle a parlé la première et, ce faisant, a perdu le procès.
+3 Anyone who [does so] will be fined. / so does:c / do so:c = Quiconque le fait aura une amende.
+1 I would help if I were able [to do so]. / to so do it:a / doing so to:c = J'aiderais si j'étais en mesure de le faire.
+2 | He lied, | and he had | [no reason | to do | so]. / no reason to do so it:a / no reason to so do:c = Il a menti, et il n'avait aucune raison de le faire.
+3 Before [doing so], read the contract. / do so:c / doing it so:a = Avant de le faire, lis le contrat.
+i: 0 > sam.money.grin webb.grin > he refused to do so : il ne paie pas > il paie avec plaisir
+q: 0 nora Did Sam pay the rent?
+q: 2 max Can I still appeal?
+
+@ad27
+k: arguably, supposedly, allegedly, presumably : un mot qui prend de la distance
+F: arguably=on peut soutenir que ; supposedly=soi-disant ; allegedly=à ce qu'on prétend, sans preuve ; presumably=sans doute
+r: « Il a volé. » On n'a pas de preuve. > judge.think thief q
+r: He *allegedly* stole it. > Dans la presse, au tribunal : on l'accuse, ce n'est pas prouvé. > judge.think thief q |w He|*allegedly|stole it
+r: She is *arguably* the best. > On peut défendre cette idée. > nora.grin trophy |w She is|*arguably|the best
+r: He's *supposedly* ill. *Presumably* he's at home. > Soi-disant (je doute) ; sans doute (je suppose). > sam.grin sun |w He's|*supposedly|ill
+a: On l'accuse, sans preuve : allegedly.
+b: On peut soutenir cette idée : arguably.
+c: On le dit, mais j'en doute : supposedly.
+d: Je le suppose, c'est logique : presumably.
+1: judge.think thief q
+2: nora.grin trophy
+3: sam.grin sun bed
+1 He [allegedly] stole the car, but nothing is proven. / alleged:a / hopefully:a = Il aurait volé la voiture, mais rien n'est prouvé.
+2 She is [arguably] the best boxer of her time. / allegedly to:b / presumed:b = On peut dire que c'est la meilleure boxeuse de son époque.
+3 He's [supposedly] ill, but I saw him at the beach. / presumable:c / obviously:c = Il est soi-disant malade, mais je l'ai vu à la plage.
+1 The minister | [allegedly] | took | the money. / arguable:a / supposed:a = Le ministre aurait pris l'argent.
+2 It's [arguably] his best film. / allege:b / argued:b = C'est sans doute son meilleur film, on peut le soutenir.
+3 The lights are on, so [presumably] they're home. / allegedly:d / supposed:d = C'est allumé, donc ils sont sans doute chez eux.
+1 The [alleged] thief is seventeen. / allegedly:a / alleging:a = Le voleur présumé a dix-sept ans.
+2 This is [arguably] the clearest clause. / arguable:b / arguing:b = On peut dire que c'est la clause la plus claire.
+3 This [supposedly] easy test took an hour. / supposed to:c / presumably:c = Ce test soi-disant facile a pris une heure.
+1 | She was | [allegedly] | attacked | at night. / alleged:a / arguably:a = Elle aurait été agressée la nuit.
+2 Housing is, [arguably], the main problem. / argued:b / allegedly to:b = Le logement est, peut-on soutenir, le problème principal.
+3 You've read the contract, [presumably]? / allegedly:d / presumed:d = Tu as lu le contrat, je suppose ?
+i: 2 > sam.sad bed doctor > supposedly ill : on n'y croit pas > vraiment malade
+q: 0 nora What is this man accused of?
+q: 1 max Who is that on the poster?
+
+@if12
+k: if he were to sell : s'il venait à vendre
+F: if he were to sell=s'il venait à vendre ; were he to sell=la version soutenue ; if he sold=s'il vendait
+r: Une simple hypothèse, peu probable. > webb.think house
+r: *If he were to* sell… > Were to + forme de base : « s'il venait à ». Puis would. > webb.think^money house |w *If he|*were to|sell
+r: *Were he to* sell… > Sans if : were passe devant. > webb.think^money house |w *Were he|to sell
+a: Were to pour toutes les personnes, suivi de la forme de base.
+b: Dans la suite : would, pas will.
+c: Sans if, were passe devant le sujet.
+d: On ne garde pas if quand on échange.
+1: webb.think house money
+2: max.sad.cast doctor
+3: nora desk box
+1 If he [were to sell], I would buy. / would to sell:a / were sell:a = S'il venait à vendre, j'achèterais.
+2 If you were to get hurt, who [would] pay? / will:b / does:b = Si tu venais à te blesser, qui paierait ?
+3 [Were she to] leave, we would be lost. / If were she to:d / She were to:c = Si elle venait à partir, nous serions perdus.
+1 | If prices | [were | to | fall], | we'd wait. / would to fall:a / were fall:a = Si les prix venaient à baisser, nous attendrions.
+2 If I were to [tell] you a secret, would you keep it? / telling:a / told:a = Si je te confiais un secret, le garderais-tu ?
+3 [Were the firm to] close, forty people would lose their jobs. / If were the firm to:d / The firm were to:c = Si l'entreprise venait à fermer, quarante personnes perdraient leur emploi.
+1 If the owner were to die, his son [would] inherit. / will:b / does:b = Si le propriétaire venait à mourir, son fils hériterait.
+2 What would happen if the rope [were to] break? / would to:a / were:a = Que se passerait-il si la corde venait à casser ?
+3 If they were to [offer] you the job, would you take it? / offered:a / offering:a = S'ils te proposaient le poste, l'accepterais-tu ?
+1 [Were he to] refuse, we would go to court. / If were he to:d / He were to:c = S'il venait à refuser, nous irions au tribunal.
+2 If it [were to snow], the match would be moved. / would to snow:a / were snow:a = S'il venait à neiger, le match serait déplacé.
+3 | If I were to resign, | [would | you | help] | me? / will you help:b / do you help:b = Si je démissionnais, m'aiderais-tu ?
+i: 0 > house sign(SOLD) > if he were to sell : simple hypothèse > c'est déjà vendu
+q: 0 nora Do you want Mr Webb's house?
+q: 1 max I don't need insurance.
+
+@fa4
+k: versatile, candid, comprehensive, eventually : ils ressemblent au français, et ils trompent
+F: versatile=polyvalent ; candid=franc ; comprehensive=complet ; to pretend=faire semblant ; an issue=une question, un problème
+r: « Il est versatile. » Un reproche ? > max.gloves q
+r: *Versatile* = polyvalent. > C'est un compliment. « Versatile » : fickle. > max.gloves.grin trophy |w *versatile|polyvalent
+r: *Candid* = franc. *Comprehensive* = complet. > « Candide » : naive. « Compréhensif » : understanding. > nora"…" paper |w *candid|franc
+a: « Polyvalent » : versatile. « Changeant » : fickle.
+b: « Franc » : candid. « Naïf » : naive.
+c: « Complet » : comprehensive. « Compréhensif » : understanding.
+d: Ce mot ressemble au français, mais il veut dire autre chose. Ici : {a}.
+1: max.gloves.grin trophy
+2: nora"…" webb
+3: paper webb.glasses
+1 He can box, run and coach: he's very [versatile]. / fickle:a / polyvalent man:a = Il sait boxer, courir et entraîner : il est très polyvalent.
+2 Let me be [candid]: your plan won't work. / naive:b / candied:b = Je vais être franc : ton plan ne marchera pas.
+3 It's a [comprehensive] report: nothing is missing. / understanding:c / comprehensible:c = C'est un rapport complet : il n'y manque rien.
+1 The voters are [fickle]: they change every month. / versatile:a / candid:a = Les électeurs sont versatiles : ils changent tous les mois.
+2 She's an [understanding] boss: she lets me leave early. / comprehensive:c / extensive:c = C'est une patronne compréhensive : elle me laisse partir plus tôt.
+3 | The main | [issue] | is money. / exit:d / output:d = Le principal problème, c'est l'argent.
+1 He [is supposed to] train at six. / is candid to:d / pretends:d = Il est censé s'entraîner à six heures.
+2 He [claims] to be a doctor, and it may be true. / pretends:d / supposes:d = Il prétend être médecin, et c'est peut-être vrai.
+3 We need the [current] address, not the old one. / actual:d / eventual:d = Il nous faut l'adresse actuelle, pas l'ancienne.
+1 | She is | [sensitive] | and cries easily. / sensible:d / sensual:d = Elle est sensible et pleure facilement.
+2 It was a huge [disappointment]. / deception:d / decept:d = Ce fut une énorme déception.
+3 He worked there for years and [eventually] became manager. / possibly:d / eventual:d = Il y a travaillé des années et a fini par devenir directeur.
+i: 0 > max.sad bed > versatile : il sait tout faire > il ne fait rien
+q: 0 nora Why did they choose him?
+q: 1 max Do you like my plan?
+
+@dl8
+k: in good faith, without prejudice, to the best of my knowledge : les formules du négociateur
+F: in good faith=de bonne foi ; without prejudice=sous toutes réserves ; to the best of my knowledge=à ma connaissance ; at your earliest convenience=dès que possible
+r: Négocier par écrit, sans se piéger. > nora.sign letter webb
+r: They acted *in good faith*. > « De bonne foi » : in, sans article. > sam nora paper(sign) |w They acted|*in|*good faith
+r: *Without prejudice*. > En tête d'une offre : elle ne pourra pas servir contre vous. > letter paper gavel |w *Without prejudice
+a: « De bonne foi » : in good faith, sans article.
+b: « Sous toutes réserves » : without prejudice.
+c: « À ma connaissance » : to the best of my knowledge.
+d: La formule est figée : {a}.
+1: sam nora paper(sign)
+2: letter nora.sign webb
+3: judge sam"…"
+1 The buyer acted [in good faith]. / of good faith:a / in the good faith:a = L'acheteur a agi de bonne foi.
+2 This offer is made [without prejudice]. / without prejudges:b / under all reserves:b = Cette offre est faite sous toutes réserves.
+3 To the [best] of my knowledge, he left in May. / better:c / good:c = À ma connaissance, il est parti en mai.
+1 | They refused | to negotiate | [in | good | faith]. / with a good faith:a / of good faith:a = Ils ont refusé de négocier de bonne foi.
+2 Please reply at your [earliest convenience]. / first convenience:d / earlier convenient:d = Merci de répondre dès que possible.
+3 | [To the best | of my | knowledge], | the lease is valid. / At my best knowledge:c / To the best of my known:c = À ma connaissance, le bail est valable.
+1 He acted in [bad faith]. / the bad faith:a / a bad faith:a = Il a agi de mauvaise foi.
+2 We reserve [the right] to refuse. / a right of:d / right for:d = Nous nous réservons le droit de refuser.
+3 I can confirm, [to the best of] my belief, that this is true. / at the best of:c / for the best to:c = Je confirme que, pour autant que je sache, c'est exact.
+1 The agreement was signed in [good faith] by both sides. / a good faith:a / good trust:a = L'accord a été signé de bonne foi par les deux parties.
+2 We will pay, without [admitting] liability. / admit:d / to admit:d = Nous paierons, sans reconnaître notre responsabilité.
+3 This is, [as far as] I know, the only copy. / as long as:c / so far than:c = C'est, à ma connaissance, le seul exemplaire.
+i: 0 > thief.grin paper(torn) > in good faith : honnêtement > il triche
+q: 0 judge Did the buyer know about the damage?
+q: 1 sam Can they use this letter against us?
+
+@dl9
+k: under the lease, in breach of, pursuant to : la préposition fait le droit
+F: under the lease=aux termes du bail ; in breach of=en violation de ; pursuant to=en application de ; within a month=dans un délai d'un mois
+r: Le bail dit quoi ? > paper(sign) webb.glasses
+r: *Under* the lease, he must pay. > « Aux termes de, en vertu de » : under. > paper(sign) sam.money |w *Under|the lease
+r: He is *in breach of* the lease. > « En violation de » : in breach of. > paper(torn) sam |w *in breach of|the lease
+r: *Pursuant to* clause four… > « En application de » : pursuant to. > paper nora.point |w *Pursuant to|clause four
+a: « Aux termes de, en vertu de » : under.
+b: « En violation de » : in breach of.
+c: « En application de » : pursuant to.
+d: « Dans un délai de » : within.
+1: paper(sign) sam.money
+2: paper(torn) sam webb.mad
+3: paper nora.point
+1 [Under] the lease, the tenant pays for repairs. / By under:a / At:a = Aux termes du bail, le locataire paie les réparations.
+2 He is [in breach of] the contract. / in breach to:b / at breach of:b = Il est en violation du contrat.
+3 [Pursuant to] clause four, the lease ends in May. / Pursuant of:c / Pursuing to:c = En application de la clause quatre, le bail prend fin en mai.
+1 | [Under | French | law], | this clause is void. / By the French law:a / At French law:a = En droit français, cette clause est nulle.
+2 They sold the house [in breach of] the agreement. / in breach with:b / on breach of:b = Ils ont vendu la maison en violation de l'accord.
+3 You must reply [within] ten days. / in the delay:d / inside of the:d = Vous devez répondre dans un délai de dix jours.
+1 The owner has duties [under] the law. / below:a / sub:a = Le propriétaire a des obligations en vertu de la loi.
+2 | He was | [in breach | of] | his duties. / in breach to:b / at breach of:b = Il manquait à ses obligations.
+3 Notice was given [pursuant to] the lease. / pursuant of:c / pursued to:c = Le congé a été donné en application du bail.
+1 [Under] the new rules, pets are allowed. / Below:a / By under:a = D'après les nouvelles règles, les animaux sont autorisés.
+2 Late payment puts you in [breach]. / break:b / breaching to:b = Un retard de paiement vous met en faute.
+3 The rent must be paid [within] five days. / in a delay of the:d / inside to:d = Le loyer doit être payé sous cinq jours.
+i: 1 > paper(sign) sam.grin webb.grin > in breach of : il ne respecte pas le contrat > tout le monde le respecte
+q: 0 nora Who has to pay for the broken window?
+q: 1 max Why is Mr Webb so angry?
+
+@dl10
+k: ordered to pay, held liable, awarded damages : lire une décision
+F: he was ordered to pay=il a été condamné à payer ; held liable for=jugé responsable de ; awarded damages=on lui a accordé des dommages et intérêts ; the claim was dismissed=la demande a été rejetée
+r: Le juge a tranché. Qui paie ? > judge gavel sam nora
+r: He was *ordered to pay*. > « Condamné à payer », au civil : ordered to + verbe. > judge.point sam.money |w He was|*ordered to|pay
+r: She was *awarded* damages. > On lui accorde une somme : be awarded + nom. > nora.grin money gavel |w She was|*awarded|damages
+r: The claim was *dismissed*. > Une demande rejetée : dismissed. > gavel !paper |w The claim|was|*dismissed
+a: Condamné à payer, au civil : ordered to + forme de base.
+b: Jugé responsable : held liable for.
+c: On lui accorde : be awarded, sans préposition.
+d: Une demande rejetée : dismissed. Un appel accepté : allowed.
+1: judge.point sam.money
+2: nora.grin money gavel
+3: gavel !paper sam.sad
+1 The landlord was [ordered to pay] a thousand pounds. / ordered paying:a / condemned at pay:a = Le propriétaire a été condamné à payer mille livres.
+2 She was [awarded damages]. / awarded with damage:c / award damages:c = On lui a accordé des dommages et intérêts.
+3 His claim was [dismissed]. / dismiss:d / unallowed to:d = Sa demande a été rejetée.
+1 | The builder | was | [held | liable | for] | the leak. / held liable of:b / hold liable for:b = L'entrepreneur a été jugé responsable de la fuite.
+2 The tenant was awarded [two thousand pounds]. / with two thousand pounds:c / of two thousand pounds:c = Le locataire a obtenu deux mille livres.
+3 The appeal was [allowed], and she won. / permit:d / dismissed:d = L'appel a été accueilli, et elle a gagné.
+1 He was ordered [to leave] the flat. / leaving:a / leave:a = On lui a ordonné de quitter l'appartement.
+2 The company was [found] negligent. / find:b / founded:b = L'entreprise a été jugée négligente.
+3 The court ruled [in favour of] the tenant. / in favour for:d / at favour of:d = Le tribunal a donné raison au locataire.
+1 The bank was held [liable] for the error. / responsible of:b / liable of:b = La banque a été jugée responsable de l'erreur.
+2 | The judge | [ordered him | to | repair] | the roof. / ordered him repair:a / ordered to him repairing:a = Le juge lui a ordonné de réparer le toit.
+3 The case was [dismissed] for lack of evidence. / dismissing:d / dismissal:d = L'affaire a été classée faute de preuves.
+i: 1 > nora.sad gavel > she was awarded damages : elle touche de l'argent > elle repart sans rien
+q: 0 nora What did the court decide?
+q: 1 max How did the trial end for Nora?

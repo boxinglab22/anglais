@@ -1,0 +1,206 @@
+# Les quatre premiers points. Même format de phrases que les verbes ; k, F et r comme dans les lots.
+# Forme 0 : on cherche un petit mot, pas un verbe ; après # vient alors la consigne, puis « ~ » et l'indice.
+@fo1
+T: Un verbe, trois formes
+P: En anglais, on choisit une forme parmi trois
+k: la 1re pour le présent, la 2e pour hier, la 3e après have
+F: go=1re forme ; went=2e forme ; gone=3e forme
+r: I *go* every day. > Première forme : ce que je fais d'habitude. > nora.walk bus |tl .1,.3,.5=go,.7,.9
+r: I *went* yesterday. > Deuxième forme : c'était hier, c'est fini. > nora.walk bus cal(HIER) |tl .2=went,x5,n.8
+r: I have *gone* there twice. > Troisième forme : elle suit have. > nora.point map |tl .2,.4=gone,~2-7,n.7
+r: Work, *worked*, *worked*. > Les verbes réguliers sont simples : on ajoute -ed, et la 2e et la 3e sont pareilles. > sam desk |w work|*work-ed|*work-ed
+1 I [take] the bus every morning. / takes:s / taking:i = Je prends le bus tous les matins. # every morning @ sam bus sun
+2 I [took] the bus yesterday. = J'ai pris le bus hier. # yesterday @ sam bus cal(HIER)
+3 I have [taken] the wrong bus! = J'ai pris le mauvais bus ! # have @ sam.wow bus
+1 We [eat] at eight every evening. / eats:s / eating:i = Nous mangeons à huit heures tous les soirs. # every evening @ sam nora table clock(8:00)
+2 We [ate] at eight last night. = Nous avons mangé à huit heures hier soir. # last night @ sam nora pizza moon
+3 We have [eaten] all the pizza. = Nous avons mangé toute la pizza. # have @ sam.grin max.grin ~pizza
+2 She [broke] a glass last night. = Elle a cassé un verre hier soir. # last night @ nora.wow table arrow-down
+3 She has [broken] her arm. = Elle s'est cassé le bras. # has @ nora.sad.cast hospital
+1 They [speak] English at work. / speaks:s / speaking:i = Ils parlent anglais au travail. # They @ webb"Hello" sam desk
+3 He has [spoken] to the judge. = Il a parlé au juge. # has @ sam"…" judge
+2 He [spoke] to the judge on Tuesday. = Il a parlé au juge mardi. # on Tuesday @ sam judge cal(TUE)
+2 Max [drove] to Lyon last weekend. = Max a conduit jusqu'à Lyon le week-end dernier. # last weekend @ max.key car cal(SAT)
+3 Have you ever [driven] a bus? = As-tu déjà conduit un bus ? # Have @ kid"Ever?" ravi bus
+1 I [drive] to the office on Mondays. / drives:s / driving:i = Je vais au bureau en voiture le lundi. # on Mondays @ nora.key car building
+2 They [chose] the blue door last May. = Ils ont choisi la porte bleue en mai dernier. # last May @ sam.point nora door cal(MAY)
+3 They have [chosen] a name for the baby. = Ils ont choisi un prénom pour le bébé. # have @ nora.grin sam.grin heart kid
+1 I [know] this street very well. / knows:s / knowing:i = Je connais très bien cette rue. # I @ ravi.point city
+3 I have [known] Nora for ten years. = Je connais Nora depuis dix ans. # have @ sam nora cal(10_ANS)
+2 I [knew] the answer at school last year. = Je connaissais la réponse à l'école l'an dernier. # last year @ kid^ok school
+2 The phone [rang] at midnight last night. = Le téléphone a sonné à minuit hier soir. # last night @ phone clock(12:00) sam.wow
+3 The bell has [rung]: the round is over. = La cloche a sonné : le round est fini. # has @ max.gloves ring clock(3:00)
+1 You [give] good advice. / gives:s / giving:i = Tu donnes de bons conseils. # You @ nora"Try_this" sam.grin
+2 Mrs Webb [gave] me the keys on Friday. = Mrs Webb m'a donné les clés vendredi. # on Friday @ webb.key sam cal(FRI)
+3 Mrs Webb has [given] me the keys. = Mrs Webb m'a donné les clés. # has @ webb sam.key door
+2 I [paid] the rent two weeks ago. / payed:d / pay:b = J'ai payé le loyer il y a deux semaines. # two weeks ago @ sam.money webb cal(-2_WEEKS)
+3 I have [paid] the rent, so I owe nothing. / payed:d / pay:b = J'ai payé le loyer, donc je ne dois rien. # have @ sam.grin webb.money ok
+2 We [visited] five flats last month. / visit:b / visits:s = Nous avons visité cinq appartements le mois dernier. # last month @ sam nora block cal(LAST_MONTH)
+3 We have [visited] five flats so far. / visit:b / visiting:i = Nous avons visité cinq appartements jusqu'ici. # have @ sam.flat nora block block
+1 We [visit] my aunt every summer. / visits:s / visiting:i = Nous rendons visite à ma tante chaque été. # every summer @ sam.case webb.wave sun
+2 The company [signed] the contract yesterday. / sign:b / signs:s = L'entreprise a signé le contrat hier. # yesterday @ webb.sign building cal(HIER)
+3 The company has [signed] the contract. / sign:b / signing:i = L'entreprise a signé le contrat. # has @ webb.grin paper(sign)
+2 Ravi [built] this wall in 2015. / builded:d / build:b = Ravi a construit ce mur en 2015. # in 2015 @ ravi.hammer wall(built) cal(2015)
+3 Ravi has [built] three houses. / builded:d / build:b = Ravi a construit trois maisons. # has @ ravi.grin house house
+1 They [sleep] late on Sundays. / sleeps:s / sleeping:i = Ils dorment tard le dimanche. # on Sundays @ kid.sleep sun cal(SUN)
+2 I [slept] badly last night. / sleeped:d / sleep:b = J'ai mal dormi hier soir. # last night @ sam.sleep moon
+3 I haven't [slept] well this week. / sleeped:d / sleep:b = Je n'ai pas bien dormi cette semaine. # haven't @ sam.sad bed cal(TODAY)
+2 The thief [stole] a bike two days ago. = Le voleur a volé un vélo il y a deux jours. # two days ago @ thief.run bike cal(-2_DAYS)
+3 The thief has [stolen] three bikes. = Le voleur a volé trois vélos. # has @ thief bike bike
+1 Dogs [run] faster than cats. / runs:s / running:i = Les chiens courent plus vite que les chats. # Dogs @ dog cat
+2 Max [ran] ten kilometres on Sunday. / run:b / runned:d = Max a couru dix kilomètres dimanche. # on Sunday @ max.run tree cal(SUN)
+
+@fo2
+T: La forme de base
+P: Celle du dictionnaire, sans rien ajouter
+k: au présent, et après will, can, must, should ou to
+F: I work=présent ; I will work=après will ; I want to work=après to
+r: I *drive*, you *drive*, they *drive*. > La forme de base sert au présent, pour ce qui est vrai ou habituel. > ravi.key car |tl .1,.3,.5=drive,.7,.9
+r: She *drives*. > Seule surprise : avec he, she ou it, on ajoute un -s. > nora.key car |w she|*drive-s
+r: I will *call*. You must *pay*. > Après will, can, must et should, rien ne change : ni -s, ni -ed, ni to. > sam.phone money |tl n.3,.7=will call
+r: I want to *sell*. > Après to aussi : la forme de base. > webb.point house sign(FOR_SALE) |w want|to|*sell
+1 I will [call] you tonight. / called:p / to call:o = Je t'appellerai ce soir. # will @ sam.phone nora moon
+1 She can [speak] four languages. = Elle sait parler quatre langues. # can @ nora"Hola!" flag
+1 You must [wear] a helmet on site. = Tu dois porter un casque sur le chantier. # must @ ravi.stop sam wall(built)
+1 We want to [leave] before noon. / left:p / leaves:s = Nous voulons partir avant midi. # to @ sam.case nora.case clock(11:00)
+1 They [live] near the station. / lives:s / living:i = Ils habitent près de la gare. # They @ sam nora house station
+1 He [lives] near the station. / live:S / living:i = Il habite près de la gare. # He @ ravi house station
+1 I [need] a new lock for the door. / needs:s / needing:i = J'ai besoin d'une nouvelle serrure pour la porte. # I @ sam.worry door(8) key
+1 You should [drink] more water. = Tu devrais boire plus d'eau. # should @ doctor.point max water
+1 It's too late to [cancel]. / cancelled:p / cancels:s = Il est trop tard pour annuler. # to @ sam.sad clock(6:00) plane
+1 The tenants [pay] on the first of the month. / pays:s / paying:i = Les locataires paient le premier du mois. # The tenants @ sam.money nora.money cal(1)
+1 Can you [swim]? = Sais-tu nager ? # Can @ nora"Can_you?" sam.worry water
+1 This key [opens] the back door. / open:S / opening:i = Cette clé ouvre la porte de derrière. # This key @ key arrow door
+1 We must [win] this fight. / won:p / to win:o = Nous devons gagner ce combat. # must @ max.gloves ring trophy
+1 I hope to [see] you soon. = J'espère te voir bientôt. # to @ nora.wave sam heart
+1 Water [freezes] at zero degrees. / freeze:S / freezing:i = L'eau gèle à zéro degré. # Water @ water snow
+1 My brothers [work] in Leeds. / works:s / working:i = Mes frères travaillent à Leeds. # My brothers @ ravi sam building
+1 The lawyer will [send] the file tomorrow. / sent:p / to send:o = L'avocate enverra le dossier demain. # will @ nora.paper arrow letter
+1 You can't [smoke] in here. / smoked:p / to smoke:o = Vous ne pouvez pas fumer ici. # can't @ webb.stop sam !fire
+1 She has to [train] twice a day. / trained:p / trains:s = Elle doit s'entraîner deux fois par jour. # to @ kid.gloves bag clock(8:00)
+1 I always [forget] his name. / forgets:s / forgotten:t = J'oublie toujours son nom. # always @ sam.think^q ravi
+1 The shop [closes] at seven. / close:S / closing:i = Le magasin ferme à sept heures. # The shop @ shop(stop) clock(7:00)
+1 We should [ask] a professional. / asked:p / to ask:o = Nous devrions demander à un professionnel. # should @ sam.worry house(hole) ravi.hammer
+1 They decided to [buy] the building. / bought:p / buys:s = Ils ont décidé d'acheter l'immeuble. # to @ webb.money sam building
+1 Cats [sleep] all day. / sleeps:s / sleeping:i = Les chats dorment toute la journée. # Cats @ cat bed sun
+1 Will it [rain] this afternoon? / rains:s / rained:p = Va-t-il pleuvoir cet après-midi ? # Will @ nora.umbrella"Will_it?" cloud
+1 Max [wants] a rematch. / want:S / wanting:i = Max veut une revanche. # Max @ max.gloves.mad ring
+1 You must [read] the lease before you sign it. / to read:o / reads:s = Tu dois lire le bail avant de le signer. # must @ nora.stop sam.sign
+1 It takes time to [learn] a language. / learnt:p / learns:s = Il faut du temps pour apprendre une langue. # to @ kid.book clock(NOW) flag
+1 I [hate] traffic jams. / hates:s / hating:i = Je déteste les bouchons. # I @ sam.mad car bus car
+1 The judge can [change] the date. / changes:s / to change:o = Le juge peut changer la date. # can @ judge.point cal(MAY)
+1 We plan to [move] in September. / moved:p / moves:s = Nous prévoyons de déménager en septembre. # to @ sam.box nora.box house cal(SEPT)
+1 My mother [teaches] French. / teach:S / teaching:i = Ma mère enseigne le français. # My mother @ webb.book school
+1 Should I [bring] anything? / brought:p / to bring:o = Est-ce que je dois apporter quelque chose ? # Should @ sam.gift"Should_I?" cake
+1 Do you want to [come] with us? / came:p / comes:s = Veux-tu venir avec nous ? # to @ nora.wave car sam
+1 He won't [accept] the offer. / accepts:s / accepted:p = Il n'acceptera pas l'offre. # won't @ ravi.stop webb.money
+1 The boxers [weigh] the same. / weighs:s / weighing:i = Les boxeurs pèsent le même poids. # The boxers @ max.gloves arrow kid.gloves
+1 You could [take] the train. = Tu pourrais prendre le train. # could @ nora.point train
+1 I try to [save] money every month. / saved:p / saves:s = J'essaie d'économiser chaque mois. # to @ sam^money bank
+1 The flight [lasts] two hours. / last:S / lasting:i = Le vol dure deux heures. # The flight @ plane clock(2:00)
+1 May I [sit] here? / sat:p / to sit:o = Puis-je m'asseoir ici ? # May @ sam"May_I?" chair nora
+
+@fo3
+T: Le passé terminé : la 2e forme
+P: On l'appelle le prétérit
+k: c'est arrivé, c'est fini : la 2e forme toute seule, sans have
+F: bought, went, saw=irréguliers ; called, signed=réguliers, avec -ed
+r: Yesterday I *sold* my car. > C'était hier et c'est fini. On prend la 2e forme, toute seule. > ravi.money ~car cal(HIER) |tl .2=sold,x5,n.8
+r: He *called*. We *signed*. > Verbe régulier : on ajoute -ed. > nora.sign sam.phone |w call-ed|sign-ed
+r: She *flew*. They *lost*. > Verbe irrégulier : la 2e forme s'apprend. > nora plane max.sad |w fly|*flew|= lose|*lost
+r: « J'ai vendu ma voiture hier. » > Piège : le français dit « j'ai », l'anglais non. I sold, jamais I have sold avec yesterday. > ravi.stop cal(HIER) |w xI have sold|*I sold
+2 Yesterday Nora [won] her first case. / has won:h / winned:d = Hier, Nora a gagné sa première affaire. # Yesterday @ nora.grin court gavel
+2 We [met] at university in 2010. / meeted:d / have met:h = Nous nous sommes rencontrés à l'université en 2010. # in 2010 @ sam nora school cal(2010)
+2 I [lost] my wallet last week. / losed:d / have lost:h = J'ai perdu mon portefeuille la semaine dernière. # last week @ sam.wow ~money
+2 The police [arrested] the thief last night. / arrest:b / have arrested:h = La police a arrêté le voleur hier soir. # last night @ thief.sad judge moon
+2 She [flew] to Dublin on Monday. = Elle est allée à Dublin en avion lundi. # on Monday @ nora.case plane cal(MON)
+2 They [sold] the house two years ago. / selled:d / have sold:h = Ils ont vendu la maison il y a deux ans. # two years ago @ house sign(SOLD) cal(-2_ANS)
+2 Max [trained] for three hours yesterday. / train:b / has trained:h = Max s'est entraîné pendant trois heures hier. # yesterday @ max.gloves bag clock(3:00)
+2 I [heard] a strange noise last night. / heared:d / hear:b = J'ai entendu un bruit étrange hier soir. # last night @ sam.wow bed cat moon
+2 My grandfather [taught] maths in the sixties. / teached:d / teaches:n = Mon grand-père enseignait les maths dans les années soixante. # in the sixties @ ravi.book school
+2 The storm [damaged] the roof last winter. / damage:b / has damaged:h = La tempête a abîmé le toit l'hiver dernier. # last winter @ house(hole) rain
+2 We [spent] too much last January. / spended:d / have spent:h = Nous avons trop dépensé en janvier dernier. # last January @ sam.worry^~money cal(JAN)
+2 He [drank] three coffees this morning. = Il a bu trois cafés ce matin. # this morning @ sam.wow coffee coffee coffee
+2 The meeting [started] at nine this morning. / start:b / has started:h = La réunion a commencé à neuf heures ce matin. # this morning @ nora desk clock(9:00)
+2 I [forgot] my gloves at the gym last night. = J'ai oublié mes gants à la salle hier soir. # last night @ max.sad gym moon
+2 She [told] me the truth last summer. / telled:d / has told:h = Elle m'a dit la vérité l'été dernier. # last summer @ nora"…" sam.wow
+2 Mrs Webb [raised] the rent last March. / raise:b / has raised:h = Mrs Webb a augmenté le loyer en mars dernier. # last March @ webb.point arrow-up money
+2 The rent [rose] in March. / raised:c / risen:t = Le loyer a augmenté en mars. # in March @ house arrow-up cal(MARCH)
+2 The kids [grew] ten centimetres last year. = Les enfants ont grandi de dix centimètres l'an dernier. # last year @ kid arrow-up door
+2 We [caught] the last train on Saturday. / catched:d / have caught:h = Nous avons attrapé le dernier train samedi. # on Saturday @ sam.run train cal(SAT)
+2 The plumber [fixed] the tap an hour ago. / fix:b / has fixed:h = Le plombier a réparé le robinet il y a une heure. # an hour ago @ ravi.kneel water ok
+2 I [stood] in the queue for an hour yesterday. / standed:d / stand:b = J'ai attendu debout dans la file pendant une heure hier. # yesterday @ sam.sad nora ravi clock(1:00)
+2 He [hid] the present under the bed on Christmas Eve. = Il a caché le cadeau sous le lit, la veille de Noël. # on Christmas Eve @ ravi.gift bed moon
+2 The company [hired] ten people last month. / hire:b / has hired:h = L'entreprise a embauché dix personnes le mois dernier. # last month @ building nora sam ravi
+2 They [sang] all night at the wedding on Saturday. = Ils ont chanté toute la nuit au mariage samedi. # on Saturday @ sam.grin music nora.grin
+2 You [left] your umbrella here last Friday. / leaved:d / leave:b = Tu as laissé ton parapluie ici vendredi dernier. # last Friday @ webb.umbrella sam cal(FRI)
+2 The dog [ate] my sandwich five minutes ago. = Le chien a mangé mon sandwich il y a cinq minutes. # five minutes ago @ dog sam.sad ~pizza
+2 I [asked] for a discount yesterday. / ask:b / have asked:h = J'ai demandé une remise hier. # yesterday @ sam.money shop
+2 The champion [threw] in the towel last night. = Le champion a jeté l'éponge hier soir. # last night @ max.gloves.sad ring moon
+2 She [became] a judge in 2020. / becomed:d / become:b = Elle est devenue juge en 2020. # in 2020 @ judge court cal(2020)
+2 We [rented] a van last weekend. / rent:b / have rented:h = Nous avons loué une camionnette le week-end dernier. # last weekend @ sam.box bus cal(SAT)
+2 The witness [lay] on the floor for ten minutes that night. / laid:c / lain:t = Le témoin est resté allongé par terre pendant dix minutes cette nuit-là. # that night @ sam.sleep moon clock(12:00)
+2 He [laid] the keys on the desk and left at noon. / lay:c / layed:d = Il a posé les clés sur le bureau et il est parti à midi. # left at noon @ sam.key desk clock(12:00)
+2 I [woke] up at five this morning. = Je me suis réveillé à cinq heures ce matin. # this morning @ sam.wow bed clock(5:00)
+2 They [cancelled] the flight last night. / cancel:b / have cancelled:h = Ils ont annulé le vol hier soir. # last night @ !plane sign(CANCELLED)
+2 The thief [broke] the window at midnight. = Le voleur a cassé la fenêtre à minuit. # at midnight @ thief window moon
+2 My sister [got] married last June. / getted:d / has got:h = Ma sœur s'est mariée en juin dernier. # last June @ nora.grin heart cake
+2 The painter [finished] the kitchen on Thursday. / finish:b / has finished:h = Le peintre a fini la cuisine jeudi. # on Thursday @ ravi.paint wall cal(THU)
+2 We [ran] out of petrol on the way home last night. / run:b / runned:d = Nous sommes tombés en panne d'essence en rentrant hier soir. # last night @ sam.sad car moon
+2 The bank [refused] the loan last spring. / refuse:b / has refused:h = La banque a refusé le prêt au printemps dernier. # last spring @ bank sam.sad !money
+2 I [read] your message ten minutes ago. / readed:d / have read:h = J'ai lu ton message il y a dix minutes. # ten minutes ago @ nora.phone letter
+
+@fo4
+T: Les mots qui annoncent le passé terminé
+P: Yesterday, last, ago, in 2015
+k: yesterday, last week, in 2015, two days ago : la 2e forme est obligatoire
+F: yesterday=hier ; last week=la semaine dernière ; in 2015=en 2015 ; two days ago=il y a deux jours
+r: *Yesterday*, *last week* > Ces mots disent quand, et ce moment est fini. Ils appellent toujours la 2e forme. > cal(HIER) cal(LAST_WEEK) |tl .2=last week,.6=yesterday,n.9
+r: We bought it *in 2015*. > In devant un mois ou une année, on devant un jour. > webb.key building cal(2015) |w in 2015|in May|on Monday
+r: He left two days *ago*. > « Il y a » se dit ago, et ago vient après la durée. > ~sam.case door cal(-2_DAYS) |w two days|*ago
+r: *Last* week, sans the. > « La semaine dernière » : last week. Ni the, ni in. > nora.stop cal(LAST_WEEK) |w xthe last week|*last week
+last: On dit last week, last year, last night, sans rien devant.
+ago: « Il y a », pour dire quand, c'est ago, placé après la durée.
+in: In va devant une année ou un mois. On va devant un jour. At va devant une heure.
+quand: Ce mot ne parle pas d'un moment passé.
+2 Yesterday I [ran] into an old friend. / run:b / runned:d = Hier, je suis tombé sur un vieil ami. # Yesterday @ sam.wow ravi.wave cal(HIER)
+0 I saw her two days [ago]. / last:ago / since:ago = Je l'ai vue il y a deux jours. # Le mot qui veut dire « il y a » ~ two days @ sam^nora cal(-2_DAYS)
+2 We [flew] back from Rome last Sunday. = Nous sommes rentrés de Rome en avion dimanche dernier. # last Sunday @ sam.case plane cal(SUN)
+0 They bought the shop [in] 2015. / on:in / at:in = Ils ont acheté la boutique en 2015. # Le petit mot qui va devant une année ~ 2015 @ webb.key shop cal(2015)
+2 The trial [began] in October. = Le procès a commencé en octobre. # in October @ judge court cal(OCT)
+0 I spoke to the owner [last week]. / the last week:last / in last week:last = J'ai parlé à la propriétaire la semaine dernière. # Comment dit-on « la semaine dernière » ? ~ spoke @ sam webb cal(LAST_WEEK)
+2 Someone [stole] my bike last night. = Quelqu'un a volé mon vélo hier soir. # last night @ thief.run bike moon
+0 The fight took place [on] Saturday. / in:in / at:in = Le combat a eu lieu samedi. # Le petit mot qui va devant un jour ~ Saturday @ max.gloves ring cal(SAT)
+2 I [quit] my job three weeks ago. / quitted:d / have quit:h = J'ai démissionné il y a trois semaines. # three weeks ago @ sam.box building cal(-3_WEEKS)
+0 He called me [yesterday]. / tomorrow:quand / next week:quand = Il m'a appelé hier. # Le mot qui annonce un passé terminé ~ called @ sam.phone cal(HIER)
+2 She [wore] a red coat at the hearing yesterday. = Elle portait un manteau rouge à l'audience hier. # yesterday @ coat nora court
+0 The bank closed [at] five o'clock yesterday. / in:in / on:in = La banque a fermé à cinq heures hier. # Le petit mot qui va devant une heure ~ five o'clock @ bank clock(5:00)
+2 We [drew] up the contract last Tuesday. = Nous avons rédigé le contrat mardi dernier. # last Tuesday @ nora.sign desk cal(TUE)
+0 Ravi moved here ten years [ago]. / since:ago / last:ago = Ravi s'est installé ici il y a dix ans. # Le mot qui veut dire « il y a » ~ ten years @ ravi.box house cal(-10_ANS)
+2 My team [lost] the final in 2018. / losed:d / has lost:h = Mon équipe a perdu la finale en 2018. # in 2018 @ max.sad ~trophy cal(2018)
+0 The lift broke down [in] August. / on:in / at:in = L'ascenseur est tombé en panne en août. # Le petit mot qui va devant un mois ~ August @ building sam.sad cal(AUG)
+2 The guests [arrived] an hour ago. / arrive:b / have arrived:h = Les invités sont arrivés il y a une heure. # an hour ago @ nora.gift sam.wave house
+0 We ate out [last night]. / the last night:last / yesterday night:last = Nous avons mangé au restaurant hier soir. # Comment dit-on « hier soir » ? ~ ate @ sam nora pizza moon
+2 I [met] my wife at a concert in 2012. / meeted:d / have met:h = J'ai rencontré ma femme à un concert en 2012. # in 2012 @ ravi heart music
+2 They [knocked] down the old school last spring. / knock:b / have knocked:h = Ils ont démoli la vieille école au printemps dernier. # last spring @ ~school ravi.hammer
+0 The company went bankrupt six months [ago]. / last:ago / since:ago = L'entreprise a fait faillite il y a six mois. # Le mot qui veut dire « il y a » ~ six months @ building ~money cal(-6_MOIS)
+2 The coach [shook] my hand after the fight last night. = Le coach m'a serré la main après le combat hier soir. # last night @ ravi max.gloves ring
+2 The baby [slept] all afternoon yesterday. / sleeped:d / sleep:b = Le bébé a dormi tout l'après-midi hier. # yesterday @ kid.sleep sun
+0 She signed the deed [on] 3 May. / in:in / at:in = Elle a signé l'acte le 3 mai. # Le petit mot qui va devant un jour précis ~ 3 May @ nora.sign paper(sign) cal(3_MAY)
+2 I [swam] in the sea last New Year's Day. = Je me suis baigné dans la mer au jour de l'An dernier. # last New Year's Day @ max.wow water snow
+2 The tenants [complained] twice last year. / complain:b / have complained:h = Les locataires se sont plaints deux fois l'an dernier. # last year @ sam.mad webb.stop
+0 I passed my driving test [last year]. / next year:quand / the last year:last = J'ai eu mon permis l'an dernier. # Comment dit-on « l'an dernier » ? ~ passed @ sam.grin.key car
+2 The jury [found] him guilty yesterday. / finded:d / find:b = Le jury l'a déclaré coupable hier. # yesterday @ judge gavel thief.sad
+2 Prices [doubled] between 2000 and 2010. / double:b / have doubled:h = Les prix ont doublé entre 2000 et 2010. # between 2000 and 2010 @ house arrow-up money
+0 When [did] you arrive? / have:date / do:date = Quand es-tu arrivé ? # When demande un moment passé : quel petit mot ? ~ When @ nora"When?" sam.case
+date: When demande une date, donc un passé terminé. À la question, il se fait avec did.
+2 We [dug] a hole for the tree last weekend. / digged:d / dig:b = Nous avons creusé un trou pour l'arbre le week-end dernier. # last weekend @ ravi tree arrow-down
+2 The dog [bit] the postman last Thursday. = Le chien a mordu le facteur jeudi dernier. # last Thursday @ dog sam.run letter
+0 My father retired [two years ago]. / since two years:ago / ago two years:ago = Mon père a pris sa retraite il y a deux ans. # Comment dit-on « il y a deux ans » ? ~ retired @ ravi.cup chair sun
+2 The river [froze] in February. = La rivière a gelé en février. # in February @ water snow cal(FEB)
+2 The court [rejected] the appeal last month. / reject:b / has rejected:h = Le tribunal a rejeté l'appel le mois dernier. # last month @ court judge.stop paper
+0 I was born [in] 1994. / on:in / at:in = Je suis né en 1994. # Le petit mot qui va devant une année ~ 1994 @ kid cake cal(1994)
+2 He [taught] me to box when I was a kid. / teached:d / has taught:h = Il m'a appris à boxer quand j'étais petit. # when I was a kid @ ravi.gloves kid.gloves bag
+2 Nora [rode] a horse for the first time in July. = Nora est montée à cheval pour la première fois en juillet. # in July @ nora.wow tree cal(JULY)
+2 They [opened] a second gym in Leeds last autumn. / open:b / have opened:h = Ils ont ouvert une deuxième salle à Leeds l'automne dernier. # last autumn @ max.grin gym gym
+2 I [sent] the deposit the day before yesterday. / sended:d / have sent:h = J'ai envoyé la caution avant-hier. # the day before yesterday @ sam.money arrow webb

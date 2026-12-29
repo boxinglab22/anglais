@@ -1,0 +1,298 @@
+@ba1
+k: qui fait, l'action, puis le reste : I like tea
+F: I=qui ; like=l'action ; tea=le reste
+r: Qui boit quoi ? > max.cup tea
+r: *Max* drinks tea. > D'abord qui fait l'action : Max. > max.cup tea |w *Max|drinks|tea
+r: Max *drinks* tea. > Puis l'action, le verbe. Le reste vient après. > max.cup tea |w Max|*drinks|tea
+a: L'ordre anglais : qui, puis l'action, puis le reste. Ici : {a}.
+b: Le petit mot passe après le verbe en anglais : I see him, jamais I him see.
+c: Le moment se met à la fin ou tout au début, pas entre le verbe et la suite.
+1: max.cup tea
+2: nora sam.wave
+3: ravi.key door
+1 Max | [drinks | tea]. / tea drinks:a / tea he drinks:a = Max boit du thé.
+2 Nora [sees Sam]. / Sam sees:a / sees she Sam:a = Nora voit Sam.
+2 I [see him]. / him see:b / he see:b = Je le vois.
+3 Ravi [opens the door]. / the door opens:a / opens he the door:a = Ravi ouvre la porte.
+2 They | [love | you]. / you love:b / your love:b = Ils t'aiment.
+1 We [drink coffee every morning]. / drink every morning coffee:c / every morning drink coffee:c = Nous buvons du café tous les matins.
+3 She [wants the key]. / the key wants:a / wants she the key:a = Elle veut la clé.
+2 Sam [helps us]. / us helps:b / our helps:b = Sam nous aide.
+1 I | [like | this café | very much]. / like very much this café:c / this café like very much:a = J'aime beaucoup ce café.
+3 You [have my key]. / my key have:a / have you my key:a = Tu as ma clé.
+2 Nora [knows them]. / them knows:b / they knows:b = Nora les connaît.
+1 He [reads the paper at noon]. / reads at noon the paper:c / the paper reads at noon:a = Il lit le journal à midi.
+i: 0 > max.sad !tea > Max drinks tea : il boit du thé > pas de thé pour lui
+q: 0 nora What does Max drink?
+q: 3 sam What does Ravi do?
+
+@ba2
+k: une chose, c'est it ; tu et vous, c'est you
+F: he=un homme ; she=une femme ; it=une chose, un lieu ; you=tu, vous ; they=eux, elles, des choses
+r: La clé : « elle » ? > key q
+r: *It* is new. > Une chose n'est ni he ni she : c'est it. > key |w *It|is|new
+r: *You* are late. > Tu ou vous : le même mot, you. > webb.point sam.worry |w *You|are|late
+r: *They* are here. > Plusieurs personnes ou plusieurs choses : they. > ravi nora kid |w *They|are|here
+a: Une chose ou un lieu : it, même si le français dit « il » ou « elle ».
+b: Plusieurs personnes ou plusieurs choses : they.
+c: Tu et vous se disent tous les deux you.
+d: Une femme : she. Un homme : he.
+1: key house
+2: nora.wave sam
+3: ravi kid dog
+1 Where is my key? [It] is on the table. / She:a / He:a = Où est ma clé ? Elle est sur la table.
+2 This is Nora. [She] is a lawyer. / He:d / It:d = Voici Nora. Elle est avocate.
+3 Ravi and Kid are here. [They] are hungry. / He:b / It:b = Ravi et Kid sont là. Ils ont faim.
+1 I love this house, but [it] is small. / she:a / he:a = J'adore cette maison, mais elle est petite.
+2 Are | [you] | ready, | Sam? / he:c / it:c = Es-tu prêt, Sam ?
+2 Good evening, Mr Webb. Are [you] well? / he:c / they:c = Bonsoir, monsieur Webb. Allez-vous bien ?
+3 The keys? [They] are in my bag. / It:b / She:b = Les clés ? Elles sont dans mon sac.
+2 Sam is late. [He] is on the bus. / She:d / It:d = Sam est en retard. Il est dans le bus.
+1 The door is open. [It] is broken. / She:a / They:a = La porte est ouverte. Elle est cassée.
+3 My parents live here. [They] have a dog. / He:b / It:b = Mes parents habitent ici. Ils ont un chien.
+1 It's | a good film, | but | [it] is long. / he:a / they:a = C'est un bon film, mais il est long.
+2 [She] is my sister. Her name is Nora. / He:d / They:d = C'est ma sœur. Elle s'appelle Nora.
+i: 0 > nora > it is on the table : la clé > she is on the table : une femme !
+q: 0 sam Where is my key?
+q: 1 max Who is this?
+
+@ba3
+k: I am, you are, he is : être change avec la personne
+F: I am=je suis ; he, she, it is=il, elle est ; you, we, they are=tu es, nous sommes, ils sont
+r: « Je suis, tu es, il est… » > sam nora
+r: *I am* tired. > Avec I, une seule forme : am. > sam.sad |w *I am|tired
+r: She *is* here. > He, she, it : is. > nora door |w She|*is|here
+r: We *are* ready. > You, we, they : are. > max ravi ring |w We|*are|ready
+a: Avec I, c'est am.
+b: Avec he, she, it, ou une seule personne : is.
+c: Avec you, we, they, ou plusieurs personnes : are.
+d: Be est la forme de base. Après I, you, he…, il se conjugue.
+1: sam.sad bed
+2: nora door
+3: max ravi ring
+1 I [am] tired today. / is:a / are:a = Je suis fatigué aujourd'hui.
+2 Nora [is] at the door. / are:b / am:b = Nora est à la porte.
+3 We [are] ready. / is:c / am:c = Nous sommes prêts.
+2 It [is] cold in here. / are:b / be:d = Il fait froid ici.
+3 You [are] very strong. / is:c / be:d = Tu es très fort.
+1 I | [am] | in bed. / are:a / be:d = Je suis au lit.
+3 Max and Ravi [are] in the ring. / is:c / am:c = Max et Ravi sont sur le ring.
+2 My mother [is] a doctor. / are:b / am:b = Ma mère est médecin.
+3 They | [are] | my friends. / is:c / be:d = Ce sont mes amis.
+2 The shop [is] closed. / are:b / am:b = La boutique est fermée.
+1 I'm sorry, I [am] late. / is:a / are:a = Désolé, je suis en retard.
+3 The kids [are] happy. / is:c / am:c = Les enfants sont contents.
+i: 1 > nora.walk house > Nora is at the door : elle est là > elle est partie
+q: 1 max Who is it?
+q: 2 nora Are you ready?
+
+@ba4
+k: a, an : un parmi d'autres ; the : celui dont on parle
+F: a dog=son de consonne ; an apple=son de voyelle ; the dog=celui-là
+r: « Un » chien, « le » chien. > dog
+r: *A* dog is outside. > Un chien, on ne sait pas lequel : a. > dog door |w *A|dog|is outside
+r: *An* hour. > Devant un son de voyelle : an. Le h de hour est muet. > clock(1:00) |w *An|hour
+r: *The* dog is hungry. > On sait lequel : the. > dog.sad |w *The|dog|is hungry
+a: Le mot commence par un son de voyelle : an.
+b: Le mot commence par un son de consonne : a.
+c: On sait de qui ou de quoi on parle : the.
+d: On en parle pour la première fois, sans dire lequel : a ou an.
+1: dog door
+2: clock(1:00) sam
+3: umbrella nora rain
+1 There is [a] dog at the door. / an:b / the:d = Il y a un chien à la porte.
+2 I'll be back in [an] hour. / a:a / the:d = Je reviens dans une heure.
+3 She has [an] umbrella. / a:a / the umbrella:d = Elle a un parapluie.
+1 I have a dog and a cat. [The] dog is old. / A:c / An:c = J'ai un chien et un chat. Le chien est vieux.
+2 He works at [a] university. / an:b / one:b = Il travaille dans une université.
+3 Take | [an] | umbrella. / a:a / some:a = Prends un parapluie.
+1 Close [the] door, please. / a:c / an:c = Ferme la porte, s'il te plaît.
+2 It's [an] old clock. / a:a / the an:a = C'est une vieille horloge.
+3 [The] sun is hot today. / A:c / An:c = Le soleil est chaud aujourd'hui.
+1 I need [a] new coat. / an:b / the:d = J'ai besoin d'un nouveau manteau.
+2 What time is | [the] | meeting? / a:c / an:c = À quelle heure est la réunion ?
+3 She's reading [an] interesting book. / a:a / the:d = Elle lit un livre intéressant.
+i: 1 > sam.sleep moon > in an hour : dans une heure > demain matin !
+q: 0 nora What is that noise?
+q: 1 max When will you be back?
+
+@ba5
+k: au pluriel, on ajoute un -s au nom, et the ne bouge pas
+F: a key, two keys=une clé, deux clés ; a box, two boxes=-es après s, x, ch, sh ; a city, two cities=y devient ies
+r: Une clé, deux clés. > key key
+r: One key, two *keys*. > Le -s s'entend, à la différence du français. > key key |w two|*keys
+r: *The* keys. > « Les » se dit the, comme « le » et « la ». > key key door |w *The|keys
+r: Two *boxes*. > Après s, x, ch, sh : -es, pour pouvoir le prononcer. > box box |w two|*boxes
+a: Plusieurs : le nom prend un -s.
+b: Un seul : pas de -s.
+c: Après s, x, ch, sh, on ajoute -es.
+d: Y après une consonne devient -ies.
+e: The reste le même au pluriel, et l'adjectif ne prend jamais de -s.
+1: key key sam
+2: box box ravi
+3: city map nora
+1 I have two [keys]. / key:a / keyes:a = J'ai deux clés.
+2 There are three [boxes] in the hall. / box:a / boxs:c = Il y a trois cartons dans l'entrée.
+3 They visited four [cities]. / citys:d / city:a = Ils ont visité quatre villes.
+1 Where are [the keys]? / the key:a / thes keys:e = Où sont les clés ?
+2 I need one [box]. / boxes:b / boxs:b = J'ai besoin d'un carton.
+3 She has [big] bags. / bigs:e / bigges:e = Elle a de grands sacs.
+1 The [dogs] are outside. / dog:a / doges:a = Les chiens sont dehors.
+2 We | have | [two | watches]. / two watch:a / two watchs:c = Nous avons deux montres.
+3 It's a town of a hundred [families]. / familys:d / family:a = C'est une ville de cent familles.
+1 Every [door] is closed. / doors:b / doores:b = Chaque porte est fermée.
+2 All | [the buses] | are late. / the bus:a / the buss:c = Tous les bus sont en retard.
+3 She speaks three [languages]. / language:a / languagies:d = Elle parle trois langues.
+i: 0 > key sam > two keys : deux clés > a key : une seule
+q: 0 nora How many keys do you have?
+q: 1 max Where are the boxes?
+
+@ba6
+k: un verbe a toujours un sujet : I work, it rains
+F: I work=je travaille ; you work=tu travailles ; it rains=il pleut
+r: « Pleut beaucoup ici. » > rain house
+r: *It* rains a lot here. > Pas de verbe sans sujet : it, même si « il » ne désigne personne. > rain house |w *It|rains|a lot
+r: *I work* here. > Le présent, c'est la forme de base, sans rien ajouter. > sam desk |w *I|work|here
+a: Il manque le sujet : en anglais, un verbe n'est jamais seul.
+b: Pas de be devant un verbe ordinaire au présent simple : I work, pas I am work.
+c: On dit le sujet une seule fois.
+d: Avec I, you, we, they, le verbe reste à la forme de base.
+1: rain house
+2: sam desk
+3: max.gloves gym
+1 [It rains] a lot here. / Rains:a / Is rain:a = Il pleut beaucoup ici.
+2 [I work] in a bank. / I am work:b / Work:a = Je travaille dans une banque.
+3 We [train] every day. / are train:b / trains:d = Nous nous entraînons tous les jours.
+1 [It is] late. / Is:a / Are:a = Il est tard.
+2 | You [know] | the answer. / are know:b / knows:d = Tu connais la réponse.
+3 [Max trains] with Ravi. / Max he trains:c / Trains Max:a = Max s'entraîne avec Ravi.
+1 They [live] near the sea. / are live:b / lives:d = Ils habitent près de la mer.
+2 I like this job. [It is] well paid. / Is:a / It:a = J'aime ce travail. C'est bien payé.
+3 My parents [walk] a lot. / they walk:c / are walk:b = Mes parents marchent beaucoup.
+1 [It snows] in January. / Snows:a / He snows:a = Il neige en janvier.
+2 I | [speak] | English. / am speak:b / speaks:d = Je parle anglais.
+3 You [box] very well. / are box:b / you box:c = Tu boxes très bien.
+i: 0 > sun house > it rains : il pleut > it's sunny : il fait beau
+q: 0 max What's the weather like?
+q: 1 nora What do you do?
+
+@ba7
+k: not après be ; don't ou doesn't devant les autres verbes
+F: I'm not tired=avec be ; I don't smoke=avec I, you, we, they ; he doesn't smoke=avec he, she, it
+r: « Je ne suis pas », « je ne fume pas ». > sam.stop
+r: I *am not* tired. > Avec be, on ajoute not juste après. > sam.grin |w I|*am not|tired
+r: I *don't* like tea. > Avec un autre verbe, il faut don't. > max.stop tea |w I|*don't|like tea
+r: She *doesn't* like tea. > He, she, it : doesn't. Le verbe perd son -s. > nora.stop tea |w She|*doesn't|like tea
+a: Avec be, pas de don't : on ajoute not après am, are ou is.
+b: Avec un verbe ordinaire, not ne suffit pas : don't ou doesn't.
+c: Avec he, she, it : doesn't.
+d: Après doesn't, le verbe reste à la forme de base.
+e: Avec I, you, we, they : don't.
+1: sam.grin bed
+2: max.stop tea
+3: nora.stop pizza
+1 I'm [not] tired. / don't:a / no:a = Je ne suis pas fatigué.
+2 I [don't like] tea. / not like:b / am not like:b = Je n'aime pas le thé.
+3 She [doesn't eat] pizza. / don't eat:c / doesn't eats:d = Elle ne mange pas de pizza.
+1 He [isn't] at home. / doesn't be:a / don't is:a = Il n'est pas chez lui.
+2 We | [don't | know] | him. / doesn't know:e / know not:b = Nous ne le connaissons pas.
+3 It [doesn't work]. / don't work:c / not works:b = Ça ne marche pas.
+1 They [aren't] ready. / don't:a / doesn't:a = Ils ne sont pas prêts.
+2 You [don't need] a coat. / not need:b / doesn't need:e = Tu n'as pas besoin de manteau.
+3 Nora | [doesn't | drive]. / doesn't drives:d / don't drive:c = Nora ne conduit pas.
+1 It [isn't] expensive. / doesn't:a / not:a = Ce n'est pas cher.
+2 My parents [don't speak] English. / doesn't speak:e / no speak:b = Mes parents ne parlent pas anglais.
+3 The shop [doesn't open] on Sunday. / isn't open to:c / doesn't opens:d = La boutique n'ouvre pas le dimanche.
+i: 1 > max.grin tea > I don't like tea : il refuse > I like tea : il aime ça
+q: 1 nora Do you want some tea?
+q: 2 sam Does she want some pizza?
+
+@ba8
+k: avec be, la question échange les deux premiers mots : are you ?
+F: You are ready=tu es prêt ; Are you ready?=es-tu prêt ? ; Where is she?=le mot de question d'abord
+r: « Tu es prêt ? » > ravi.point max.gloves
+r: *Are you* ready? > On échange le sujet et be. > ravi.point max.gloves |w *Are|you|ready?
+r: Where *is she*? > Avec where, who, what… : le mot de question, puis l'échange. > sam.think ~nora |w Where|*is|she?
+a: Avec be, pas de do : on échange simplement les deux mots.
+b: La question commence par be, avant le sujet.
+c: Le mot de question se met tout au début.
+d: Be s'accorde avec le sujet : are you, is she, am I.
+1: ravi.point max.gloves
+2: sam.think ~nora
+3: webb"?" shop
+1 [Are you] ready? / You are:b / Do you be:a = Es-tu prêt ?
+2 Where [is she]? / she is:b / does she be:a = Où est-elle ?
+3 [Is the shop] open? / The shop is:b / Does the shop:a = La boutique est-elle ouverte ?
+1 [Are they] in the gym? / Is they:d / Do they:a = Sont-ils à la salle ?
+2 Who [is that man]? / that man is:b / are that man:d = Qui est cet homme ?
+3 [Is it] expensive? / It is:b / Does it:a = Est-ce cher ?
+1 [Am I] late? / Are I:d / Do I:a = Suis-je en retard ?
+2 | What | [is | your name]? / your name is:b / are your name:d = Comment t'appelles-tu ?
+3 How [are you]? / you are:b / do you be:a = Comment vas-tu ?
+1 [Is Max] your brother? / Max is:b / Are Max:d = Max est-il ton frère ?
+2 | [Where are] | my keys? / My keys where:c / Where do:a = Où sont mes clés ?
+3 [Are the tickets] free? / Is the tickets:d / Do the tickets:a = Les billets sont-ils gratuits ?
+i: 1 > nora sam > where is she? : on la cherche > elle est là
+q: 0 max What does Ravi want to know?
+q: 1 nora What is Sam asking?
+
+@ba9
+k: his ou her selon la personne qui possède, pas selon l'objet
+F: my, your=mon, ton ; his=à lui ; her=à elle ; our, their=notre, leur
+r: « Sa voiture » : à lui ou à elle ? > car q
+r: *His* car. > La voiture est à Max, un homme : his. > max car |w *His|car
+r: *Her* car. > La voiture est à Nora, une femme : her. > nora car |w *Her|car
+r: *Their* car. > Elle est à eux deux : their. > max nora car |w *Their|car
+a: Ça appartient à un homme : his.
+b: Ça appartient à une femme : her.
+c: Ça appartient à plusieurs personnes : their. À nous : our.
+d: Le mot ne prend jamais de -s au pluriel : my keys, our friends.
+e: Devant un nom, il faut my, your, his… et pas I, you, he.
+1: max car
+2: nora dog
+3: ravi webb house
+1 Max loves [his] car. / her:a / he:e = Max adore sa voiture.
+2 Nora walks [her] dog. / his:b / she:e = Nora promène son chien.
+3 They sold [their] house. / his:c / theirs house:c = Ils ont vendu leur maison.
+1 I can't find [my] keys. / mys:d / I:e = Je ne trouve pas mes clés.
+2 Nora and [her] husband are here. / his:b / she:e = Nora et son mari sont là.
+3 We love [our] friends. / ours:d / we:e = Nous aimons nos amis.
+1 Max called [his] mother. / her:a / him:e = Max a appelé sa mère.
+2 What | is | [your | name]? / you name:e / yours name:d = Comment t'appelles-tu ?
+3 The kids lost [their] ball. / his:c / they:e = Les enfants ont perdu leur ballon.
+1 He forgot [his] keys. / hiss:d / her:a = Il a oublié ses clés.
+2 She | is with | [her | father]. / his father:b / she father:e = Elle est avec son père.
+3 Ravi and I have [our] tickets. / their:c / ours:d = Ravi et moi avons nos billets.
+i: 0 > nora car > his car : celle de Max > her car : celle de Nora
+q: 0 nora What does Max love?
+q: 1 sam What does Nora do every morning?
+
+@ba10
+k: can ne change jamais, et le verbe qui suit reste nu
+F: I can swim=je sais nager ; she can swim=pas de -s ; I can't swim=je ne sais pas nager
+r: « Elle sait nager. » > nora water
+r: She *can swim*. > Pas de -s, pas de to : can, puis le verbe tout nu. > nora.grin water |w She|*can|swim
+r: *Can* you swim? > La question : on échange, sans do. > ravi"?" kid water |w *Can|you|swim?
+r: He *can't* swim. > Le contraire : can't. > sam.worry water |w He|*can't|swim
+a: Après can, pas de to.
+b: Can ne prend jamais de -s, et le verbe non plus.
+c: Pas de do ni de don't avec can.
+d: Après can, la forme de base, sans -ing.
+1: nora.grin water
+2: ravi"?" kid
+3: sam.worry car
+1 She can [swim]. / to swim:a / swims:b = Elle sait nager.
+2 [Can you] help me? / Do you can:c / You can to:a = Peux-tu m'aider ?
+3 I [can't drive]. / don't can drive:c / can't to drive:a = Je ne sais pas conduire.
+1 He [can] run very fast. / cans:b / can to:a = Il peut courir très vite.
+2 We can [see] the sea. / seeing:d / to see:a = Nous voyons la mer.
+3 You [can't park] here. / can't parking:d / don't can park:c = Tu ne peux pas te garer ici.
+1 Max | [can | speak] | English. / can speaks:b / can to speak:a = Max sait parler anglais.
+2 [Can I] sit here? / Do I can:c / Can I to:a = Puis-je m'asseoir ici ?
+3 They can [come] tomorrow. / to come:a / coming:d = Ils peuvent venir demain.
+1 My daughter [can count] to ten. / can counts:b / cans count:b = Ma fille sait compter jusqu'à dix.
+2 What | [can we | do]? / do we can do:c / we can do:c = Que pouvons-nous faire ?
+3 I can't [hear] you. / hearing:d / to hear:a = Je ne t'entends pas.
+i: 0 > nora.worry !water > she can swim : elle sait nager > she can't swim : elle ne sait pas
+q: 0 max Can Nora swim?
+q: 2 webb Why are you taking the bus?

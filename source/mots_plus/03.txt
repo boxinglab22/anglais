@@ -1,0 +1,149 @@
+@ verbes du quotidien
+B1|allow|permettre, autoriser|They don't [allow]v dogs in the building.|Ils n'autorisent pas les chiens dans l'immeuble.|building !dog
+B1|avoid|éviter|I try to [avoid]v the motorway.|J'essaie d'éviter l'autoroute.|sam car !bus
+B1|belong to|appartenir à|This land [belongs to]s the town.|Ce terrain appartient à la ville.|tree city
+B1|borrow|emprunter|Can I [borrow]v your pen?|Puis-je t'emprunter ton stylo ?|sam nora paper
+B1|lend|prêter|My sister [lent]d me her car.|Ma sœur m'a prêté sa voiture.|nora.key sam car
+B1|complain|se plaindre|He [complains]s about everything.|Il se plaint de tout.|webb.mad
+B1|contain|contenir|This box [contains]s all my papers.|Cette boîte contient tous mes papiers.|box paper paper
+B1|continue|continuer|The lesson will [continue]v after the break.|Le cours continuera après la pause.|sam book arrow
+B1|deny|nier|She [denied]d taking the money.|Elle a nié avoir pris l'argent.|nora.stop money
+B1|describe|décrire|Can you [describe]v the man?|Pouvez-vous décrire l'homme ?|judge sam^thief
+B1|deserve|mériter|You [deserve]v a holiday.|Tu mérites des vacances.|sam sun plane
+B1|discover|découvrir|We [discovered]d a small beach.|Nous avons découvert une petite plage.|sam nora water sun
+B1|divide|diviser, partager|They [divided]d the cake into six.|Ils ont partagé le gâteau en six.|cake nora kid
+B1|encourage|encourager|My coach always [encourages]s me.|Mon entraîneur m'encourage toujours.|ravi.grin max.gloves
+B1|escape|s'échapper|The lion [escaped]d from the zoo.|Le lion s'est échappé du zoo.|lion barrier
+B1|expect|s'attendre à|I didn't [expect]v so many people.|Je ne m'attendais pas à voir autant de monde.|sam.wow nora ravi kid
+B1|fill in|remplir (un formulaire)|Please [fill in]v this form.|Veuillez remplir ce formulaire.|webb.point paper sam.sign
+B1|hire|embaucher|We need to [hire]v two people.|Nous devons embaucher deux personnes.|webb.wave sam nora
+B1|hope|espérer|I [hope]v you feel better.|J'espère que tu te sens mieux.|nora heart sam bed
+B1|ignore|ignorer, ne pas tenir compte de|He [ignored]d my advice.|Il n'a pas tenu compte de mon conseil.|nora"…" sam.walk
+B1|include|comprendre, inclure|The price [includes]s breakfast.|Le prix comprend le petit-déjeuner.|money coffee bed
+B1|increase|augmenter|Costs [increased]d by ten percent.|Les coûts ont augmenté de dix pour cent.|money arrow-up
+B1|decrease|diminuer|The noise has [decreased]p since then.|Le bruit a diminué depuis.|music arrow-down
+B1|insist|insister|She [insisted]d on paying.|Elle a insisté pour payer.|nora.money table
+B1|introduce|présenter|Let me [introduce]v my wife.|Permettez-moi de vous présenter ma femme.|sam nora.wave webb
+B1|invite|inviter|They [invited]d us to the wedding.|Ils nous ont invités au mariage.|letter heart
+B1|join|rejoindre, s'inscrire à|I'd like to [join]v the club.|J'aimerais m'inscrire au club.|sam gym
+B1|laugh|rire|We [laughed]d until we cried.|Nous avons ri aux larmes.|sam.grin nora.grin
+B1|mention|mentionner|He didn't [mention]v the price.|Il n'a pas mentionné le prix.|webb"…" !money
+B1|notice|remarquer|I didn't [notice]v the sign.|Je n'ai pas remarqué le panneau.|sam sign(STOP)
+B1|order|commander|Are you ready to [order]v?|Êtes-vous prêts à commander ?|webb.paper sam table
+B1|prevent|empêcher|A lock [prevents]s accidents.|Une serrure évite les accidents.|door key kid
+B1|promise|promettre|You [promised]d to come.|Tu avais promis de venir.|nora.mad phone
+B1|protect|protéger|Gloves [protect]v your hands.|Les gants protègent les mains.|max.gloves
+B1|provide|fournir|The school [provides]s the books.|L'école fournit les livres.|school book
+B1|realise|se rendre compte|I didn't [realise]v how late it was.|Je ne me suis pas rendu compte qu'il était si tard.|sam.wow clock(11:45) moon
+B1|recognise|reconnaître|I hardly [recognised]d you!|Je t'ai à peine reconnu !|nora.wow sam
+B1|recommend|recommander|Which hotel do you [recommend]v?|Quel hôtel recommandez-vous ?|sam"?" nora bed(hotel)
+B1|refuse|refuser|He [refused]d to sign.|Il a refusé de signer.|webb.stop paper
+B1|remind|rappeler|[Remind]v me to call the bank.|Rappelle-moi d'appeler la banque.|sam nora phone bank
+B1|remove|enlever, retirer|They [removed]d the old wall.|Ils ont enlevé le vieux mur.|ravi.hammer ~wall
+B1|repair|réparer|Can this watch be [repaired]p?|Cette montre peut-elle être réparée ?|ravi.hammer clock(3:00)
+B1|replace|remplacer|We must [replace]v the windows.|Nous devons remplacer les fenêtres.|ravi window
+B1|reply|répondre|She never [replied]d to my email.|Elle n'a jamais répondu à mon mail.|sam.sad phone ~letter
+B1|return|rendre, revenir|I must [return]v this book today.|Je dois rendre ce livre aujourd'hui.|sam.book building
+B1|share|partager|We [share]v the housework.|Nous partageons les tâches ménagères.|sam nora table
+B1|shout|crier|Don't [shout]v: the baby is asleep.|Ne crie pas : le bébé dort.|webb.mad kid.sleep
+B1|solve|résoudre|She [solved]d the problem in a minute.|Elle a résolu le problème en une minute.|nora.grin lamp q
+B1|succeed|réussir|If you train, you'll [succeed]v.|Si tu t'entraînes, tu réussiras.|max.gloves trophy
+B1|suggest|suggérer|I [suggest]v that we wait.|Je suggère que nous attendions.|nora"…" clock(NOW)
+B1|support|soutenir|My family always [supports]s me.|Ma famille me soutient toujours.|max nora ravi heart
+B1|warn|avertir|I [warned]d you about the dog!|Je t'avais prévenu pour le chien !|nora.point dog sam.wow
+B1|waste|gaspiller|Don't [waste]v your time.|Ne perds pas ton temps.|nora clock(NOW)
+B1|whisper|chuchoter|They [whispered]d during the trial.|Ils ont chuchoté pendant le procès.|sam nora judge
+B1|wonder|se demander|I [wonder]v who lives there.|Je me demande qui habite là.|sam.think house q
+B1|yawn|bâiller|He [yawned]d three times in the meeting.|Il a bâillé trois fois pendant la réunion.|sam.sleep webb desk
+B2|achieve|accomplir, atteindre|She [achieved]d her goal in a year.|Elle a atteint son objectif en un an.|nora.grin trophy
+B2|adapt|s'adapter|It took him time to [adapt]v.|Il lui a fallu du temps pour s'adapter.|sam.case city
+B2|admit|admettre, avouer|He [admitted]d he was wrong.|Il a admis qu'il avait tort.|webb.sad"…"
+B2|afford|avoir les moyens de|We can't [afford]v a new car.|Nous n'avons pas les moyens d'acheter une nouvelle voiture.|sam.sad ~money car(red)
+B2|assume|supposer|I [assumed]d you knew.|Je supposais que tu le savais.|sam.think q
+B2|attempt|tenter|He [attempted]d to climb the wall.|Il a tenté d'escalader le mur.|thief wall
+B2|blame|reprocher, accuser|Don't [blame]v me for your mistakes.|Ne m'accuse pas de tes erreurs.|sam.stop webb.point
+B2|boast|se vanter|He [boasts]s about his car.|Il se vante de sa voiture.|webb.grin car(red)
+B2|compel|contraindre|The judge can [compel]v him to pay.|Le juge peut le contraindre à payer.|judge.point sam.money
+B2|convince|convaincre|She [convinced]d the bank.|Elle a convaincu la banque.|nora.grin bank ok
+B2|deal with|gérer, s'occuper de|I'll [deal with]v it tomorrow.|Je m'en occuperai demain.|sam paper cal(+1)
+B2|delay|retarder|Fog [delayed]d our flight.|Le brouillard a retardé notre vol.|plane cloud clock(NOW)
+B2|dismiss|licencier, rejeter|He was [dismissed]p without notice.|Il a été licencié sans préavis.|sam.sad.box building
+B2|distinguish|distinguer|Can you [distinguish]v the two sounds?|Peux-tu distinguer les deux sons ?|sam.think music music
+B2|emphasise|souligner, insister sur|She [emphasised]d the need for speed.|Elle a insisté sur la nécessité d'aller vite.|nora.point clock(NOW)
+B2|enable|permettre de|This law [enables]s tenants to stay.|Cette loi permet aux locataires de rester.|gavel sam door
+B2|ensure|garantir, s'assurer que|Please [ensure]v that the door is closed.|Veuillez vous assurer que la porte est fermée.|door key ok
+B2|estimate|estimer|Experts [estimate]v the damage at a million.|Les experts estiment les dégâts à un million.|webb.paper house(hole) money
+B2|evolve|évoluer|The law [evolves]s slowly.|Le droit évolue lentement.|gavel arrow cal(2027)
+B2|expand|s'agrandir, se développer|The company wants to [expand]v abroad.|L'entreprise veut se développer à l'étranger.|building arrow map
+B2|focus on|se concentrer sur|[Focus on]v your breathing.|Concentre-toi sur ta respiration.|max.think
+B2|gather|rassembler|They [gathered]d all the evidence.|Ils ont rassemblé toutes les preuves.|nora.paper paper box
+B2|hesitate|hésiter|Don't [hesitate]v to call me.|N'hésitez pas à m'appeler.|nora.phone sam.think
+B2|imply|sous-entendre|Are you [implying]g that I lied?|Tu sous-entends que j'ai menti ?|sam.mad webb"…"
+B2|intend|avoir l'intention de|We [intend]v to renovate the flat.|Nous avons l'intention de rénover l'appartement.|sam^house ravi.hammer
+B2|investigate|enquêter sur|The police are [investigating]g the fire.|La police enquête sur l'incendie.|judge fire house
+B2|involve|impliquer|The job [involves]s a lot of travel.|Le poste implique beaucoup de déplacements.|sam.case plane train
+B2|maintain|entretenir, maintenir|The owner must [maintain]v the building.|Le propriétaire doit entretenir l'immeuble.|webb building ravi.hammer
+B2|measure|mesurer|[Measure]v the room before you buy a bed.|Mesure la pièce avant d'acheter un lit.|sam bed wall
+B2|neglect|négliger|He [neglected]d his health for years.|Il a négligé sa santé pendant des années.|ravi.sad doctor
+B2|obtain|obtenir|You need to [obtain]v a permit.|Vous devez obtenir un permis.|sam.paper building ok
+B2|occur|se produire|The accident [occurred]d at midnight.|L'accident s'est produit à minuit.|car car(red) moon
+B2|overcome|surmonter|She [overcame]d her fear of flying.|Elle a surmonté sa peur de l'avion.|nora.grin plane
+B2|persuade|persuader|I [persuaded]d him to stay.|Je l'ai persuadé de rester.|nora"…" sam.case
+B2|postpone|reporter, remettre à plus tard|The match was [postponed]p because of snow.|Le match a été reporté à cause de la neige.|ring snow cal(LATER)
+B2|praise|faire l'éloge de|The coach [praised]d her effort.|L'entraîneur a loué ses efforts.|ravi.grin nora.gloves
+B2|predict|prédire|Nobody can [predict]v the result.|Personne ne peut prédire le résultat.|sam.think^trophy q
+B2|pursue|poursuivre (un but)|She wants to [pursue]v a legal career.|Elle veut faire carrière dans le droit.|nora court arrow
+B2|reassure|rassurer|The doctor [reassured]d the parents.|Le médecin a rassuré les parents.|doctor.grin nora ravi
+B2|reject|rejeter|The committee [rejected]d the plan.|La commission a rejeté le projet.|webb.stop paper
+B2|rely on|compter sur|You can [rely on]v me.|Tu peux compter sur moi.|sam nora ok
+B2|resign|démissionner|The mayor [resigned]d last night.|Le maire a démissionné hier soir.|webb.sad letter building
+B2|reveal|révéler|The letter [revealed]d the truth.|La lettre a révélé la vérité.|letter nora.wow
+B2|stare at|fixer du regard|Stop [staring at]g your phone.|Arrête de fixer ton téléphone.|nora.mad sam.phone
+B2|struggle|lutter, avoir du mal à|Many families [struggle]v to pay the rent.|Beaucoup de familles ont du mal à payer le loyer.|nora.worry kid money
+B2|threaten|menacer|The landlord [threatened]d to call the police.|Le propriétaire a menacé d'appeler la police.|webb.mad.phone sam.worry
+B2|undergo|subir (une opération, un changement)|He had to [undergo]v surgery.|Il a dû subir une opération.|sam bed doctor
+B2|withstand|résister à|The bridge can [withstand]v strong winds.|Le pont peut résister à des vents forts.|city cloud ok
+C1|abide by|se conformer à|All members must [abide by]v the rules.|Tous les membres doivent se conformer aux règles.|judge paper sam
+C1|acknowledge|reconnaître (admettre)|They [acknowledged]d the mistake in public.|Ils ont reconnu l'erreur publiquement.|webb.sad"…" paper
+C1|alleviate|atténuer, soulager|The new road will [alleviate]v traffic problems.|La nouvelle route atténuera les problèmes de circulation.|car bus arrow-down
+C1|assert|affirmer|He [asserted]d his right to stay.|Il a affirmé son droit de rester.|sam.point door paper
+C1|bolster|renforcer, soutenir|New evidence [bolstered]d her case.|De nouvelles preuves ont renforcé son dossier.|nora.paper court arrow-up
+C1|coerce|contraindre par la force|He was [coerced]p into signing.|On l'a contraint à signer.|webb.mad sam.sign
+C1|compile|compiler, dresser (une liste)|She [compiled]d a list of witnesses.|Elle a dressé une liste de témoins.|nora.paper sam ravi
+C1|concur|être du même avis (soutenu)|The three judges [concurred]d.|Les trois juges ont été du même avis.|judge judge judge ok
+C1|condone|cautionner, tolérer|We do not [condone]v violence.|Nous ne cautionnons pas la violence.|judge.stop max.mad.gloves
+C1|convey|transmettre (une idée)|Words can't [convey]v my gratitude.|Les mots ne suffisent pas à exprimer ma gratitude.|nora heart letter
+C1|deter|dissuader|High fines [deter]v speeding.|Des amendes élevées dissuadent de rouler trop vite.|car money judge.stop
+C1|elicit|susciter, obtenir (une réponse)|Her question [elicited]d no answer.|Sa question n'a obtenu aucune réponse.|nora"?" sam.flat
+C1|embark on|se lancer dans|They [embarked on]d a long legal battle.|Ils se sont lancés dans une longue bataille juridique.|sam nora.walk court
+C1|endeavour|s'efforcer de|We will [endeavour]v to reply within a week.|Nous nous efforcerons de répondre sous une semaine.|webb letter cal(+7)
+C1|entail|entraîner, supposer|Owning a house [entails]s many costs.|Posséder une maison entraîne beaucoup de frais.|house money money
+C1|exacerbate|aggraver|Silence only [exacerbated]d the conflict.|Le silence n'a fait qu'aggraver le conflit.|sam.mad nora.mad arrow-up
+C1|forgo|renoncer à|He [forwent]d his salary for a month.|Il a renoncé à son salaire pendant un mois.|ravi !money cal(1)
+C1|hinder|gêner, entraver|Bad weather [hindered]d the search.|Le mauvais temps a gêné les recherches.|rain cloud sam
+C1|infer|déduire|What can we [infer]v from this silence?|Que peut-on déduire de ce silence ?|nora.think q
+C1|jeopardise|mettre en péril|One mistake could [jeopardise]v the deal.|Une seule erreur pourrait mettre l'accord en péril.|paper(torn) sam.worry
+C1|linger|s'attarder, persister|The smell [lingered]d for days.|L'odeur a persisté pendant des jours.|door cloud cal(+3)
+C1|mitigate|atténuer (un risque, une peine)|We must [mitigate]v the risks.|Nous devons atténuer les risques.|webb.think arrow-down fire
+C1|oversee|superviser|She [oversees]s all the building work.|Elle supervise tous les travaux.|nora.point ravi.hammer building
+C1|ponder|réfléchir longuement à|He [pondered]d the offer for a week.|Il a réfléchi à l'offre pendant une semaine.|sam.think^money cal(+7)
+C1|refrain from|s'abstenir de|Please [refrain from]v smoking.|Veuillez vous abstenir de fumer.|sign(NO) !fire
+C1|relinquish|céder, abandonner (un droit)|She [relinquished]d her share of the house.|Elle a cédé sa part de la maison.|nora.stop house
+C1|scrutinise|examiner à la loupe|Every contract is [scrutinised]p.|Chaque contrat est examiné à la loupe.|webb.glasses.paper
+C1|substantiate|étayer, prouver|Can you [substantiate]v that claim?|Pouvez-vous étayer cette affirmation ?|judge.point sam.paper
+C1|thwart|contrecarrer, déjouer|The police [thwarted]d the robbery.|La police a déjoué le vol.|judge.stop thief bank
+C1|undermine|saper, fragiliser|Delays [undermine]v our credibility.|Les retards sapent notre crédibilité.|clock(NOW) arrow-down webb.sad
+C1|uphold|confirmer (une décision), défendre|The court [upheld]d the decision.|La cour a confirmé la décision.|court gavel ok
+C1|withhold|retenir, ne pas communiquer|The landlord [withheld]d the deposit.|Le propriétaire a retenu la caution.|webb.money sam.mad
+C1|yield|céder, rapporter|The land [yields]s very little.|La terre rapporte très peu.|tree money arrow-down
+C1|dispel|dissiper|The report [dispelled]d all doubts.|Le rapport a dissipé tous les doutes.|paper !q
+C1|foster|favoriser, encourager|Sport [fosters]s respect.|Le sport favorise le respect.|max ravi heart
+C1|hamper|entraver|Lack of money [hampers]s progress.|Le manque d'argent entrave le progrès.|~money barrier
+C1|outweigh|l'emporter sur|The benefits [outweigh]v the risks.|Les avantages l'emportent sur les risques.|ok arrow-up
+C1|overlook|négliger, ne pas voir|We [overlooked]d a small detail.|Nous avons laissé passer un petit détail.|sam.paper q
+C1|pinpoint|localiser, cerner précisément|They can't [pinpoint]v the cause.|Ils n'arrivent pas à cerner la cause.|doctor.think q
+C1|prompt|pousser à, provoquer|What [prompted]d you to leave?|Qu'est-ce qui t'a poussé à partir ?|nora"?" sam.case
+C1|surpass|surpasser|The result [surpassed]d our hopes.|Le résultat a dépassé nos espoirs.|trophy arrow-up nora.grin
+C1|tackle|s'attaquer à|The mayor wants to [tackle]v housing.|Le maire veut s'attaquer au problème du logement.|webb.point house
+C1|vow|jurer, faire le serment|He [vowed]d never to return.|Il a juré de ne jamais revenir.|sam.mad.walk city
+C1|wane|décliner, faiblir|Interest in the case is [waning]g.|L'intérêt pour l'affaire faiblit.|court arrow-down

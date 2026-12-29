@@ -1,0 +1,286 @@
+@bind
+s: paper(sign) sam webb
+2 The contract [bound] both sides until last June. = Le contrat liait les deux parties jusqu'en juin dernier. # last June @ paper(sign) sam webb
+3 The tenants are [bound] by the lease. = Les locataires sont liés par le bail. # are @ sam paper key
+1 This clause doesn't [bind] the buyer. = Cette clause n'engage pas l'acheteur. # doesn't @ nora.stop paper sam
++2 The nurse [bound] his hand last night. = L'infirmière lui a bandé la main hier soir. # last night @ doctor max.cast
+3 Friendship has [bound] them for years. = L'amitié les lie depuis des années. # has @ sam ravi heart
+1 A promise can [bind] you for life. = Une promesse peut t'engager pour la vie. # can @ sam nora.stop heart
+2 They [bound] the book by hand in 1870. = Ils ont relié le livre à la main en 1870. # in 1870 @ ravi book
+3 The thief had been [bound] to a chair. = Le voleur avait été attaché à une chaise. # been @ thief.sad chair
+1 We must not [bind] ourselves too early. / bound:p / binds:s = Nous ne devons pas nous engager trop tôt. # must @ nora.stop sam.sign
+2 A common fear [bound] the group two years ago. = Une peur commune unissait le groupe il y a deux ans. # two years ago @ sam.worry nora.worry ravi.worry
+t: The rule [binds] everyone. / The rule [bound] everyone in 2010. / The rule has always [bound] everyone. = La règle lie tout le monde. / La règle liait tout le monde en 2010. / La règle a toujours lié tout le monde.
+@bleed
+s: max.sad doctor
+2 His nose [bled] during the fight last night. = Il a saigné du nez pendant le combat hier soir. # last night @ max.gloves.sad ring
+3 My finger has [bled] all morning. = Mon doigt a saigné toute la matinée. # has @ sam.sad.cast
+1 A small cut doesn't [bleed] for long. = Une petite coupure ne saigne pas longtemps. # doesn't @ doctor sam ok
++2 The wound [bled] again two hours ago. = La blessure a de nouveau saigné il y a deux heures. # two hours ago @ doctor.worry max.cast
+3 The firm had [bled] money for years. = L'entreprise perdait de l'argent depuis des années. # had @ building ~money arrow-down
+1 Your lip will [bleed] if you touch it. = Ta lèvre va saigner si tu la touches. # will @ doctor.stop max.sad
+2 The colours [bled] in the wash last Monday. = Les couleurs ont déteint au lavage lundi dernier. # last Monday @ coat water sam.wow
+3 Has it [bled] a lot? = Ça a beaucoup saigné ? # Has @ doctor"A_lot?" kid.sad
+1 My gums [bleed] in winter. = Mes gencives saignent en hiver. # My gums @ sam.sad snow
+2 He [bled] for an hour after the crash in 2014. = Il a saigné pendant une heure après l'accident en 2014. # in 2014 @ sam.sad car hospital
+t: His eye [bleeds]. / His eye [bled] last night. / His eye has [bled] twice. = Son œil saigne. / Son œil a saigné hier soir. / Son œil a saigné deux fois.
+@breed
+s: ravi dog dog
+2 My uncle [bred] horses in the seventies. = Mon oncle élevait des chevaux dans les années soixante-dix. # in the seventies @ ravi tree house
+3 They have [bred] dogs here since 1990. = Ils élèvent des chiens ici depuis 1990. # have @ ravi dog dog
+1 Rats can [breed] very fast. = Les rats peuvent se reproduire très vite. # can @ box arrow-up
++2 The silence [bred] suspicion last winter. = Le silence a fait naître la méfiance l'hiver dernier. # last winter @ sam.flat webb.think snow
+3 This cat was [bred] in Scotland. = Ce chat vient d'un élevage écossais. # was @ cat castle flag
+1 Success doesn't always [breed] success. = Le succès n'entraîne pas toujours le succès. # doesn't @ trophy sam.sad
+2 The birds [bred] on the island last spring. = Les oiseaux se sont reproduits sur l'île au printemps dernier. # last spring @ tree water sun
+3 Poverty has [bred] anger. = La pauvreté a engendré la colère. # has @ ~money sam.mad ravi.mad
+1 Lions rarely [breed] in small zoos. = Les lions se reproduisent rarement dans les petits zoos. # Lions @ lion lion
+2 He [bred] the winning horse in 2006. = Il a élevé le cheval gagnant en 2006. # in 2006 @ ravi.grin trophy
+t: She [breeds] cats. / She [bred] cats in the nineties. / She has [bred] cats all her life. = Elle élève des chats. / Elle élevait des chats dans les années quatre-vingt-dix. / Elle a élevé des chats toute sa vie.
+@broadcast
+s: tv nora
+2 They [broadcast] the fight live last Saturday. = Ils ont diffusé le combat en direct samedi dernier. # last Saturday @ tv ring max.gloves
+3 The match has never been [broadcast]. = Le match n'a jamais été diffusé. # been @ !tv ring
+1 The BBC will [broadcast] the interview tonight. = La BBC diffusera l'interview ce soir. # will @ tv nora"…" moon
++2 The station [broadcast] music all night in the sixties. = La station diffusait de la musique toute la nuit dans les années soixante. # in the sixties @ music moon
+3 We have [broadcast] from this gym before. = Nous avons déjà émis depuis cette salle. # have @ tv gym
+1 Don't [broadcast] our plans. = Ne crie pas nos projets sur tous les toits. # Don't @ nora.stop sam"…" map
+2 The mayor [broadcast] a message last night. = Le maire a diffusé un message hier soir. # last night @ webb"…" tv moon
+3 The trial was [broadcast] on television. = Le procès a été diffusé à la télévision. # was @ court judge tv
+1 Can they [broadcast] this without permission? = Peuvent-ils diffuser ça sans autorisation ? # Can @ webb.mad"Can_they?" tv
+2 The channel [broadcast] its last show in 2002. = La chaîne a diffusé sa dernière émission en 2002. # in 2002 @ ~tv cal(2002)
+t: They [broadcast] every day. / They [broadcast] the news an hour ago. / They have [broadcast] the news. = Ils émettent tous les jours. / Ils ont diffusé les nouvelles il y a une heure. / Ils ont diffusé les nouvelles.
+@burst
+s: sam.wow water
+2 A pipe [burst] in the kitchen last night. = Un tuyau a éclaté dans la cuisine hier soir. # last night @ ravi.wow water moon
+3 The tyre has [burst]. = Le pneu a éclaté. # has @ sam.sad car
+1 The balloon will [burst]. = Le ballon va éclater. # will @ kid.worry cake
++2 The kids [burst] into the room two minutes ago. = Les enfants ont fait irruption dans la pièce il y a deux minutes. # two minutes ago @ kid.run kid.run door
+3 The river had [burst] its banks. = La rivière avait débordé. # had @ water house rain
+1 The bag could [burst] at any moment. = Le sac pourrait craquer à tout moment. # could @ sam.worry.box
+2 She [burst] out laughing at the meeting last Monday. = Elle a éclaté de rire à la réunion lundi dernier. # last Monday @ nora.grin"Ha!" desk webb.mad
+3 The bubble has [burst]. = La bulle a éclaté. # has @ house arrow-down ~money
+1 He often [bursts] into song. / burst:S / bursting:i = Il se met souvent à chanter. # He @ ravi.grin music
+2 The house [burst] into flames in 2013. = La maison s'est embrasée en 2013. # in 2013 @ house fire
+t: The pipes [burst] every winter. / The pipes [burst] last winter. / The pipes have [burst]. = Les tuyaux éclatent chaque hiver. / Les tuyaux ont éclaté l'hiver dernier. / Les tuyaux ont éclaté.
+@cast
+s: sam lamp wall
+2 The tree [cast] a long shadow yesterday. = L'arbre projetait une longue ombre hier. # yesterday @ tree sun
+3 They have [cast] an unknown actor. = Ils ont choisi un acteur inconnu. # have @ tv sam.wow
+1 You must [cast] your vote before six. = Tu dois voter avant dix-huit heures. # must @ sam.sign sign(VOTE) clock(6:00)
++2 The witness [cast] doubt on his story last Friday. = Le témoin a jeté le doute sur son histoire vendredi dernier. # last Friday @ nora q sam.worry judge
+3 The statue was [cast] in bronze. = La statue a été coulée en bronze. # was @ museum trophy
+1 Don't [cast] the first stone. = Ne jette pas la première pierre. # Don't @ judge.stop webb.mad
+2 The fisherman [cast] his line two hours ago. = Le pêcheur a lancé sa ligne il y a deux heures. # two hours ago @ ravi boat water
+3 All the votes have been [cast]. = Tous les votes ont été exprimés. # been @ sign(VOTE) ok
+1 Lamps [cast] strange shapes at night. = Les lampes projettent des formes étranges la nuit. # Lamps @ lamp sam.worry moon
+2 The director [cast] her in 2019. = Le réalisateur lui a donné le rôle en 2019. # in 2019 @ tv nora.grin
+t: He [casts] a spell. / He [cast] a spell in the first film in 2001. / He has [cast] a spell. = Il jette un sort. / Il a jeté un sort dans le premier film en 2001. / Il a jeté un sort.
+@cling
+s: kid nora
+2 The boy [clung] to his mother yesterday. = Le garçon s'accrochait à sa mère hier. # yesterday @ kid.worry nora
+3 She has [clung] to that hope for years. = Elle s'accroche à cet espoir depuis des années. # has @ nora.sad heart
+1 Don't [cling] to the past. = Ne t'accroche pas au passé. # Don't @ webb.stop sam.sad cal(1990)
++2 The cat [clung] to the branch for an hour last night. = Le chat s'est accroché à la branche pendant une heure hier soir. # last night @ cat tree moon
+3 The wet shirt had [clung] to his back. = La chemise mouillée lui collait au dos. # had @ sam.sad rain
+1 In the ring, tired boxers [cling] to each other. = Sur le ring, les boxeurs fatigués s'accrochent l'un à l'autre. # boxers @ max.gloves.sad ravi.gloves.sad ring
+2 We [clung] on until the bell in 2017. = Nous avons tenu bon jusqu'au gong en 2017. # in 2017 @ max.gloves ring clock(NOW)
+3 They have [clung] to power. = Ils se sont accrochés au pouvoir. # have @ webb.mad crown
+1 It's no use trying to [cling] on. = Rien ne sert de s'accrocher. # to @ sam.sad heart
+2 The smell [clung] to my coat two days ago. = L'odeur imprégnait mon manteau il y a deux jours. # two days ago @ coat fire
+t: He [clings] to the rope. / He [clung] to the rope in the last round last night. / He has [clung] to the rope. = Il s'accroche à la corde. / Il s'est accroché à la corde au dernier round hier soir. / Il s'est accroché à la corde.
+@creep
+s: thief moon door
+2 He [crept] out of the house last night. = Il est sorti de la maison sans bruit hier soir. # last night @ thief house moon
+3 Prices have [crept] up. = Les prix ont augmenté petit à petit. # have @ house arrow-up money
+1 Mistakes can [creep] into any report. = Des erreurs peuvent se glisser dans n'importe quel rapport. # can @ paper q nora
++2 The cat [crept] towards the bird two minutes ago. = Le chat s'est approché de l'oiseau sans bruit il y a deux minutes. # two minutes ago @ cat tree
+3 Fear had [crept] into her voice. = La peur s'était glissée dans sa voix. # had @ nora.worry"…"
+1 Don't [creep] up on me like that! = Ne t'approche pas de moi en silence comme ça ! # Don't @ webb.wow kid
+2 The fog [crept] over the hills last autumn. = Le brouillard recouvrait peu à peu les collines l'automne dernier. # last autumn @ mountain cloud
+3 Doubt has [crept] in. = Le doute s'est installé. # has @ sam.think q
+1 I had to [creep] past his door. = J'ai dû passer devant sa porte sans bruit. # to @ sam.walk door moon
+2 The tax [crept] up in 2016. = L'impôt a augmenté petit à petit en 2016. # in 2016 @ money arrow-up
+t: She [creeps] downstairs. / She [crept] downstairs last night. / She has [crept] downstairs. = Elle descend sans bruit. / Elle est descendue sans bruit hier soir. / Elle est descendue sans bruit.
+@flee
+s: sam.run.worry fire
+2 The family [fled] the war in 1939. = La famille a fui la guerre en 1939. # in 1939 @ webb.case kid house fire
+3 The thief has [fled] abroad. = Le voleur s'est enfui à l'étranger. # has @ thief.run plane
+1 They had to [flee] at night. = Ils ont dû fuir de nuit. # to @ sam.run nora.run moon
++2 The driver [fled] the scene last Sunday. = Le conducteur a pris la fuite dimanche dernier. # last Sunday @ ravi.run car car(red)
+3 Thousands have [fled] the flood. = Des milliers de gens ont fui l'inondation. # have @ sam.run water house
+1 You can't [flee] from your problems. = On ne peut pas fuir ses problèmes. # can't @ sam.run.worry paper
+2 We [fled] when we saw the smoke two hours ago. = Nous avons fui en voyant la fumée il y a deux heures. # two hours ago @ sam.run nora.run fire
+3 The owner had [fled] without paying. = Le propriétaire avait fui sans payer. # had @ ~webb ~money door
+1 Birds [flee] when a cat comes near. = Les oiseaux fuient quand un chat approche. # Birds @ tree cat
+2 He [fled] the country in 1978. = Il a fui le pays en 1978. # in 1978 @ thief.run boat
+t: They [flee] the city. / They [fled] the city last week. / They have [fled] the city. = Ils fuient la ville. / Ils ont fui la ville la semaine dernière. / Ils ont fui la ville.
+@forbid
+s: webb.stop sam !cake
+2 The judge [forbade] him to speak last Monday. = Le juge lui a interdit de parler lundi dernier. # last Monday @ judge.stop sam"…"
+3 Smoking is [forbidden] here. = Il est interdit de fumer ici. # is @ !fire sign(STOP)
+1 The lease doesn't [forbid] pets. = Le bail n'interdit pas les animaux. # doesn't @ paper dog ok
++2 The doctor [forbade] all sport last month. = Le médecin a interdit tout sport le mois dernier. # last month @ doctor.stop max.sad
+3 They have [forbidden] any changes. = Ils ont interdit toute modification. # have @ webb.stop ravi.hammer
+1 I can't [forbid] you to go. = Je ne peux pas t'interdire d'y aller. # can't @ nora.sad sam.case
+2 My father [forbade] television when I was a child. = Mon père interdisait la télévision quand j'étais enfant. # when I was a child @ ravi.stop kid.sad !tv
+3 It was strictly [forbidden]. = C'était strictement interdit. # was @ sign(NO_ENTRY)
+1 The rules [forbid] elbows. = Le règlement interdit les coups de coude. # The rules @ judge.stop max.gloves
+2 The king [forbade] the dance in 1520. = Le roi a interdit la danse en 1520. # in 1520 @ crown !music castle
+t: The law [forbids] it. / The law [forbade] it in 1950. / The law has always [forbidden] it. = La loi l'interdit. / La loi l'interdisait en 1950. / La loi l'a toujours interdit.
+@foresee
+s: nora.think^rain
+2 Nobody [foresaw] the crisis in 2008. = Personne n'a prévu la crise en 2008. # in 2008 @ sam.wow arrow-down ~money
+3 The lawyer had [foreseen] this risk. = L'avocate avait prévu ce risque. # had @ nora.point paper
+1 I can't [foresee] any problem. = Je ne vois aucun problème à l'horizon. # can't @ nora.grin !q
++2 The report [foresaw] a rise in rents last year. = Le rapport prévoyait une hausse des loyers l'an dernier. # last year @ paper house arrow-up
+3 The delay could not be [foreseen]. = Le retard ne pouvait pas être prévu. # be @ clock(NOW) sam.sad train
+1 Do you [foresee] any changes? = Prévois-tu des changements ? # Do @ webb"Do_you?" nora.think
+2 My coach [foresaw] every punch in the nineties. = Mon coach voyait venir chaque coup dans les années quatre-vingt-dix. # in the nineties @ ravi.gloves max.gloves
+3 They have [foreseen] everything. = Ils ont tout prévu. # have @ sam.grin map umbrella
+1 It's difficult to [foresee] the result. = Il est difficile de prévoir le résultat. # to @ sam.think trophy q
+2 She [foresaw] his answer two days ago. = Elle avait deviné sa réponse il y a deux jours. # two days ago @ nora.think^sam
+t: He [foresees] trouble. / He [foresaw] trouble last month. / He has [foreseen] the trouble. = Il prévoit des ennuis. / Il prévoyait des ennuis le mois dernier. / Il a prévu les ennuis.
+@grind
+s: coffee box
+2 She [ground] the coffee by hand yesterday. = Elle a moulu le café à la main hier. # yesterday @ nora coffee
+3 I have [ground] some pepper. = J'ai moulu un peu de poivre. # have @ ravi table pizza
+1 This machine doesn't [grind] rice. = Cette machine ne moud pas le riz. # doesn't @ !box sam.sad
++2 The traffic [ground] to a halt last Friday. = La circulation s'est arrêtée peu à peu vendredi dernier. # last Friday @ car bus car sam.mad
+3 The wheat was [ground] into flour. = Le blé a été moulu en farine. # was @ tree arrow box
+1 Do you [grind] your teeth at night? = Grinces-tu des dents la nuit ? # Do @ doctor"Do_you?" sam.sleep
+2 The long training [ground] him down last winter. = Le long entraînement l'a épuisé l'hiver dernier. # last winter @ max.sad bag snow
+3 The project has [ground] to a stop. = Le projet s'est arrêté peu à peu. # has @ wall(built) ravi.sad
+1 You must [grind] the spices first. = Il faut d'abord moudre les épices. # must @ ravi.point table
+2 They [ground] the corn here in 1850. = Ils moulaient le maïs ici en 1850. # in 1850 @ house water
+t: He [grinds] coffee. / He [ground] coffee an hour ago. / He has [ground] the coffee. = Il moud du café. / Il a moulu du café il y a une heure. / Il a moulu le café.
+@kneel
+s: ravi.kneel box
+2 He [knelt] beside her last night. = Il s'est agenouillé près d'elle hier soir. # last night @ sam.kneel nora moon
+3 The plumber has [knelt] here all day. = Le plombier est resté à genoux ici toute la journée. # has @ ravi.kneel water
+1 I can't [kneel] on this knee. = Je ne peux pas m'agenouiller sur ce genou. # can't @ max.sad doctor
++2 The boxer [knelt] in his corner in 2018. = Le boxeur s'est agenouillé dans son coin en 2018. # in 2018 @ max.gloves.kneel ring
+3 Have you ever [knelt] on gravel? = T'es-tu déjà agenouillé sur du gravier ? # Have @ kid"Ever?" ravi.kneel
+1 You don't have to [kneel]. = Tu n'es pas obligé de t'agenouiller. # to @ webb.stop sam.kneel
+2 They [knelt] before the king in 1420. = Ils se sont agenouillés devant le roi en 1420. # in 1420 @ sam.kneel crown castle
+3 She had [knelt] to talk to the child. = Elle s'était agenouillée pour parler à l'enfant. # had @ nora.kneel kid
+1 Please [kneel] here. = Agenouillez-vous ici, s'il vous plaît. # Please @ judge.point sam.kneel
+2 I [knelt] in the snow two days ago. = Je me suis agenouillé dans la neige il y a deux jours. # two days ago @ sam.kneel snow
+t: She [kneels] down. / She [knelt] down two minutes ago. / She has [knelt] down. = Elle s'agenouille. / Elle s'est agenouillée il y a deux minutes. / Elle s'est agenouillée.
+@lean
+s: sam wall
+2 He [leant] against the wall and waited last night. = Il s'est appuyé contre le mur et a attendu hier soir. # last night @ sam wall clock(NOW)
+3 She has always [leant] on her sister. = Elle s'est toujours appuyée sur sa sœur. # has @ nora webb heart
+1 Don't [lean] out of the window. = Ne te penche pas par la fenêtre. # Don't @ webb.stop kid window
++2 The ladder [leant] against the tree yesterday. = L'échelle était appuyée contre l'arbre hier. # yesterday @ ravi tree
+3 Someone had [leant] on the wet paint. = Quelqu'un s'était appuyé sur la peinture fraîche. # had @ ravi.mad paint sam.worry
+1 You can [lean] on me. = Tu peux compter sur moi. # can @ ravi sam.sad heart
+2 She [leant] forward to hear him an hour ago. = Elle s'est penchée pour l'entendre il y a une heure. # an hour ago @ nora sam"…"
+3 The tower has [leant] for centuries. = La tour penche depuis des siècles. # has @ building castle
+1 The tower [leans] to the left. / lean:S / leaning:i = La tour penche à gauche. # The tower @ building arrow-left
+2 They [leant] towards the first offer last week. = Ils penchaient pour la première offre la semaine dernière. # last week @ sam.think nora.think door(1)
+t: He [leans] on the door. / He [leant] on the door a minute ago. / He has [leant] on the door. = Il s'appuie sur la porte. / Il s'est appuyé sur la porte il y a une minute. / Il s'est appuyé sur la porte.
+@leap
+s: kid.run arrow-up
+2 The cat [leapt] onto the table yesterday. = Le chat a bondi sur la table hier. # yesterday @ cat table
+3 Sales have [leapt] this year. = Les ventes ont bondi cette année. # have @ shop arrow-up
+1 Look before you [leap]. / leaps:s / leaping:i = Réfléchis avant de te lancer. # you @ nora.stop sam.run water
++2 The champion [leapt] over the ropes last night. = Le champion a sauté par-dessus les cordes hier soir. # last night @ max.grin ring arrow-up
+3 My heart had [leapt] with joy. = Mon cœur avait bondi de joie. # had @ nora.grin heart arrow-up
+1 I wouldn't [leap] to that conclusion. = Je ne tirerais pas cette conclusion trop vite. # wouldn't @ judge.think q
+2 She [leapt] at the chance two years ago. = Elle a sauté sur l'occasion il y a deux ans. # two years ago @ nora.grin paper(sign)
+3 The dog has [leapt] into the car. = Le chien a sauté dans la voiture. # has @ dog car
+1 Can you [leap] across the stream? = Peux-tu sauter par-dessus le ruisseau ? # Can @ kid"Can_you?" water
+2 Prices [leapt] by ten percent in 2021. = Les prix ont bondi de dix pour cent en 2021. # in 2021 @ money arrow-up cal(2021)
+t: He [leaps] out of bed. / He [leapt] out of bed yesterday. / He has [leapt] out of bed. = Il saute du lit. / Il a sauté du lit hier. / Il a sauté du lit.
+@mistake
+s: sam.wow nora webb
+2 I [mistook] him for his brother last week. = Je l'ai pris pour son frère la semaine dernière. # last week @ sam.wow ravi ravi
+3 You are [mistaken]. = Tu te trompes. # are @ nora.stop sam.wow
+1 Don't [mistake] silence for agreement. = Ne prends pas le silence pour un accord. # Don't @ webb.point sam.flat
++2 The guard [mistook] the tenant for a thief two nights ago. = Le gardien a pris le locataire pour un voleur il y a deux nuits. # two nights ago @ judge.wow sam moon
+3 They have [mistaken] the date. = Ils se sont trompés de date. # have @ sam.wow cal(MAY)
+1 You can't [mistake] his voice. = On ne peut pas confondre sa voix. # can't @ ravi"Hello" nora.phone
+2 She [mistook] my joke for an insult last night. = Elle a pris ma blague pour une insulte hier soir. # last night @ sam.grin nora.mad
+3 He was [mistaken] about the price. = Il se trompait sur le prix. # was @ sam.sad money q
+1 People often [mistake] her for a judge. = On la prend souvent pour une juge. # often @ nora judge
+2 The machine [mistook] a cat for a dog in 2015. = La machine a pris un chat pour un chien en 2015. # in 2015 @ box cat dog
+t: He [mistakes] me for you. / He [mistook] me for you yesterday. / He has [mistaken] me for you. = Il me prend pour toi. / Il m'a pris pour toi hier. / Il m'a pris pour toi.
+@overcome
+s: max.gloves mountain flag
+2 She [overcame] her fear last year. / overcome:b / overcomed:d = Elle a surmonté sa peur l'an dernier. # last year @ nora.grin plane
+3 They have [overcome] every problem. / overcame:p / overcomed:d = Ils ont surmonté tous les problèmes. # have @ sam.grin nora.grin ok
+1 You can [overcome] this injury. / overcame:p / to overcome:o = Tu peux surmonter cette blessure. # can @ doctor max.cast
++2 The team [overcame] a bad start last Saturday. / overcome:b / overcomed:d = L'équipe a surmonté un mauvais départ samedi dernier. # last Saturday @ max.grin ravi.grin trophy
+3 He was [overcome] by emotion. / overcame:p / overcomed:d = Il a été submergé par l'émotion. # was @ sam.sad heart
+1 How did you [overcome] the language problem? = Comment as-tu surmonté le problème de la langue ? # did @ webb"How?" sam flag
+2 We [overcame] our differences in 2019. / overcome:b / overcomed:d = Nous avons surmonté nos différends en 2019. # in 2019 @ sam max heart
+3 I haven't [overcome] my shyness. / overcame:p / overcomed:d = Je n'ai pas surmonté ma timidité. # haven't @ sam.worry nora
+1 It takes time to [overcome] a defeat. = Il faut du temps pour surmonter une défaite. # to @ max.sad ring clock(NOW)
+2 My father [overcame] cancer in the nineties. / overcome:b / overcomed:d = Mon père a vaincu un cancer dans les années quatre-vingt-dix. # in the nineties @ ravi.grin doctor
+t: He [overcomes] his fear. / He [overcame] his fear last night. / He has [overcome] his fear. = Il surmonte sa peur. / Il a surmonté sa peur hier soir. / Il a surmonté sa peur.
+@overtake
+s: car(red) car
+2 A red car [overtook] us two minutes ago. = Une voiture rouge nous a doublés il y a deux minutes. # two minutes ago @ car(red) arrow car
+3 China has [overtaken] many countries. = La Chine a dépassé de nombreux pays. # has @ city arrow-up
+1 Never [overtake] on a bend. / overtook:p / overtaken:t = Ne double jamais dans un virage. # Never @ judge.stop car car
++2 The runner [overtook] his rival at the end last Sunday. = Le coureur a dépassé son rival à la fin dimanche dernier. # last Sunday @ max.run kid.run
+3 We were [overtaken] by events. = Nous avons été dépassés par les événements. # were @ sam.worry nora.worry clock(NOW)
+1 You can't [overtake] here. = On ne peut pas doubler ici. # can't @ sign(STOP) car
+2 Online sales [overtook] the shops in 2020. = Les ventes en ligne ont dépassé les magasins en 2020. # in 2020 @ phone arrow-up shop
+3 The bus had [overtaken] the bike. = Le bus avait doublé le vélo. # had @ bus bike
+1 It's dangerous to [overtake] in the rain. = C'est dangereux de doubler sous la pluie. # to @ car car(red) rain
+2 The storm [overtook] the boat last night. = La tempête a rattrapé le bateau hier soir. # last night @ boat rain moon
+t: He [overtakes] everyone. / He [overtook] everyone yesterday. / He has [overtaken] everyone. = Il double tout le monde. / Il a doublé tout le monde hier. / Il a doublé tout le monde.
+@prove
+s: nora.point paper judge
+2 The lawyer [proved] her point last week. = L'avocate a démontré son argument la semaine dernière. # last week @ nora.grin judge paper
+3 They have [proven] his guilt. = Ils ont prouvé sa culpabilité. # have @ judge.point thief.sad
+1 I can [prove] it. = Je peux le prouver. # can @ sam.point paper
++2 The tests [proved] useful in 2021. = Les tests se sont révélés utiles en 2021. # in 2021 @ doctor.paper ok
+3 Nothing has been [proven] yet. = Rien n'a encore été prouvé. # been @ judge.think !paper
+1 You must [prove] who you are. = Tu dois prouver ton identité. # must @ judge"Who?" sam.paper
+2 The flat [proved] too small two years ago. = L'appartement s'est révélé trop petit il y a deux ans. # two years ago @ sam.sad nora.sad door kid
+3 He has [proven] himself. = Il a fait ses preuves. # has @ max.grin trophy
+1 It will [prove] difficult. = Cela se révélera difficile. # will @ nora.worry mountain
+2 She [proved] them wrong last Saturday. = Elle leur a prouvé qu'ils avaient tort samedi dernier. # last Saturday @ nora.grin webb.wow ravi.wow
+t: It [proves] nothing. / It [proved] nothing last time. / It has [proven] nothing. = Ça ne prouve rien. / Ça n'a rien prouvé la dernière fois. / Ça n'a rien prouvé.
+@rebuild
+s: ravi.hammer wall(built)
+2 They [rebuilt] the town after the war in 1946. = Ils ont reconstruit la ville après la guerre en 1946. # in 1946 @ ravi.hammer house building
+3 He has [rebuilt] his life. = Il a reconstruit sa vie. # has @ sam.grin sun house
+1 We must [rebuild] trust. = Nous devons rétablir la confiance. # must @ sam nora heart
++2 The owner [rebuilt] the wall last spring. = Le propriétaire a reconstruit le mur au printemps dernier. # last spring @ webb ravi.hammer wall(built)
+3 The church was [rebuilt] in stone. = L'église a été reconstruite en pierre. # was @ castle ravi
+1 It costs a lot to [rebuild] a roof. = Reconstruire un toit coûte cher. # to @ house(hole) money
+2 My uncle [rebuilt] this engine two months ago. = Mon oncle a refait ce moteur il y a deux mois. # two months ago @ ravi.grin car
+3 They have never [rebuilt] the bridge. = Ils n'ont jamais reconstruit le pont. # have @ water barrier
+1 Will the council [rebuild] the school? = La mairie va-t-elle reconstruire l'école ? # Will @ kid"Will_it?" ~school
+2 She [rebuilt] her business from nothing in 2012. = Elle a remonté son entreprise à partir de rien en 2012. # in 2012 @ nora building arrow-up
+t: He [rebuilds] old cars. / He [rebuilt] an old car last year. / He has [rebuilt] an old car. = Il refait de vieilles voitures. / Il a refait une vieille voiture l'an dernier. / Il a refait une vieille voiture.
+@rewrite
+s: nora.sign paper paper(torn)
+2 She [rewrote] the clause yesterday. = Elle a réécrit la clause hier. # yesterday @ nora.sign paper
+3 I have [rewritten] my letter three times. = J'ai réécrit ma lettre trois fois. # have @ sam.sign letter letter letter
+1 You can't [rewrite] history. = On ne peut pas réécrire l'histoire. # can't @ webb.stop book castle
++2 The author [rewrote] the ending last month. = L'auteur a réécrit la fin le mois dernier. # last month @ sam.sign book
+3 The rules were [rewritten]. = Les règles ont été réécrites. # were @ paper ok
+1 I need to [rewrite] this email. = Il faut que je réécrive ce mail. # to @ nora.phone letter q
+2 They [rewrote] the contract two weeks ago. = Ils ont réécrit le contrat il y a deux semaines. # two weeks ago @ nora webb.sign paper
+3 Has he [rewritten] his speech? = A-t-il réécrit son discours ? # Has @ webb"Has_he?" sam.paper
+1 The teacher made me [rewrite] everything. / rewrote:p / to rewrite:o = Le professeur m'a tout fait réécrire. # made me @ webb.point kid.sad paper
+2 He [rewrote] the song in 1985. = Il a réécrit la chanson en 1985. # in 1985 @ ravi.sign music
+t: She [rewrites] everything. / She [rewrote] everything last night. / She has [rewritten] everything. = Elle réécrit tout. / Elle a tout réécrit hier soir. / Elle a tout réécrit.
+@sew
+s: webb coat
+2 My grandmother [sewed] all our clothes in the sixties. = Ma grand-mère cousait tous nos vêtements dans les années soixante. # in the sixties @ webb coat kid
+3 I have [sewn] the button back on. = J'ai recousu le bouton. # have @ sam.grin coat
+1 Can you [sew]? = Sais-tu coudre ? # Can @ nora"Can_you?" webb coat
++2 The doctor [sewed] up the cut last night. = Le médecin a recousu la coupure hier soir. # last night @ doctor max.sad
+3 The dress was [sewn] by hand. = La robe a été cousue à la main. # was @ webb.grin coat
+1 I must [sew] this pocket. = Je dois coudre cette poche. # must @ ravi coat
+2 She [sewed] a flag for the match last Saturday. = Elle a cousu un drapeau pour le match samedi dernier. # last Saturday @ webb flag
+3 They had [sewn] money into the coat. = Ils avaient cousu de l'argent dans le manteau. # had @ coat money
+1 He [sews] better than his mother. / sew:S / sewing:i = Il coud mieux que sa mère. # He @ ravi coat webb
+2 Nora [sewed] on the badge an hour ago. = Nora a cousu l'écusson il y a une heure. # an hour ago @ nora coat ok
+t: She [sews] shirts. / She [sewed] a shirt last week. / She has [sewn] a shirt. = Elle coud des chemises. / Elle a cousu une chemise la semaine dernière. / Elle a cousu une chemise.

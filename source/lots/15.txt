@@ -1,0 +1,326 @@
+@ve11
+k: see : ça arrive aux yeux ; look at : on tourne les yeux ; watch : on suit
+F: see=voir, sans effort ; look at=regarder quelque chose ; watch=regarder ce qui bouge
+r: Les yeux font trois choses. > sam lion
+r: I *see* a lion. > Il est là, je le vois : see. > sam.wow lion |w I|*see|a lion
+r: *Look at* the lion! > Je tourne les yeux exprès : look at. > nora.point lion |w *Look at|the lion
+r: I *watch* the match. > Ça bouge, je suis du début à la fin : watch. > sam tv |w I|*watch|the match
+a: Voir, sans effort : see.
+b: Diriger ses yeux vers quelque chose : look at.
+c: Suivre ce qui bouge ou ce qui dure : watch.
+d: Look a besoin de at devant ce qu'on regarde.
+1: sam.wow lion
+2: nora.point lion
+3: sam tv max.gloves
+1 I can [see] a lion! / watch:a / look:a = Je vois un lion !
+2 [Look at] this photo. / Watch at:b / Look:d = Regarde cette photo.
+3 We [watched] the match last night. / looked:c / saw at:c = Nous avons regardé le match hier soir.
+1 Did you [see] Nora at the party? / watch:a / look at:a = As-tu vu Nora à la fête ?
+2 She | [looked | at] | me | and smiled. / looked:d / watched at:b = Elle m'a regardé et a souri.
+3 The coach [watches] every fight. / looks:c / sees at:c = L'entraîneur regarde chaque combat.
+1 It's dark: I can't [see] anything. / look at:a / watch:a = Il fait noir : je ne vois rien.
+2 Don't [look at] the sun. / look:d / see at:b = Ne regarde pas le soleil.
+3 He [is watching] TV. / is looking:c / is seeing:c = Il regarde la télé.
+1 From here | [you can | see] | the sea. / you can watch:a / you can look:a = D'ici, on voit la mer.
+2 He [looked at] his watch: it was noon. / watched at:b / looked:d = Il a regardé sa montre : il était midi.
+3 [Watch] the kids while I cook. / Look:c / See:c = Surveille les enfants pendant que je cuisine.
+i: 1 > nora.sleep lion > look at the lion! : elle le montre > elle dort, elle ne voit rien
+q: 0 nora What's wrong? Why are you pale?
+q: 2 max What did you do last night?
+
+@ve12
+k: hope : on le veut ; wait for : on attend ; expect : on pense que ça va arriver
+F: I hope he comes=j'espère ; I'm waiting for him=je l'attends ; I expect him at six=je l'attends à six heures, c'est prévu
+r: « Attendre », « espérer » : trois verbes. > sam bus clock(NOW)
+r: I'm *waiting for* the bus. > Le temps passe : wait for. > sam bus clock(NOW) |w I'm|*waiting for|the bus
+r: I *hope* it comes. > J'en ai envie : hope. > sam^bus |w I|*hope|it comes
+r: I *expect* it at six. > Je pense que ça va arriver : expect, sans for. > sam clock(6:00) |w I|*expect|it at six
+a: Le temps passe, on reste là : wait for.
+b: On le souhaite : hope.
+c: On pense que ça va arriver : expect, sans for.
+d: Wait a besoin de for devant ce qu'on attend.
+1: sam bus clock(NOW)
+2: nora.grin^sun
+3: webb door clock(6:00)
+1 I'm [waiting for] the bus. / waiting:d / expecting for:c = J'attends le bus.
+2 I [hope] you feel better soon. / wait:b / expect for:b = J'espère que tu iras vite mieux.
+3 We're [expecting] forty guests tonight. / waiting:d / hoping:c = Nous attendons quarante invités ce soir.
+1 [Wait for] me! / Wait:d / Expect:a = Attends-moi !
+2 She | [hopes | to win]. / waits to win for:b / hopes winning:b = Elle espère gagner.
+3 I didn't [expect] such a big bill. / wait for:c / hope for that:c = Je ne m'attendais pas à une facture aussi élevée.
+1 He waited an hour [for] the doctor. / to:d / the time of:d = Il a attendu le médecin une heure.
+2 I hope [it doesn't] rain. / it not:b / that no:b = J'espère qu'il ne va pas pleuvoir.
+3 As I [expected], he was late. / waited:c / hoped for it:c = Comme je m'y attendais, il était en retard.
+1 | Don't | [wait | for] | me, | start eating. / wait:d / expect for:c = Ne m'attends pas, commence à manger.
+2 “Is it open?” “I [hope] so.” / wait:b / expect it:b = « C'est ouvert ? » « J'espère. »
+3 She is [expecting] a baby. / waiting:c / hoping for to:c = Elle attend un bébé.
+i: 0 > sam.grin bus.walk > waiting for the bus : il attend > il est dedans
+q: 0 nora What are you doing here?
+q: 2 max Why are there so many chairs?
+
+@ve13
+k: fit : la taille ; suit : ça te va bien ; match : ça va avec
+F: it fits me=c'est ma taille ; it suits me=ça me va bien ; it matches my shoes=c'est assorti
+r: « Ça me va. » Oui, mais comment ? > sam coat mirror
+r: The coat *fits* me. > La bonne taille : fit. > sam.grin coat |w The coat|*fits|me
+r: Red *suits* you. > C'est joli sur toi : suit. > nora.grin mirror |w Red|*suits|you
+r: It *matches* my bag. > Les deux choses vont ensemble : match. > nora bag coat |w It|*matches|my bag
+a: La taille : fit.
+b: L'allure, ou ce qui convient : suit.
+c: Deux choses assorties : match.
+d: Pas de to ni de with : le verbe est suivi directement de la personne ou de la chose.
+1: sam.sad coat mirror
+2: nora.grin mirror
+3: nora bag coat
+1 These shoes don't [fit]: they're too small. / suit:a / match:a = Ces chaussures ne me vont pas : elles sont trop petites.
+2 That colour really [suits] you. / fits to:d / matches:b = Cette couleur te va vraiment bien.
+3 Your bag [matches] your shoes. / fits:c / suits with:d = Ton sac est assorti à tes chaussures.
+1 The sofa won't [fit] through the door. / suit:a / match:a = Le canapé ne passera pas par la porte.
+2 Does Monday [suit] you? / fit to:d / match:b = Lundi te convient ?
+3 These two gloves don't [match]. / suit:c / fit with:c = Ces deux gants ne vont pas ensemble.
+1 | The key | [doesn't fit] | the lock. / doesn't suit:a / doesn't match to:d = La clé n'entre pas dans la serrure.
+2 Short hair [suits] her. / matches:b / suits to:d = Les cheveux courts lui vont bien.
+3 The curtains [match] the walls. / suit to:d / fit:c = Les rideaux sont assortis aux murs.
+1 I've grown; my gloves no longer [fit]. / match:a / suit:a = J'ai grandi ; mes gants ne me vont plus.
+2 | This job | [suits | me] | perfectly. / suits to me:d / matches to me:d = Ce travail me convient parfaitement.
+3 Find the picture that [matches] the word. / fits to:d / suits:c = Trouve l'image qui correspond au mot.
+i: 0 > sam.grin mirror > too small : elles ne vont pas > tout lui va
+q: 0 nora What's wrong with your new shoes?
+q: 1 max What do you think of this dress?
+
+@mo18
+k: would you mind + -ing ; « not at all » veut dire oui, d'accord
+F: Would you mind waiting?=ça vous dérangerait d'attendre ? ; Do you mind if I sit?=je peux m'asseoir ? ; Not at all=pas du tout, allez-y
+r: « Ça vous dérange de… ? » > webb.wave sam
+r: Would you mind *waiting*? > Mind = être dérangé. Le verbe qui suit prend -ing. > webb.wave sam |w Would you mind|*waiting?
+r: “Not at all.” > Non, ça ne me dérange pas : donc c'est d'accord. > sam.grin chair |w *Not at all.
+r: Do you mind *if I sit* here? > C'est moi qui agis : if + phrase. > sam"?" chair nora |w Do you mind|*if I|sit here?
+a: Après mind, le verbe prend -ing, sans to.
+b: C'est moi qui agis : mind if I.
+c: Mind veut dire « être dérangé » : pour accepter, on répond not at all.
+1: webb.wave sam chair
+2: sam"?" window nora
+3: nora.grin ok
+1 Would you mind [waiting] here? / to wait:a / wait:a = Ça vous dérangerait d'attendre ici ?
+2 Do you mind [if I open] the window? / that I open:b / me to open:b = Ça te dérange si j'ouvre la fenêtre ?
+3 “Do you mind if I sit here?” “[Not at all], please do.” / Yes, I mind:c / Yes, I do:c = « Je peux m'asseoir ici ? » « Bien sûr, je vous en prie. »
+1 | Would you | [mind | closing] | the door? / mind to close:a / mind close:a = Pourriez-vous fermer la porte ?
+2 I don't mind [walking]. / to walk:a / walk:a = Ça ne me dérange pas de marcher.
+3 Would you mind [not smoking]? / to not smoke:a / don't smoke:a = Ça vous dérangerait de ne pas fumer ?
+1 Would you mind [speaking] more slowly? / to speak:a / speak:a = Pourriez-vous parler plus lentement ?
+2 Would you mind | [if | I | left] | early? / that I leave:b / me leave:b = Ça vous dérangerait que je parte tôt ?
+3 She doesn't mind [working] on Sundays. / to work:a / work:a = Ça ne la dérange pas de travailler le dimanche.
+1 Do you mind [holding] my bag? / to hold:a / hold:a = Tu veux bien tenir mon sac ?
+2 Do you mind [if we] start without him? / that we:b / us to:b = Ça te dérange si on commence sans lui ?
+3 “Would you mind moving?” “[No], not at all.” / Yes:c / I would:c = « Ça vous dérangerait de vous déplacer ? » « Non, pas du tout. »
+i: 0 > webb.walk sam.walk > would you mind waiting? : on lui demande de rester > ils partent
+q: 0 sam May I go in now?
+q: 1 nora You look hot. Are you all right?
+
+@no18
+k: everyone has, everything is : le verbe au singulier, puis their
+F: everyone has=tout le monde a ; nobody knows=personne ne sait ; everyone… their=son, sa, sans dire il ou elle
+r: Tout le monde : beaucoup de gens… > sam nora ravi
+r: Everyone *has* a key. > … mais le verbe est au singulier : has. > sam.key nora.key ravi.key |w Everyone|*has|a key
+r: Everyone has *their* key. > Pour « sa » : their, on ne sait pas si c'est lui ou elle. > sam.key nora.key |w Everyone has|*their|key
+a: Everyone, somebody, nobody, everything : le verbe est au singulier.
+b: Pour « son, sa », on reprend avec their.
+c: Nobody et nothing sont déjà négatifs : le verbe reste positif.
+1: sam.key nora.key ravi.key
+2: ~sam q door
+3: box paper ok
+1 Everyone [has] a key. / have:a / are having:a = Tout le monde a une clé.
+2 Nobody [knows] his name. / know:a / doesn't know:c = Personne ne connaît son nom.
+3 Everything [is] ready. / are:a / be:a = Tout est prêt.
+1 Has everybody brought [their] passport? / his or:b / its:b = Tout le monde a-t-il apporté son passeport ?
+2 | [Is | anyone] | at home? / Are anyone:a / Do anyone:a = Y a-t-il quelqu'un ?
+3 Nothing [works] in this house. / work:a / doesn't work:c = Rien ne marche dans cette maison.
+1 Everybody [loves] pizza. / love:a / are loving:a = Tout le monde aime la pizza.
+2 Someone [has] left the door open. / have:a / are:a = Quelqu'un a laissé la porte ouverte.
+3 | Everything | [costs] | more | now. / cost:a / are costing:a = Tout coûte plus cher maintenant.
+1 Everyone thinks [they are] right. / they is:b / it is:b = Tout le monde pense avoir raison.
+2 Nobody [was] hurt. / were:a / wasn't:c = Personne n'a été blessé.
+3 Something [smells] good. / smell:a / are smelling:a = Quelque chose sent bon.
+i: 0 > sam.key ~nora ravi.sad > everyone has a key : chacun la sienne > un seul en a une
+q: 0 nora Who can open the gym?
+q: 1 max Who is that man?
+
+@no19
+k: somewhere, anywhere, nowhere, everywhere ; else veut dire « d'autre »
+F: somewhere=quelque part ; anywhere=n'importe où, ou nulle part après not ; nowhere=nulle part ; somewhere else=ailleurs
+r: Où sont mes clés ? > sam.worry ~key
+r: They're *somewhere*. > Quelque part : somewhere. > key box |w They're|*somewhere
+r: I can't find them *anywhere*. > Après not : anywhere. > sam.worry ~key |w I can't find them|*anywhere
+r: Look somewhere *else*. > Else juste après : ailleurs, autre part. > nora.point box |w somewhere|*else
+a: Phrase positive : somewhere.
+b: Après not, ou dans une question : anywhere.
+c: Nowhere est déjà négatif : pas de not avec.
+d: Else se place juste après : somewhere else, who else.
+e: Partout : everywhere.
+1: key box q
+2: sam.worry ~key
+3: nora.point map
+1 I left my keys [somewhere] in the car. / anywhere:a / nowhere:a = J'ai laissé mes clés quelque part dans la voiture.
+2 I can't find them [anywhere]. / nowhere:c / somewhere:b = Je ne les trouve nulle part.
+3 This place is full; let's go [somewhere else]. / else somewhere:d / other somewhere:d = C'est complet ici ; allons ailleurs.
+1 There is dust [everywhere]. / anywhere:e / every place where:e = Il y a de la poussière partout.
+2 He has [nowhere] to go. / not nowhere:c / anywhere:c = Il n'a nulle part où aller.
+3 | Would you like | [anything | else]? / else anything:d / other thing any:d = Voulez-vous autre chose ?
+1 Is there [anywhere] to park? / nowhere:b / everywhere:b = Y a-t-il un endroit où se garer ?
+2 We looked for the cat [everywhere]. / anywhere:e / nowhere:e = Nous avons cherché le chat partout.
+3 Who [else] is coming? / other:d / more:d = Qui d'autre vient ?
+1 | They live | [somewhere] | in Scotland. / anywhere:a / nowhere:a = Ils vivent quelque part en Écosse.
+2 I'm not going [anywhere]. / nowhere:c / somewhere:b = Je ne vais nulle part.
+3 Ask someone [else]. / other:d / different one:d = Demande à quelqu'un d'autre.
+i: 1 > sam.grin.key > I can't find them anywhere : perdues > il les a trouvées
+q: 0 nora Where are your keys?
+q: 2 max Is there a free table?
+
+@pr18
+k: over et above : plus haut ; under et below : plus bas
+F: over the bridge=par-dessus, d'un côté à l'autre ; above the shop=au-dessus, sans bouger ; under the table=sous ; below zero=en dessous d'un niveau
+r: Au-dessus, au-dessous. > plane cloud water
+r: The plane flies *over* the sea. > Ça passe par-dessus, ou ça couvre : over. > plane water |w flies|*over|the sea
+r: I live *above* the shop. > Plus haut, à un autre étage : above. > shop building |w I live|*above|the shop
+r: *Under* the table, *below* zero. > Juste sous quelque chose : under. Plus bas sur une échelle : below. > cat table |w *under|the table
+a: On passe d'un côté à l'autre, ou ça couvre, ou « plus de » + nombre : over.
+b: Plus haut, sans toucher ni passer : above.
+c: Caché ou couvert par quelque chose : under.
+d: Plus bas sur une échelle, un niveau, une page : below.
+1: plane water
+2: shop building nora
+3: cat table
+1 The plane flew [over] the city. / under to:a / above of:a = L'avion a survolé la ville.
+2 I live [above] a shop. / over to:b / on top:b = J'habite au-dessus d'une boutique.
+3 The cat is hiding [under] the table. / below of:c / down:c = Le chat est caché sous la table.
+1 He jumped [over] the wall. / above:a / up of:a = Il a sauté par-dessus le mur.
+2 It's three degrees [below] zero. / under of:d / down:d = Il fait moins trois.
+3 She put the money | [under] | the bed. / below of:c / down:c = Elle a mis l'argent sous le lit.
+1 Children [over] twelve pay full price. / above of:a / up:a = Les enfants de plus de douze ans paient plein tarif.
+2 Your result is [above] average. / over of:b / up:b = Ton résultat est au-dessus de la moyenne.
+3 | We stood | [under] | a tree | during the storm. / below to:c / down:c = Nous nous sommes mis sous un arbre pendant l'orage.
+1 Put a coat [over] your dress. / above:a / up of:a = Mets un manteau par-dessus ta robe.
+2 See the note [below]. / under of:d / down to:d = Voir la note ci-dessous.
+3 The tunnel goes [under] the sea. / below of:c / down:c = Le tunnel passe sous la mer.
+i: 2 > cat chair > under the table : caché dessous > assis sur la chaise
+q: 1 max Where do you live now?
+q: 2 sam Where is the cat?
+
+@pr19
+k: in front of : devant ; opposite : en face, de l'autre côté ; behind : derrière ; next to : à côté
+F: in front of the bank=devant, du même côté ; opposite the bank=en face ; behind=derrière ; between A and B=entre
+r: Où est la voiture ? > bank car
+r: The car is *in front of* the bank. > Juste devant, du même côté. > car bank |w *in front of|the bank
+r: The café is *opposite* the bank. > De l'autre côté de la rue, face à face. > coffee bank |w *opposite|the bank
+r: *Behind*, *next to*, *between*. > Derrière, à côté de, entre. > sam wall nora |w *next to|the wall
+a: Devant, tout près : in front of.
+b: En face, de l'autre côté : opposite, sans of.
+c: Derrière : behind, sans of.
+d: À côté de : next to.
+e: Entre deux choses : between… and.
+1: car bank
+2: coffee bank
+3: thief door
+1 The car is parked [in front of] the bank. / in front:a / before of:a = La voiture est garée devant la banque.
+2 The café is [opposite] the station. / in opposite:b / face to:b = Le café est en face de la gare.
+3 Someone is [behind] the door. / behind of:c / back of:c = Quelqu'un est derrière la porte.
+1 She sat | [in | front | of] | me | at the cinema. / before to:a / in front:a = Elle était assise devant moi au cinéma.
+2 They live [opposite] the school. / opposite of:b / in face of:b = Ils habitent en face de l'école.
+3 The bin is [behind] the house. / back:c / behind to:c = La poubelle est derrière la maison.
+1 The bank is [next to] the shop. / next:d / next of:d = La banque est à côté de la boutique.
+2 The shop is [between] the bank and the gym. / among of:e / next to:e = La boutique est entre la banque et la salle.
+3 | Come and sit | [next | to] | me. / next:d / near by:d = Viens t'asseoir à côté de moi.
+1 Don't stand [in front of] the TV. / in front:a / before of:a = Ne reste pas devant la télé.
+2 We sat [opposite] each other. / in front:b / opposite of:b = Nous étions assis l'un en face de l'autre.
+3 He walked [behind] us all the way. / behind of:c / after of:c = Il a marché derrière nous tout le long.
+i: 0 > bank car > in front of the bank : juste devant > garée plus loin, derrière
+q: 0 nora Where is the car?
+q: 2 max What is that noise?
+
+@ad24
+k: à la fin de la phrase : comment, où, quand
+F: well=comment ; here=où ; yesterday=quand
+r: Trois précisions, dans quel ordre ? > max.gloves ring
+r: He fought *well* here yesterday. > D'abord comment. > max.gloves.grin |w He fought|*well|here|yesterday
+r: He fought well *in Paris* *last night*. > Puis où, puis quand. > max.gloves ring moon |w He fought well|*in Paris|*last night
+r: *Last night*, he fought well. > Le moment peut aussi ouvrir la phrase. > max.gloves moon |w *Last night,|he fought|well
+a: L'ordre : comment, puis où, puis quand.
+b: Rien entre le verbe et son complément : I like it very much.
+c: Le lieu passe avant le moment.
+1: max.gloves ring moon
+2: nora.walk house rain
+3: kid.book desk
+1 Max fought [well in Paris] last night. / in Paris well:a / last well in Paris:a = Max s'est bien battu à Paris hier soir.
+2 She walked [slowly home]. / home slowly to:a / to slowly home:a = Elle est rentrée lentement chez elle.
+3 The kids worked | [quietly | at school | all morning]. / all morning at school quietly:c / at school quietly all morning:a = Les enfants ont travaillé calmement à l'école toute la matinée.
+1 I'll meet you [here at six]. / at six here:c / six at here:c = Je te retrouve ici à six heures.
+2 He [speaks English very well]. / speaks very well English:b / very well speaks English:b = Il parle très bien anglais.
+3 We're going [to London on Friday]. / on Friday to London:c / Friday on London:c = Nous allons à Londres vendredi.
+1 She sang [beautifully at the wedding]. / at the wedding beautifully:a / beautiful at the wedding:a = Elle a magnifiquement chanté au mariage.
+2 They [closed the door quietly]. / closed quietly the door:b / quietly the door closed:b = Ils ont fermé la porte sans bruit.
+3 | He was born | [in Cork | in 1990]. / in 1990 in Cork:c / Cork in 1990:c = Il est né à Cork en 1990.
+1 Please [read the text carefully]. / read carefully the text:b / carefully the text read:b = Lisez le texte attentivement, s'il vous plaît.
+2 I slept [badly at the hotel]. / at the hotel bad:a / bad at the hotel:a = J'ai mal dormi à l'hôtel.
+3 He goes [to the gym every day]. / every day to the gym:c / the gym every day to:c = Il va à la salle tous les jours.
+i: 0 > max.sad.gloves ring > he fought well : belle victoire > une mauvaise soirée
+q: 0 nora How was the fight?
+q: 3 sam Where and when shall we meet?
+
+@co14
+k: twice a week, ten pounds an hour : a ou an remplace « par »
+F: twice a week=deux fois par semaine ; ten pounds an hour=dix livres de l'heure ; every other day=un jour sur deux
+r: « Deux fois par semaine. » > max.gloves cal(2x)
+r: *Twice a* week. > Pas de by : a ou an suffit. Once, twice, three times. > max.gloves cal(2x) |w *twice|*a|week
+r: Ten pounds *an* hour. > Un prix, une vitesse : pareil. > money clock(1:00) |w ten pounds|*an|hour
+r: Every *other* day. > « Un jour sur deux » : every other day. > cal(1) cal(3) cal(5) |w *every other|day
+a: « Par » : a ou an, sans by ni for.
+b: Une fois, once ; deux fois, twice ; ensuite three times.
+c: Un sur deux : every other + singulier.
+1: max.gloves cal(2x)
+2: money clock(1:00) nora
+3: car clock(NOW)
+1 I train three times [a] week. / by:a / for the:a = Je m'entraîne trois fois par semaine.
+2 She earns twenty pounds [an] hour. / by:a / in the:a = Elle gagne vingt livres de l'heure.
+3 The limit is fifty kilometres [an] hour. / by:a / at:a = La limite est de cinquante kilomètres à l'heure.
+1 Take this pill [twice] a day. / two time:b / second:b = Prenez ce comprimé deux fois par jour.
+2 These apples cost two pounds [a] kilo. / by:a / for:a = Ces pommes coûtent deux livres le kilo.
+3 | He visits her | [every | other | week]. / every two week:c / one week on two:c = Il lui rend visite une semaine sur deux.
+1 We meet [once] a month. / one time by:b / first:b = Nous nous voyons une fois par mois.
+2 How much is it [a] month? / by:a / for one:a = C'est combien par mois ?
+3 | The bus comes | [four times | an hour]. / four times by hour:a / four time an hour:b = Le bus passe quatre fois par heure.
+1 She calls me [several times a] day. / several time by:a / many time a:b = Elle m'appelle plusieurs fois par jour.
+2 The hotel is ninety pounds [a] night. / by:a / in the:a = L'hôtel est à quatre-vingt-dix livres la nuit.
+3 I work every [other] Saturday. / second of:c / two:c = Je travaille un samedi sur deux.
+i: 0 > max.sleep cal(0) > three times a week : il s'entraîne > il se repose
+q: 0 nora How often do you train?
+q: 1 max Is Nora's new job well paid?
+
+@nb3
+k: half, two thirds, 1.5, in the 1990s
+F: half the money=la moitié de l'argent ; two thirds of=les deux tiers de ; in the 1990s=dans les années 90 ; twenty percent=20 %
+r: La moitié, le tiers, les années 90. > pizza cal(1990)
+r: *Half the* money. > Half se met devant the. > money |w *Half|the|money
+r: *Two thirds of* the votes. > Au-dessus de un, le bas de la fraction prend un -s. > sign(VOTE) |w *Two thirds|of|the votes
+r: In *the 1990s*. > Une décennie : the + le nombre + s. > cal(1990) music |w in|*the 1990s
+a: Half, puis the ou my, sans the devant half.
+b: Fraction : one third, two thirds, avec un -s à partir de deux.
+c: Décennie : the 1990s, avec the et -s.
+d: Percent ne prend pas de -s.
+1: money sam nora
+2: sign(VOTE) sam nora ravi
+3: cal(1990) music
+1 He spent [half the] money. / the half:a / half of:a = Il a dépensé la moitié de l'argent.
+2 [Two thirds] of the tenants said yes. / Two third:b / Two on three:b = Les deux tiers des locataires ont dit oui.
+3 She was a star [in the 1990s]. / in 1990s:c / in the years 1990:c = C'était une star dans les années 90.
+1 I'll be there in [half an] hour. / a half of:a / an half:a = J'arrive dans une demi-heure.
+2 Prices rose by ten [percent]. / percents:d / for hundred:d = Les prix ont augmenté de dix pour cent.
+3 The house was built | [in | the 1960s]. / in 1960s:c / in the years sixty:c = La maison a été construite dans les années 60.
+1 [Half my] friends are lawyers. / The half my:a / My half:a = La moitié de mes amis sont avocats.
+2 [A quarter] of the building is empty. / The quarter one:b / A fourth on:b = Un quart de l'immeuble est vide.
+3 He is [in his forties]. / in his forty:c / in the forties years:c = Il a une quarantaine d'années.
+1 The room is five and [a half] metres long. / half one:a / the half:a = La pièce fait cinq mètres et demi de long.
+2 | [One | third] | of the class | was ill. / One thirds:b / One on three:b = Un tiers de la classe était malade.
+3 Music [of the 80s] is back. / of years 80:c / of 80s:c = La musique des années 80 est de retour.
+i: 0 > money money > half the money : il en reste la moitié > tout est encore là
+q: 0 nora How much did Sam spend?
+q: 1 max Did the tenants agree?

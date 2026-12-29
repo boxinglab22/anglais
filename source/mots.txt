@@ -1,0 +1,312 @@
+# Les 300 mots : 10 thèmes de 30, du plus simple au plus avancé. Chaque jour, le mot suivant de chaque thème.
+# niveau | anglais | français | type (e = expression courante, f = faux ami, vide = mot)
+@ travail
+A2|make a decision|prendre une décision
+A2|a job interview|un entretien d'embauche
+A2|have a day off|avoir un jour de congé
+A2|be in charge of|être responsable de
+A2|send an attachment|envoyer une pièce jointe
+A2|a colleague|un collègue
+A2|a full-time job|un emploi à plein temps
+B1|meet a deadline|respecter une date limite
+B1|apply for a job|postuler à un emploi
+B1|a pay rise|une augmentation de salaire
+B1|run a business|diriger une entreprise
+B1|take minutes|rédiger un compte rendu de réunion|f
+B1|be short of staff|manquer de personnel
+B1|call it a day|s'arrêter là pour aujourd'hui|e
+B1|work overtime|faire des heures supplémentaires
+B1|hand in your notice|donner sa démission
+B1|a training course|une formation
+B1|get promoted|être promu
+B2|keep someone posted|tenir quelqu'un au courant|e
+B2|a steep learning curve|un apprentissage difficile au début|e
+B2|a freelancer|un indépendant
+B2|streamline a process|simplifier un processus
+B2|be made redundant|être licencié pour raison économique
+B2|a setback|un contretemps, un revers
+B2|get the ball rolling|lancer les choses|e
+C1|cut corners|bâcler pour aller plus vite|e
+C1|a stakeholder|une partie prenante
+C1|delegate a task|déléguer une tâche
+C1|the bottom line|l'essentiel, le résultat final|e
+C1|be snowed under|être débordé|e
+@ voyage
+A2|miss the train|rater le train
+A2|book a room|réserver une chambre
+A2|a return ticket|un billet aller-retour
+A2|the luggage|les bagages
+A2|get lost|se perdre
+A2|a delay|un retard|f
+A2|go through customs|passer la douane
+A2|a single ticket|un billet aller simple
+B1|take off|décoller
+B1|get a lift|se faire emmener en voiture
+B1|the departure gate|la porte d'embarquement
+B1|a journey|un trajet|f
+B1|a travel agency|une agence de voyages
+B1|be stuck in traffic|être coincé dans les bouchons
+B1|a day trip|une excursion d'une journée
+B1|check in|se présenter à l'accueil, s'enregistrer
+B1|off the beaten track|hors des sentiers battus|e
+B1|hire a car|louer une voiture
+B1|a roundabout|un rond-point
+B2|a layover|une escale
+B2|jet lag|le décalage horaire
+B2|travel light|voyager léger|e
+B2|a hidden gem|une perle rare|e
+B2|break down|tomber en panne
+B2|commute|faire le trajet domicile-travail
+B2|a toll road|une route à péage
+B2|be fully booked|être complet
+C1|a stopgap|une solution provisoire
+C1|be stranded|être bloqué sans pouvoir repartir
+C1|a detour|un détour
+@ maison
+A2|do the washing-up|faire la vaisselle
+A2|the ground floor|le rez-de-chaussée
+A2|turn off the light|éteindre la lumière
+A2|a fridge|un réfrigérateur
+A2|tidy up|ranger
+A2|the neighbours|les voisins
+A2|lay the table|mettre la table
+A2|a drawer|un tiroir
+B1|take out the rubbish|sortir les poubelles
+B1|do the laundry|faire la lessive
+B1|a leak|une fuite
+B1|the ceiling|le plafond
+B1|a power cut|une coupure de courant
+B1|make yourself at home|fais comme chez toi|e
+B1|a blanket|une couverture
+B1|move house|déménager
+B1|the heating|le chauffage
+B1|a spare room|une chambre d'amis
+B1|get a new sofa delivered|se faire livrer un nouveau canapé
+B2|do some DIY|bricoler
+B2|a chore|une corvée
+B2|a draught|un courant d'air
+B2|fix a tap|réparer un robinet
+B2|be cluttered|être encombré
+B2|a cosy place|un endroit douillet
+B2|unblock the sink|déboucher l'évier
+C1|a home from home|un second chez-soi|e
+C1|be run-down|être délabré
+C1|do up a flat|retaper un appartement
+C1|a housewarming party|une pendaison de crémaillère
+@ santé
+A2|catch a cold|attraper un rhume
+A2|have a headache|avoir mal à la tête
+A2|make an appointment|prendre rendez-vous
+A2|feel sick|avoir envie de vomir
+A2|a cough|une toux
+A2|take a painkiller|prendre un antidouleur
+A2|be allergic to|être allergique à
+B1|get better|se rétablir
+B1|a prescription|une ordonnance|f
+B1|be out of breath|être essoufflé
+B1|twist your ankle|se tordre la cheville
+B1|a side effect|un effet secondaire
+B1|have a sore throat|avoir mal à la gorge
+B1|get some rest|se reposer
+B1|be in good shape|être en forme
+B1|a surgeon|un chirurgien
+B1|under the weather|patraque|e
+B1|lose weight|perdre du poids
+B2|an injury|une blessure|f
+B2|recover from|se remettre de
+B2|be sore|avoir des courbatures
+B2|faint|s'évanouir
+B2|a check-up|un bilan de santé
+B2|heal|guérir, cicatriser
+B2|be exhausted|être épuisé
+B2|a bruise|un bleu
+C1|be on the mend|aller de mieux en mieux|e
+C1|a chronic illness|une maladie chronique
+C1|soothe the pain|apaiser la douleur
+C1|be prone to|être sujet à
+@ argent
+A2|can't afford|ne pas avoir les moyens de
+A2|pay by card|payer par carte
+A2|a receipt|un reçu
+A2|save money|économiser de l'argent
+A2|be worth|valoir
+A2|the change|la monnaie|f
+A2|a bill|une facture, une addition
+B1|owe someone money|devoir de l'argent à quelqu'un
+B1|get a refund|se faire rembourser
+B1|a loan|un prêt
+B1|be broke|être fauché|e
+B1|a bargain|une bonne affaire
+B1|the fees|les frais, les honoraires
+B1|pay in instalments|payer en plusieurs fois
+B1|a savings account|un compte épargne
+B1|cost a fortune|coûter une fortune|e
+B1|withdraw cash|retirer de l'argent
+B1|be free of charge|être gratuit
+B2|make ends meet|joindre les deux bouts|e
+B2|an income|un revenu
+B2|a tax return|une déclaration d'impôts
+B2|a down payment|un apport, un premier versement
+B2|be in debt|être endetté
+B2|raise funds|lever des fonds
+B2|break even|atteindre l'équilibre
+B2|the overheads|les frais généraux
+C1|a rip-off|une arnaque|e
+C1|write off a debt|annuler une dette
+C1|be well off|être aisé|e
+C1|a windfall|une rentrée d'argent inattendue
+@ émotions
+A2|be worried about|être inquiet pour
+A2|be proud of|être fier de
+A2|cheer up|retrouver le sourire
+A2|be upset|être contrarié
+A2|look forward to|attendre avec impatience
+A2|be scared of|avoir peur de
+A2|have fun|s'amuser
+B1|be disappointed|être déçu|f
+B1|feel guilty|se sentir coupable
+B1|be jealous of|être jaloux de
+B1|calm down|se calmer
+B1|get on someone's nerves|taper sur les nerfs de quelqu'un|e
+B1|be embarrassed|être gêné
+B1|trust someone|faire confiance à quelqu'un
+B1|burst into tears|fondre en larmes
+B1|be fed up with|en avoir marre de|e
+B1|be grateful for|être reconnaissant de
+B1|feel lonely|se sentir seul
+B1|lose your temper|se mettre en colère
+B2|be relieved|être soulagé
+B2|be over the moon|être aux anges|e
+B2|a grudge|une rancune
+B2|be overwhelmed|être dépassé, submergé
+B2|have mixed feelings|être partagé
+B2|be thrilled|être ravi
+B2|cope with|faire face à
+C1|be taken aback|être pris de court
+C1|a gut feeling|une intuition|e
+C1|resent|en vouloir à
+C1|keep a straight face|garder son sérieux|e
+@ conversation
+A2|How's it going?|Ça va ?|e
+A2|Never mind.|Ce n'est pas grave.|e
+A2|What do you mean?|Qu'est-ce que tu veux dire ?|e
+A2|Help yourself.|Sers-toi.|e
+A2|It depends on|ça dépend de
+A2|Take care.|Prends soin de toi.|e
+A2|by the way|au fait|e
+B1|change your mind|changer d'avis
+B1|make sense|être logique, se tenir
+B1|have a chat|bavarder
+B1|Fair enough.|D'accord, ça se défend.|e
+B1|keep in touch|rester en contact
+B1|It's up to you.|C'est toi qui décides.|e
+B1|a misunderstanding|un malentendu
+B1|to be honest|pour être honnête|e
+B1|speak up|parler plus fort
+B1|pretend|faire semblant|f
+B1|get the point|comprendre l'idée|e
+B1|I couldn't agree more.|Je suis entièrement d'accord.|e
+B2|bring up a subject|aborder un sujet
+B2|beat around the bush|tourner autour du pot|e
+B2|point out|faire remarquer
+B2|take something for granted|tenir quelque chose pour acquis
+B2|be on the same page|être sur la même longueur d'onde|e
+B2|jump to conclusions|tirer des conclusions hâtives
+B2|That rings a bell.|Ça me dit quelque chose.|e
+B2|a white lie|un petit mensonge sans gravité|e
+C1|play devil's advocate|se faire l'avocat du diable|e
+C1|get straight to the point|aller droit au but|e
+C1|a slip of the tongue|un lapsus|e
+@ sport
+A2|warm up|s'échauffer
+A2|win a match|gagner un match
+A2|score a goal|marquer un but
+A2|a coach|un entraîneur|f
+A2|go for a run|aller courir
+A2|a team|une équipe
+A2|the changing room|le vestiaire
+B1|beat an opponent|battre un adversaire
+B1|a draw|un match nul
+B1|throw a punch|donner un coup de poing
+B1|the referee|l'arbitre
+B1|work out|faire du sport, s'entraîner
+B1|skip rope|sauter à la corde
+B1|give up|abandonner
+B1|a weight class|une catégorie de poids
+B1|get your breath back|reprendre son souffle
+B1|train hard|s'entraîner dur
+B1|a warm-up|un échauffement
+B1|dodge a punch|esquiver un coup
+B2|a sparring partner|un partenaire d'entraînement
+B2|build up stamina|développer son endurance
+B2|be knocked out|être mis K.-O.
+B2|pull a muscle|se froisser un muscle
+B2|throw in the towel|jeter l'éponge|e
+B2|a rematch|une revanche
+B2|be neck and neck|être au coude à coude|e
+B2|set a record|établir un record
+C1|the underdog|celui que personne ne voit gagner
+C1|be on a winning streak|enchaîner les victoires
+C1|punch above your weight|viser plus haut que son niveau|e
+@ immobilier
+A2|rent a flat|louer un appartement
+A2|the landlord|le propriétaire qui loue
+A2|the tenant|le locataire
+A2|the rent|le loyer|f
+A2|a two-bedroom flat|un appartement avec deux chambres
+A2|for sale|à vendre
+A2|move in|emménager
+B1|pay a deposit|verser une caution|f
+B1|an estate agent|un agent immobilier
+B1|the owner|le propriétaire
+B1|sign a lease|signer un bail
+B1|make an offer|faire une offre
+B1|view a property|visiter un bien
+B1|a mortgage|un prêt immobilier
+B1|be in good condition|être en bon état
+B1|the building work|les travaux
+B1|an empty flat|un appartement vide
+B1|the asking price|le prix demandé
+B2|the square footage|la surface
+B2|the inventory|l'état des lieux
+B2|give notice|donner son préavis|e
+B2|service charges|les charges
+B2|be overpriced|être trop cher pour ce que c'est
+B2|renovate a building|rénover un immeuble
+B2|the rental yield|le rendement locatif
+B2|sublet a room|sous-louer une chambre
+C1|evict a tenant|expulser un locataire
+C1|the title deed|le titre de propriété
+C1|a listed building|un immeuble classé
+C1|the arrears|les impayés
+@ droit
+A2|break the law|enfreindre la loi
+A2|sign a contract|signer un contrat
+A2|a lawyer|un avocat
+A2|the police|la police
+A2|be against the law|être interdit par la loi
+A2|a witness|un témoin
+A2|be allowed to|avoir le droit de
+B1|go to court|aller au tribunal
+B1|a judge|un juge
+B1|a complaint|une plainte, une réclamation
+B1|a fine|une amende
+B1|reach an agreement|parvenir à un accord
+B1|be guilty of|être coupable de
+B1|sue a company|poursuivre une entreprise en justice
+B1|give evidence|témoigner|f
+B1|settle a dispute|régler un litige
+B1|legal advice|des conseils juridiques
+B1|a right|un droit
+B2|breach a contract|ne pas respecter un contrat
+B2|be liable for|être responsable de (en droit)
+B2|a claim|une demande, une réclamation
+B2|terminate a contract|résilier un contrat
+B2|the defendant|le défendeur
+B2|appeal against a decision|faire appel d'une décision
+B2|be entitled to|avoir droit à
+B2|a loophole|une faille juridique
+C1|the burden of proof|la charge de la preuve
+C1|be null and void|être nul et non avenu
+C1|a landmark case|une affaire qui fait date
+C1|waive a right|renoncer à un droit

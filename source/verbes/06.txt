@@ -1,0 +1,312 @@
+@lay
+s: nora table tea
+2 The hen [laid] an egg yesterday. / lay:c / layed:d = La poule a pondu un œuf hier. # yesterday @ box sun
+3 They have [laid] new carpet in the hall. / lain:c / layed:d = Ils ont posé une nouvelle moquette dans l'entrée. # have @ ravi.kneel door
+1 Don't [lay] your coat on the wet paint. / laid:p / lie:c = Ne pose pas ton manteau sur la peinture fraîche. # Don't @ nora.stop coat paint
++2 The builders [laid] the first stone last April. / lay:c / layed:d = Les ouvriers ont posé la première pierre en avril dernier. # last April @ ravi.kneel wall(built)
+3 The table was [laid] for six. / lain:c / layed:d = La table était mise pour six. # was @ table tea webb.grin
+1 I must [lay] the table before eight. / laid:p / lie:c = Je dois mettre la table avant huit heures. # must @ nora table clock(8:00)
+2 She [laid] the baby on the bed an hour ago. / lay:c / layed:d = Elle a couché le bébé sur le lit il y a une heure. # an hour ago @ nora kid.sleep
+3 The company has [laid] off ten workers. / lain:c / layed:d = L'entreprise a licencié dix ouvriers. # has @ building ravi.sad.box
+1 Can you [lay] these tiles? / laid:p / lie:c = Peux-tu poser ce carrelage ? # Can @ webb"Can_you?" ravi.kneel
+2 He [laid] his cards on the table last night. / lay:c / layed:d = Il a joué cartes sur table hier soir. # last night @ sam table webb
+t: He [lays] bricks. / He [laid] bricks yesterday. / He has [laid] the bricks. = Il pose des briques. / Il a posé des briques hier. / Il a posé les briques.
+@lead
+s: max.point arrow
+2 Nora [led] the talks last week. = Nora a mené les discussions la semaine dernière. # last week @ nora desk webb
+3 The path has [led] us to the sea. = Le chemin nous a menés à la mer. # has @ map water sam.grin
+1 This road doesn't [lead] anywhere. = Cette route ne mène nulle part. # doesn't @ car sign(NO_ENTRY)
++2 The champion [led] from the first round in 2019. = Le champion a mené dès le premier round en 2019. # in 2019 @ max.gloves.grin ring
+3 He was [led] out of the court. = On l'a conduit hors du tribunal. # was @ thief.sad court
+1 It could [lead] to a trial. = Ça pourrait mener à un procès. # could @ paper arrow court
+2 A small mistake [led] to the accident last winter. = Une petite erreur a causé l'accident l'hiver dernier. # last winter @ car car(red) snow
+3 She has [led] the team since 2020. = Elle dirige l'équipe depuis 2020. # has @ nora sam ravi
+1 Who will [lead] the project? = Qui dirigera le projet ? # will @ webb"Who?" nora sam
+2 We [led] by two goals until last night. = Nous menions de deux buts jusqu'à hier soir. # last night @ sam.grin arrow-up moon
+t: She [leads] the way. / She [led] the way yesterday. / She has [led] the way. = Elle montre le chemin. / Elle a montré le chemin hier. / Elle a montré le chemin.
+@set
+s: sam clock(7:00)
+2 I [set] the alarm for six last night. = J'ai mis le réveil à six heures hier soir. # last night @ sam bed clock(6:00)
+3 They have [set] a date for the wedding. = Ils ont fixé une date pour le mariage. # have @ sam nora.grin cal(JUNE)
+1 We must [set] a limit. = Nous devons fixer une limite. # must @ webb.stop money
++2 The runner [set] a new record last Sunday. = Le coureur a établi un nouveau record dimanche dernier. # last Sunday @ max.run trophy
+3 The film is [set] in Ireland. = Le film se passe en Irlande. # is @ tv flag castle
+1 The sun [sets] late in June. / set:S / setting:i = Le soleil se couche tard en juin. # The sun @ sun house cal(JUNE)
+2 The court [set] a new rule in 2015. = Le tribunal a établi une nouvelle règle en 2015. # in 2015 @ court gavel book
+3 She has [set] up her own practice. = Elle a ouvert son propre cabinet. # has @ nora.grin door(NORA)
+1 Don't [set] fire to the leaves. = Ne mets pas le feu aux feuilles. # Don't @ ravi.stop fire tree
+2 We [set] off at dawn two days ago. = Nous sommes partis à l'aube il y a deux jours. # two days ago @ sam.case car sun
+t: They [set] the rules. / They [set] the rules last year. / They have [set] the rules. = Ils fixent les règles. / Ils ont fixé les règles l'an dernier. / Ils ont fixé les règles.
+@draw
+s: kid paper house
+2 My daughter [drew] a cat yesterday. = Ma fille a dessiné un chat hier. # yesterday @ kid.grin paper cat
+3 The lawyer has [drawn] up the lease. = L'avocate a rédigé le bail. # has @ nora.sign paper
+1 I can't [draw] a straight line. = Je ne sais pas tracer une ligne droite. # can't @ sam.sad paper
++2 The match [drew] a big crowd last Saturday. = Le match a attiré une grande foule samedi dernier. # last Saturday @ ring sam nora ravi
+3 The curtains were [drawn]. = Les rideaux étaient tirés. # were @ window(closed) moon
+1 Can you [draw] me a map? = Peux-tu me dessiner un plan ? # Can @ sam"Can_you?" ravi map
+2 He [drew] a chair up to the fire last night. = Il a approché une chaise du feu hier soir. # last night @ ravi chair fire
+3 She had [drawn] the wrong conclusion. = Elle avait tiré la mauvaise conclusion. # had @ nora.wow paper q
+1 We should [draw] a line under it. = Nous devrions tourner la page. # should @ sam.wave nora paper
+2 The two boxers [drew] in 2017. = Les deux boxeurs ont fait match nul en 2017. # in 2017 @ max.gloves kid.gloves ring
+t: He [draws] houses. / He [drew] a house yesterday. / He has [drawn] a house. = Il dessine des maisons. / Il a dessiné une maison hier. / Il a dessiné une maison.
+@throw
+s: kid box arrow
+2 Max [threw] a hard punch last night. = Max a envoyé un gros coup de poing hier soir. # last night @ max.gloves ravi.sad ring
+3 Someone has [thrown] away my papers. = Quelqu'un a jeté mes papiers. # has @ sam.mad ~paper box
+1 Don't [throw] stones at the window. = Ne jette pas de pierres sur la vitre. # Don't @ webb.stop kid window
++2 The neighbours [threw] a party last Friday. = Les voisins ont fait une fête vendredi dernier. # last Friday @ ravi.grin music house
+3 The appeal was [thrown] out. = L'appel a été rejeté. # was @ judge.stop !paper
+1 Can you [throw] me the keys? = Peux-tu me lancer les clés ? # Can @ sam"Keys!" nora.key
+2 The horse [threw] its rider two hours ago. = Le cheval a désarçonné son cavalier il y a deux heures. # two hours ago @ sam.wow tree arrow-down
+3 They had [thrown] in the towel. = Ils avaient jeté l'éponge. # had @ ravi.sad max.gloves.sad ring
+1 He [throws] nothing away. / throw:S / throwing:i = Il ne jette rien. # He @ ravi box box
+2 She [threw] the letter into the fire last winter. = Elle a jeté la lettre au feu l'hiver dernier. # last winter @ nora letter fire
+t: She [throws] the ball. / She [threw] the ball an hour ago. / She has [thrown] the ball. = Elle lance la balle. / Elle a lancé la balle il y a une heure. / Elle a lancé la balle.
+@sing
+s: ravi.grin music
+2 We [sang] in the car all the way last Sunday. = Nous avons chanté dans la voiture tout le trajet dimanche dernier. # last Sunday @ sam.grin music car
+3 She has [sung] at the opera. = Elle a chanté à l'opéra. # has @ nora.grin music
+1 I can't [sing]. = Je ne sais pas chanter. # can't @ sam.sad !music
++2 The kids [sang] for their grandmother yesterday. = Les enfants ont chanté pour leur grand-mère hier. # yesterday @ kid.grin music webb.grin
+3 This song was [sung] in every pub. = Cette chanson était chantée dans tous les pubs. # was @ music ravi.cup sam.cup
+1 Birds [sing] at dawn. = Les oiseaux chantent à l'aube. # Birds @ tree music sun
+2 He [sang] me a song on my birthday last year. = Il m'a chanté une chanson pour mon anniversaire l'an dernier. # last year @ max.grin music cake
+3 Have you ever [sung] in public? = As-tu déjà chanté en public ? # Have @ nora"Ever?" sam.worry music
+1 Let's [sing] something else. = Chantons autre chose. # Let's @ webb.flat music
+2 They [sang] the national anthem before the fight last night. = Ils ont chanté l'hymne national avant le combat hier soir. # last night @ flag max ring
+t: They [sing] together. / They [sang] together last night. / They have [sung] together. = Ils chantent ensemble. / Ils ont chanté ensemble hier soir. / Ils ont chanté ensemble.
+@swim
+s: sam water sun
+2 Max [swam] across the lake last summer. = Max a traversé le lac à la nage l'été dernier. # last summer @ max water sun
+3 I have [swum] with dolphins. = J'ai nagé avec des dauphins. # have @ sam.grin water heart
+1 You mustn't [swim] here. = Il est interdit de nager ici. # mustn't @ judge.stop water
++2 The dog [swam] to the boat yesterday. = Le chien a nagé jusqu'au bateau hier. # yesterday @ dog water boat
+3 She had never [swum] in the sea. = Elle n'avait jamais nagé dans la mer. # had @ nora.worry water
+1 He [swims] a mile every day. / swim:S / swimming:i = Il nage un mile tous les jours. # He @ ravi water sun
+2 We [swam] at midnight two nights ago. = Nous nous sommes baignés à minuit il y a deux nuits. # two nights ago @ sam water moon
+3 Has anyone [swum] this river? = Quelqu'un a-t-il traversé cette rivière à la nage ? # Has @ kid"Anyone?" water
+1 It's too cold to [swim]. = Il fait trop froid pour nager. # to @ nora.stop water snow
+2 The kids [swam] before lunch last Saturday. = Les enfants ont nagé avant le déjeuner samedi dernier. # last Saturday @ kid.grin water sun
+t: I [swim] in the sea. / I [swam] in the sea last week. / I have [swum] in the sea. = Je nage dans la mer. / J'ai nagé dans la mer la semaine dernière. / J'ai nagé dans la mer.
+@ring
+s: phone sam.wow
+2 The bank [rang] me yesterday. = La banque m'a appelé hier. # yesterday @ bank phone sam
+3 Has the postman [rung] the bell? = Le facteur a-t-il sonné ? # Has @ nora"Has_he?" door letter
+1 I'll [ring] you tomorrow. = Je t'appellerai demain. # 'll @ sam.phone cal(TOMORROW)
++2 The alarm [rang] for an hour last night. = L'alarme a sonné pendant une heure hier soir. # last night @ house clock(1:00) moon
+3 She has [rung] three times today. = Elle a appelé trois fois aujourd'hui. # has @ nora.phone cal(TODAY)
+1 That name doesn't [ring] a bell. = Ce nom ne me dit rien. # doesn't @ sam.think^q webb
+2 My ears [rang] after the concert last Friday. = Mes oreilles sifflaient après le concert vendredi dernier. # last Friday @ sam.sad music
+3 The church bells had [rung] at noon. = Les cloches de l'église avaient sonné à midi. # had @ castle clock(12:00)
+1 Please [ring] before you come. = Appelez avant de venir, s'il vous plaît. # Please @ webb.phone door
+2 I [rang] the doctor two days ago. = J'ai appelé le médecin il y a deux jours. # two days ago @ sam.phone.sad doctor
+t: The phone [rings] all day. / The phone [rang] all day yesterday. / The phone has [rung] all day. = Le téléphone sonne toute la journée. / Le téléphone a sonné toute la journée hier. / Le téléphone a sonné toute la journée.
+@hit
+s: max.gloves bag
+2 The car [hit] a tree last night. = La voiture a percuté un arbre hier soir. # last night @ car tree moon
+3 The company has [hit] its target. = L'entreprise a atteint son objectif. # has @ building trophy ok
+1 Don't [hit] below the belt. = Ne frappe pas sous la ceinture. # Don't @ judge.stop max.gloves
++2 The storm [hit] the coast last Tuesday. = La tempête a touché la côte mardi dernier. # last Tuesday @ house water rain
+3 He was [hit] by a bus. = Il a été renversé par un bus. # was @ sam.cast bus
+1 You must [hit] the bag harder. = Tu dois frapper le sac plus fort. # must @ ravi.point max.gloves bag
+2 Prices [hit] a record two years ago. = Les prix ont atteint un record il y a deux ans. # two years ago @ house arrow-up
+3 I've [hit] my head on the door. = Je me suis cogné la tête contre la porte. # 've @ sam.sad door
+1 The crisis could [hit] small shops. = La crise pourrait toucher les petites boutiques. # could @ shop arrow-down
+2 The idea [hit] me in the shower yesterday. = L'idée m'est venue d'un coup sous la douche hier. # yesterday @ sam.wow^lamp water
+t: He [hits] hard. / He [hit] hard in the last fight two months ago. / He has [hit] the bag all morning. = Il frappe fort. / Il a frappé fort au dernier combat il y a deux mois. / Il a frappé le sac toute la matinée.
+@hurt
+s: sam.sad.cast
+2 I [hurt] my back last week. = Je me suis fait mal au dos la semaine dernière. # last week @ sam.sad doctor
+3 The news has [hurt] him. = La nouvelle l'a blessé. # has @ letter ravi.sad
+1 It won't [hurt]. = Ça ne fera pas mal. # won't @ doctor sam.worry
++2 The fall [hurt] his pride in 2018. = La chute a blessé sa fierté en 2018. # in 2018 @ max.sad arrow-down
+3 Nobody was [hurt] in the fire. = Personne n'a été blessé dans l'incendie. # was @ house fire ok
+1 My feet [hurt]. = J'ai mal aux pieds. # My feet @ nora.sad chair
+2 Your words [hurt] me last night. = Tes mots m'ont blessé hier soir. # last night @ nora.sad sam"…"
+3 Have you [hurt] yourself? = T'es-tu fait mal ? # Have @ doctor"Have_you?" kid.sad
+1 I don't want to [hurt] anyone. = Je ne veux blesser personne. # to @ max.stop
+2 The strike [hurt] the shops last winter. = La grève a nui aux commerces l'hiver dernier. # last winter @ shop(stop) snow
+t: My knee [hurts]. / My knee [hurt] yesterday. / My knee has [hurt] for days. = J'ai mal au genou. / J'avais mal au genou hier. / J'ai mal au genou depuis des jours.
+@shut
+s: webb door
+2 She [shut] the shop at six yesterday. = Elle a fermé la boutique à six heures hier. # yesterday @ webb.key shop(stop) clock(6:00)
+3 They have [shut] the pool for repairs. = Ils ont fermé la piscine pour travaux. # have @ sign(CLOSED) water ravi.hammer
+1 Please [shut] the window. = Ferme la fenêtre, s'il te plaît. # Please @ nora.point window snow
++2 The factory [shut] down in 2009. = L'usine a fermé en 2009. # in 2009 @ building sign(CLOSED) cal(2009)
+3 The door was [shut]. = La porte était fermée. # was @ door sam.flat
+1 This drawer doesn't [shut]. = Ce tiroir ne ferme pas. # doesn't @ desk sam.mad
+2 I [shut] my eyes during the fight last night. = J'ai fermé les yeux pendant le combat hier soir. # last night @ nora.worry ring
+3 He has [shut] himself in his room. = Il s'est enfermé dans sa chambre. # has @ door kid.mad
+1 The gym [shuts] at ten every night. / shut:S / shutting:i = La salle ferme à dix heures tous les soirs. # The gym @ gym clock(10:00) moon
+2 They [shut] the road two days ago. = Ils ont fermé la route il y a deux jours. # two days ago @ barrier car
+t: They [shut] at noon. / They [shut] at noon yesterday. / They have [shut] for the day. = Ils ferment à midi. / Ils ont fermé à midi hier. / Ils ont fermé pour la journée.
+@steal
+s: thief.run money
+2 Someone [stole] my wallet yesterday. = Quelqu'un m'a volé mon portefeuille hier. # yesterday @ thief.run money sam.wow
+3 The painting has been [stolen]. = Le tableau a été volé. # been @ museum ~paper
+1 Never [steal] another man's idea. / stole:p / stolen:t = Ne vole jamais l'idée d'un autre. # Never @ judge.stop lamp
++2 The thieves [stole] the car two nights ago. = Les voleurs ont volé la voiture il y a deux nuits. # two nights ago @ thief ~car moon
+3 Has anything been [stolen]? = Quelque chose a-t-il été volé ? # been @ judge"Anything?" box
+1 He would never [steal] from a friend. = Il ne volerait jamais un ami. # would @ sam.stop money
+2 She [stole] a look at him last night. = Elle lui a jeté un regard discret hier soir. # last night @ nora heart max
+3 Somebody had [stolen] the plans. = Quelqu'un avait volé les plans. # had @ ravi.wow ~map
+1 Cats sometimes [steal] food. = Les chats volent parfois de la nourriture. # sometimes @ cat pizza
+2 The young actor [stole] the show last Saturday. = Le jeune acteur a volé la vedette samedi dernier. # last Saturday @ kid.grin trophy
+t: He [steals] bikes. / He [stole] a bike last week. / He has [stolen] a bike. = Il vole des vélos. / Il a volé un vélo la semaine dernière. / Il a volé un vélo.
+@wake
+s: sam.wow bed clock(7:00)
+2 The storm [woke] us last night. = La tempête nous a réveillés hier soir. # last night @ sam.wow bed rain
+3 Has the baby [woken] up? = Le bébé s'est-il réveillé ? # Has @ nora"Has_he?" kid.sleep
+1 Don't [wake] the baby. = Ne réveille pas le bébé. # Don't @ nora.stop kid.sleep
++2 The dog [woke] the whole street two nights ago. = Le chien a réveillé toute la rue il y a deux nuits. # two nights ago @ dog house moon
+3 I was [woken] by a scream. = J'ai été réveillé par un cri. # was @ sam.wow bed moon
+1 I [wake] up at six. / wakes:s / waking:i = Je me réveille à six heures. # I @ sam bed clock(6:00)
+2 She [woke] up in hospital last Monday. = Elle s'est réveillée à l'hôpital lundi dernier. # last Monday @ nora.sleep hospital
+3 They had [woken] too late. = Ils s'étaient réveillés trop tard. # had @ sam.wow clock(10:00)
+1 Can you [wake] me at seven? = Peux-tu me réveiller à sept heures ? # Can @ sam"At_seven?" clock(7:00)
+2 We [woke] to snow last Christmas. = Nous nous sommes réveillés sous la neige à Noël dernier. # last Christmas @ sam.wow window snow
+t: He [wakes] early. / He [woke] early yesterday. / He has [woken] early all week. = Il se réveille tôt. / Il s'est réveillé tôt hier. / Il s'est réveillé tôt toute la semaine.
+@fight
+s: max.gloves kid.gloves
+2 Max [fought] in Dublin last March. = Max a combattu à Dublin en mars dernier. # last March @ max.gloves ring flag
+3 They have [fought] over money for years. = Ils se disputent pour l'argent depuis des années. # have @ sam.mad webb.mad money
+1 I don't [fight] outside the ring. = Je ne me bats pas en dehors du ring. # don't @ max.stop ring
++2 The tenants [fought] the eviction in 2020. = Les locataires se sont battus contre l'expulsion en 2020. # in 2020 @ sam.mad paper court
+3 He has never [fought] a southpaw. = Il n'a jamais combattu un gaucher. # has @ max.think ravi.gloves
+1 We must [fight] for our rights. = Nous devons nous battre pour nos droits. # must @ nora.mad sam gavel
+2 My sister and I [fought] every day when we were kids. = Ma sœur et moi nous battions tous les jours quand nous étions petits. # when we were kids @ kid.mad kid.mad
+3 The battle was [fought] here. = La bataille a eu lieu ici. # was @ castle flag
+1 Why do cats [fight]? = Pourquoi les chats se battent-ils ? # do @ kid"Why?" cat cat
+2 She [fought] back her tears last night. = Elle a retenu ses larmes hier soir. # last night @ nora.sad moon
+t: He [fights] twice a year. / He [fought] twice last year. / He has [fought] twice. = Il combat deux fois par an. / Il a combattu deux fois l'an dernier. / Il a combattu deux fois.
+@shake
+s: sam ravi
+2 They [shook] hands after the deal yesterday. = Ils se sont serré la main après l'accord hier. # yesterday @ sam webb paper(sign)
+3 The news has [shaken] everyone. = La nouvelle a secoué tout le monde. # has @ tv sam.wow nora.wow
+1 Don't [shake] the bottle. = Ne secoue pas la bouteille. # Don't @ ravi.stop milk
++2 The earthquake [shook] the town in 2011. = Le tremblement de terre a secoué la ville en 2011. # in 2011 @ city house(hole)
+3 He was badly [shaken]. = Il était très secoué. # was @ sam.worry
+1 His hands [shake] before a fight. = Ses mains tremblent avant un combat. # His hands @ max.worry ring
+2 The dog [shook] itself dry an hour ago. = Le chien s'est ébroué il y a une heure. # an hour ago @ dog rain
+3 Her confidence had been [shaken]. = Sa confiance avait été ébranlée. # been @ nora.sad arrow-down
+1 You must [shake] the carpet outside. = Tu dois secouer le tapis dehors. # must @ webb.point door sun
+2 She [shook] her head last time. = Elle a fait non de la tête la dernière fois. # last time @ nora.flat"No"
+t: The house [shakes]. / The house [shook] last night. / The house has [shaken] twice. = La maison tremble. / La maison a tremblé hier soir. / La maison a tremblé deux fois.
+@hide
+s: kid tree
+2 He [hid] the money under the bed last year. = Il a caché l'argent sous le lit l'an dernier. # last year @ thief money bed
+3 They have [hidden] the truth. = Ils ont caché la vérité. # have @ webb"Shh" paper
+1 You can't [hide] from the bank. = Tu ne peux pas échapper à la banque. # can't @ sam.worry bank
++2 The cat [hid] during the storm yesterday. = Le chat s'est caché pendant la tempête hier. # yesterday @ cat bed rain
+3 The camera was [hidden] in a lamp. = La caméra était cachée dans une lampe. # was @ lamp q
+1 Where do you [hide] the key? = Où caches-tu la clé ? # do @ sam"Where?" webb key
+2 We [hid] behind a wall when we heard him last night. = Nous nous sommes cachés derrière un mur en l'entendant hier soir. # last night @ sam.worry wall thief
+3 She had [hidden] his present. = Elle avait caché son cadeau. # had @ nora.gift bed
+1 He never [hides] his feelings. / hide:S / hiding:i = Il ne cache jamais ses sentiments. # He @ max.sad heart
+2 The clouds [hid] the moon two hours ago. = Les nuages cachaient la lune il y a deux heures. # two hours ago @ house cloud
+t: She [hides] the sweets. / She [hid] the sweets yesterday. / She has [hidden] the sweets. = Elle cache les bonbons. / Elle a caché les bonbons hier. / Elle a caché les bonbons.
+@ride
+s: kid bike
+2 I [rode] my bike to work yesterday. = Je suis allé au travail à vélo hier. # yesterday @ sam bike building
+3 Have you ever [ridden] a motorbike? = Es-tu déjà monté sur une moto ? # Have @ nora"Ever?" ravi bike
+1 She can't [ride] a bike yet. = Elle ne sait pas encore faire du vélo. # can't @ kid.sad bike
++2 The boys [rode] through the forest last Sunday. = Les garçons ont traversé la forêt à vélo dimanche dernier. # last Sunday @ kid bike tree
+3 He has [ridden] horses all his life. = Il monte à cheval depuis toujours. # has @ ravi.grin tree sun
+1 You should [ride] with a helmet. = Tu devrais rouler avec un casque. # should @ doctor.point kid bike
+2 We [rode] the bus for hours in 2016. = Nous avons passé des heures dans le bus en 2016. # in 2016 @ sam nora bus
+3 That bike hasn't been [ridden] for years. = Ce vélo n'a pas roulé depuis des années. # been @ bike cal(2010)
+1 They [ride] to school together. = Ils vont à l'école ensemble à vélo. # They @ kid bike school
+2 The king [rode] into the town in 1450. = Le roi est entré dans la ville à cheval en 1450. # in 1450 @ crown castle
+t: He [rides] every day. / He [rode] ten miles yesterday. / He has [ridden] ten miles. = Il roule à vélo tous les jours. / Il a fait dix miles à vélo hier. / Il a fait dix miles à vélo.
+@shoot
+s: sam tv
+2 They [shot] the film in Rome last summer. = Ils ont tourné le film à Rome l'été dernier. # last summer @ tv museum sun
+3 Prices have [shot] up. = Les prix ont grimpé en flèche. # have @ house arrow-up
+1 Don't [shoot]! = Ne tirez pas ! # Don't @ thief.stop judge
++2 The hunter [shot] a bird last autumn. = Le chasseur a abattu un oiseau l'automne dernier. # last autumn @ ravi tree arrow-down
+3 The photo was [shot] at night. = La photo a été prise de nuit. # was @ phone city moon
+1 You must [shoot] from here. = Tu dois tirer d'ici. # must @ ravi.point kid
+2 Max [shot] me a look last night. = Max m'a lancé un regard hier soir. # last night @ max.mad sam.wow
+3 He has [shot] three goals. = Il a marqué trois buts. # has @ kid.run ok
+1 I want to [shoot] a short film. = Je veux tourner un court métrage. # to @ sam.phone tv
+2 The car [shot] past us two minutes ago. = La voiture est passée à toute vitesse il y a deux minutes. # two minutes ago @ car(red) sam.wow
+t: She [shoots] videos. / She [shot] a video yesterday. / She has [shot] a video. = Elle tourne des vidéos. / Elle a tourné une vidéo hier. / Elle a tourné une vidéo.
+@stick
+s: sam letter
+2 The key [stuck] in the lock yesterday. = La clé s'est coincée dans la serrure hier. # yesterday @ sam.worry key door
+3 I have [stuck] a note on the fridge. = J'ai collé un mot sur le frigo. # have @ sam.point paper
+1 We should [stick] to the plan. = Nous devrions nous en tenir au plan. # should @ nora.point map
++2 The kids [stuck] stickers on the wall last weekend. = Les enfants ont collé des autocollants au mur le week-end dernier. # last weekend @ kid.grin wall
+3 The lift is [stuck]. = L'ascenseur est coincé. # is @ door sam.sad building
+1 Stamps don't [stick] when they are wet. = Les timbres ne collent pas quand ils sont mouillés. # don't @ letter rain
+2 That name [stuck] in my mind when I heard it in 2012. = Ce nom m'est resté en tête quand je l'ai entendu en 2012. # in 2012 @ sam.think^q
+3 She has [stuck] by him. = Elle lui est restée fidèle. # has @ nora sam.sad heart
+1 Don't [stick] your arm out of the window. = Ne passe pas le bras par la fenêtre. # Don't @ webb.stop kid car
+2 We [stuck] together during the crisis two years ago. = Nous sommes restés soudés pendant la crise il y a deux ans. # two years ago @ sam nora ravi heart
+t: The door [sticks]. / The door [stuck] last night. / The door has [stuck] again. = La porte coince. / La porte a coincé hier soir. / La porte a encore coincé.
+@strike
+s: clock(12:00) moon
+2 Lightning [struck] the tree last night. = La foudre a frappé l'arbre hier soir. # last night @ tree rain moon
+3 The clock has [struck] twelve. = L'horloge a sonné midi. # has @ clock(12:00) castle
+1 Workers may [strike] next week. = Les ouvriers feront peut-être grève la semaine prochaine. # may @ ravi.mad sign(STOP)
++2 The two sides [struck] a deal last Friday. = Les deux parties ont conclu un accord vendredi dernier. # last Friday @ webb nora paper(sign)
+3 I was [struck] by her calm. = J'ai été frappé par son calme. # was @ sam.wow nora
+1 It might [strike] you as odd. = Ça te semblera peut-être bizarre. # might @ sam.think q
+2 The nurses [struck] for better pay in 2022. = Les infirmières ont fait grève pour de meilleurs salaires en 2022. # in 2022 @ doctor.mad money
+3 Disaster has [struck] twice. = La catastrophe a frappé deux fois. # has @ house(hole) fire
+1 Don't [strike] a match near the gas. = Ne craque pas d'allumette près du gaz. # Don't @ ravi.stop fire
+2 The ship [struck] a rock in 1912. = Le navire a heurté un rocher en 1912. # in 1912 @ boat mountain
+t: They [strike] every spring. / They [struck] last spring. / They have [struck] three times. = Ils font grève chaque printemps. / Ils ont fait grève au printemps dernier. / Ils ont fait grève trois fois.
+@hang
+s: coat door
+2 Nora [hung] her coat behind the door yesterday. = Nora a accroché son manteau derrière la porte hier. # yesterday @ nora coat door
+3 We have [hung] the picture too high. = Nous avons accroché le tableau trop haut. # have @ sam.wow wall arrow-up
+1 Don't [hang] up yet. = Ne raccroche pas tout de suite. # Don't @ nora.phone"Wait!"
++2 The agent [hung] a sign outside last week. = L'agent a accroché une pancarte dehors la semaine dernière. # last week @ webb sign(FOR_SALE)
+3 The bag was [hung] from the ceiling. = Le sac était suspendu au plafond. # was @ bag gym
+1 You can [hang] your towel here. = Tu peux accrocher ta serviette ici. # can @ max.point door gym
+2 A strange silence [hung] over the room last night. = Un étrange silence planait dans la pièce hier soir. # last night @ sam.flat nora.flat moon
+3 Has she [hung] the washing out? = A-t-elle étendu le linge ? # Has @ webb"Has_she?" coat sun
+1 Kids [hang] around here after school. = Les jeunes traînent ici après l'école. # Kids @ kid kid school
+2 He [hung] on to the rope two seconds longer in 2021. = Il s'est accroché à la corde deux secondes de plus en 2021. # in 2021 @ max.sad ring
+t: I [hang] my keys here. / I [hung] my keys here last night. / I have [hung] my keys up. = J'accroche mes clés ici. / J'ai accroché mes clés ici hier soir. / J'ai accroché mes clés.
+@seek
+s: sam.think map
+2 They [sought] legal advice last month. = Ils ont demandé un conseil juridique le mois dernier. # last month @ sam.worry nora.book
+3 The company has [sought] new partners. = L'entreprise a cherché de nouveaux partenaires. # has @ building webb.wave
+1 You should [seek] help. = Tu devrais demander de l'aide. # should @ nora.point doctor
++2 The buyer [sought] a refund last week. = L'acheteur a demandé un remboursement la semaine dernière. # last week @ sam.mad money shop
+3 He is [sought] by the police. = Il est recherché par la police. # is @ thief.run judge
+1 They [seek] peace. = Ils cherchent la paix. # They @ sam nora heart
+2 My family [sought] shelter here in 1940. = Ma famille a cherché refuge ici en 1940. # in 1940 @ webb.case kid house
+3 We have [sought] your opinion. = Nous avons demandé votre avis. # have @ nora"Well?" webb.think
+1 It's normal to [seek] approval. = Il est normal de chercher l'approbation. # to @ kid nora ok
+2 She [sought] an answer in his eyes last night. = Elle cherchait une réponse dans ses yeux hier soir. # last night @ nora.worry sam
+t: They [seek] advice. / They [sought] advice yesterday. / They have [sought] advice. = Ils demandent conseil. / Ils ont demandé conseil hier. / Ils ont demandé conseil.
+@lend
+s: nora book sam
+2 I [lent] him my car last weekend. = Je lui ai prêté ma voiture le week-end dernier. # last weekend @ ravi.key sam car
+3 The bank has [lent] us the money. = La banque nous a prêté l'argent. # has @ bank money sam.grin
+1 Can you [lend] me a pen? = Peux-tu me prêter un stylo ? # Can @ sam"A_pen?" nora.sign
++2 My aunt [lent] us her flat in 2018. = Ma tante nous a prêté son appartement en 2018. # in 2018 @ webb.key sam door
+3 I've [lent] that book to someone. = J'ai prêté ce livre à quelqu'un. # 've @ nora.think^book
+1 Never [lend] money to a stranger. / lends:s / lending:i = Ne prête jamais d'argent à un inconnu. # Never @ webb.stop money thief
+2 She [lent] me her umbrella an hour ago. = Elle m'a prêté son parapluie il y a une heure. # an hour ago @ nora sam.umbrella rain
+3 The painting was [lent] by a museum. = Le tableau a été prêté par un musée. # was @ museum paper
+1 Banks don't [lend] easily. = Les banques ne prêtent pas facilement. # don't @ bank !money
+2 We [lent] them a hand last Saturday. = Nous leur avons donné un coup de main samedi dernier. # last Saturday @ sam.box nora.box house
+t: He [lends] me books. / He [lent] me a book yesterday. / He has [lent] me a book. = Il me prête des livres. / Il m'a prêté un livre hier. / Il m'a prêté un livre.
+@beat
+s: max.gloves.grin ravi.gloves.sad
+2 Max [beat] the champion last night. = Max a battu le champion hier soir. # last night @ max.gloves.grin ring moon
+3 They have [beaten] us again. = Ils nous ont encore battus. # have @ sam.sad trophy
+1 You can't [beat] a good coffee. = Rien ne vaut un bon café. # can't @ sam.grin coffee
++2 The young boxer [beat] his old coach in 2016. = Le jeune boxeur a battu son ancien coach en 2016. # in 2016 @ kid.gloves.grin ravi.gloves
+3 He has never been [beaten]. = Il n'a jamais été battu. # been @ max.grin trophy
+1 Our prices [beat] everyone's. = Nos prix battent tous les autres. # Our prices @ shop money arrow-down
+2 My heart [beat] fast before the exam last week. = Mon cœur battait vite avant l'examen la semaine dernière. # last week @ kid.worry heart paper
+3 Have you [beaten] the eggs? = As-tu battu les œufs ? # Have @ webb"The_eggs?" ravi table
+1 Try to [beat] your own time. = Essaie de battre ton propre temps. # to @ ravi.point max.run clock(NOW)
+2 She [beat] me at chess two days ago. = Elle m'a battu aux échecs il y a deux jours. # two days ago @ nora.grin sam.sad table
+t: He [beats] me every time. / He [beat] me last week. / He has [beaten] me twice. = Il me bat à chaque fois. / Il m'a battu la semaine dernière. / Il m'a battu deux fois.

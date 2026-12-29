@@ -1,0 +1,290 @@
+@ verbes à particule
+B1|ask for|demander (quelque chose)|He [asked for]d a glass of water.|Il a demandé un verre d'eau.|sam"…" water nora
+B1|break down|tomber en panne|Our car [broke down]d on the bridge.|Notre voiture est tombée en panne sur le pont.|car sam.sad
+B1|call back|rappeler (au téléphone)|I'll [call you back]v in ten minutes.|Je te rappelle dans dix minutes.|nora.phone clock(NOW)
+B1|carry on|continuer|[Carry on]v, I'm listening.|Continue, je t'écoute.|sam"…" nora
+B1|check in|s'enregistrer (hôtel, vol)|We [checked in]d after midnight.|Nous sommes arrivés à l'hôtel après minuit.|sam.case bed(hotel) moon
+B1|come back|revenir|When are you [coming back]g?|Quand reviens-tu ?|nora.phone sam.walk
+B1|fall asleep|s'endormir|I [fell asleep]d in front of the film.|Je me suis endormi devant le film.|sam.sleep tv
+B1|find out|découvrir, apprendre|How did you [find out]v?|Comment l'as-tu appris ?|sam.wow letter
+B1|get back|rentrer, revenir|We [got back]d at dawn.|Nous sommes rentrés à l'aube.|house sam.walk sun
+B1|get rid of|se débarrasser de|I want to [get rid of]v this old sofa.|Je veux me débarrasser de ce vieux canapé.|chair sam.mad
+B1|get up|se lever|He [gets up]s at five every day.|Il se lève à cinq heures tous les jours.|bed sam clock(5:00)
+B1|give back|rendre|[Give me back]v my keys!|Rends-moi mes clés !|nora.mad key sam
+B1|go on|continuer, se passer|What's [going on]g here?|Qu'est-ce qui se passe ici ?|webb.mad kid sam
+B1|go out|sortir|We rarely [go out]v on Sundays.|Nous sortons rarement le dimanche.|sam nora door cal(SUN)
+B1|grow up|grandir|She [grew up]d in a small village.|Elle a grandi dans un petit village.|kid house tree
+B1|hang up|raccrocher|He [hung up]d without a word.|Il a raccroché sans un mot.|webb.mad phone
+B1|hurry up|se dépêcher|[Hurry up]e, the bus is here!|Dépêche-toi, le bus est là !|nora.wave bus sam.run
+B1|look after|s'occuper de|Who [looks after]s your daughter?|Qui s'occupe de ta fille ?|nora kid
+B1|look for|chercher|I'm [looking for]g a two-room flat.|Je cherche un deux-pièces.|sam map door
+B1|look like|ressembler à|You [look like]v your mother.|Tu ressembles à ta mère.|kid nora
+B1|make up a story|inventer une histoire|He [made up]d the whole story.|Il a inventé toute l'histoire.|sam"…" nora.flat
+B1|pay back|rembourser|I'll [pay you back]v on Friday.|Je te rembourserai vendredi.|sam.money nora cal(FRI)
+B1|put off|remettre à plus tard|Don't [put it off]v again.|Ne remets pas ça à plus tard encore une fois.|nora.mad sam.sleep paper
+B1|put on|mettre (un vêtement)|[Put on]v your gloves and get in the ring.|Mets tes gants et monte sur le ring.|ravi.point max.gloves ring
+B1|run into|tomber sur (croiser)|I [ran into]d an old friend at the station.|Je suis tombé sur un vieil ami à la gare.|sam.wow ravi.wave station
+B1|show up|se pointer, se présenter|Only three people [showed up]d.|Seules trois personnes sont venues.|sam nora ravi chair
+B1|sit down|s'asseoir|Please [sit down]v.|Asseyez-vous, je vous prie.|webb.point chair sam
+B1|stay up|veiller, ne pas se coucher|We [stayed up]d until three.|Nous avons veillé jusqu'à trois heures.|sam nora moon clock(3:00)
+B1|throw away|jeter|Don't [throw away]v the receipt.|Ne jette pas le reçu.|nora.stop paper box
+B1|turn down the music|baisser (le son)|Could you [turn it down]v a little?|Pourrais-tu baisser un peu le son ?|nora.mad music arrow-down
+B1|turn off|éteindre|[Turn off]v the oven!|Éteins le four !|webb.point fire
+B1|turn on|allumer|She [turned on]d the radio.|Elle a allumé la radio.|nora music
+B1|wake up|se réveiller|I [woke up]d at noon.|Je me suis réveillé à midi.|sam bed clock(12:00)
+B1|watch out|faire attention|[Watch out]e! There's a car!|Attention ! Il y a une voiture !|nora.stop car(red) kid
+B1|write down|noter|[Write down]v the address.|Note l'adresse.|sam.sign paper house
+B2|account for|expliquer, représenter|Rent [accounts for]s half our costs.|Le loyer représente la moitié de nos frais.|house money
+B2|back down|céder, faire marche arrière|Neither side would [back down]v.|Aucun des deux camps ne voulait céder.|sam.mad webb.mad
+B2|back up|soutenir, sauvegarder|Can anyone [back up]v your story?|Quelqu'un peut-il confirmer ton histoire ?|judge.point sam ravi
+B2|break into|entrer par effraction|Someone [broke into]d the gym last night.|Quelqu'un est entré par effraction dans la salle hier soir.|thief gym moon
+B2|break up|se séparer|They [broke up]d after ten years.|Ils se sont séparés au bout de dix ans.|sam.sad nora.sad !heart
+B2|burn out|s'épuiser|Slow down or you'll [burn out]v.|Ralentis ou tu vas t'épuiser.|sam.sad fire desk
+B2|call for|exiger, appeler à|This [calls for]s a celebration!|Ça se fête !|nora.grin cake
+B2|call off|annuler|They [called off]d the wedding.|Ils ont annulé le mariage.|!heart sam.sad nora
+B2|catch on|devenir populaire, comprendre|The idea never [caught on]d.|L'idée n'a jamais pris.|lamp sam.flat
+B2|come across|tomber sur (par hasard)|I [came across]d this photo by chance.|Je suis tombé sur cette photo par hasard.|sam.wow paint box
+B2|come up with|trouver (une idée)|She [came up with]d a clever solution.|Elle a trouvé une solution astucieuse.|nora.grin lamp
+B2|count on|compter sur|Don't [count on]v good weather.|Ne compte pas sur le beau temps.|sam rain cloud
+B2|draw up|rédiger, établir (un contrat)|The lawyer [drew up]d a new contract.|L'avocate a rédigé un nouveau contrat.|nora.sign paper
+B2|fall apart|s'effondrer, se désagréger|My old gloves are [falling apart]g.|Mes vieux gants tombent en morceaux.|max.sad.gloves
+B2|fall behind|prendre du retard|He [fell behind]d with his rent.|Il a pris du retard dans ses loyers.|sam.sad ~money cal(MAY)
+B2|figure out|comprendre, trouver|I can't [figure out]v how it works.|Je n'arrive pas à comprendre comment ça marche.|sam.think q lamp
+B2|fill someone in|mettre au courant|[Fill me in]v on what I missed.|Mets-moi au courant de ce que j'ai raté.|sam nora"…"
+B2|get across|faire passer (une idée)|He [got his message across]d.|Il a fait passer son message.|webb"…" sam.grin lamp
+B2|get away with|s'en tirer impunément|He won't [get away with]v this.|Il ne s'en tirera pas comme ça.|thief judge.mad
+B2|get by|se débrouiller|We [get by]v on one salary.|Nous nous débrouillons avec un seul salaire.|sam nora money
+B2|go through|traverser, subir|She's [going through]g a difficult time.|Elle traverse une période difficile.|nora.sad rain
+B2|hand over|remettre, céder|He [handed over]d the keys.|Il a remis les clés.|webb.key sam.grin
+B2|hold back|retenir, se retenir|She couldn't [hold back]v her tears.|Elle n'a pas pu retenir ses larmes.|nora.sad
+B2|keep up with|suivre le rythme de|I can't [keep up with]v you!|Je n'arrive pas à te suivre !|max.run sam.sad
+B2|leave out|omettre|You [left out]d the most important part.|Tu as omis la partie la plus importante.|nora.point paper q
+B2|live up to|être à la hauteur de|The film didn't [live up to]v my expectations.|Le film n'a pas été à la hauteur de mes attentes.|sam.sad tv
+B2|look into|examiner, étudier (un problème)|We are [looking into]g your complaint.|Nous examinons votre réclamation.|webb.glasses letter
+B2|make out|distinguer, déchiffrer|I can't [make out]v the signature.|Je n'arrive pas à déchiffrer la signature.|sam.think paper(sign)
+B2|make up for|compenser, rattraper|Nothing can [make up for]v lost time.|Rien ne peut rattraper le temps perdu.|clock(NOW) sam.sad
+B2|opt for|opter pour|They [opted for]d a smaller house.|Ils ont opté pour une maison plus petite.|sam nora house
+B2|pay off|porter ses fruits, rembourser|All that training [paid off]d.|Tout cet entraînement a porté ses fruits.|max.grin.gloves trophy
+B2|phase out|supprimer progressivement|The old cards will be [phased out]p.|Les anciennes cartes seront supprimées progressivement.|~paper arrow-down
+B2|put up with|supporter|I won't [put up with]v this noise.|Je ne supporterai pas ce bruit.|webb.mad music
+B2|rule out|exclure (une possibilité)|The police have not [ruled out]p murder.|La police n'exclut pas un meurtre.|judge.think q
+B2|run through|passer en revue|Let's [run through]v the list again.|Repassons la liste en revue.|nora.paper sam
+B2|see to|s'occuper de, veiller à|I'll [see to]v the tickets.|Je m'occupe des billets.|sam paper plane
+B2|settle down|se poser, s'installer|They want to [settle down]v in Brittany.|Ils veulent s'installer en Bretagne.|sam nora house rain
+B2|shut down|fermer (définitivement)|The factory [shut down]d in 2019.|L'usine a fermé en 2019.|building !ravi
+B2|sort out|régler, trier|We need to [sort out]v this mess.|Il faut régler ce bazar.|nora paper box
+B2|speed up|accélérer|How can we [speed up]v the sale?|Comment accélérer la vente ?|house arrow clock(NOW)
+B2|stand for|signifier (sigle), représenter|What do these letters [stand for]v?|Que signifient ces lettres ?|sam"?" paper
+B2|stand out|se démarquer|Your advert must [stand out]v.|Ton annonce doit se démarquer.|paper sun nora.wow
+B2|stick to|s'en tenir à|[Stick to]v the plan.|Tiens-t'en au plan.|ravi.point map
+B2|take in|assimiler, héberger|It's a lot to [take in]v at once.|Ça fait beaucoup à assimiler d'un coup.|sam.worry book book
+B2|take on|embaucher, assumer|I can't [take on]v any more clients.|Je ne peux pas prendre plus de clients.|max nora ravi !ok
+B2|take up|se mettre à (une activité)|She [took up]d boxing at fifty.|Elle s'est mise à la boxe à cinquante ans.|webb.gloves gym
+B2|tell apart|distinguer (deux choses)|I can't [tell the twins apart]v.|Je n'arrive pas à distinguer les jumeaux.|kid kid nora.think
+B2|turn down|refuser (une offre)|He [turned down]d the job.|Il a refusé le poste.|sam.stop desk
+B2|turn out|s'avérer|It [turned out]d that he was right.|Il s'est avéré qu'il avait raison.|sam.grin lamp nora.wow
+B2|turn up|arriver (à l'improviste)|She [turned up]d an hour late.|Elle est arrivée avec une heure de retard.|nora door clock(9:00)
+B2|wear off|se dissiper (effet)|The pain killer is [wearing off]g.|L'effet de l'antidouleur se dissipe.|sam.sad doctor arrow-down
+B2|weigh up|peser (le pour et le contre)|[Weigh up]v your options carefully.|Pèse soigneusement tes options.|sam.think door(1) door(2)
+B2|wipe out|anéantir|The flood [wiped out]d the harvest.|L'inondation a anéanti la récolte.|water ~tree
+B2|work out a solution|trouver, élaborer|We'll [work something out]v.|On trouvera une solution.|sam nora lamp
+C1|abound in|regorger de|The report [abounds in]s errors.|Le rapport regorge d'erreurs.|paper q q
+C1|boil down to|se résumer à|It all [boils down to]s money.|Tout se résume à une question d'argent.|money webb.point
+C1|brush up on|rafraîchir (ses connaissances)|I need to [brush up on]v my English.|Il faut que je rafraîchisse mon anglais.|sam.book"Hello"
+C1|clamp down on|serrer la vis à|The state will [clamp down on]v tax fraud.|L'État va serrer la vis à la fraude fiscale.|judge.mad thief money
+C1|crop up|surgir, survenir|A problem has [cropped up]p.|Un problème est survenu.|sam.worry q
+C1|drag on|traîner en longueur|The case [dragged on]d for years.|L'affaire a traîné pendant des années.|court cal(2019) cal(2026)
+C1|dwell on|s'appesantir sur|Don't [dwell on]v the past.|Ne t'appesantis pas sur le passé.|sam.sad cal(1990)
+C1|fend off|repousser, parer|She [fended off]d every question.|Elle a paré toutes les questions.|nora.stop webb"?"
+C1|fizzle out|s'éteindre, tourner court|The protest [fizzled out]d by noon.|La manifestation s'est éteinte avant midi.|~nora ~ravi sign(NO)
+C1|gloss over|passer sous silence|The report [glosses over]s the real cost.|Le rapport passe sous silence le coût réel.|paper !money
+C1|hinge on|dépendre entièrement de|Everything [hinges on]s her testimony.|Tout dépend de son témoignage.|nora judge q
+C1|iron out|aplanir (des difficultés)|We [ironed out]d the last details.|Nous avons réglé les derniers détails.|sam nora paper ok
+C1|mull over|ruminer, réfléchir à|I'll [mull it over]v this weekend.|J'y réfléchirai ce week-end.|sam.think cal(SAT)
+C1|opt out of|choisir de ne pas participer à|You can [opt out of]v the scheme.|Vous pouvez choisir de ne pas adhérer au dispositif.|sam.stop paper
+C1|play down|minimiser|The minister [played down]d the risks.|Le ministre a minimisé les risques.|webb.grin fire arrow-down
+C1|resort to|recourir à|They [resorted to]d legal action.|Ils ont eu recours à la justice.|nora court
+C1|rip off|arnaquer|That shop [ripped us off]d.|Cette boutique nous a arnaqués.|shop sam.mad money
+C1|single out|désigner, prendre à part|Why did they [single me out]v?|Pourquoi m'ont-ils pris à part ?|webb.point sam.sad
+C1|stem from|provenir de|Most debts [stem from]v unpaid rent.|La plupart des dettes proviennent de loyers impayés.|money door sam.sad
+C1|tap into|exploiter, puiser dans|The club [tapped into]d local talent.|Le club a puisé dans les talents locaux.|gym kid.gloves max
+C1|water down|édulcorer|The final text was [watered down]p.|Le texte final a été édulcoré.|paper water
+C1|wind up|finir (quelque part), liquider|They [wound up]d living in a caravan.|Ils ont fini par vivre dans une caravane.|sam nora bus
+@ expressions idiomatiques
+B2|a piece of cake|un jeu d'enfant|The test was a [piece of cake]n.|Le test était un jeu d'enfant.|kid.grin paper cake
+B2|be under the weather|être patraque|I'm feeling a bit [under the weather]a.|Je suis un peu patraque.|sam.sad cloud
+B2|break the ice|briser la glace|A joke helped to [break the ice]v.|Une blague a aidé à briser la glace.|sam.grin nora.grin
+B2|cost an arm and a leg|coûter les yeux de la tête|The repairs [cost an arm and a leg]d.|Les réparations ont coûté les yeux de la tête.|house(hole) money
+B2|once in a blue moon|tous les trente-six du mois|He calls [once in a blue moon]r.|Il appelle tous les trente-six du mois.|sam.phone moon
+B2|hit the sack|aller se coucher|I'm tired; I'll [hit the sack]v.|Je suis fatigué, je vais me coucher.|sam.sad bed moon
+B2|let the cat out of the bag|vendre la mèche|Who [let the cat out of the bag]d?|Qui a vendu la mèche ?|cat bag nora.mad
+B2|miss the boat|rater le coche|Buy now or you'll [miss the boat]v.|Achète maintenant ou tu vas rater le coche.|boat sam.run
+B2|on the tip of my tongue|sur le bout de la langue|His name is [on the tip of my tongue]r.|J'ai son nom sur le bout de la langue.|sam.think q ravi
+B2|pull someone's leg|faire marcher quelqu'un|Relax, I'm only [pulling your leg]g.|Détends-toi, je te fais marcher.|sam.grin nora.mad
+B2|see eye to eye|être du même avis|My boss and I don't [see eye to eye]v.|Mon patron et moi ne sommes pas du même avis.|webb.mad sam.mad
+B2|sit on the fence|ne pas prendre parti|Stop [sitting on the fence]g and decide.|Arrête de ménager la chèvre et le chou et décide.|sam.think barrier
+B2|the last straw|la goutte d'eau qui fait déborder le vase|That letter was the [last straw]n.|Cette lettre a été la goutte d'eau.|letter webb.mad
+B2|think outside the box|sortir des sentiers battus|We need to [think outside the box]v.|Il faut sortir des sentiers battus.|nora.think box lamp
+B2|a blessing in disguise|un mal pour un bien|Losing that job was a [blessing in disguise]n.|Perdre ce poste a été un mal pour un bien.|sam.grin box sun
+B2|kill two birds with one stone|faire d'une pierre deux coups|We can [kill two birds with one stone]v.|Nous pouvons faire d'une pierre deux coups.|nora.grin shop bank
+B2|get cold feet|se dégonfler|The buyer [got cold feet]d.|L'acheteur s'est dégonflé.|sam.worry house arrow-left
+B2|add fuel to the fire|jeter de l'huile sur le feu|Don't [add fuel to the fire]v.|Ne jette pas d'huile sur le feu.|nora.stop fire webb.mad
+C1|bite the bullet|se faire violence, serrer les dents|I [bit the bullet]d and paid the fine.|J'ai serré les dents et payé l'amende.|sam.mad money
+C1|a blessing and a curse|une arme à double tranchant|Fame is a [blessing and a curse]n.|La célébrité est une arme à double tranchant.|nora trophy cloud
+C1|a drop in the ocean|une goutte d'eau dans l'océan|Fifty pounds is a [drop in the ocean]n.|Cinquante livres, c'est une goutte d'eau dans l'océan.|money water
+C1|a red herring|une fausse piste|The letter was a [red herring]n.|La lettre était une fausse piste.|letter judge.think !ok
+C1|the tip of the iceberg|la partie visible de l'iceberg|These cases are only the [tip of the iceberg]n.|Ces cas ne sont que la partie visible de l'iceberg.|water mountain
+C1|cut to the chase|aller à l'essentiel|Let me [cut to the chase]v.|Laissez-moi aller à l'essentiel.|webb.point clock(NOW)
+C1|face the music|assumer les conséquences|He'll have to [face the music]v.|Il devra assumer les conséquences.|sam.sad judge music
+C1|go the extra mile|en faire plus que demandé|She always [goes the extra mile]s for her clients.|Elle en fait toujours plus pour ses clients.|nora.run heart
+C1|in a nutshell|en un mot|[In a nutshell]r, we lost.|En un mot, nous avons perdu.|sam.sad gavel
+C1|leave no stone unturned|remuer ciel et terre|The police [left no stone unturned]d.|La police a remué ciel et terre.|judge map q
+C1|a level playing field|des conditions équitables|Small shops want a [level playing field]n.|Les petites boutiques veulent des conditions équitables.|shop building gavel
+C1|off the record|officieusement|He told me [off the record]r.|Il me l'a dit officieusement.|webb"…" nora !paper
+C1|a rule of thumb|une règle empirique|As a [rule of thumb]n, rent is a third of income.|En règle générale, le loyer représente un tiers des revenus.|money house paper
+C1|the ball is in your court|la balle est dans ton camp|I've made my offer: [the ball is in your court]e.|J'ai fait mon offre : la balle est dans ton camp.|sam.wave nora.think paper
+C1|turn a blind eye to|fermer les yeux sur|The owner [turned a blind eye to]d the noise.|Le propriétaire a fermé les yeux sur le bruit.|webb.sleep music
+C1|a vicious circle|un cercle vicieux|Debt is a [vicious circle]n.|La dette est un cercle vicieux.|~money arrow arrow-left
+C1|be a far cry from|être bien loin de|It's a [far cry]n from what we expected.|C'est bien loin de ce que nous attendions.|house(hole) sam.sad
+C1|get the ball rolling|lancer les choses|Let's [get the ball rolling]v on this project.|Lançons ce projet.|nora.point paper arrow
+C1|the elephant in the room|le sujet que tout le monde évite|Money is the [elephant in the room]n.|L'argent est le sujet que tout le monde évite.|money sam.flat nora.flat
+@ sport et corps en mouvement
+B1|an athlete|un athlète|Every [athlete]n needs rest.|Chaque athlète a besoin de repos.|max.sleep bed
+B1|kick|donner un coup de pied|In muay thai, you can [kick]v.|En muay thaï, on peut donner des coups de pied.|max.gloves ring
+B1|jump|sauter|How high can you [jump]v?|À quelle hauteur sais-tu sauter ?|kid.run arrow-up
+B1|climb|grimper, escalader|They [climbed]d the hill before lunch.|Ils ont grimpé la colline avant le déjeuner.|sam nora mountain
+B1|a race|une course|She came second in the [race]n.|Elle est arrivée deuxième de la course.|nora.run max.run
+B1|sweat|transpirer|You [sweat]v a lot under those lights.|On transpire beaucoup sous ces projecteurs.|max.gloves lamp
+B1|stretch|s'étirer|[Stretch]v your legs after running.|Étire tes jambes après avoir couru.|max gym
+B1|strength|la force|Technique matters more than [strength]n.|La technique compte plus que la force.|max.gloves.think
+B1|balance|l'équilibre|He lost his [balance]n and fell.|Il a perdu l'équilibre et est tombé.|sam.wow arrow-down
+B1|a gym membership|un abonnement à la salle|My gym [membership]n ends in May.|Mon abonnement à la salle se termine en mai.|gym cal(MAY) max
+B1|push-ups|des pompes|He does fifty [push-ups]N every morning.|Il fait cinquante pompes chaque matin.|max gym sun
+B2|endurance|l'endurance|Long rounds build [endurance]n.|Les longs rounds développent l'endurance.|max.gloves clock(NOW)
+B2|a beginner|un débutant|The class is open to [beginners]N.|Le cours est ouvert aux débutants.|ravi kid.gloves gym
+B2|footwork|le jeu de jambes|Her [footwork]n is excellent.|Son jeu de jambes est excellent.|nora.gloves ring
+B2|a tournament|un tournoi|Sixteen fighters entered the [tournament]n.|Seize combattants se sont inscrits au tournoi.|max.gloves ravi.gloves trophy
+B2|a spectator|un spectateur|The [spectators]N stood up and shouted.|Les spectateurs se sont levés en criant.|sam nora ravi ring
+B2|outperform|faire mieux que|She [outperformed]d all her rivals.|Elle a fait mieux que toutes ses rivales.|nora.grin trophy max.sad
+B2|sprain|se fouler|I [sprained]d my ankle on the stairs.|Je me suis foulé la cheville dans l'escalier.|sam.cast doctor
+B2|flinch|tressaillir, broncher|He didn't even [flinch]v.|Il n'a même pas bronché.|max.flat ravi.gloves
+B2|stagger|tituber|He [staggered]d back to his corner.|Il est retourné dans son coin en titubant.|max.sad ring
+C1|agility|l'agilité|Skipping rope improves your [agility]n.|Sauter à la corde améliore l'agilité.|max.run gym
+C1|gruelling|éreintant|It was a [gruelling]a twelve-round fight.|Ce fut un combat éreintant de douze rounds.|max.sad.gloves ring
+C1|a comeback|un retour (au sommet)|At forty, he made a [comeback]n.|À quarante ans, il a fait son retour.|max.gloves trophy arrow-up
+C1|stumble|trébucher|She [stumbled]d over the last word.|Elle a buté sur le dernier mot.|nora"…" paper
+C1|nimble|agile, leste|You need [nimble]a feet to box.|Il faut des pieds agiles pour boxer.|kid.gloves ring
+C1|lunge|se jeter en avant|The dog [lunged]d at the postman.|Le chien s'est jeté sur le facteur.|dog ravi.box
+@ arts et loisirs
+B1|a play|une pièce de théâtre|We saw a [play]n about a trial.|Nous avons vu une pièce sur un procès.|sam nora judge
+B1|a novel|un roman|I read her first [novel]n in one night.|J'ai lu son premier roman en une nuit.|sam.book moon
+B1|a poem|un poème|He wrote a [poem]n for his wife.|Il a écrit un poème pour sa femme.|sam.sign heart
+B1|a stage|une scène|She has been on [stage]n since she was ten.|Elle est sur scène depuis l'âge de dix ans.|nora music
+B1|an audience|un public|The [audience]n clapped for ten minutes.|Le public a applaudi pendant dix minutes.|sam ravi webb nora.grin
+B1|draw|dessiner|My daughter loves to [draw]v horses.|Ma fille adore dessiner des chevaux.|kid.paint
+B1|a photograph|une photographie|This [photograph]n was taken in 1920.|Cette photographie a été prise en 1920.|paint cal(1920)
+B1|a character|un personnage|The main [character]n is a boxer.|Le personnage principal est un boxeur.|book max.gloves
+B1|a song|une chanson|I can't get this [song]n out of my head.|Je n'arrive pas à me sortir cette chanson de la tête.|sam.think^music
+B1|a toy|un jouet|The floor was covered with [toys]N.|Le sol était couvert de jouets.|kid box car(red)
+B2|a masterpiece|un chef-d'œuvre|The museum bought a forgotten [masterpiece]n.|Le musée a acheté un chef-d'œuvre oublié.|museum paint nora.wow
+B2|an exhibition|une exposition|The [exhibition]n closes on Sunday.|L'exposition ferme dimanche.|museum paint cal(SUN)
+B2|a plot|une intrigue|The [plot]n is weak but the actors are good.|L'intrigue est faible, mais les acteurs sont bons.|tv sam.flat
+B2|a review|une critique (de film, de livre)|The show had terrible [reviews]N.|Le spectacle a eu des critiques affreuses.|paper webb.mad
+B2|a rehearsal|une répétition|The [rehearsal]n starts at two.|La répétition commence à deux heures.|nora music clock(2:00)
+B2|gripping|captivant, prenant|It's a [gripping]a story from start to finish.|C'est une histoire captivante du début à la fin.|sam.wow.book
+B2|overrated|surcoté|I think this film is [overrated]a.|Je trouve ce film surcoté.|sam.flat tv
+B2|a hobby|un passe-temps|Restoring old cars is his [hobby]n.|Restaurer de vieilles voitures est son passe-temps.|ravi.hammer car
+C1|poignant|poignant|The last scene is [poignant]a.|La dernière scène est poignante.|nora.sad tv
+C1|a virtuoso|un virtuose|He's a piano [virtuoso]n.|C'est un virtuose du piano.|ravi music
+C1|evocative|évocateur|She writes [evocative]a descriptions of the sea.|Elle écrit des descriptions évocatrices de la mer.|nora.sign water
+C1|a cliché|un cliché|The film is full of [clichés]N.|Le film est plein de clichés.|tv webb.flat
+C1|tedious|fastidieux, ennuyeux|The first chapter is [tedious]a.|Le premier chapitre est ennuyeux.|sam.sleep.book
+@ voyage avancé
+B1|a passport|un passeport|My [passport]n expires in June.|Mon passeport expire en juin.|sam.case paper cal(JUNE)
+B1|a visa|un visa|Do I need a [visa]n?|Ai-je besoin d'un visa ?|sam"?" paper plane
+B1|the customs|la douane|We waited an hour at [customs]N.|Nous avons attendu une heure à la douane.|judge sam.case nora.case
+B1|a guide|un guide|The [guide]n knew every street.|Le guide connaissait toutes les rues.|ravi.point city map
+B1|a souvenir|un souvenir (objet)|I bought a [souvenir]n for my niece.|J'ai acheté un souvenir pour ma nièce.|sam shop castle
+B1|sightseeing|le tourisme, la visite des sites|We spent the day [sightseeing]g.|Nous avons passé la journée à visiter.|sam nora castle museum
+B1|a crowd|une foule|I lost her in the [crowd]n.|Je l'ai perdue dans la foule.|sam.worry ravi webb kid
+B2|jet lag|le décalage horaire|I still have [jet lag]n.|Je souffre encore du décalage horaire.|sam.sleep plane clock(3:00)
+B2|a destination|une destination|Our final [destination]n is Cork.|Notre destination finale est Cork.|map plane
+B2|off the beaten track|hors des sentiers battus|We like places [off the beaten track]r.|Nous aimons les endroits hors des sentiers battus.|sam nora tree mountain
+B2|breathtaking|à couper le souffle|The view is [breathtaking]a.|La vue est à couper le souffle.|nora.wow mountain sun
+B2|an itinerary|un itinéraire|Send me your [itinerary]n.|Envoie-moi ton itinéraire.|map plane train
+B2|a border|une frontière|They crossed the [border]n on foot.|Ils ont traversé la frontière à pied.|barrier sam.walk.case
+C1|wanderlust|l'envie de voyager|Her [wanderlust]n took her to forty countries.|Son envie de voyager l'a menée dans quarante pays.|nora.case map plane
+C1|picturesque|pittoresque|It's a [picturesque]a fishing port.|C'est un port de pêche pittoresque.|boat house sun
+C1|secluded|isolé, à l'écart|They rented a [secluded]a cottage.|Ils ont loué une maison isolée.|house tree tree
+C1|a trek|une longue randonnée|The [trek]n took nine days.|La randonnée a duré neuf jours.|sam.walk mountain cal(9)
+@ sciences et idées
+B1|an experiment|une expérience (scientifique)|The [experiment]n failed twice.|L'expérience a échoué deux fois.|doctor.sad fire
+B1|research|la recherche|[Research]n takes time and money.|La recherche demande du temps et de l'argent.|doctor book money
+B1|a planet|une planète|There are eight [planets]N around our sun.|Il y a huit planètes autour de notre soleil.|sun moon
+B1|a method|une méthode|This [method]n works for beginners.|Cette méthode marche pour les débutants.|paper kid ok
+B1|a topic|un sujet, un thème|Choose a [topic]n for your talk.|Choisis un sujet pour ton exposé.|nora.think paper
+B2|evidence|des preuves|There is no scientific [evidence]n for this.|Il n'y a aucune preuve scientifique de cela.|doctor.stop paper
+B2|a theory|une théorie|It's only a [theory]n.|Ce n'est qu'une théorie.|sam.think lamp q
+B2|an average|une moyenne|The [average]n is twelve out of twenty.|La moyenne est de douze sur vingt.|paper kid school
+B2|a figure|un chiffre|These [figures]N are out of date.|Ces chiffres sont périmés.|paper cal(1990)
+B2|a sample|un échantillon|They tested a [sample]n of the water.|Ils ont testé un échantillon de l'eau.|doctor water
+B2|a finding|un résultat (de recherche)|The [findings]N were published in May.|Les résultats ont été publiés en mai.|doctor.paper cal(MAY)
+B2|on average|en moyenne|[On average]r, tenants stay three years.|En moyenne, les locataires restent trois ans.|door sam cal(3)
+C1|empirical|empirique|We need [empirical]a data.|Il nous faut des données empiriques.|doctor.paper q
+C1|a hypothesis|une hypothèse|The [hypothesis]n was wrong.|L'hypothèse était fausse.|doctor.think !ok
+C1|correlate|être en corrélation|Income [correlates]s with health.|Le revenu est corrélé à la santé.|money heart arrow-up
+C1|a side effect|un effet secondaire|The plan had an unexpected [side effect]n.|Le projet a eu un effet secondaire inattendu.|paper nora.wow
+C1|a proponent|un partisan|He is a [proponent]n of simpler laws.|C'est un partisan de lois plus simples.|webb.point paper ok
+C1|refute|réfuter|No one has [refuted]p this theory.|Personne n'a réfuté cette théorie.|lamp nora.think
+C1|a premise|une prémisse|The argument rests on a false [premise]n.|L'argument repose sur une prémisse fausse.|webb"…" !ok
+C1|elucidate|élucider|The mystery was never [elucidated]p.|Le mystère n'a jamais été élucidé.|q judge.think
+@ débattre et écrire
+B1|an opinion|une opinion|In my [opinion]n, it's too expensive.|À mon avis, c'est trop cher.|sam"…" money
+B1|a discussion|une discussion|We had a long [discussion]n about money.|Nous avons eu une longue discussion sur l'argent.|sam nora money
+B1|a quarrel|une querelle|It was a stupid [quarrel]n.|C'était une querelle stupide.|sam.mad nora.mad
+B1|a summary|un résumé|Write a short [summary]n of the case.|Écris un court résumé de l'affaire.|nora.sign paper
+B1|a sentence|une phrase|This [sentence]n is too long.|Cette phrase est trop longue.|paper webb.mad
+B2|a claim|une affirmation|His [claim]n is easy to check.|Son affirmation est facile à vérifier.|sam"…" paper ok
+B2|a counterargument|un contre-argument|She prepared a [counterargument]n.|Elle a préparé un contre-argument.|nora.think paper
+B2|a statement|une déclaration|The mayor made a short [statement]n.|Le maire a fait une courte déclaration.|webb"…" building
+B2|argue that|soutenir que|Some lawyers [argue]v that it's legal.|Certains avocats soutiennent que c'est légal.|nora"…" judge
+B2|highlight|souligner, mettre en évidence|The report [highlights]s three problems.|Le rapport met en évidence trois problèmes.|paper lamp q
+B2|persuasive|persuasif|He has a [persuasive]a voice.|Il a une voix persuasive.|webb"…" sam.grin
+B2|a point of view|un point de vue|Try to see my [point of view]n.|Essaie de voir mon point de vue.|sam nora.think
+B2|a compromise|un compromis|We reached a [compromise]n.|Nous sommes arrivés à un compromis.|sam nora ok
+B2|to sum up|pour résumer|[To sum up]r, we need more time.|Pour résumer, il nous faut plus de temps.|webb clock(NOW)
+B2|with regard to|en ce qui concerne|I'm writing [with regard to]r your advert.|Je vous écris au sujet de votre annonce.|sam.sign letter door
+C1|contend|affirmer, soutenir|The defence [contends]s that he was abroad.|La défense soutient qu'il était à l'étranger.|nora"…" judge plane
+C1|a rebuttal|une réfutation|Her [rebuttal]n was brilliant.|Sa réfutation était brillante.|nora.grin"…" webb.wow
+C1|eloquent|éloquent|She's an [eloquent]a speaker.|C'est une oratrice éloquente.|nora"…" sam.wow
+C1|concise|concis|Keep your letter [concise]a.|Reste concis dans ta lettre.|letter nora.point
+C1|advocate|préconiser, défendre|He [advocates]s stricter rules.|Il préconise des règles plus strictes.|webb.point paper
+C1|a fallacy|un raisonnement faux|It's a common [fallacy]n.|C'est une idée fausse très répandue.|sam.think !ok
+C1|articulate|s'exprimer clairement, formuler|He couldn't [articulate]v his ideas.|Il n'arrivait pas à formuler ses idées.|sam.worry"…" lamp
+C1|reiterate|réitérer|Let me [reiterate]v my position.|Permettez-moi de réitérer ma position.|webb.point"…"
+C1|in light of|à la lumière de|[In light of]r this evidence, he was freed.|À la lumière de ces preuves, il a été libéré.|lamp paper sam.grin
+C1|as opposed to|par opposition à|I want facts, [as opposed to]r opinions.|Je veux des faits, par opposition à des opinions.|judge.point paper
+C1|a consensus|un consensus|There is no [consensus]n among judges.|Il n'y a pas de consensus parmi les juges.|judge judge q
+C1|ambiguous|ambigu|The wording is [ambiguous]a.|La formulation est ambiguë.|paper q nora.glasses
+@ logement avancé
+B1|a studio flat|un studio|She lives in a tiny [studio]n.|Elle vit dans un minuscule studio.|door bed nora
+B1|the ground floor|le rez-de-chaussée|The shop is on the [ground floor]n.|La boutique est au rez-de-chaussée.|building shop
+B1|a roommate|un colocataire|My [roommate]n never cleans.|Mon colocataire ne fait jamais le ménage.|ravi.sleep sam.mad table
+B1|a view|une vue|The flat has a [view]n of the sea.|L'appartement a vue sur la mer.|window water
+B1|a repair|une réparation|The [repairs]N took two weeks.|Les réparations ont pris deux semaines.|ravi.hammer house cal(14)
+B1|a building site|un chantier|You must wear a helmet on the [building site]n.|Il faut porter un casque sur le chantier.|ravi.hammer wall(half)
+B2|social housing|le logement social|Two thousand families are waiting for [social housing]n.|Deux mille familles attendent un logement social.|building nora kid
+B2|a guarantor|un garant|The agency wants a [guarantor]n.|L'agence demande un garant.|webb.sign sam paper
+B2|unpaid rent|des loyers impayés|He owes three months of [unpaid]a rent.|Il doit trois mois de loyers impayés.|sam.worry ~money cal(3)
+B2|a payment plan|un plan d'apurement|They agreed on a [payment plan]n.|Ils se sont mis d'accord sur un plan d'apurement.|sam nora paper money
+B2|housing benefit|l'aide au logement|Her [housing benefit]n covers half the rent.|Son aide au logement couvre la moitié du loyer.|nora house money
+B2|planning permission|un permis de construire|You need [planning permission]n for a garage.|Il faut un permis de construire pour un garage.|paper ok wall(half) car
+B2|joint ownership|la copropriété, l'indivision|The house is in [joint ownership]n.|La maison est en indivision.|sam nora house key
+C1|unfit for habitation|insalubre, impropre à l'habitation|The flat was declared [unfit for habitation]a.|L'appartement a été déclaré impropre à l'habitation.|door !ok wall
+C1|a squatter|un squatteur|The [squatters]N left before the trial.|Les squatteurs sont partis avant le procès.|sam.case nora.case door
+C1|vacate|libérer (un logement)|You must [vacate]v the flat by noon.|Vous devez libérer l'appartement avant midi.|judge sam.box clock(12:00)
+C1|an eviction notice|un commandement de quitter les lieux|They received an [eviction notice]n.|Ils ont reçu un commandement de quitter les lieux.|letter nora.sad door
+C1|a leaseholder|un titulaire de bail|The [leaseholder]n pays the service charges.|Le titulaire du bail paie les charges.|sam.paper building money
+C1|gentrified|embourgeoisé|The old port is now [gentrified]a.|Le vieux port s'est embourgeoisé.|boat shop coffee
+C1|a covenant|un engagement, une clause restrictive|A [covenant]n forbids any extension.|Une clause interdit toute extension.|paper !wall house
+C1|wear and tear|l'usure normale|The landlord pays for normal [wear and tear]n.|Le propriétaire prend en charge l'usure normale.|webb.money door paint

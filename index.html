@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
 <title>Grammaire anglaise</title>
-<meta name="description" content="Un fil de cartes pour la grammaire anglaise, pensé pour les francophones : 212 notions, 2 544 phrases, voix britanniques, hors ligne et sans compte.">
+<meta name="description" content="Un fil de cartes pour apprendre la grammaire, les verbes irréguliers et le vocabulaire anglais, pensé pour les francophones. Voix britanniques, hors ligne et sans compte.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#141414">
 <link rel="manifest" href="manifest.webmanifest">
@@ -9,10 +9,23 @@
 <link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fil.css">
 </head><body>
+<div id="scene">
 <main id="fil" aria-label="Fil de cartes"></main>
-<button id="plus" aria-label="Progression, erreurs et voix hors ligne"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><rect x="3" y="12" width="4.500" height="8" rx="1"/><rect x="9.750" y="7" width="4.500" height="13" rx="1"/><rect x="16.500" y="3" width="4.500" height="17" rx="1"/></svg></button>
+<section class="vue" id="v-parcours" aria-label="Parcours" hidden></section>
+<section class="vue" id="v-verbes" aria-label="Verbes irréguliers" hidden></section>
+<section class="vue" id="v-suivi" aria-label="Suivi" hidden></section>
 <button id="son" aria-label="Couper le son" aria-pressed="false"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500Z" fill="currentColor"/><path class="on" d="M15.500 9a4 4 0 0 1 0 6M18.500 6.500a8 8 0 0 1 0 11"/><path class="off" d="M16 9.500l5 5M21 9.500l-5 5"/></svg></button>
 <div id="mot" role="status" aria-live="polite"></div>
-<dialog id="volet" aria-label="Progression"></dialog>
-<script src="content.js"></script><script src="voix.js"></script><script src="dessins.js"></script><script src="fil.js"></script>
+<div id="bulle" role="dialog" aria-label="Définition" hidden></div>
+</div>
+<nav id="barre" aria-label="Menu">
+<button data-v="fil" aria-current="page"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="13" rx="2.500"/><path d="M7.500 20h9" fill="none"/></svg>Fil</button>
+<button data-v="parcours"><svg viewBox="0 0 24 24"><path d="M6 20c0-6 12-4 12-9S9 8 9 4" fill="none"/><circle cx="6" cy="20" r="2"/><circle cx="9" cy="4" r="2"/></svg>Parcours</button>
+<button id="aide" aria-label="Comment choisir la forme du verbe ?"><b>?</b></button>
+<button data-v="verbes"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10" fill="none"/></svg>Verbes</button>
+<button data-v="suivi"><svg viewBox="0 0 24 24"><rect x="4" y="12" width="4" height="8" rx="1"/><rect x="10" y="7" width="4" height="13" rx="1"/><rect x="16" y="3" width="4" height="17" rx="1"/></svg>Suivi</button>
+</nav>
+<dialog id="feuille" aria-label="Détail"></dialog>
+<form id="accueil" hidden><div class="acc-d"></div><div class="acc-b"><label for="prenom">Comment tu t’appelles&nbsp;?</label><input id="prenom" name="prenom" maxlength="20" autocomplete="given-name" enterkeyhint="go" required><button class="grand">Commencer</button><p class="acc-p">Des cartes à balayer pour apprendre l’anglais.</p><p class="acc-v">Ton prénom et tes réponses restent sur ce téléphone. Rien n’est envoyé ailleurs.</p></div></form>
+<script src="content.js"></script><script src="formes.js"></script><script src="mots.js"></script><script src="voix.js"></script><script src="dessins.js"></script><script src="socle.js"></script><script src="choix.js"></script><script src="termes.js"></script><script src="cartes.js"></script><script src="exercices.js"></script><script src="ecrans.js"></script><script src="depart.js"></script>
 </body></html>

@@ -1,0 +1,146 @@
+@ droit et justice
+B1|a law|une loi|The new [law]n protects children.|La nouvelle loi protège les enfants.|gavel kid
+B1|a trial|un procès|The [trial]n lasted three weeks.|Le procès a duré trois semaines.|court judge cal(+21)
+B1|a victim|une victime|The [victim]n spoke first.|La victime a parlé en premier.|nora.sad judge
+B1|a suspect|un suspect|The [suspect]n has been released.|Le suspect a été relâché.|thief judge
+B1|innocent|innocent|He is [innocent]a until proven guilty.|Il est innocent tant que sa culpabilité n'est pas prouvée.|sam judge
+B1|illegal|illégal|It is [illegal]a to rent a cellar.|Il est illégal de louer une cave.|judge.stop key
+B1|a signature|une signature|Your [signature]n is missing on page four.|Il manque votre signature en page quatre.|paper(sign) sam
+B1|a form|un formulaire|Send the [form]n with your passport.|Envoyez le formulaire avec votre passeport.|paper letter
+B1|a copy|une copie, un exemplaire|Keep a [copy]n of every letter.|Garde une copie de chaque lettre.|letter letter
+B2|a lawsuit|un procès, une action en justice|The [lawsuit]n could cost millions.|Le procès pourrait coûter des millions.|court money
+B2|a verdict|un verdict|The jury reached a [verdict]n in an hour.|Le jury a rendu son verdict en une heure.|judge gavel clock(NOW)
+B2|a sentence|une peine|He got a light [sentence]n.|Il a eu une peine légère.|judge thief
+B2|the jury|le jury|The [jury]n didn't believe her.|Le jury ne l'a pas crue.|sam ravi webb nora.sad
+B2|a hearing|une audience|The [hearing]n has been moved to June.|L'audience a été reportée à juin.|court cal(JUNE)
+B2|a clause|une clause|This [clause]n is not valid.|Cette clause n'est pas valable.|paper !ok
+B2|the damages|les dommages et intérêts|The court awarded her [damages]N.|Le tribunal lui a accordé des dommages et intérêts.|judge nora.grin money
+B2|a will|un testament|My aunt changed her [will]n last month.|Ma tante a changé son testament le mois dernier.|webb.sign paper
+B2|an heir|un héritier|The only [heir]n lives in Canada.|Le seul héritier vit au Canada.|sam house map
+B2|inherit|hériter de|She [inherited]d a farm.|Elle a hérité d'une ferme.|nora house tree
+B2|custody|la garde (d'un enfant)|They share [custody]n of the children.|Ils partagent la garde des enfants.|ravi kid webb
+B2|binding|contraignant, qui engage|The agreement is legally [binding]a.|L'accord a force obligatoire.|paper(sign) gavel
+B2|comply with|respecter, se conformer à|The flat doesn't [comply with]v the rules.|L'appartement ne respecte pas les règles.|door !ok paper
+B2|a warrant|un mandat|They can't enter without a [warrant]n.|Ils ne peuvent pas entrer sans mandat.|judge.paper door
+B2|bail|la caution (pénale)|He was released on [bail]n.|Il a été libéré sous caution.|sam.walk money judge
+B2|plead guilty|plaider coupable|She [pleaded guilty]d to fraud.|Elle a plaidé coupable de fraude.|nora.sad judge
+B2|fraud|la fraude, l'escroquerie|He was arrested for [fraud]n.|Il a été arrêté pour escroquerie.|thief money judge
+B2|a notary|un notaire|The deed was signed before a [notary]n.|L'acte a été signé devant un notaire.|webb.glasses.paper sam.sign
+B2|a power of attorney|une procuration|I gave my sister [power of attorney]n.|J'ai donné procuration à ma sœur.|sam.sign nora paper
+B2|a bailiff|un huissier|The [bailiff]n knocked at six in the morning.|L'huissier a frappé à six heures du matin.|webb.paper door clock(6:00)
+B2|a settlement|un règlement amiable|They accepted a [settlement]n out of court.|Ils ont accepté un règlement à l'amiable.|sam nora paper(sign) money
+B2|a court order|une décision de justice|You need a [court order]n to do that.|Il faut une décision de justice pour faire ça.|gavel paper
+B2|a precedent|un précédent|This case sets a [precedent]n.|Cette affaire crée un précédent.|court gavel arrow
+B2|testify|témoigner|He agreed to [testify]v against his boss.|Il a accepté de témoigner contre son patron.|sam"…" judge webb.mad
+B2|void|nul|The contract is [void]a from the start.|Le contrat est nul depuis le début.|!paper
+B2|a regulation|un règlement|The new [regulations]N come from Brussels.|Les nouveaux règlements viennent de Bruxelles.|paper paper flag
+C1|the plaintiff|le demandeur (en justice)|The [plaintiff]n wants ten thousand pounds.|Le demandeur réclame dix mille livres.|sam.mad court money
+C1|liability|la responsabilité (juridique)|The firm denied all [liability]n.|L'entreprise a nié toute responsabilité.|webb.stop building
+C1|a statute|une loi écrite|The [statute]n dates from 1989.|La loi date de 1989.|book gavel cal(1989)
+C1|case law|la jurisprudence|[Case law]n is not clear on this point.|La jurisprudence n'est pas claire sur ce point.|book judge q
+C1|an injunction|une injonction du tribunal|She obtained an [injunction]n against him.|Elle a obtenu une injonction contre lui.|nora.paper judge.stop sam.sad
+C1|a subpoena|une citation à comparaître|He ignored the [subpoena]n.|Il a ignoré la citation à comparaître.|sam.walk paper judge.mad
+C1|perjury|le faux témoignage|Lying under oath is [perjury]n.|Mentir sous serment est un faux témoignage.|thief"…" judge book
+C1|an affidavit|une déclaration sous serment|The witness signed an [affidavit]n.|Le témoin a signé une déclaration sous serment.|sam.sign paper(sign)
+C1|jurisdiction|la compétence (d'un tribunal)|This court has no [jurisdiction]n here.|Ce tribunal n'est pas compétent ici.|court judge.stop map
+C1|a tort|un délit civil|Trespassing can be a [tort]n and a crime.|Entrer chez autrui peut être un délit civil et pénal.|thief door gavel
+C1|negligence|la négligence|The hospital was sued for [negligence]n.|L'hôpital a été poursuivi pour négligence.|hospital gavel
+C1|due diligence|les vérifications préalables|Do your [due diligence]n before you invest.|Fais toutes les vérifications avant d'investir.|nora.glasses.paper building
+C1|a lien|un privilège, une sûreté|The bank has a [lien]n on the house.|La banque a une sûreté sur la maison.|bank house key
+C1|an easement|une servitude|There is an [easement]n across the garden.|Une servitude traverse le jardin.|house tree sam.walk
+C1|foreclosure|la saisie immobilière|They sold the house to avoid [foreclosure]n.|Ils ont vendu la maison pour éviter la saisie.|house bank sam.sad
+C1|a legal loophole|un vide juridique|The seller used a [legal loophole]n.|Le vendeur a profité d'un vide juridique.|webb.grin paper q
+C1|an alibi|un alibi|She had a perfect [alibi]n.|Elle avait un alibi parfait.|nora.grin clock(9:00) judge
+C1|circumstantial evidence|des preuves indirectes|The case rests on [circumstantial]a evidence.|L'affaire repose sur des preuves indirectes.|judge.think paper q
+C1|overturn|annuler (une décision)|The appeal court [overturned]d the ruling.|La cour d'appel a annulé la décision.|court !gavel
+C1|a ruling|une décision (de justice)|The [ruling]n surprised everyone.|La décision a surpris tout le monde.|gavel nora.wow sam.wow
+C1|repeal|abroger|Parliament [repealed]d the old act.|Le Parlement a abrogé l'ancienne loi.|building !paper
+C1|statutory|prévu par la loi|The [statutory]a notice period is one month.|Le préavis légal est d'un mois.|paper gavel cal(1)
+C1|indemnify|indemniser, garantir contre|The insurer must [indemnify]v the owner.|L'assureur doit indemniser le propriétaire.|bank money webb house(hole)
+C1|encroach on|empiéter sur|The wall [encroaches on]s our land.|Le mur empiète sur notre terrain.|wall(built) tree sam.mad
+C1|squat|squatter|They are [squatting]g in an empty office.|Ils squattent un bureau vide.|sam nora door building
+@ argent et affaires
+B1|a customer|un client|The [customer]n is always right.|Le client a toujours raison.|nora shop
+B1|a discount|une remise|Students get a ten percent [discount]n.|Les étudiants ont dix pour cent de remise.|sam shop money
+B1|cash|l'argent liquide|They only accept [cash]n.|Ils n'acceptent que l'argent liquide.|money shop
+B1|a wallet|un portefeuille|He left his [wallet]n on the bus.|Il a oublié son portefeuille dans le bus.|bus money sam.sad
+B1|a budget|un budget|Our [budget]n is very tight.|Notre budget est très serré.|sam.think money paper
+B1|a profit|un bénéfice|The shop made a small [profit]n.|La boutique a fait un petit bénéfice.|shop money arrow-up
+B1|a loss|une perte|The company reported a huge [loss]n.|L'entreprise a annoncé une énorme perte.|building arrow-down
+B1|a client|un client (services)|My first [client]n is still with me.|Mon premier client est toujours avec moi.|max ravi.gloves
+B1|a goal|un but, un objectif|Set yourself a clear [goal]n.|Fixe-toi un objectif clair.|max trophy
+B1|a warehouse|un entrepôt|The boxes are in the [warehouse]n.|Les cartons sont à l'entrepôt.|building box box
+B1|a brand|une marque|It's a well-known [brand]n of gloves.|C'est une marque de gants très connue.|max.gloves shop
+B2|a shareholder|un actionnaire|The [shareholders]N voted against the sale.|Les actionnaires ont voté contre la vente.|webb nora sign(NO)
+B2|a merger|une fusion|The [merger]n created a giant company.|La fusion a créé une entreprise géante.|building building arrow
+B2|a supplier|un fournisseur|Our main [supplier]n has closed.|Notre principal fournisseur a fermé.|box shop(stop)
+B2|a competitor|un concurrent|Our [competitors]N are cheaper.|Nos concurrents sont moins chers.|shop shop money
+B2|the turnover|le chiffre d'affaires|[Turnover]n rose by a third.|Le chiffre d'affaires a augmenté d'un tiers.|shop money arrow-up
+B2|the revenue|les recettes|Ticket sales are our main source of [revenue]n.|La billetterie est notre principale source de recettes.|ring money
+B2|a stock market|la bourse|He lost a lot on the [stock market]n.|Il a beaucoup perdu en bourse.|webb.sad money arrow-down
+B2|interest rates|les taux d'intérêt|[Interest rates]N are rising again.|Les taux d'intérêt remontent.|bank arrow-up
+B2|inflation|l'inflation|[Inflation]n eats our savings.|L'inflation mange nos économies.|money arrow-up sam.sad
+B2|bankrupt|en faillite|The builder went [bankrupt]a.|L'entreprise de travaux a fait faillite.|ravi.sad ~money
+B2|an entrepreneur|un entrepreneur|She's a young [entrepreneur]n with big ideas.|C'est une jeune entrepreneuse pleine d'idées.|nora.grin lamp shop
+B2|negotiate|négocier|We [negotiated]d a lower price.|Nous avons négocié un prix plus bas.|sam webb money arrow-down
+B2|a quote|un devis|Ask for three [quotes]N before you choose.|Demande trois devis avant de choisir.|paper paper paper ravi
+B2|an invoice|une facture (professionnelle)|The [invoice]n must be paid within thirty days.|La facture doit être payée sous trente jours.|paper money cal(30)
+B2|a network|un réseau|He built a strong [network]n of clients.|Il a bâti un solide réseau de clients.|sam nora ravi webb
+B2|outsource|sous-traiter, externaliser|They [outsource]v the cleaning.|Ils sous-traitent le ménage.|building ravi
+B2|a trade-off|un compromis (avantages contre inconvénients)|There's a [trade-off]n between price and quality.|Il faut arbitrer entre le prix et la qualité.|webb.think money ok
+B2|feasible|faisable|The project is technically [feasible]a.|Le projet est techniquement faisable.|building paper ok
+B2|a stakeholder|une partie prenante|All the [stakeholders]N were invited.|Toutes les parties prenantes étaient invitées.|sam nora webb table
+B2|take over|reprendre (une entreprise)|A rival [took over]d the firm.|Un rival a repris l'entreprise.|building arrow webb.grin
+B2|set up a company|créer une société|They [set up]d a company together.|Ils ont créé une société ensemble.|sam nora building
+B2|lay off|licencier (économique)|The factory [laid off]d fifty workers.|L'usine a licencié cinquante ouvriers.|building ravi.sad sam.sad
+B2|a slump|un effondrement, une forte baisse|There's a [slump]n in house sales.|Les ventes de maisons s'effondrent.|house arrow-down
+C1|solvent|solvable|Is the buyer [solvent]a?|L'acheteur est-il solvable ?|webb.think sam money
+C1|a creditor|un créancier|The [creditors]N want their money back.|Les créanciers veulent récupérer leur argent.|webb.mad ravi.mad money
+C1|leverage|l'effet de levier, un moyen de pression|We have no [leverage]n in this negotiation.|Nous n'avons aucun moyen de pression dans cette négociation.|sam.sad webb.grin table
+C1|a bottleneck|un goulot d'étranglement|The [bottleneck]n is the planning office.|Le goulot d'étranglement, c'est le service d'urbanisme.|paper paper building clock(NOW)
+C1|a commodity|une matière première, une denrée|Coffee is a global [commodity]n.|Le café est une matière première mondiale.|coffee map
+C1|lucrative|lucratif|It's a [lucrative]a business.|C'est une activité lucrative.|shop money money
+C1|a downturn|un ralentissement, une récession|The shop survived the [downturn]n.|La boutique a survécu à la récession.|shop arrow-down ok
+C1|a fiscal year|un exercice comptable|The [fiscal year]n ends in March.|L'exercice comptable se termine en mars.|cal(MARCH) paper money
+C1|streamline|simplifier, rationaliser|We need to [streamline]v the process.|Il faut simplifier la procédure.|paper arrow ok
+C1|a liaison|un agent de liaison, un lien|She acts as [liaison]n between the two offices.|Elle fait le lien entre les deux bureaux.|building nora building
+C1|equity|les fonds propres, la part possédée|They have a lot of [equity]n in their home.|Ils possèdent déjà une grande part de leur maison.|house money sam nora
+C1|a subsidiary|une filiale|The [subsidiary]n is based in Cork.|La filiale est basée à Cork.|building building map
+C1|a windfall tax|une taxe exceptionnelle|Oil companies face a [windfall tax]n.|Les compagnies pétrolières font face à une taxe exceptionnelle.|building money gavel
+C1|squander|dilapider|He [squandered]d his inheritance.|Il a dilapidé son héritage.|sam.grin money arrow-down
+C1|frugal|frugal, économe|They lead a [frugal]a life.|Ils mènent une vie frugale.|webb table
+C1|exorbitant|exorbitant|The fees are [exorbitant]a.|Les frais sont exorbitants.|sam.wow money arrow-up
+C1|a perk|un avantage (lié à un poste)|A free gym is one [perk]n of the job.|La salle de sport gratuite est un avantage du poste.|sam.grin gym desk
+C1|a milestone|une étape importante|Our hundredth client was a [milestone]n.|Notre centième client a marqué une étape.|max.grin trophy sign(100)
+@ travail avancé
+B1|a skill set|un ensemble de compétences|Her [skill set]n is perfect for us.|Ses compétences sont parfaites pour nous.|nora.grin paper
+B1|a shift|un poste, une équipe (horaires)|I'm on the night [shift]n this week.|Je suis de nuit cette semaine.|sam.sleep moon clock(3:00)
+B1|a manager|un responsable|The [manager]n is in a meeting.|Le responsable est en réunion.|webb desk
+B1|an employee|un salarié|The firm has thirty [employees]N.|L'entreprise a trente salariés.|sam nora ravi building
+B1|retire|prendre sa retraite|My father [retired]d at sixty-two.|Mon père a pris sa retraite à soixante-deux ans.|webb.grin chair sun
+B1|a wage|un salaire (horaire)|The minimum [wage]n went up in January.|Le salaire minimum a augmenté en janvier.|money arrow-up cal(JAN)
+B1|experienced|expérimenté|We need an [experienced]a coach.|Il nous faut un entraîneur expérimenté.|ravi.gloves trophy
+B1|a branch office|une agence|They opened a [branch office]n in Rennes.|Ils ont ouvert une agence à Rennes.|building map
+B2|a workload|une charge de travail|My [workload]n doubled in June.|Ma charge de travail a doublé en juin.|sam.worry paper paper
+B2|a promotion|une promotion|He was offered a [promotion]n.|On lui a proposé une promotion.|sam.grin arrow-up
+B2|self-employed|à son compte|She has been [self-employed]a for years.|Elle est à son compte depuis des années.|nora desk house
+B2|a commute|un trajet quotidien|My [commute]n takes forty minutes.|Mon trajet quotidien dure quarante minutes.|train sam clock(8:00)
+B2|a vacancy|un poste à pourvoir|There's a [vacancy]n in the legal team.|Il y a un poste à pourvoir dans l'équipe juridique.|~sam desk gavel
+B2|a trade union|un syndicat|The [trade union]n called a strike.|Le syndicat a appelé à la grève.|ravi.mad sign(NO)
+B2|the staff|le personnel|The [staff]n were very friendly.|Le personnel était très sympathique.|sam.grin nora.grin
+B2|an agenda|un ordre du jour|What's on the [agenda]n today?|Qu'y a-t-il à l'ordre du jour ?|paper table webb
+B2|a brainstorming session|une séance de remue-méninges|The [brainstorming]n lasted all morning.|Le remue-méninges a duré toute la matinée.|sam.think nora.think lamp
+B2|follow up on|donner suite à|I'll [follow up on]v that by email.|Je donnerai suite par mail.|sam letter arrow
+B2|step down|se retirer (d'un poste)|The director [stepped down]d in May.|Le directeur s'est retiré en mai.|webb.walk building
+B2|burnout|l'épuisement professionnel|He took six months off after a [burnout]n.|Il s'est arrêté six mois après un burn-out.|sam.sad desk bed
+C1|a mentor|un mentor|My first boss was also my [mentor]n.|Mon premier patron était aussi mon mentor.|webb sam lamp
+C1|a steep learning curve|un apprentissage difficile au début|The job has a steep [learning curve]n.|Ce poste demande d'apprendre beaucoup très vite.|sam.worry book arrow-up
+C1|redundancy|le licenciement économique|She used her [redundancy]n pay to start a shop.|Elle a utilisé son indemnité de licenciement pour ouvrir une boutique.|nora.grin money shop
+C1|proactive|qui anticipe, qui prend des initiatives|We need a more [proactive]a approach.|Il nous faut une approche qui anticipe davantage.|nora.run lamp
+C1|menial|subalterne, sans intérêt|He took a [menial]a job to survive.|Il a pris un petit boulot pour survivre.|ravi.sad box
+C1|delegate|déléguer|A good leader knows how to [delegate]v.|Un bon chef sait déléguer.|webb.point sam nora
+C1|a track record|des antécédents, un bilan|She has an excellent [track record]n.|Elle a un excellent bilan.|nora.grin trophy paper
+C1|meticulous|méticuleux|Her work is always [meticulous]a.|Son travail est toujours méticuleux.|nora.glasses.paper
+C1|cut corners|bâcler, faire des économies sur la qualité|The builders [cut corners]d on the roof.|Les ouvriers ont bâclé le toit.|ravi house(hole)
+C1|a contingency plan|un plan de secours|Do we have a [contingency plan]n?|Avons-nous un plan de secours ?|webb.think paper map
+C1|hands-on|concret, pratique|The course is very [hands-on]a.|La formation est très concrète.|sam ravi.hammer

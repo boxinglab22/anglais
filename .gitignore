@@ -1,5 +1,5 @@
 source/clips/
-source/liste.json
+source/liste*.json
 source/kokoro.onnx
 source/voices.bin
 __pycache__/

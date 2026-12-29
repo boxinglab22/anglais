@@ -1,0 +1,514 @@
+@pp14
+k: had hoped to : un projet qui ne s'est pas réalisé
+F: I had hoped to=j'avais espéré ; I had meant to=j'avais eu l'intention de ; I had planned to=j'avais prévu de
+r: Il voulait venir. Il n'est pas venu. > sam.sad ~train
+r: I *had hoped* to come. > Had recule d'un cran : l'espoir est resté sans suite. > sam.sad ~train |tl *had hoped@15|le départ@50|now@85
+r: I had hoped *to come*. > Après hope, mean, plan : to + forme de base. > sam.sad ~train |w I had hoped|*to come
+a: Le projet a échoué avant le moment dont on parle : had + 3e forme.
+b: Après hope, mean, plan et intend : to + forme de base.
+c: Ce verbe se construit avec to, pas avec that ni -ing.
+1: sam.sad ~train
+2: nora.worry letter
+3: webb.sad house
+1 I [had hoped] to see you, but I missed the train. / have hoped:a / would hope:a = J'avais espéré te voir, mais j'ai raté le train.
+2 She had meant [to write], but she forgot. / writing:b / write:b = Elle avait eu l'intention d'écrire, mais elle a oublié.
+3 They | [had | planned | to sell], | but prices fell. / have planned to sell:a / had planned selling:b = Ils avaient prévu de vendre, mais les prix ont baissé.
+1 We had hoped [to arrive] before noon. / arriving:b / arrive:b = Nous avions espéré arriver avant midi.
+2 I [had meant] to call you last week. / have meant:a / would mean:a = J'avais l'intention de t'appeler la semaine dernière.
+3 He had intended [to leave] her the house. / that he leaves:c / leave:b = Il avait eu l'intention de lui laisser la maison.
+1 The fight wasn't as easy as he [had hoped]. / has hoped:a / hopes:a = Le combat n'a pas été aussi facile qu'il l'avait espéré.
+2 I had meant [to tell] you before the meeting. / telling:b / tell:b = J'avais eu l'intention de te le dire avant la réunion.
+3 | We had | [expected | to find] | a smaller crowd. / expected finding:b / expected find:b = Nous nous attendions à trouver moins de monde.
+1 She [had hoped] for a better answer. / has hoped:a / would hope:a = Elle avait espéré une meilleure réponse.
+2 He had planned [to retire] in May, then the firm called. / retiring:b / that he retires:c = Il avait prévu de prendre sa retraite en mai, puis l'entreprise a appelé.
+3 They [had wanted] to buy it, but it was sold. / have wanted:a / would want:a = Ils avaient voulu l'acheter, mais il était vendu.
+i: 0 > sam.grin train > I had hoped to see you : il n'est pas venu > il est dans le train : il arrive
+q: 0 nora Why didn't you come?
+q: 1 max Did Nora send you a letter?
+
+@pp15
+k: it's the first time I have seen ; it was the first time I had seen
+F: it is the first time=have + 3e forme ; it was the first time=had + 3e forme
+r: « C'est la première fois que je vois la mer. » > kid.wow water
+r: It's the first time I *have seen* the sea. > L'anglais fait un bilan : have + 3e forme, pas le présent. > kid.wow water |w It's the first time|*I have seen
+r: It *was* the first time I *had seen* it. > Tout recule d'un cran : had. > kid.wow water |tl *had seen@20|it was@45|now@88
+a: « C'est la première fois que je… » : bilan jusqu'à maintenant, donc have + 3e forme.
+b: Avec it was, on recule : had + 3e forme.
+c: Après have ou had, la 3e forme.
+1: kid.wow water
+2: nora judge court
+3: sam plane
+1 It's the first time I [have seen] the sea. / see:a / am seeing:a = C'est la première fois que je vois la mer.
+2 It was the first time she [had spoken] in court. / has spoken:b / speaks:b = C'était la première fois qu'elle parlait au tribunal.
+3 This is | the third time | [he | has | missed] | his flight. / he misses:a / he is missing:a = C'est la troisième fois qu'il rate son vol.
+1 Is it the first time you [have eaten] oysters? / eat:a / have ate:c = Est-ce la première fois que tu manges des huîtres ?
+2 It was the only time he [had lost]. / has lost:b / loses:b = C'était la seule fois qu'il avait perdu.
+3 It's the first time | [we | have | flown] | together. / we fly:a / we have flew:c = C'est la première fois que nous prenons l'avion ensemble.
+1 That was the first time I [had heard] his voice. / have heard:b / hear:b = C'était la première fois que j'entendais sa voix.
+2 This is the second time you [have asked] me. / ask:a / are asking:a = C'est la deuxième fois que tu me le demandes.
+3 It's the first winter we [have spent] here. / spend:a / are spending:a = C'est le premier hiver que nous passons ici.
+1 It was the first time the kids [had been] on a boat. / have been:b / are:b = C'était la première fois que les enfants montaient sur un bateau.
+2 It's the only mistake she [has made] this year. / makes:a / has did:c = C'est la seule erreur qu'elle ait faite cette année.
+3 It wasn't the first time he [had forgotten] his passport. / has forgotten:b / forgets:b = Ce n'était pas la première fois qu'il oubliait son passeport.
+i: 0 > kid.sleep water > the first time : il découvre la mer > il la connaît par cœur
+q: 0 nora Why are you so excited?
+q: 1 max Was Nora nervous at the trial?
+
+@pp16
+k: no sooner… than ; hardly… when
+F: no sooner had he left than=à peine était-il parti que ; hardly had he left when=même sens ; scarcely had he left when=même sens
+r: Il part. Aussitôt, le téléphone sonne. > sam.walk phone
+r: No sooner *had he* left… > No sooner en tête : on échange had et le sujet. > sam.walk phone |w No sooner|*had|he|left
+r: No sooner… *than*. Hardly… *when*. > Chacun a son partenaire. > sam.walk phone |b no sooner=2|than=2|hardly=1|when=1
+a: Quand no sooner ou hardly est en tête, on échange : had he, et pas he had.
+b: No sooner va avec than, comme un comparatif.
+c: Hardly et scarcely vont avec when.
+d: L'action qui vient en premier : had + 3e forme.
+1: sam.walk phone
+2: max.gloves ring clock(NOW)
+3: nora window rain
+1 No sooner [had he left] than the phone rang. / he had left:a / did he left:d = À peine était-il parti que le téléphone a sonné.
+2 Hardly had the fight begun [when] it was over. / than:c / that:c = Le combat avait à peine commencé qu'il était fini.
+3 No sooner had she opened the window [than] it rained. / when:b / that:b = À peine avait-elle ouvert la fenêtre qu'il a plu.
+1 | Hardly | [had | I | sat down] | when he called. / I had sat down:a / did I sat down:d = Je m'étais à peine assis qu'il a appelé.
+2 No sooner had they signed [than] the price went up. / that:b / when:b = À peine avaient-ils signé que le prix a augmenté.
+3 Scarcely had we arrived [when] the lights went out. / than:c / that:c = Nous étions à peine arrivés que les lumières se sont éteintes.
+1 No sooner [had she spoken] than everyone left. / she had spoken:a / has she spoke:d = À peine avait-elle parlé que tout le monde est parti.
+2 Hardly [had he won] when he announced a rematch. / he had won:a / did he won:d = Il avait à peine gagné qu'il annonçait une revanche.
+3 I had hardly closed the door [when] I heard a noise. / than:c / that:c = J'avais à peine fermé la porte que j'ai entendu un bruit.
+1 | No sooner | said | [than] | done. / that:b / when:b = Aussitôt dit, aussitôt fait.
+2 No sooner [had the judge spoken] than the crowd shouted. / the judge had spoken:a / did the judge spoke:d = À peine le juge avait-il parlé que la foule a crié.
+3 Hardly [had I shut] my eyes when the alarm rang. / I had shut:a / have I shut:d = J'avais à peine fermé les yeux que le réveil a sonné.
+i: 0 > sam chair phone > no sooner had he left : il vient de partir > il est encore là, assis
+q: 0 nora When did the phone ring?
+q: 1 max Was it a long fight?
+
+@fu10
+k: be to + verbe : c'est officiel, c'est au programme
+F: they are to meet=ils doivent se réunir ; he was to win=il devait gagner (on le sait après) ; you are not to=défense officielle
+r: Sur l'agenda de la cour : « réunion le 3 mai ». > court cal(3_MAY)
+r: The parties *are to* meet on 3 May. > Be to : un programme ou un ordre officiel. > court cal(3_MAY) |w The parties|*are to|meet
+r: You *are not to* leave. > Au négatif, c'est une interdiction. > judge.stop sam |w You|*are not to|leave
+a: Le programme officiel : be conjugué + to.
+b: Après be to, la forme de base.
+c: Be s'accorde avec le sujet.
+d: Have to dit une obligation. Ici, c'est un programme ou un ordre : be to.
+1: court cal(3_MAY)
+2: judge.stop sam
+3: max.gloves trophy
+1 The parties [are to meet] on 3 May. / are meet:a / are to meeting:b = Les parties doivent se réunir le 3 mai.
+2 You [are not to] leave the building. / are not:a / is not to:c = Vous ne devez pas quitter le bâtiment.
+3 He | didn't know it yet, | but he | [was | to | become] | champion. / was become:a / was to becoming:b = Il ne le savait pas encore, mais il allait devenir champion.
+1 The minister [is to] visit the site tomorrow. / is:a / are to:c = Le ministre doit visiter le chantier demain.
+2 No one [is to touch] this file. / is touch:a / are to touch:c = Personne ne doit toucher à ce dossier.
+3 They | [were | to marry] | in June, | but war came. / were marry:a / was to marry:c = Ils devaient se marier en juin, mais la guerre est arrivée.
+1 The new law is [to come] into force in January. / come:a / to coming:b = La nouvelle loi doit entrer en vigueur en janvier.
+2 The tenant [is to pay] the arrears by Friday. / is pay:a / are to pay:c = Le locataire doit régler les impayés avant vendredi.
+3 That decision [was to change] his life. / was change:a / was to changed:b = Cette décision allait changer sa vie.
+1 The talks are [to begin] at nine. / begin:a / to beginning:b = Les discussions doivent commencer à neuf heures.
+2 What [am I to] do now? / I am to:c / am I:a = Que dois-je faire maintenant ?
+3 If we [are to win], we must train harder. / are win:a / are to winning:b = Si nous voulons gagner, nous devons nous entraîner plus dur.
+i: 1 > judge sam.walk door > you are not to leave : interdit de sortir > il a le droit de partir
+q: 0 nora When is the next hearing?
+q: 1 max May I go home now?
+
+@fu11
+k: on the verge of + -ing ; set to + verbe
+F: on the verge of leaving=sur le point de partir ; set to rise=en passe d'augmenter ; about to leave=juste avant
+r: Encore une seconde, et elle pleure. > nora.worry letter
+r: She is *on the verge of* crying. > Of est une préposition : le verbe prend -ing. > nora.worry letter |w She is|*on the verge of|crying
+r: Prices are *set to* rise. > Set to : tout est en place, ça va arriver. > money arrow-up |w Prices are|*set to|rise
+a: Of est une préposition : le verbe qui suit prend -ing.
+b: Set to et about to sont suivis de la forme de base.
+c: L'expression est figée : on the verge of.
+d: Be set to : set ne change pas, et be s'accorde.
+1: nora.worry letter
+2: money arrow-up house
+3: sam.worry fire desk
+1 She was on the verge of [crying]. / cry:a / to cry:a = Elle était sur le point de pleurer.
+2 Rents are set [to rise] again. / rising:b / rise:b = Les loyers sont en passe d'augmenter encore.
+3 The firm is | [on | the verge | of] | bankruptcy. / at the verge of:c / on the verge to:c = L'entreprise est au bord de la faillite.
+1 I was on the verge of [giving up]. / give up:a / to give up:a = J'étais sur le point d'abandonner.
+2 The new school [is set to] open in May. / is setting to:d / sets to:d = La nouvelle école doit ouvrir en mai.
+3 He was about [to resign] when they called. / resigning:b / of resigning:b = Il était sur le point de démissionner quand ils ont appelé.
+1 They are on the verge of [signing] a deal. / sign:a / to sign:a = Ils sont sur le point de signer un accord.
+2 | The market | [is set | to grow] | this year. / is set growing:b / is setting to grow:d = Le marché devrait croître cette année.
+3 This species is [on the verge of] extinction. / at the verge of:c / on the verge to:c = Cette espèce est au bord de l'extinction.
+1 He was on the verge of [telling] her everything. / tell:a / to tell:a = Il était sur le point de tout lui dire.
+2 She is set [to become] the next mayor. / becoming:b / become:b = Elle est en passe de devenir la prochaine maire.
+3 We were just about [to leave]. / leaving:b / of leaving:b = Nous étions juste sur le point de partir.
+i: 1 > money arrow-down house > set to rise : ils vont monter > ils baissent
+q: 0 max How did Nora take the news?
+q: 1 nora Should we rent now or wait?
+
+@if9
+k: if it were not for : sans, si ce n'était pour
+F: if it were not for=maintenant ; if it hadn't been for=dans le passé ; were it not for=la version soutenue
+r: Sans Ravi, Max arrêterait la boxe. > ravi max.gloves
+r: *If it weren't for* Ravi, he would stop. > Maintenant : were, puis would. > ravi max.gloves |w *If it weren't for|Ravi,|he would stop
+r: *If it hadn't been for* Ravi, he would have stopped. > Dans le passé : had been, puis would have. > ravi max.gloves |tl *had been@20|would have@45|now@88
+a: Pour maintenant : if it were not for, puis would.
+b: Pour le passé : if it had not been for, puis would have.
+c: La préposition est for : if it were not for.
+d: Version soutenue : on enlève if et on échange, were it not for.
+1: ravi max.gloves
+2: umbrella nora rain
+3: sam.grin doctor
+1 [If it weren't for] Ravi, I would stop boxing. / If it isn't for:a / If it weren't without:c = Sans Ravi, j'arrêterais la boxe.
+2 If it [hadn't been] for you, we would have got lost. / wouldn't be:b / hasn't been:b = Sans toi, nous nous serions perdus.
+3 If it weren't for the pain, I [would feel] fine. / will feel:a / would have felt:a = Sans la douleur, je me sentirais bien.
+1 [Were it not for] the noise, the flat would be perfect. / Was not it for:d / It were not for:d = Sans le bruit, l'appartement serait parfait.
+2 If it hadn't been for the rain, we [would have won]. / would win:b / will have won:b = Sans la pluie, nous aurions gagné.
+3 | If it hadn't been | [for] | the doctor, | he would have died. / of:c / without:c = Sans le médecin, il serait mort.
+1 If it weren't [for] his age, they would hire him. / of:c / to:c = Sans son âge, ils l'embaucheraient.
+2 [Had it not been for] her lawyer, she would have signed. / It had not been for:d / If had it not been for:d = Sans son avocate, elle aurait signé.
+3 If it weren't for the kids, they [would move] abroad. / will move:a / move:a = Sans les enfants, ils partiraient à l'étranger.
+1 | We | [would | be] | late | if it weren't for the car. / will be:a / are:a = Nous serions en retard sans la voiture.
+2 If it [hadn't been] for luck, I would have lost. / isn't:b / wasn't being:b = Sans la chance, j'aurais perdu.
+3 If it weren't for coffee, I [couldn't] work. / can't:a / couldn't have:a = Sans le café, je ne pourrais pas travailler.
+i: 0 > max.gloves ~ravi > if it weren't for Ravi : heureusement, il est là > Ravi est parti
+q: 0 nora Do you still like boxing?
+q: 1 sam Was the road easy to find?
+
+@if10
+k: provided (that), on condition that, as long as + présent
+F: as long as you pay=tant que, à condition que ; provided (that) you pay=pourvu que ; on condition that you pay=le plus officiel
+r: « Tu peux rester, à condition de payer. » > webb.key sam.money
+r: You can stay *as long as* you pay. > La condition est au présent, jamais avec will. > webb.key sam.money |w You can stay|*as long as|you pay
+r: … *provided that* you pay. … *on condition that* you pay. > Du courant au contrat : as long as, provided, on condition that. > paper(sign) |b as long as=1|provided=2|on condition that=3
+a: Après ces mots, le présent, pas will.
+b: On dit on condition that, sans the et avec on.
+c: As long as : deux fois as.
+d: Provided vient de provide, à la 3e forme : provided (that).
+1: webb.key sam.money
+2: paper(sign) nora
+3: kid dog
+1 You can stay as long as you [pay]. / will pay:a / would pay:a = Tu peux rester tant que tu paies.
+2 She agreed [on condition that] he left. / at condition that:b / with the condition of:b = Elle a accepté à condition qu'il parte.
+3 You can have a dog [as long as] you walk it. / as long that:c / so long than:c = Tu peux avoir un chien à condition de le promener.
+1 I'll sign, | [provided | that] | you repair | the roof. / providing of:d / provide that:d = Je signerai, à condition que vous répariez le toit.
+2 We'll lend it to you provided you [bring] it back. / will bring:a / would bring:a = Nous te le prêterons pourvu que tu le rapportes.
+3 You may go out as long as it [isn't] raining. / won't be:a / wouldn't be:a = Tu peux sortir tant qu'il ne pleut pas.
+1 The bank will help, [provided] the plan is clear. / provide:d / providing of:d = La banque aidera, pourvu que le projet soit clair.
+2 He was freed [on condition that] he stayed in town. / in condition that:b / on the condition to:b = Il a été libéré à condition de rester en ville.
+3 | It doesn't matter | [as | long | as] | you are happy. / as long that:c / so long that:c = Ça n'a pas d'importance tant que tu es heureux.
+1 You may paint the walls provided that the owner [agrees]. / will agree:a / would agree:a = Vous pouvez peindre les murs à condition que le propriétaire soit d'accord.
+2 I'll come as long as I [finish] on time. / will finish:a / would finish:a = Je viendrai à condition de finir à l'heure.
+3 They sold it on condition [that] it stayed open. / of:b / to:b = Ils l'ont vendu à condition qu'il reste ouvert.
+i: 0 > webb.stop sam ~money > as long as you pay : il paie, il reste > pas d'argent, pas de clé
+q: 0 sam May I keep the flat?
+q: 2 max Can we keep him?
+
+@if11
+k: if you will, if you would : une demande polie, pas une condition
+F: if you would wait=si vous voulez bien patienter ; if he won't listen=s'il refuse d'écouter ; if only you would=si seulement tu voulais
+r: D'habitude : jamais will après if. > !paper
+r: *If you would* follow me… > Ici, would veut dire « vouloir bien » : c'est une invitation. > webb.wave sam |w *If you would|follow me
+r: *If he won't* listen, leave. > Won't = il refuse. > sam.mad nora |w *If he won't|listen
+a: Demande polie : if you would, ou if you will, « si vous voulez bien ».
+b: Refus : if he won't, « s'il ne veut pas ».
+c: If only + would : on aimerait que l'autre change.
+d: Une vraie condition dans le futur : if + présent, sans will.
+1: webb.wave sam door
+2: sam.mad nora"…"
+3: nora.mad music
+1 If you [would] follow me, please. / do:a / did:a = Si vous voulez bien me suivre.
+2 If he [won't] listen, there's no point talking. / wouldn't to:b / isn't:b = S'il refuse d'écouter, ça ne sert à rien de parler.
+3 If only they [would] stop that music! / will:c / do:c = Si seulement ils voulaient bien arrêter cette musique !
+1 If you [will] excuse me, I have a train to catch. / are:a / did:a = Si vous voulez bien m'excuser, j'ai un train à prendre.
+2 If it [rains], we'll stay in. / will rain:d / would rain:d = S'il pleut, nous resterons à l'intérieur.
+3 If only you [would] tell me the truth! / will:c / do:c = Si seulement tu voulais bien me dire la vérité !
+1 I'd be grateful | [if | you | would | reply] | by Friday. / if you replied will:a / if you will to reply:a = Je vous serais reconnaissant de répondre avant vendredi.
+2 If she [won't] pay, we'll go to court. / not will:b / isn't:b = Si elle refuse de payer, nous irons au tribunal.
+3 If you [see] Max, tell him to call me. / will see:d / would see:d = Si tu vois Max, dis-lui de m'appeler.
+1 | [If you | would | sign] | here, please. / If you signed will:a / If would you sign:a = Si vous voulez bien signer ici.
+2 If the car [won't] start, call me. / not:b / isn't:b = Si la voiture refuse de démarrer, appelle-moi.
+3 If only it [would] stop raining! / will:c / does:c = Si seulement il pouvait arrêter de pleuvoir !
+i: 0 > webb.stop door > if you would follow me : il invite > il barre la route
+q: 0 sam Where is the meeting room?
+q: 1 max Should I try to explain again?
+
+@mo15
+k: may as well, might as well + verbe : autant faire
+F: we may as well go=autant y aller ; we might as well go=même sens, encore plus léger
+r: Le bus ne viendra pas. > sam nora ~bus
+r: We *may as well* walk. > « Autant marcher » : rien de mieux à faire. > sam.walk nora.walk ~bus |w We|*may as well|walk
+r: You *might as well* talk to a wall. > Une chose est aussi inutile que l'autre. > nora"…" wall |w You|*might as well|talk to a wall
+a: Après as well, la forme de base, sans to.
+b: L'expression est figée : may as well ou might as well.
+c: As good ne marche pas ici : c'est as well.
+1: sam.walk nora.walk ~bus
+2: nora"…" wall
+3: sam pizza
+1 The bus is gone; we [may as well] walk. / may well to:b / can as good:c = Le bus est parti ; autant marcher.
+2 You might as well [talk] to a wall. / to talk:a / talking:a = Autant parler à un mur.
+3 It's paid for, so I may as well [eat] it. / to eat:a / eating:a = C'est payé, donc autant le manger.
+1 | We | [might | as well] | wait inside. / might as good:c / might well as:b = Autant attendre à l'intérieur.
+2 If nobody is listening, I may as well [stop]. / stopping:a / to stop:a = Si personne n'écoute, autant que j'arrête.
+3 You [might as well] tell him now. / might as good:c / must as well to:b = Autant le lui dire maintenant.
+1 We may as well [start] without him. / starting:a / to start:a = Autant commencer sans lui.
+2 I might as well [be] invisible. / to be:a / being:a = C'est comme si j'étais invisible.
+3 | Since you're here, | you | [may | as well | stay]. / may as well to stay:a / may as good stay:c = Puisque tu es là, autant rester.
+1 It's late; you [may as well] sleep here. / may so well:b / may as good:c = Il est tard ; autant dormir ici.
+2 At this price, we might as well [buy] a new one. / to buy:a / buying:a = À ce prix, autant en acheter un neuf.
+3 There's nothing on TV; we [might as well] go out. / might as good:c / might as well to:a = Il n'y a rien à la télé ; autant sortir.
+i: 0 > sam nora bus > the bus is gone : autant marcher > le bus arrive : on monte
+q: 0 nora Is there another bus tonight?
+q: 1 max Will he listen to me?
+
+@mo16
+k: bound to = c'est sûr ; liable to = ça risque ; apt to = ça arrive souvent
+F: bound to=c'est sûr et certain ; liable to=risque de ; apt to=a tendance à
+r: Il joue avec le feu… > kid fire
+r: He's *bound to* get burnt. > Bound to : on en est sûr. > kid fire |w He's|*bound to|get burnt
+r: *Bound*, *liable*, *apt* to. > Du certain à l'habituel. Toujours be + to + forme de base. > cal(100%) |b bound=3|liable=2|apt=1
+a: « C'est sûr » : bound to, sans -ing.
+b: Il faut be avant bound, liable, apt.
+c: Après to, la forme de base.
+d: Liable to veut dire « risquer de » ; liable for veut dire « responsable de ».
+1: kid fire
+2: house(hole) rain
+3: sam.worry clock(9:20)
+1 He's bound [to win]: he has trained for a year. / winning:a / win:a = Il va forcément gagner : il s'entraîne depuis un an.
+2 The roof [is liable to] leak in winter. / liables to:b / is liable for:d = Le toit risque de fuir en hiver.
+3 She is apt [to forget] names. / forgetting:c / forget:c = Elle a tendance à oublier les noms.
+1 There [are bound to] be questions. / bound to:b / are bounding to:a = Il y aura forcément des questions.
+2 Old pipes are liable [to burst]. / bursting:c / for burst:d = Les vieux tuyaux risquent d'éclater.
+3 | We | [are | bound | to be] | late now. / bound to be:b / are bound being:a = Nous allons forcément être en retard maintenant.
+1 Children [are apt to] copy their parents. / apt to:b / are apt for:c = Les enfants ont tendance à imiter leurs parents.
+2 The tenant [is liable for] any damage. / is liable to:d / liables for:b = Le locataire est responsable de tout dégât.
+3 It [was bound to] happen. / bound to:b / was bound:a = Ça devait arriver.
+1 The price is liable [to change] without notice. / changing:c / for change:d = Le prix peut changer sans préavis.
+2 | Someone | [is | bound | to notice]. / bound to notice:b / is bound noticing:a = Quelqu'un va forcément le remarquer.
+3 He is apt [to lose] his temper. / losing:c / for lose:c = Il a tendance à se mettre en colère.
+i: 1 > house sun > liable to leak : il risque de fuir > un toit solide au soleil
+q: 0 nora Do you think Max will win?
+q: 1 sam Is there a problem with the house?
+
+@mo17
+k: un would-be champion, a must-have : le modal devient adjectif ou nom
+F: a would-be champion=qui voudrait l'être ; a must-have=un indispensable ; a has-been=une ancienne gloire
+r: Il rêve d'être champion. > kid.gloves^trophy
+r: A *would-be* champion. > Devant un nom, would-be : « qui voudrait être ». > kid.gloves^trophy |w a|*would-be|champion
+r: It's *a must-have*. > Must-have, must-see : ce qu'il faut avoir, voir. > nora phone |w It's|*a must-have
+a: Devant le nom : would-be, invariable, avec un trait d'union.
+b: Le mot composé garde la forme de base : a must-see, a must-have.
+c: Has-been est figé : une personne qui n'est plus célèbre.
+1: kid.gloves^trophy
+2: nora phone.grin
+3: webb.sad trophy cal(1990)
+1 He's a [would-be] champion. / would-being:a / want-be:a = C'est un aspirant champion.
+2 This phone is | [a | must-have]. / a must-to-have:b / a must-having:b = Ce téléphone est un indispensable.
+3 They call him a [has-been]. / have-been:c / was-been:c = On le traite d'ancienne gloire.
+1 The [would-be] buyer never came back. / would-been:a / will-be:a = L'acheteur potentiel n'est jamais revenu.
+2 The castle is a [must-see]. / must-seen:b / must-to-see:b = Le château est à voir absolument.
+3 He was a [has-been] at thirty. / had-be:c / have-been:c = À trente ans, c'était déjà une ancienne gloire.
+1 The police stopped the [would-be] thief at the door. / would-being:a / should-be:a = La police a arrêté l'apprenti voleur à la porte.
+2 Good shoes are | [a must] | for this walk. / a musting:b / a must-to:b = De bonnes chaussures sont indispensables pour cette marche.
+3 Her [can-do] attitude helped the team. / can-to-do:b / can-doing:b = Son attitude volontaire a aidé l'équipe.
+1 Every [would-be] writer should read this book. / will-been:a / want-be:a = Tout aspirant écrivain devrait lire ce livre.
+2 It's a [must-read] for lawyers. / must-reading:b / must-to-read:b = C'est à lire absolument pour les avocats.
+3 There are many [might-have-beens] in his life. / might-has-beens:c / may-had-beens:c = Il y a beaucoup d'occasions manquées dans sa vie.
+i: 0 > max.grin trophy > a would-be champion : il en rêve > un vrai champion
+q: 0 max Who is that boy?
+q: 1 sam Why did you buy it?
+
+@ig15
+k: to have done : avant ; to be doing : en ce moment
+F: to have lost=avoir perdu, avant ; to be losing=être en train de perdre ; to lose=perdre
+r: Il paraît… avant, ou maintenant ? > sam.worry q
+r: He seems *to have lost* his keys. > Déjà fait : to have + 3e forme. > sam.worry ~key |tl *to have lost@25|seems@80
+r: She seems *to be waiting*. > En ce moment : to be + -ing. > nora clock(NOW) |tl *to be waiting@80|now@85
+a: L'action est déjà faite : to have + 3e forme.
+b: L'action est en cours : to be + -ing.
+c: Après to have, la 3e forme.
+d: Après to, le verbe n'est pas conjugué : be, have.
+1: sam.worry ~key
+2: nora clock(NOW) door
+3: webb.sleep desk
+1 He seems [to have lost] his keys. / to lost:a / to have lose:c = Il semble avoir perdu ses clés.
+2 She seems [to be waiting] for someone. / to waiting:b / to is waiting:d = Elle semble attendre quelqu'un.
+3 He pretended [to be working] when I came in. / to working:b / to was working:d = Il a fait semblant de travailler quand je suis entré.
+1 I'm sorry [to have kept] you waiting. / to kept:a / to have keep:c = Je suis désolé de vous avoir fait attendre.
+2 They appear | [to be | winning]. / to winning:b / to are winning:d = Ils semblent être en train de gagner.
+3 The thief is believed [to have left] the country. / to left:a / to has left:d = On pense que le voleur a quitté le pays.
+1 I'd like | [to have | seen] | her face! / to saw:a / to have saw:c = J'aurais aimé voir sa tête !
+2 It's strange [to be sitting] here again. / to sitting:b / to am sitting:d = C'est étrange d'être de nouveau assis ici.
+3 She claims [to have written] the book herself. / to wrote:a / to have wrote:c = Elle affirme avoir écrit le livre elle-même.
+1 He was lucky [to have found] a flat. / to found:a / to have find:c = Il a eu de la chance d'avoir trouvé un appartement.
+2 You ought [to be sleeping] now. / to sleeping:b / to are sleeping:d = Tu devrais être en train de dormir maintenant.
+3 The house is said [to have belonged] to a judge. / to belonged:a / to have belong:c = On dit que la maison a appartenu à un juge.
+i: 0 > sam.grin.key > to have lost his keys : il ne les a plus > il les tient
+q: 0 nora What's wrong with Sam?
+q: 1 max Why is Nora at the door?
+
+@ig16
+k: there being no… : puisqu'il n'y a pas de…
+F: there being no objection=aucune objection n'étant soulevée ; it being late=vu qu'il était tard ; weather permitting=si le temps le permet
+r: Pas d'objection ? La séance est levée. > judge gavel
+r: *There being* no objection, the meeting ended. > There is devient there being : la raison, en style officiel. > judge gavel |w *There being|no objection
+r: *It being* Sunday, the bank was closed. > It is devient it being. > bank cal(SUN) |w *It being|Sunday
+a: There is devient there being : pas de verbe conjugué.
+b: It is devient it being.
+c: L'expression est figée : weather permitting, all things considered.
+1: judge gavel
+2: bank cal(SUN)
+3: boat sun water
+1 [There being] no objection, the meeting ended. / There is:a / Being there:a = Aucune objection n'étant soulevée, la réunion a pris fin.
+2 [It being] Sunday, the bank was closed. / It is:b / Being it:b = Comme c'était dimanche, la banque était fermée.
+3 We'll sail tomorrow, [weather permitting]. / weather permits:c / the weather permitted:c = Nous naviguerons demain, si le temps le permet.
+1 | [There | being] | no other witness, | the case was closed. / There was:a / Being there:a = Faute d'autre témoin, l'affaire a été classée.
+2 [It being] too late to call, she wrote. / It was:b / Being it:b = Comme il était trop tard pour appeler, elle a écrit.
+3 [All things considered], it was a good trip. / All things considering:c / All considered things:c = Tout bien considéré, c'était un bon voyage.
+1 [There being] nothing to add, I sat down. / There is:a / It being:a = N'ayant rien à ajouter, je me suis assis.
+2 The door [being] locked, we used the window. / is:b / was being:b = La porte étant fermée à clé, nous sommes passés par la fenêtre.
+3 [God willing], we'll be home by Friday. / God wills:c / God will:c = Si Dieu le veut, nous serons rentrés vendredi.
+1 [There being] so few buyers, the price fell. / There are:a / They being:a = Vu le peu d'acheteurs, le prix a baissé.
+2 | His lawyer | [being] | ill, | the trial was moved. / is:b / was:b = Son avocat étant malade, le procès a été reporté.
+3 [That said], I agree with you. / That saying:c / This telling:c = Cela dit, je suis d'accord avec vous.
+i: 1 > bank cal(MON) sam.wave > it being Sunday : fermé > lundi : c'est ouvert
+q: 0 nora How did the meeting end?
+q: 1 max Why didn't you go to the bank?
+
+@ig17
+k: far from being, short of doing, apart from doing : après une préposition, -ing
+F: far from being=loin d'être ; short of selling=à moins de vendre ; apart from waiting=à part attendre
+r: « Loin d'être fini… » > ravi.hammer wall(half)
+r: *Far from being* finished… > From est une préposition : le verbe prend -ing. > ravi.hammer wall(half) |w *Far from|being|finished
+r: *Short of* selling the house… > Short of : « à moins de, sauf à ». > sam.think house |w *Short of|selling
+a: Après une préposition, le verbe prend -ing.
+b: L'expression est figée : far from, short of, apart from.
+c: Pas de to après une préposition.
+1: ravi.hammer wall(half)
+2: sam.think house
+3: nora.think phone
+1 The work is far from [being] finished. / be:a / to be:c = Les travaux sont loin d'être finis.
+2 Short of [selling] the house, I see no solution. / sell:a / to sell:c = À moins de vendre la maison, je ne vois pas de solution.
+3 Apart from [calling] him, what can we do? / call:a / to call:c = À part l'appeler, que peut-on faire ?
+1 | [Far | from] | helping, | he made it worse. / Far of:b / Far to:b = Loin d'aider, il a aggravé les choses.
+2 [Short of] a miracle, we'll lose. / Short from:b / Short to:b = À moins d'un miracle, nous allons perdre.
+3 She did it without [asking]. / ask:a / to ask:c = Elle l'a fait sans demander.
+1 Far from [being] angry, she laughed. / be:a / was:a = Loin d'être fâchée, elle a ri.
+2 | They did | everything | [short | of | fighting]. / short of fight:a / short to fight:b = Ils ont tout fait sauf se battre.
+3 [Apart from] being late, he was rude. / Apart of:b / Apart to:b = En plus d'être en retard, il a été impoli.
+1 I'm far from [understanding] it all. / understand:a / to understand:c = Je suis loin de tout comprendre.
+2 He came close to [winning]. / win:a / to win:c = Il a été tout près de gagner.
+3 Instead of [complaining], write to them. / complain:a / to complain:c = Au lieu de te plaindre, écris-leur.
+i: 0 > house sun ok > far from finished : encore en chantier > la maison est finie
+q: 0 nora Is the wall ready?
+q: 1 max How will you pay the debt?
+
+@pa10
+k: get it done ; have him do it ; get him to do it
+F: have it done=le faire faire ; have him do it=le lui faire faire ; get him to do it=le convaincre de le faire
+r: Qui répare le toit ? Pas moi ! > sam.point ravi.hammer house
+r: I had the roof *repaired*. > La chose, puis la 3e forme : on ne dit pas qui. > house ravi.hammer |w I had|the roof|*repaired
+r: I had Ravi *repair* it. > La personne après have : la forme de base. > sam ravi.hammer |w I had|Ravi|*repair it
+r: I got Ravi *to repair* it. > La personne après get : to + forme de base. > sam ravi.hammer |w I got|Ravi|*to repair it
+a: Après la chose : la 3e forme.
+b: Have + personne : la forme de base, sans to.
+c: Get + personne : to + forme de base.
+1: house ravi.hammer
+2: webb.point sam paper
+3: nora kid
+1 We had the roof [repaired]. / repair:a / to repair:a = Nous avons fait réparer le toit.
+2 I'll have my assistant [call] you. / to call:b / called:b = Je vous ferai appeler par mon assistant.
+3 She got her son [to clean] his room. / clean:c / cleaned:c = Elle a réussi à faire ranger sa chambre à son fils.
+1 I must get the boiler [checked]. / check:a / to check:a = Je dois faire vérifier la chaudière.
+2 The judge had him [sit] down. / to sit:b / sat:b = Le juge l'a fait asseoir.
+3 | How did you | [get | him | to agree]? / get him agree:c / get him agreed:c = Comment l'as-tu fait accepter ?
+1 He had his car [stolen]. / steal:a / to steal:a = Il s'est fait voler sa voiture.
+2 Have the tenant [sign] here. / to sign:b / signed:b = Faites signer le locataire ici.
+3 I can't get the kids [to eat] fish. / eat:c / eaten:c = Je n'arrive pas à faire manger du poisson aux enfants.
+1 | We need | to get | [this | done] | today. / this do:a / this to do:a = Il faut que ce soit fait aujourd'hui.
+2 She had us [wait] outside. / to wait:b / waited:b = Elle nous a fait attendre dehors.
+3 They got a friend [to help] them. / help:c / helped:c = Ils se sont fait aider par un ami.
+i: 0 > sam.hammer house > we had it repaired : quelqu'un d'autre l'a fait > il le fait lui-même
+q: 0 nora Is there still a hole in the roof?
+q: 1 max When can I speak to you?
+
+@pa11
+k: it is believed that… ; there is said to be…
+F: it is believed that=on croit que ; there is said to be=il y aurait ; it is hoped that=on espère que
+r: « On croit que… » Qui, « on » ? > q nora sam
+r: *It is believed that* he left. > It + passif + that : personne n'est nommé. > thief.walk q |w *It is believed|that|he left
+r: *There is said to be* a ghost. > There + be + said + to be : « il y aurait ». > castle moon |w *There is said|to be|a ghost
+a: « On » : it is + 3e forme + that.
+b: « Il y aurait » : there is said to be.
+c: Après believed, thought, said, c'est la 3e forme qu'il faut.
+d: Là, le sujet it est obligatoire.
+1: thief.walk judge q
+2: castle moon
+3: city money arrow-up
+1 [It is believed] that he left the country. / It believes:a / Is believed:d = On croit qu'il a quitté le pays.
+2 There is said [to be] a ghost in the castle. / being:b / is:b = Il y aurait un fantôme dans le château.
+3 [It is hoped] that rents will fall. / It hopes:a / Is hoped:d = On espère que les loyers vont baisser.
+1 | [It | was | thought] | that the money was lost. / It thought:a / It was think:c = On pensait que l'argent était perdu.
+2 There are thought [to be] ten survivors. / being:b / are:b = Il y aurait dix survivants.
+3 It has been [decided] that the port will close. / decide:c / deciding:c = Il a été décidé que le port fermerait.
+1 It [is known] that he lied. / knows:a / is knew:c = On sait qu'il a menti.
+2 | [There | is said | to be] | gold in this river. / There says to be:b / It is said to be:b = Il y aurait de l'or dans cette rivière.
+3 It is [expected] that taxes will rise. / expect:c / expecting:c = On s'attend à ce que les impôts augmentent.
+1 It is not yet [known] who did it. / knew:c / know:c = On ne sait pas encore qui l'a fait.
+2 There was believed [to be] a secret door. / being:b / was:b = On croyait qu'il y avait une porte secrète.
+3 [It is feared] that the shop will close. / It fears:a / Is feared:d = On craint que la boutique ferme.
+i: 1 > castle sun nora > there is said to be a ghost : on raconte ça > une dame bien réelle
+q: 0 nora Where is the thief now?
+q: 1 max Why do people avoid the castle at night?
+
+@wa8
+k: I'd sooner stay ; I'd just as soon stay ; I'd sooner you stayed
+F: I'd sooner stay=j'aimerais mieux rester ; I'd just as soon=j'aimerais autant ; I'd sooner you stayed=j'aimerais mieux que tu restes
+r: Sortir ou rester ? > sam.think door chair
+r: *I'd sooner* stay. > Would sooner + forme de base, comme would rather. > sam.grin chair |w *I'd sooner|stay
+r: I'd sooner you *stayed*. > Pour quelqu'un d'autre : le passé, mais le sens est présent. > nora sam chair |w I'd sooner|you|*stayed
+a: Même sujet : la forme de base, sans to.
+b: Autre sujet : le passé.
+c: On compare avec than.
+d: ’d = would : I'd sooner.
+1: sam.grin chair
+2: nora sam.stop phone
+3: max.walk rain
+1 I'd sooner [stay] at home tonight. / to stay:a / staying:a = J'aimerais mieux rester à la maison ce soir.
+2 I'd sooner you [didn't call] him. / don't call:b / not call:b = J'aimerais mieux que tu ne l'appelles pas.
+3 He'd sooner walk [than] take the bus. / that:c / as:c = Il préférerait marcher plutôt que de prendre le bus.
+1 I'd just as soon [eat] here. / to eat:a / eating:a = J'aimerais autant manger ici.
+2 She'd sooner we [came] tomorrow. / come:b / will come:b = Elle aimerait mieux que nous venions demain.
+3 | They'd | [sooner | lose] | than cheat. / sooner to lose:a / sooner losing:a = Ils aimeraient mieux perdre que tricher.
+1 I [would sooner] die than apologise. / will sooner:d / am sooner:d = Je préférerais mourir que de m'excuser.
+2 I'd sooner he [told] me the truth. / tells:b / will tell:b = J'aimerais mieux qu'il me dise la vérité.
+3 I'd just as soon [not go] out in this rain. / don't go:a / not to go:a = J'aimerais autant ne pas sortir sous cette pluie.
+1 | [I'd | sooner] | rent | than buy. / I'm sooner:d / I'll sooner:d = J'aimerais mieux louer qu'acheter.
+2 I'd just as soon you [kept] this quiet. / keep:b / will keep:b = J'aimerais autant que tu gardes ça pour toi.
+3 She'd sooner work alone [than] with him. / that:c / as:c = Elle préfère travailler seule plutôt qu'avec lui.
+i: 0 > sam.walk door moon > I'd sooner stay : il reste > il sort
+q: 0 nora Do you want to go to the cinema?
+q: 1 max Shall I phone the owner now?
+
+@wa9
+k: see to it that, make sure that + présent
+F: make sure that he signs=veille à ce qu'il signe ; see to it that=veiller à ce que ; ensure that=garantir que
+r: « Veille à ce que la porte soit fermée. » > webb.point door
+r: *Make sure* the door *is* closed. > Après that, le présent, même pour l'avenir. > webb.point door |w *Make sure|the door|is closed
+r: *See to it that* he signs. > See to it that : it est obligatoire. > nora.point sam.sign |w *See to it|that|he signs
+a: Après make sure, see to it, ensure : le présent, pas will.
+b: See to it that : on garde it.
+c: Make sure of + nom, make sure (that) + phrase.
+1: webb.point door
+2: nora.point sam.sign
+3: ravi kid.gloves
+1 Make sure the door [is] closed. / will be:a / would be:a = Assure-toi que la porte est fermée.
+2 [See to it] that he signs both copies. / See to:b / See it to:b = Veille à ce qu'il signe les deux exemplaires.
+3 The coach makes sure that everyone [warms] up. / will warm:a / would warm:a = L'entraîneur s'assure que tout le monde s'échauffe.
+1 Please ensure that the lights [are] off. / will be:a / be to:a = Veuillez vérifier que les lumières sont éteintes.
+2 I'll see | [to it | that] | you get paid. / to that:b / it that:b = Je veillerai à ce que vous soyez payé.
+3 Make sure [that] your gloves fit. / of:c / to:c = Assure-toi que tes gants te vont.
+1 Make sure you [lock] the window tonight. / will lock:a / would lock:a = Pense bien à fermer la fenêtre à clé ce soir.
+2 She saw to [it] that nobody was left out. / that:b / this:b = Elle a veillé à ce que personne ne soit oublié.
+3 | He made | [sure | of] | the time | before leaving. / sure:c / sure that:c = Il a vérifié l'heure avant de partir.
+1 We must ensure that this never [happens] again. / will happen:a / would happen:a = Nous devons veiller à ce que cela ne se reproduise jamais.
+2 See to it that the rent [is paid] on time. / will be paid:a / would be paid:a = Veille à ce que le loyer soit payé à temps.
+3 Can you make sure he [eats] something? / will eat:a / would eat:a = Peux-tu t'assurer qu'il mange quelque chose ?
+i: 0 > door wall sam > make sure it's closed : on vérifie > ouverte, personne ne regarde
+q: 0 max What must I do before I leave?
+q: 1 sam Is one signature enough?

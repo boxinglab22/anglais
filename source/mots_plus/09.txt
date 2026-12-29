@@ -1,0 +1,273 @@
+@ mots du C1
+C1|abolish|abolir|They [abolished]d the tax in 1990.|Ils ont aboli cet impôt en 1990.|gavel !money
+C1|abundance|l'abondance|There is an [abundance]n of fish in the bay.|Il y a du poisson en abondance dans la baie.|water boat
+C1|accountability|la responsabilité, le devoir de rendre des comptes|Voters want more [accountability]n.|Les électeurs veulent qu'on leur rende des comptes.|sam sign(VOTE) webb
+C1|accumulate|accumuler, s'accumuler|Debts [accumulated]d over the years.|Les dettes se sont accumulées au fil des ans.|paper paper sam.sad
+C1|acute|aigu, vif|There's an [acute]a shortage of housing.|Il y a une grave pénurie de logements.|~house sam nora
+C1|adhere to|respecter, adhérer à|You must [adhere to]v the timetable.|Vous devez respecter le calendrier.|cal(MON) clock(NOW)
+C1|adjacent|voisin, attenant|They bought the [adjacent]a building.|Ils ont acheté l'immeuble voisin.|building building key
+C1|an allegation|une accusation (non prouvée)|He denied every [allegation]n.|Il a nié toutes les accusations.|webb.stop judge
+C1|allocate|attribuer, allouer|The council [allocated]d them a flat.|La mairie leur a attribué un appartement.|webb.key sam nora
+C1|amend|modifier (un texte)|They voted to [amend]v the law.|Ils ont voté la modification de la loi.|nora.sign paper gavel
+C1|ample|largement suffisant|There's [ample]a room for six people.|Il y a largement la place pour six personnes.|table chair chair
+C1|an analogy|une analogie|She used the [analogy]n of a boxing match.|Elle a utilisé l'analogie d'un combat de boxe.|nora"…" max.gloves
+C1|appalling|épouvantable|They live in [appalling]a conditions.|Ils vivent dans des conditions épouvantables.|house(hole) rain sam.sad
+C1|arbitrary|arbitraire|The limit seems [arbitrary]a.|La limite semble arbitraire.|judge.point q
+C1|an assertion|une affirmation|That [assertion]n is hard to prove.|Cette affirmation est difficile à prouver.|sam"…" q
+C1|assign|confier, attribuer|I was [assigned]p to the night team.|J'ai été affecté à l'équipe de nuit.|webb.point sam moon
+C1|attain|atteindre|She [attained]d the highest grade.|Elle a atteint le grade le plus élevé.|nora.grin arrow-up trophy
+C1|autonomy|l'autonomie|The region wants more [autonomy]n.|La région veut plus d'autonomie.|flag map
+C1|backing|le soutien, l'appui|The project has the [backing]n of the mayor.|Le projet a l'appui du maire.|webb.grin building ok
+C1|bleak|sombre, morne|The future looks [bleak]a.|L'avenir paraît sombre.|sam.sad cloud
+C1|bureaucracy|la bureaucratie|He hates [bureaucracy]n.|Il déteste la bureaucratie.|sam.mad paper paper
+C1|cease|cesser|All work must [cease]v at once.|Tous les travaux doivent cesser immédiatement.|judge.stop ravi.hammer
+C1|clarity|la clarté|Thank you for the [clarity]n of your answer.|Merci pour la clarté de votre réponse.|nora lamp
+C1|a coalition|une coalition|Three parties formed a [coalition]n.|Trois partis ont formé une coalition.|sam nora ravi flag
+C1|coherent|cohérent|His story isn't very [coherent]a.|Son histoire n'est pas très cohérente.|sam"…" judge.think
+C1|coincide with|coïncider avec|The gala [coincides with]s the holidays.|Le gala coïncide avec les vacances.|ring sun cal(JULY)
+C1|commence|commencer (soutenu)|The works will [commence]v in April.|Les travaux débuteront en avril.|ravi.hammer cal(APRIL)
+C1|compensate|indemniser, compenser|They [compensated]d us for the delay.|Ils nous ont indemnisés pour le retard.|sam.grin money train
+C1|conceal|dissimuler|He [concealed]d the leak from the buyer.|Il a caché la fuite à l'acheteur.|webb house(hole) sam
+C1|concede|concéder, admettre|She [conceded]d that he was right.|Elle a concédé qu'il avait raison.|nora.sad sam.grin
+C1|conceive|concevoir|I can't [conceive]v of a better plan.|Je ne peux pas concevoir un meilleur plan.|sam.think map
+C1|condemn|condamner (critiquer)|Everyone [condemned]d the attack.|Tout le monde a condamné l'attaque.|nora.mad webb.mad
+C1|confine|confiner, limiter|The fire was [confined]p to one room.|L'incendie s'est limité à une pièce.|fire door
+C1|confront|affronter, confronter|She [confronted]d him with the facts.|Elle l'a mis face aux faits.|nora.point paper sam.worry
+C1|consent|le consentement|He sold it without my [consent]n.|Il l'a vendu sans mon consentement.|webb.key sam.mad
+C1|consolidate|consolider, regrouper|They want to [consolidate]v their debts.|Ils veulent regrouper leurs dettes.|paper paper bank
+C1|contempt|le mépris|He looked at us with [contempt]n.|Il nous a regardés avec mépris.|webb.mad sam nora
+C1|a contradiction|une contradiction|There's a [contradiction]n in your story.|Il y a une contradiction dans ton histoire.|judge.think paper q
+C1|convict|condamner, déclarer coupable|He was [convicted]p of theft.|Il a été reconnu coupable de vol.|judge thief.sad gavel
+C1|courtesy|la courtoisie|He didn't even have the [courtesy]n to call.|Il n'a même pas eu la courtoisie d'appeler.|nora.mad ~phone
+C1|credibility|la crédibilité|The witness lost all [credibility]n.|Le témoin a perdu toute crédibilité.|sam.worry judge.mad
+C1|culminate in|aboutir à|The dispute [culminated in]d a trial.|Le litige a abouti à un procès.|sam.mad webb.mad court
+C1|cynical|cynique|Don't be so [cynical]a.|Ne sois pas si cynique.|webb.flat nora
+C1|a deadlock|une impasse, un blocage|The talks have reached a [deadlock]n.|Les négociations sont dans l'impasse.|sam.mad webb.mad barrier
+C1|a decree|un décret|The [decree]n was published on Friday.|Le décret a été publié vendredi.|paper gavel cal(FRI)
+C1|deem|juger, considérer|The flat was [deemed]p unsafe.|L'appartement a été jugé dangereux.|judge door !ok
+C1|default|ne pas honorer (une dette)|He [defaulted]d on the loan.|Il n'a pas remboursé son prêt.|sam.sad ~money bank
+C1|a deficiency|une carence, un défaut|She has an iron [deficiency]n.|Elle a une carence en fer.|doctor nora.sad
+C1|defy|défier, braver|They [defied]d the order and stayed.|Ils ont bravé l'ordre et sont restés.|sam.mad judge.point door
+C1|deliberate|volontaire, délibéré|It was a [deliberate]a choice.|C'était un choix délibéré.|nora.point door(1) door(2)
+C1|denounce|dénoncer (publiquement)|The paper [denounced]d the scandal.|Le journal a dénoncé le scandale.|paper webb.worry
+C1|depict|dépeindre, représenter|The film [depicts]s life in the 1950s.|Le film dépeint la vie dans les années 50.|tv cal(1950)
+C1|deploy|déployer|Police were [deployed]p around the court.|La police a été déployée autour du tribunal.|judge judge court
+C1|deprive of|priver de|They were [deprived of]p heating all winter.|Ils ont été privés de chauffage tout l'hiver.|sam.sad snow ~fire
+C1|derive from|provenir de, tirer de|The word [derives from]s Latin.|Le mot vient du latin.|book arrow castle
+C1|despair|le désespoir|He called me in [despair]n.|Il m'a appelé, désespéré.|sam.sad.phone rain
+C1|detain|retenir, placer en détention|Two men were [detained]p at the border.|Deux hommes ont été retenus à la frontière.|judge.stop thief barrier
+C1|deteriorate|se dégrader|His health has [deteriorated]p.|Sa santé s'est dégradée.|webb.sad bed arrow-down
+C1|devastating|dévastateur|The news was [devastating]a.|La nouvelle était dévastatrice.|nora.sad letter
+C1|devise|concevoir, imaginer|She [devised]d a simple test.|Elle a conçu un test simple.|nora.think paper lamp
+C1|diminish|diminuer|Nothing can [diminish]v her courage.|Rien ne peut diminuer son courage.|nora.gloves heart
+C1|disclose|révéler, divulguer|The seller must [disclose]v any defect.|Le vendeur doit révéler tout défaut.|webb"…" house(hole)
+C1|discretion|le pouvoir d'appréciation, la discrétion|It is at the judge's [discretion]n.|C'est à l'appréciation du juge.|judge.think gavel
+C1|dispose of|se débarrasser de|How do we [dispose of]v old paint?|Comment se débarrasser d'une vieille peinture ?|ravi.paint box q
+C1|disrupt|perturber|Strikes [disrupted]d the traffic.|Des grèves ont perturbé la circulation.|car bus sign(NO)
+C1|dissolve|dissoudre|The company was [dissolved]p last year.|La société a été dissoute l'an dernier.|~building paper
+C1|distort|déformer|The article [distorts]s her words.|L'article déforme ses propos.|paper nora.mad
+C1|divert|détourner, dévier|Traffic was [diverted]p through the village.|La circulation a été déviée par le village.|car arrow-left house
+C1|drastic|radical, draconien|We need [drastic]a measures.|Il faut des mesures radicales.|webb.point arrow-down
+C1|dubious|douteux|He made his money in [dubious]a ways.|Il a gagné son argent de façon douteuse.|webb.grin money q
+C1|endorse|soutenir, approuver|The mayor [endorsed]d our project.|Le maire a soutenu notre projet.|webb.grin.sign paper ok
+C1|endure|supporter, endurer|They [endured]d years of noise.|Ils ont enduré des années de bruit.|sam.sad nora.sad music
+C1|enrich|enrichir|Travel [enriches]s your life.|Les voyages enrichissent la vie.|sam.case plane heart
+C1|envisage|envisager|We do not [envisage]v any problem.|Nous n'envisageons aucun problème.|webb.think ok
+C1|escalate|s'intensifier, dégénérer|The argument quickly [escalated]d.|La dispute a vite dégénéré.|sam.mad nora.mad fire
+C1|evoke|évoquer|The smell [evokes]s my childhood.|L'odeur évoque mon enfance.|sam.think^kid cake
+C1|exaggerate|exagérer|Don't [exaggerate]v: it's only a scratch.|N'exagère pas : ce n'est qu'une égratignure.|nora sam.sad
+C1|exile|l'exil|She spent ten years in [exile]n.|Elle a passé dix ans en exil.|nora.case map
+C1|exploit|exploiter|Some landlords [exploit]v poor families.|Certains propriétaires exploitent des familles pauvres.|webb.grin money sam.sad
+C1|facilitate|faciliter|A good map [facilitates]s the visit.|Un bon plan facilite la visite.|map sam.grin
+C1|a feat|un exploit|Winning twice is quite a [feat]n.|Gagner deux fois est un bel exploit.|max.grin trophy trophy
+C1|fierce|féroce, acharné|The competition is [fierce]a.|La concurrence est féroce.|lion shop shop
+C1|flee|fuir (s'enfuir)|They had to [flee]v their country.|Ils ont dû fuir leur pays.|sam.run.case fire
+C1|flourish|prospérer|The club is [flourishing]g.|Le club est florissant.|gym max.grin arrow-up
+C1|forge|falsifier, forger|He [forged]d his father's signature.|Il a falsifié la signature de son père.|thief paper(sign)
+C1|formidable|redoutable|She is a [formidable]a opponent.|C'est une adversaire redoutable.|nora.mad.gloves
+C1|fragile|fragile|Handle with care: it's [fragile]a.|À manipuler avec soin : c'est fragile.|sam.box window
+C1|fulfil|remplir, réaliser|You do not [fulfil]v the conditions.|Vous ne remplissez pas les conditions.|webb.paper !ok sam.sad
+C1|a grievance|un grief, une réclamation|He has a [grievance]n against the agency.|Il a un grief contre l'agence.|sam.mad shop paper
+C1|halt|arrêter, interrompre|The judge [halted]d the sale.|Le juge a interrompu la vente.|judge.stop house
+C1|haunt|hanter|That mistake still [haunts]s him.|Cette erreur le hante encore.|sam.worry moon
+C1|a hazard|un danger, un risque|Old wires are a fire [hazard]n.|Les vieux fils électriques risquent de causer un incendie.|wall fire lamp
+C1|heighten|accroître, accentuer|The report [heightened]d their fears.|Le rapport a accru leurs craintes.|paper nora.worry arrow-up
+C1|a hierarchy|une hiérarchie|There's no [hierarchy]n in our team.|Il n'y a pas de hiérarchie dans notre équipe.|sam nora ravi ok
+C1|a hostage|un otage|All the [hostages]N were freed.|Tous les otages ont été libérés.|sam nora sun
+C1|humiliate|humilier|He [humiliated]d her in front of everyone.|Il l'a humiliée devant tout le monde.|webb.point nora.sad
+C1|idle|oisif, à l'arrêt|The factory has been [idle]a since May.|L'usine est à l'arrêt depuis mai.|building ~ravi cal(MAY)
+C1|immense|immense|It gave me [immense]a pleasure.|Ça m'a fait un immense plaisir.|sam.grin sun
+C1|imminent|imminent|A decision is [imminent]a.|Une décision est imminente.|gavel clock(NOW)
+C1|impose|imposer|The law [imposes]s a one-month limit.|La loi impose un délai d'un mois.|gavel cal(1)
+C1|incur|encourir, s'exposer à|You may [incur]v extra costs.|Vous pourriez encourir des frais supplémentaires.|sam.worry money arrow-up
+C1|indulge in|s'adonner à, se permettre|I [indulged in]d a second cake.|Je me suis permis un deuxième gâteau.|sam.grin cake cake
+C1|inflict|infliger|The champion [inflicted]d a heavy defeat on him.|Le champion lui a infligé une lourde défaite.|max.grin.gloves sam.sad
+C1|inhibit|inhiber, freiner|Fear [inhibits]s learning.|La peur freine l'apprentissage.|kid.worry book
+C1|an inmate|un détenu|Forty [inmates]N work in the kitchen.|Quarante détenus travaillent en cuisine.|thief.sad table barrier
+C1|insult|insulter|He [insulted]d the referee.|Il a insulté l'arbitre.|max.mad judge.mad
+C1|intervene|intervenir|The neighbours had to [intervene]v.|Les voisins ont dû intervenir.|ravi.stop sam.mad webb.mad
+C1|intriguing|intrigant|It's an [intriguing]a idea.|C'est une idée intrigante.|nora.think lamp q
+C1|invoke|invoquer (un texte)|The tenant [invoked]d article six.|Le locataire a invoqué l'article six.|sam.paper judge
+C1|irony|l'ironie|The [irony]n is that he hates lawyers.|L'ironie, c'est qu'il déteste les avocats.|webb.mad nora court
+C1|irrational|irrationnel|I have an [irrational]a fear of cats.|J'ai une peur irrationnelle des chats.|sam.worry cat
+C1|a legacy|un héritage, un legs|He left a [legacy]n of peace.|Il a laissé un héritage de paix.|webb heart sun
+C1|legitimate|légitime|That's a [legitimate]a question.|C'est une question légitime.|nora"?" judge.grin
+C1|lenient|indulgent, clément|The judge was surprisingly [lenient]a.|Le juge a été étonnamment clément.|judge.grin sam.grin
+C1|the likelihood|la probabilité|There's little [likelihood]n of rain.|Il y a peu de chances qu'il pleuve.|sun ~rain
+C1|lure|attirer, appâter|They [lured]d him with a big salary.|Ils l'ont attiré avec un gros salaire.|webb.money sam.grin
+C1|the magnitude|l'ampleur|Nobody saw the [magnitude]n of the problem.|Personne n'a vu l'ampleur du problème.|house(hole) q sam.wow
+C1|manipulate|manipuler|She felt [manipulated]p by the press.|Elle s'est sentie manipulée par la presse.|nora.mad paper
+C1|a merit|un mérite|The plan has one [merit]n: it is simple.|Le plan a un mérite : il est simple.|map ok
+C1|mobilise|mobiliser|The union [mobilised]d its members.|Le syndicat a mobilisé ses membres.|ravi.mad sam nora sign(NO)
+C1|momentum|l'élan|The campaign is gaining [momentum]n.|La campagne prend de l'élan.|arrow arrow-up nora.grin
+C1|mourn|pleurer (un mort)|The whole village [mourned]d him.|Tout le village l'a pleuré.|nora.sad webb.sad house
+C1|notorious|tristement célèbre|The area is [notorious]a for theft.|Le quartier est tristement célèbre pour ses vols.|thief city moon
+C1|a notion|une notion, une idée|He has no [notion]n of time.|Il n'a aucune notion du temps.|sam clock(NOW) q
+C1|a novice|un novice|I'm a complete [novice]n at cooking.|Je suis un parfait novice en cuisine.|sam.worry fire table
+C1|nurture|nourrir, cultiver (un talent)|A good club [nurtures]s talent.|Un bon club cultive les talents.|ravi heart kid.gloves
+C1|an obsession|une obsession|Winning became an [obsession]n.|Gagner est devenu une obsession.|max.think^trophy
+C1|obstruct|obstruer, entraver|A lorry [obstructed]d the exit.|Un camion obstruait la sortie.|bus door sign(EXIT)
+C1|offset|compenser|Low rent [offsets]s the long commute.|Le loyer bas compense le long trajet.|house money train
+C1|the onset|le début (d'une maladie, de l'hiver)|Close it before the [onset]n of winter.|Ferme-la avant l'arrivée de l'hiver.|window snow
+C1|optimism|l'optimisme|There is cause for [optimism]n.|Il y a des raisons d'être optimiste.|nora.grin sun
+C1|the outlook|les perspectives|The [outlook]n for small shops is good.|Les perspectives sont bonnes pour les petites boutiques.|shop sun arrow-up
+C1|an outrage|un scandale, l'indignation|The verdict caused public [outrage]n.|Le verdict a indigné le public.|gavel nora.mad ravi.mad
+C1|peculiar|singulier, bizarre|There was a [peculiar]a smell in the hall.|Il y avait une odeur bizarre dans l'entrée.|nora.flat door cloud
+C1|a perpetrator|un auteur (de crime)|The [perpetrator]n was never found.|L'auteur n'a jamais été retrouvé.|~thief judge q
+C1|persist|persister|If the pain [persists]s, see a doctor.|Si la douleur persiste, consulte un médecin.|sam.sad doctor
+C1|a pledge|un engagement, une promesse|He broke his [pledge]n to lower taxes.|Il n'a pas tenu sa promesse de baisser les impôts.|webb money arrow-up
+C1|the plight|la situation critique|The film shows the [plight]n of the homeless.|Le film montre la détresse des sans-abri.|ravi.sad !house tv
+C1|plunge|plonger, chuter|House sales [plunged]d in January.|Les ventes de maisons ont chuté en janvier.|house arrow-down cal(JAN)
+C1|portray|dépeindre|The papers [portrayed]d her as a hero.|Les journaux l'ont dépeinte en héroïne.|paper nora.grin trophy
+C1|precede|précéder|A short talk [preceded]d the film.|Une courte présentation a précédé le film.|webb"…" tv
+C1|predominantly|principalement|The area is [predominantly]r residential.|Le quartier est principalement résidentiel.|house house house
+C1|prescribe|prescrire|The doctor [prescribed]d rest.|Le médecin a prescrit du repos.|doctor.paper sam bed
+C1|prevail|prévaloir, l'emporter|In the end, common sense [prevailed]d.|À la fin, le bon sens l'a emporté.|nora.grin lamp ok
+C1|a probe|une enquête approfondie|The [probe]n lasted two years.|L'enquête a duré deux ans.|judge.glasses paper cal(+2)
+C1|prolonged|prolongé|Avoid [prolonged]a use of screens.|Évitez l'usage prolongé des écrans.|kid tv clock(NOW)
+C1|prone to|sujet à, enclin à|He is [prone to]a back pain.|Il est sujet au mal de dos.|sam.sad doctor
+C1|provoke|provoquer|He tried to [provoke]v his opponent.|Il a essayé de provoquer son adversaire.|max.grin ravi.mad.gloves
+C1|prudent|prudent, avisé|It would be [prudent]a to wait.|Il serait prudent d'attendre.|webb.think clock(NOW)
+C1|a quest|une quête|Her [quest]n for justice took ten years.|Sa quête de justice a duré dix ans.|nora.walk court
+C1|rage|la rage, la fureur|He left the room in a [rage]n.|Il a quitté la pièce, furieux.|webb.mad door
+C1|a ransom|une rançon|They paid the [ransom]n in cash.|Ils ont payé la rançon en liquide.|money thief
+C1|a recession|une récession|Many firms closed during the [recession]n.|Beaucoup d'entreprises ont fermé pendant la récession.|shop(stop) arrow-down money
+C1|reckless|imprudent, téméraire|He was fined for [reckless]a driving.|Il a eu une amende pour conduite dangereuse.|car(red) judge.stop
+C1|reconcile|concilier, réconcilier|How do you [reconcile]v work and training?|Comment concilies-tu travail et entraînement ?|max desk q
+C1|reinforce|renforcer|The wall must be [reinforced]p.|Le mur doit être renforcé.|wall(half) ravi.hammer
+C1|render|rendre (dans un état)|The flood [rendered]d the road useless.|L'inondation a rendu la route inutilisable.|water car sign(STOP)
+C1|a resemblance|une ressemblance|There's a strong family [resemblance]n.|Il y a un net air de famille.|ravi kid
+C1|reside|résider|The owner [resides]s in Malta.|Le propriétaire réside à Malte.|webb house map
+C1|restore|restaurer, rétablir|They [restored]d the old chapel.|Ils ont restauré la vieille chapelle.|ravi.hammer castle
+C1|restrain|retenir, maîtriser|Two men had to [restrain]v him.|Deux hommes ont dû le maîtriser.|ravi.stop webb.mad judge
+C1|resume|reprendre (recommencer)|The trial will [resume]v on Monday.|Le procès reprendra lundi.|court cal(MON)
+C1|retain|conserver|You should [retain]v a copy.|Vous devriez conserver une copie.|paper paper sam
+C1|retaliation|les représailles|He fears [retaliation]n if he speaks.|Il craint des représailles s'il parle.|sam.worry webb.mad
+C1|revive|raviver, relancer|The new gym [revived]d the area.|La nouvelle salle a redonné vie au quartier.|gym house sun
+C1|rigid|rigide|The timetable is too [rigid]a.|L'emploi du temps est trop rigide.|cal(MON) clock(NOW) sam.mad
+C1|rigorous|rigoureux|The checks are very [rigorous]a.|Les contrôles sont très rigoureux.|judge.glasses.paper
+C1|a riot|une émeute|The [riot]n started after the match.|L'émeute a commencé après le match.|fire ravi.mad ring
+C1|sceptical|sceptique|I'm [sceptical]a about this offer.|Je suis sceptique au sujet de cette offre.|sam.think paper q
+C1|scrap|abandonner (un projet), mettre à la casse|They [scrapped]d the plan in June.|Ils ont abandonné le projet en juin.|!map cal(JUNE)
+C1|seize|saisir|The police [seized]d two cars.|La police a saisi deux voitures.|judge.point car car(red)
+C1|shatter|briser en mille morceaux|The ball [shattered]d the window.|Le ballon a brisé la vitre.|window kid.wow
+C1|slash|réduire fortement|The firm [slashed]d its prices.|L'entreprise a cassé ses prix.|shop money arrow-down
+C1|smuggle|passer en contrebande|They tried to [smuggle]v gold out of the country.|Ils ont essayé de sortir de l'or en contrebande.|thief.case barrier
+C1|soar|monter en flèche|Energy prices have [soared]p.|Les prix de l'énergie se sont envolés.|lamp money arrow-up
+C1|sober|sobre|He hasn't been [sober]a all week.|Il n'a pas été sobre de la semaine.|sam.cup cal(7)
+C1|sole|unique, seul|She is the [sole]a owner.|Elle est l'unique propriétaire.|nora.key house
+C1|spark|déclencher|The photo [sparked]d a debate.|La photo a déclenché un débat.|paint fire nora"…"
+C1|stark|frappant, brutal|The contrast is [stark]a.|Le contraste est frappant.|castle house(hole)
+C1|steep|raide, escarpé|The path is [steep]a but short.|Le chemin est raide mais court.|mountain sam.walk
+C1|stranded|bloqué, en rade|We were [stranded]p at the airport all night.|Nous sommes restés bloqués à l'aéroport toute la nuit.|sam.case nora.sad plane moon
+C1|strive for|s'efforcer d'atteindre|We [strive for]v perfection.|Nous visons la perfection.|nora.gloves trophy
+C1|sturdy|robuste|You need [sturdy]a boots.|Il te faut des bottes robustes.|ravi mountain rain
+C1|a subordinate|un subordonné|He never thanks his [subordinates]N.|Il ne remercie jamais ses subordonnés.|webb.mad sam nora
+C1|suffice|suffire|One signature will [suffice]v.|Une seule signature suffira.|sam.sign paper(sign)
+C1|suppress|réprimer, étouffer|They tried to [suppress]v the report.|Ils ont essayé d'étouffer le rapport.|webb.stop paper
+C1|a surge|une forte hausse, une vague|There was a [surge]n in demand.|Il y a eu une forte hausse de la demande.|shop arrow-up sam nora
+C1|swear|jurer|Do you [swear]v to tell the truth?|Jurez-vous de dire la vérité ?|judge book sam
+C1|swift|prompt, rapide|Thank you for your [swift]a reply.|Merci pour votre réponse rapide.|letter clock(NOW) nora.grin
+C1|sympathetic|compatissant|The officer was [sympathetic]a but firm.|L'agent était compatissant mais ferme.|judge.grin sam.sad
+C1|tempting|tentant|The offer is [tempting]a.|L'offre est tentante.|sam.think^money
+C1|a testimony|un témoignage|Her [testimony]n changed everything.|Son témoignage a tout changé.|nora"…" judge
+C1|thereby|de ce fait, ainsi|He signed, [thereby]r accepting the terms.|Il a signé, acceptant ainsi les conditions.|sam.sign paper(sign)
+C1|torment|tourmenter|He is [tormented]p by doubt.|Il est tourmenté par le doute.|sam.sad moon q
+C1|toxic|toxique|The old paint is [toxic]a.|La vieille peinture est toxique.|ravi.paint wall !ok
+C1|a trait|un trait (de caractère)|Patience is not his strongest [trait]n.|La patience n'est pas son point fort.|webb.mad clock(NOW)
+C1|transparent|transparent|The process must be [transparent]a.|La procédure doit être transparente.|paper window ok
+C1|a treaty|un traité|The two countries signed a [treaty]n.|Les deux pays ont signé un traité.|flag paper(sign) flag
+C1|tremendous|énorme, formidable|You've made [tremendous]a progress.|Tu as fait d'énormes progrès.|ravi.grin max.gloves arrow-up
+C1|turbulent|mouvementé, agité|They had a [turbulent]a marriage.|Ils ont eu un mariage mouvementé.|sam.mad nora.mad heart
+C1|unanimous|unanime|The decision was [unanimous]a.|La décision a été unanime.|judge judge judge ok
+C1|uncover|découvrir, mettre au jour|Reporters [uncovered]d a fraud.|Des journalistes ont mis au jour une fraude.|nora.glasses.paper money
+C1|undertake|entreprendre, s'engager à|The owner [undertakes]s to repair the lift.|Le propriétaire s'engage à réparer l'ascenseur.|webb.sign building
+C1|unify|unifier|The new law [unifies]s the rules.|La nouvelle loi unifie les règles.|paper paper gavel
+C1|unveil|dévoiler|They [unveiled]d the plans in public.|Ils ont dévoilé les plans en public.|webb.point map nora.wow
+C1|utter|total, absolu|The meeting was an [utter]a waste of time.|La réunion a été une perte de temps totale.|sam.sleep webb"…" clock(NOW)
+C1|verify|vérifier|We need to [verify]v your identity.|Nous devons vérifier votre identité.|judge.glasses sam.paper
+C1|vicious|méchant, brutal|It was a [vicious]a attack.|Ce fut une attaque brutale.|dog sam.worry
+C1|vigorous|énergique|He took a [vigorous]a walk on the beach.|Il a fait une marche énergique sur la plage.|webb.walk water sun
+C1|vocal|qui se fait entendre|She is a [vocal]a critic of the mayor.|C'est une critique très audible du maire.|nora.mad"…" webb
+C1|worsen|empirer, aggraver|The weather will [worsen]v tonight.|Le temps va empirer ce soir.|cloud rain moon
+C1|wreck|détruire, ruiner|The storm [wrecked]d the harbour.|La tempête a détruit le port.|boat rain water
+C1|zeal|le zèle|He works with great [zeal]n.|Il travaille avec beaucoup de zèle.|ravi.hammer.grin
+C1|a constraint|une contrainte|Time is our main [constraint]n.|Le temps est notre principale contrainte.|clock(NOW) sam.worry
+C1|a threshold|un seuil|The tax applies above this [threshold]n.|L'impôt s'applique au-dessus de ce seuil.|money arrow-up barrier
+C1|uncertainty|l'incertitude|Investors hate [uncertainty]n.|Les investisseurs détestent l'incertitude.|webb.worry money q
+C1|bizarre|étrange, bizarre|He told us a [bizarre]a story.|Il nous a raconté une histoire bizarre.|sam"…" nora.wow
+C1|sophisticated|sophistiqué|The alarm is highly [sophisticated]a.|L'alarme est très sophistiquée.|house lamp key
+C1|expertise|l'expertise, le savoir-faire|We need someone with legal [expertise]n.|Il nous faut quelqu'un avec une expertise juridique.|nora.book gavel
+C1|a phenomenon|un phénomène|It's a recent [phenomenon]n.|C'est un phénomène récent.|sam.wow moon
+C1|conviction|une conviction, une condamnation|She spoke with [conviction]n.|Elle a parlé avec conviction.|nora"…" heart
+C1|a trauma|un traumatisme|He never talks about the [trauma]n.|Il ne parle jamais de ce traumatisme.|sam.sad rain
+C1|resentful|plein de rancune|He is still [resentful]a about the sale.|Il est encore plein de rancune à propos de la vente.|webb.mad house
+C1|harassment|le harcèlement|[Harassment]n at work is a crime.|Le harcèlement au travail est un délit.|webb.mad nora.sad desk
+C1|asylum|l'asile|They applied for [asylum]n.|Ils ont demandé l'asile.|sam.case nora.case flag
+C1|preservation|la préservation|The [preservation]n of the old town matters.|La préservation de la vieille ville compte.|castle heart
+C1|a proportion|une proportion|A large [proportion]n of the rent goes to the bank.|Une grande proportion du loyer va à la banque.|money bank house
+C1|a priority|une priorité|Safety is our top [priority]n.|La sécurité est notre priorité absolue.|max.gloves judge ok
+C1|adequate|suffisant, adéquat|The heating is not [adequate]a.|Le chauffage n'est pas suffisant.|sam.sad snow fire
+C1|a motive|un mobile, un motif|The police found no [motive]n.|La police n'a trouvé aucun mobile.|judge.think thief q
+C1|an obligation|une obligation|You are under no [obligation]n to buy.|Vous n'avez aucune obligation d'achat.|shop sam ok
+C1|notable|notable|There were three [notable]a changes.|Il y a eu trois changements notables.|paper arrow lamp
+C1|voluntary|volontaire, bénévole|She does [voluntary]a work on Sundays.|Elle fait du bénévolat le dimanche.|nora heart cal(SUN)
+C1|a tendency|une tendance (penchant)|He has a [tendency]n to interrupt.|Il a tendance à couper la parole.|webb"…" nora.mad
+C1|compassion|la compassion|The nurse showed real [compassion]n.|L'infirmière a fait preuve d'une vraie compassion.|doctor heart sam.sad
+C1|chronic|chronique|She suffers from [chronic]a pain.|Elle souffre de douleurs chroniques.|nora.sad doctor
+C1|consistency|la régularité, la cohérence|[Consistency]n beats talent.|La régularité bat le talent.|max.run cal(7/7)
+C1|convenience|la commodité|Pay online for your [convenience]n.|Payez en ligne pour plus de commodité.|phone money ok
+C1|a deficit|un déficit|The town has a huge [deficit]n.|La ville a un énorme déficit.|city money arrow-down
+C1|disappointing|décevant|The results are [disappointing]a.|Les résultats sont décevants.|paper sam.sad
+C1|disposal|la disposition, l'élimination|My car is at your [disposal]n.|Ma voiture est à ta disposition.|car sam.key nora
+C1|enhance|améliorer, rehausser|Good light [enhances]s the room.|Une bonne lumière met la pièce en valeur.|lamp chair sun
+C1|enthusiasm|l'enthousiasme|Her [enthusiasm]n is contagious.|Son enthousiasme est contagieux.|nora.grin sam.grin
+C1|flexibility|la souplesse, la flexibilité|Kicks demand [flexibility]n.|Les coups de pied demandent de la souplesse.|max gym
+C1|inappropriate|déplacé, inapproprié|His comment was [inappropriate]a.|Son commentaire était déplacé.|webb"…" nora.mad
+C1|indirect|indirect|She gave an [indirect]a answer.|Elle a donné une réponse indirecte.|nora"…" arrow-left arrow
+C1|instability|l'instabilité|Political [instability]n scares investors.|L'instabilité politique effraie les investisseurs.|flag webb.worry money
+C1|a mediator|un médiateur|The [mediator]n listened to both neighbours.|Le médiateur a écouté les deux voisins.|nora sam.mad webb.mad
+C1|modest|modeste|He is [modest]a about his titles.|Il est modeste au sujet de ses titres.|max trophy trophy
+C1|nonetheless|néanmoins|It was late; [nonetheless]r, she called.|Il était tard ; elle a néanmoins appelé.|nora.phone moon
+C1|precision|la précision|He works with great [precision]n.|Il travaille avec une grande précision.|ravi.glasses.hammer
+C1|recruitment|le recrutement|[Recruitment]n takes two months.|Le recrutement prend deux mois.|webb sam desk cal(2)
+C1|speculation|la spéculation, des conjectures|That is pure [speculation]n.|C'est de la pure spéculation.|sam.think q
+C1|sponsor|un sponsor, un parrain|The gala has a new [sponsor]n.|Le gala a un nouveau sponsor.|ring money webb.grin
+C1|an apology|des excuses|He owes you an [apology]n.|Il te doit des excuses.|sam.sad nora.mad
+C1|theoretical|théorique|The risk is purely [theoretical]a.|Le risque est purement théorique.|book q
+C1|utterly|totalement|I was [utterly]r exhausted.|J'étais totalement épuisé.|max.sad bed
+C1|an amateur|un amateur|He's still an [amateur]n, but he hits hard.|C'est encore un amateur, mais il frappe fort.|kid.gloves bag
+C1|a predecessor|un prédécesseur|My [predecessor]n left no notes.|Mon prédécesseur n'a laissé aucune note.|~webb desk !paper
+C1|a successor|un successeur|She named her [successor]n in May.|Elle a nommé son successeur en mai.|nora.point sam cal(MAY)
+C1|a downside|un inconvénient|The only [downside]n is the noise.|Le seul inconvénient, c'est le bruit.|house music sam
+C1|a safeguard|une garantie, un garde-fou|The law contains several [safeguards]N.|La loi contient plusieurs garde-fous.|gavel barrier ok
+C1|a shortcoming|une lacune, un défaut|We are aware of our [shortcomings]N.|Nous sommes conscients de nos lacunes.|sam.sad nora.think
+C1|a by-product|un effet secondaire, un sous-produit|Confidence is a [by-product]n of training.|La confiance est un effet indirect de l'entraînement.|max.grin bag
+C1|hindsight|le recul (après coup)|With [hindsight]n, I would have waited.|Avec le recul, j'aurais attendu.|sam.think arrow-left
+C1|foresight|la prévoyance|She had the [foresight]n to save.|Elle a eu la prévoyance d'économiser.|nora.think^money bank
+C1|a crux|le cœur (du problème)|That is the [crux]n of the matter.|C'est le cœur du problème.|nora.point q
+C1|cohesion|la cohésion|The team lacks [cohesion]n.|L'équipe manque de cohésion.|max.mad ravi.mad
+C1|exempt from|exempté de|Students are [exempt from]a this tax.|Les étudiants sont exemptés de cette taxe.|kid !money school
+C1|retroactive|rétroactif|The new rule is not [retroactive]a.|La nouvelle règle n'est pas rétroactive.|gavel !arrow-left
+C1|a surplus|un excédent|The club ended the year with a [surplus]n.|Le club a fini l'année avec un excédent.|gym money arrow-up
+C1|earmark|affecter, réserver (des fonds)|The money is [earmarked]p for the roof.|L'argent est réservé au toit.|money house ravi.hammer

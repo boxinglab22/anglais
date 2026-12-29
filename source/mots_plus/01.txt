@@ -1,0 +1,233 @@
+# niveau|anglais|français|phrase [réponse]sorte|traduction|dessin
+@ gens
+B1|a stranger|un inconnu|A [stranger]n helped me with my bags.|Un inconnu m'a aidé avec mes sacs.|sam ravi.case
+B1|a relative|un membre de la famille|She has no [relatives]N in this country.|Elle n'a pas de famille dans ce pays.|webb ~ravi ~nora
+B1|a nephew|un neveu|My [nephew]n starts school in September.|Mon neveu entre à l'école en septembre.|kid school
+B1|a niece|une nièce|Her [niece]n wants to be a pilot.|Sa nièce veut être pilote.|kid^plane
+B1|a toddler|un tout-petit|A [toddler]n needs a lot of sleep.|Un tout-petit a besoin de beaucoup de sommeil.|kid.sleep
+B1|a teenager|un adolescent|He started boxing as a [teenager]n.|Il a commencé la boxe à l'adolescence.|kid.gloves
+B1|a widow|une veuve|The old [widow]n lives alone on the hill.|La vieille veuve vit seule sur la colline.|webb house mountain
+B1|be engaged|être fiancé|They are [engaged]a and will marry in May.|Ils sont fiancés et se marieront en mai.|sam nora heart
+B1|get divorced|divorcer|My parents [got divorced]d when I was ten.|Mes parents ont divorcé quand j'avais dix ans.|ravi.sad webb.sad !heart
+B1|raise a child|élever un enfant|It isn't easy to [raise a child]v alone.|Ce n'est pas facile d'élever un enfant seul.|nora kid
+B1|get along with|bien s'entendre avec|Do you [get along with]v your boss?|T'entends-tu bien avec ton patron ?|sam.grin webb.grin
+B1|have in common|avoir en commun|We [have]v a lot in common.|Nous avons beaucoup de choses en commun.|sam max heart
+B1|selfish|égoïste|He is too [selfish]a to share.|Il est trop égoïste pour partager.|sam.pizza kid.sad
+B1|shy|timide|She was too [shy]a to speak.|Elle était trop timide pour parler.|kid.worry nora"Hello"
+B1|stubborn|têtu|My father is as [stubborn]a as a mule.|Mon père est têtu comme une mule.|ravi.mad
+B1|clever|malin, intelligent|That was a [clever]a answer.|C'était une réponse intelligente.|kid.grin^lamp
+B1|rude|impoli|It's [rude]a to stare at people.|C'est impoli de fixer les gens.|sam webb.mad
+B1|reliable|fiable|He's a [reliable]a plumber: he always comes.|C'est un plombier fiable : il vient toujours.|ravi.hammer clock(8:00)
+B1|cheerful|gai, joyeux|She is always [cheerful]a, even on Mondays.|Elle est toujours gaie, même le lundi.|nora.grin cal(MON)
+B1|bossy|autoritaire|My older sister is very [bossy]a.|Ma grande sœur est très autoritaire.|webb.point kid.sad
+B1|gentle|doux|Be [gentle]a with the cat.|Sois doux avec le chat.|kid cat
+B1|lazy|paresseux|I felt [lazy]a and stayed in bed.|J'avais la flemme et je suis resté au lit.|sam.sleep sun
+B1|honest|honnête|An [honest]a man returned my wallet.|Un homme honnête m'a rendu mon portefeuille.|ravi money sam.grin
+B1|brave|courageux|It was [brave]a of her to speak.|C'était courageux de sa part de parler.|nora"…" judge
+B1|spoilt|gâté|Their children are not [spoilt]a at all.|Leurs enfants ne sont pas du tout gâtés.|kid.grin box
+B1|moody|lunatique|Teenagers can be [moody]a.|Les adolescents peuvent être lunatiques.|kid.mad
+B2|easy-going|facile à vivre|Our landlord is quite [easy-going]a.|Notre propriétaire est plutôt facile à vivre.|webb.grin chair sun
+B2|outgoing|sociable|She's [outgoing]a and makes friends quickly.|Elle est sociable et se fait vite des amis.|nora.wave sam ravi
+B2|narrow-minded|étroit d'esprit|He's too [narrow-minded]a to accept change.|Il est trop étroit d'esprit pour accepter le changement.|webb.mad !arrow
+B2|open-minded|ouvert d'esprit|Travel makes you more [open-minded]a.|Voyager rend plus ouvert d'esprit.|sam.case map
+B2|thoughtful|attentionné|It was [thoughtful]a of you to call.|C'était attentionné de ta part d'appeler.|nora.phone heart
+B2|ruthless|impitoyable|He is a [ruthless]a negotiator.|C'est un négociateur impitoyable.|webb.mad money
+B2|down-to-earth|qui a les pieds sur terre|The champion is surprisingly [down-to-earth]a.|Le champion a étonnamment les pieds sur terre.|max.grin table
+B2|self-confident|sûr de soi|You need to look [self-confident]a in court.|Il faut avoir l'air sûr de soi au tribunal.|nora.grin court
+B2|a bully|une brute, un harceleur|The school finally punished the [bully]n.|L'école a enfin puni le harceleur.|kid.mad kid.sad school
+B2|a sibling|un frère ou une sœur|I have three [siblings]N, two of them older.|J'ai trois frères et sœurs, dont deux plus âgés.|kid kid kid
+B2|a peer|un pair, quelqu'un du même âge|Teenagers listen more to their [peers]N.|Les adolescents écoutent davantage ceux de leur âge.|kid kid
+B2|an acquaintance|une connaissance|He's just an [acquaintance]n, not a friend.|C'est juste une connaissance, pas un ami.|sam.wave ravi
+B2|a role model|un modèle à suivre|My coach was a [role model]n for me.|Mon entraîneur était un modèle pour moi.|ravi kid.gloves
+B2|fall out with|se fâcher avec|I [fell out with]d my brother over money.|Je me suis fâché avec mon frère pour de l'argent.|sam.mad ravi.mad money
+B2|make up with|se réconcilier avec|She [made up with]d her sister at Christmas.|Elle s'est réconciliée avec sa sœur à Noël.|nora.grin webb.grin snow
+B2|look up to|admirer|Kids [look up to]v the older boxers.|Les enfants admirent les boxeurs plus âgés.|kid max.gloves
+B2|look down on|mépriser|He [looks down on]s people without money.|Il méprise les gens sans argent.|webb.mad sam.sad
+B2|let someone down|décevoir quelqu'un|Don't worry, I won't [let you down]v.|Ne t'inquiète pas, je ne te décevrai pas.|sam nora ok
+B2|take after|tenir de, ressembler à|She [takes after]s her grandmother.|Elle tient de sa grand-mère.|nora webb
+B2|bring together|réunir|The wedding [brought together]d the whole family.|Le mariage a réuni toute la famille.|ravi webb kid heart
+C1|a close-knit family|une famille soudée|They are a [close-knit]a family.|C'est une famille très soudée.|ravi nora kid heart
+C1|estranged|brouillé, séparé|He is [estranged]a from his father.|Il ne voit plus son père.|sam.sad ~ravi
+C1|gullible|naïf, crédule|She's so [gullible]a that she believed it.|Elle est si crédule qu'elle y a cru.|nora.wow sam.grin
+C1|stingy|radin|He's too [stingy]a to leave a tip.|Il est trop radin pour laisser un pourboire.|ravi.flat !money table
+C1|aloof|distant, froid|He seems [aloof]a, but he is only shy.|Il paraît distant, mais il est seulement timide.|sam.flat
+C1|candid|franc|Thank you for your [candid]a answer.|Merci pour votre réponse franche.|nora"…" webb
+C1|shrewd|perspicace, fin|She is a [shrewd]a investor.|C'est une investisseuse avisée.|webb.think building money
+C1|obnoxious|odieux|The guest was drunk and [obnoxious]a.|L'invité était ivre et odieux.|ravi.mad.cup webb.mad
+C1|resilient|qui résiste, qui rebondit|Children are more [resilient]a than we think.|Les enfants rebondissent mieux qu'on ne croit.|kid.grin rain
+C1|level-headed|posé, réfléchi|We need someone [level-headed]a for this job.|Il nous faut quelqu'un de posé pour ce travail.|nora fire
+C1|a bond|un lien|There is a strong [bond]n between them.|Il y a un lien fort entre eux.|sam max heart
+C1|a feud|une querelle de longue date|The family [feud]n lasted forty years.|La querelle de famille a duré quarante ans.|webb.mad ravi.mad
+C1|hit it off|sympathiser tout de suite|We [hit it off]d the first day.|Nous avons sympathisé dès le premier jour.|sam.grin nora.grin
+C1|give someone the cold shoulder|battre froid à quelqu'un|She [gave him the cold shoulder]d all evening.|Elle lui a battu froid toute la soirée.|nora.mad sam.sad
+@ corps et santé
+B1|the skin|la peau|The sun is bad for your [skin]n.|Le soleil est mauvais pour la peau.|sam sun
+B1|a bone|un os|The dog buried its [bone]n.|Le chien a enterré son os.|dog arrow-down
+B1|the lungs|les poumons|Smoking damages your [lungs]N.|Fumer abîme les poumons.|doctor.point !fire
+B1|the stomach|l'estomac, le ventre|I can't train on a full [stomach]n.|Je ne peux pas m'entraîner le ventre plein.|max.sad pizza
+B1|the throat|la gorge|Something is stuck in my [throat]n.|J'ai quelque chose de coincé dans la gorge.|sam.worry
+B1|a shoulder|une épaule|He carried the bag on his [shoulder]n.|Il portait le sac sur l'épaule.|ravi.box
+B1|an elbow|un coude|You can't use your [elbows]N in boxing.|On n'a pas le droit d'utiliser les coudes en boxe.|judge.stop max.gloves
+B1|a wrist|un poignet|She broke her [wrist]n in a fall.|Elle s'est cassé le poignet en tombant.|nora.sad.cast
+B1|a knee|un genou|My [knee]n hurts when it rains.|J'ai mal au genou quand il pleut.|ravi.sad rain
+B1|the chest|la poitrine|He felt a pain in his [chest]n.|Il a senti une douleur dans la poitrine.|ravi.sad heart doctor
+B1|a wound|une plaie|Clean the [wound]n with water first.|Nettoie d'abord la plaie avec de l'eau.|doctor max.sad water
+B1|a disease|une maladie|The [disease]n spread through the town.|La maladie s'est répandue dans la ville.|doctor.worry city
+B1|a treatment|un traitement|The [treatment]n lasts six weeks.|Le traitement dure six semaines.|doctor sam bed
+B1|a fever|de la fièvre|The baby has a high [fever]n.|Le bébé a beaucoup de fièvre.|kid.sad doctor
+B1|the flu|la grippe|Half the office has the [flu]n.|La moitié du bureau a la grippe.|sam.sad nora.sad desk
+B1|sneeze|éternuer|Dust makes me [sneeze]v.|La poussière me fait éternuer.|sam.sad box
+B1|swallow|avaler|It hurts when I [swallow]v.|J'ai mal quand j'avale.|sam.sad doctor
+B1|breathe|respirer|[Breathe]v slowly and count to ten.|Respire lentement et compte jusqu'à dix.|doctor.point max
+B1|an ambulance|une ambulance|The [ambulance]n came in five minutes.|L'ambulance est arrivée en cinq minutes.|car hospital
+B1|healthy|sain, en bonne santé|Walking keeps you [healthy]a.|Marcher maintient en bonne santé.|webb.walk sun
+B1|a diet|un régime|Max is on a strict [diet]n before the fight.|Max suit un régime strict avant le combat.|max !cake
+B1|be pregnant|être enceinte|My wife is six months [pregnant]a.|Ma femme est enceinte de six mois.|ravi nora.grin heart
+B1|a scar|une cicatrice|The cut left a small [scar]n.|La coupure a laissé une petite cicatrice.|max mirror
+B2|dizzy|qui a la tête qui tourne|I felt [dizzy]a after the punch.|J'avais la tête qui tournait après le coup.|max.sad ring
+B2|numb|engourdi|My fingers went [numb]a with cold.|Mes doigts se sont engourdis de froid.|sam.sad snow
+B2|contagious|contagieux|Stay home: it's [contagious]a.|Reste chez toi : c'est contagieux.|doctor.stop sam.sad
+B2|a symptom|un symptôme|The first [symptom]n is a cough.|Le premier symptôme est une toux.|sam.sad doctor
+B2|a blood test|une prise de sang|The [blood test]n was normal.|La prise de sang était normale.|doctor.paper ok
+B2|a stroke|un AVC|She had a [stroke]n last winter.|Elle a fait un AVC l'hiver dernier.|webb.sad hospital
+B2|a bandage|un bandage|The nurse changed my [bandage]n.|L'infirmière a changé mon bandage.|doctor max.cast
+B2|a pill|un comprimé|Take one [pill]n after dinner.|Prends un comprimé après le dîner.|doctor sam table
+B2|a dose|une dose|Never double the [dose]n.|Ne double jamais la dose.|doctor.stop sam
+B2|life-threatening|mortel, qui met la vie en danger|The injury is not [life-threatening]a.|La blessure ne met pas sa vie en danger.|doctor max.cast ok
+B2|be addicted to|être accro à|He is [addicted to]a his phone.|Il est accro à son téléphone.|sam.phone
+B2|a disability|un handicap|His [disability]n doesn't stop him from working.|Son handicap ne l'empêche pas de travailler.|ravi desk ok
+B2|well-being|le bien-être|Sleep is essential to our [well-being]n.|Le sommeil est essentiel à notre bien-être.|sam.sleep heart
+B2|get over|se remettre de|It took me weeks to [get over]v the flu.|Il m'a fallu des semaines pour me remettre de la grippe.|sam.grin sun bed
+B2|pass out|tomber dans les pommes|He [passed out]d in the heat.|Il est tombé dans les pommes à cause de la chaleur.|sam.sleep sun
+B2|come down with|tomber malade de|I think I'm [coming down with]g a cold.|Je crois que je couve un rhume.|sam.sad snow
+B2|cut down on|réduire sa consommation de|You should [cut down on]v coffee.|Tu devrais réduire le café.|doctor.stop coffee
+C1|a relapse|une rechute|She had a [relapse]n after two years.|Elle a fait une rechute au bout de deux ans.|nora.sad hospital
+C1|thorough|approfondi, minutieux|The doctor did a [thorough]a check.|Le médecin a fait un examen approfondi.|doctor.paper sam
+C1|frail|fragile, frêle|My grandmother is getting [frail]a.|Ma grand-mère devient fragile.|webb.sad chair
+C1|a sedentary life|une vie sédentaire|A [sedentary]a life is bad for the heart.|Une vie sédentaire est mauvaise pour le cœur.|sam chair tv heart
+C1|an outbreak|une flambée, un début d'épidémie|The [outbreak]n began in a small village.|L'épidémie a commencé dans un petit village.|doctor.worry house
+C1|be in remission|être en rémission|The cancer is [in remission]a.|Le cancer est en rémission.|doctor.grin nora.grin
+C1|a placebo|un placebo|Half the patients took a [placebo]n.|La moitié des patients ont pris un placebo.|doctor q
+C1|soreness|une douleur, une courbature|The [soreness]n will go away in two days.|La douleur passera en deux jours.|max.sad cal(-2_DAYS)
+C1|ease|soulager, atténuer|Heat will [ease]v the pain.|La chaleur atténuera la douleur.|doctor fire
+C1|impair|altérer, diminuer|Alcohol [impairs]s your judgement.|L'alcool altère le jugement.|sam.cup car
+@ nourriture
+B1|a recipe|une recette|This is my grandmother's [recipe]n.|C'est la recette de ma grand-mère.|webb.paper cake
+B1|an ingredient|un ingrédient|Mix all the [ingredients]N in a bowl.|Mélange tous les ingrédients dans un saladier.|ravi table milk
+B1|a meal|un repas|Breakfast is my favourite [meal]n.|Le petit-déjeuner est mon repas préféré.|sam table coffee
+B1|a dish|un plat|This [dish]n is too spicy for me.|Ce plat est trop épicé pour moi.|sam.sad pizza
+B1|raw|cru|Some people eat [raw]a fish.|Certaines personnes mangent du poisson cru.|ravi table
+B1|spicy|épicé|I love [spicy]a food.|J'adore la nourriture épicée.|sam.grin pizza fire
+B1|sour|acide, aigre|This lemon is really [sour]a.|Ce citron est vraiment acide.|kid.sad
+B1|bitter|amer|Black coffee tastes [bitter]a.|Le café noir a un goût amer.|sam.flat coffee
+B1|stale|rassis|The bread is [stale]a.|Le pain est rassis.|sam.sad table
+B1|ripe|mûr|These tomatoes aren't [ripe]a yet.|Ces tomates ne sont pas encore mûres.|ravi tree
+B1|boil|faire bouillir|[Boil]v the water for the pasta.|Fais bouillir l'eau pour les pâtes.|ravi water fire
+B1|fry|faire frire|She [fried]d two eggs.|Elle a fait frire deux œufs.|nora fire table
+B1|bake|cuire au four|We [baked]d bread every Sunday.|Nous faisions du pain tous les dimanches.|webb fire cal(SUN)
+B1|peel|éplucher|Can you [peel]v the potatoes?|Peux-tu éplucher les pommes de terre ?|ravi"Can_you?" sam
+B1|pour|verser|He [poured]d me a glass of water.|Il m'a versé un verre d'eau.|ravi sam water
+B1|taste|avoir le goût de, goûter|This soup [tastes]s good.|Cette soupe a bon goût.|sam.grin table
+B1|be starving|mourir de faim|I'm [starving]a: let's eat.|Je meurs de faim : mangeons.|sam.sad pizza
+B1|be thirsty|avoir soif|Running makes me [thirsty]a.|Courir me donne soif.|max.run water
+B1|a snack|un en-cas|I need a [snack]n before training.|Il me faut un en-cas avant l'entraînement.|max pizza
+B1|a starter|une entrée|We shared a [starter]n.|Nous avons partagé une entrée.|sam nora table
+B1|leftovers|les restes|We ate the [leftovers]N the next day.|Nous avons mangé les restes le lendemain.|sam pizza box
+B1|homemade|fait maison|She sells [homemade]a jam.|Elle vend de la confiture maison.|webb shop
+B2|tender|tendre|The meat was [tender]a and juicy.|La viande était tendre et juteuse.|ravi.grin table
+B2|a flavour|un goût, un parfum|Which [flavour]n do you prefer?|Quel parfum préfères-tu ?|kid.think cake
+B2|a treat|un petit plaisir|Chocolate is my Friday [treat]n.|Le chocolat est mon petit plaisir du vendredi.|nora.grin cal(FRI)
+B2|an appetite|un appétit|Boxing gives you an [appetite]n.|La boxe donne de l'appétit.|max.grin pizza
+B2|chew|mâcher|[Chew]v slowly.|Mâche lentement.|webb.point kid.pizza
+B2|stir|remuer|[Stir]v the sauce for ten minutes.|Remue la sauce pendant dix minutes.|ravi fire clock(NOW)
+B2|a pinch of|une pincée de|Add a [pinch of]n salt.|Ajoute une pincée de sel.|ravi table
+B2|nutritious|nourrissant|Beans are cheap and [nutritious]a.|Les haricots sont bon marché et nourrissants.|table ok
+B2|go off|se gâter, tourner|The milk has [gone off]p.|Le lait a tourné.|sam.sad milk
+B2|eat out|manger au restaurant|We rarely [eat out]v on weekdays.|Nous mangeons rarement au restaurant en semaine.|sam nora pizza moon
+B2|a bite to eat|un morceau à manger|Let's grab a [bite]n to eat.|Allons manger un morceau.|sam ravi pizza
+C1|greasy|gras|The chips were cold and [greasy]a.|Les frites étaient froides et grasses.|sam.sad table
+C1|bland|fade|The soup is a bit [bland]a.|La soupe est un peu fade.|sam.flat table
+C1|savoury|salé|Do you prefer sweet or [savoury]a pancakes?|Préfères-tu les crêpes sucrées ou salées ?|kid.think table
+C1|mouth-watering|appétissant|A [mouth-watering]a smell came from the kitchen.|Une odeur appétissante venait de la cuisine.|sam.grin door pizza
+C1|an acquired taste|un goût qui s'acquiert|Blue cheese is an [acquired taste]n.|Le fromage bleu, il faut apprendre à l'aimer.|kid.sad table
+C1|crave|avoir une envie folle de|I always [crave]v sugar at night.|J'ai toujours une envie folle de sucre le soir.|sam^cake moon
+@ nature et temps
+B1|a storm|un orage, une tempête|The [storm]n lasted all night.|L'orage a duré toute la nuit.|house rain moon
+B1|thunder|le tonnerre|The dog is afraid of [thunder]n.|Le chien a peur du tonnerre.|dog rain
+B1|fog|le brouillard|The airport closed because of [fog]n.|L'aéroport a fermé à cause du brouillard.|plane cloud
+B1|a flood|une inondation|The [flood]n destroyed forty homes.|L'inondation a détruit quarante maisons.|water house
+B1|a drought|une sécheresse|After the [drought]n, nothing grew.|Après la sécheresse, rien ne poussait.|ravi.sad ~tree sun
+B1|a heatwave|une canicule|Drink water during the [heatwave]n.|Bois de l'eau pendant la canicule.|doctor.point sun water
+B1|a breeze|une brise|There's a nice [breeze]n by the sea.|Il y a une brise agréable au bord de la mer.|nora.grin water cloud
+B1|damp|humide|The walls of the flat are [damp]a.|Les murs de l'appartement sont humides.|wall rain
+B1|a shore|un rivage|We walked along the [shore]n.|Nous avons marché le long du rivage.|sam.walk nora.walk water
+B1|a wave|une vague|A huge [wave]n hit the boat.|Une énorme vague a frappé le bateau.|boat water
+B1|the tide|la marée|The [tide]n is going out.|La marée descend.|water arrow-down
+B1|a cliff|une falaise|The house stands on a [cliff]n.|La maison est sur une falaise.|house mountain water
+B1|a field|un champ|Cows were eating in the [field]n.|Des vaches mangeaient dans le champ.|tree sun milk
+B1|a hill|une colline|The village is on top of the [hill]n.|Le village est au sommet de la colline.|house mountain
+B1|a stream|un ruisseau|The kids play in the [stream]n.|Les enfants jouent dans le ruisseau.|kid water tree
+B1|the soil|la terre, le sol|The [soil]n here is rich.|La terre est riche ici.|ravi tree
+B1|a seed|une graine|Plant the [seeds]N in March.|Plante les graines en mars.|ravi cal(MARCH) tree
+B1|a branch|une branche|A [branch]n fell on the car.|Une branche est tombée sur la voiture.|tree arrow-down car
+B1|wildlife|la faune sauvage|The park protects the local [wildlife]n.|Le parc protège la faune locale.|lion tree
+B2|a landscape|un paysage|The [landscape]n is beautiful in autumn.|Le paysage est magnifique en automne.|mountain tree sun
+B2|a species|une espèce|This [species]n of bird is very rare.|Cette espèce d'oiseau est très rare.|tree q
+B2|endangered|en voie de disparition|Lions are an [endangered]a species in some regions.|Les lions sont une espèce menacée dans certaines régions.|~lion lion
+B2|a habitat|un habitat naturel|The road destroyed their [habitat]n.|La route a détruit leur habitat.|car tree
+B2|pollution|la pollution|[Pollution]n kills thousands of fish.|La pollution tue des milliers de poissons.|city cloud water
+B2|global warming|le réchauffement climatique|[Global warming]n affects farmers first.|Le réchauffement climatique touche d'abord les agriculteurs.|sun arrow-up ravi.sad
+B2|renewable energy|l'énergie renouvelable|Wind is a [renewable]a source of energy.|Le vent est une source d'énergie renouvelable.|lamp cloud sun
+B2|waste|les déchets, le gaspillage|We must reduce plastic [waste]n.|Nous devons réduire les déchets plastiques.|box arrow-down
+B2|harmless|inoffensif|Don't worry, this spider is [harmless]a.|Ne t'inquiète pas, cette araignée est inoffensive.|sam.worry ok
+B2|harmful|nocif|Too much sun is [harmful]a.|Trop de soleil est nocif.|sam.sad sun
+B2|run out of|ne plus avoir de|One day we will [run out of]v oil.|Un jour, nous n'aurons plus de pétrole.|car ~fire
+B2|mild|doux, modéré|We had a [mild]a winter this year.|Nous avons eu un hiver doux cette année.|tree sun house
+B2|chilly|frisquet|It's a bit [chilly]a this evening.|Il fait un peu frisquet ce soir.|nora coat moon
+B2|scenery|le décor, les paysages|The [scenery]n from the train is stunning.|Le paysage vu du train est magnifique.|train mountain
+C1|scarce|rare, insuffisant|Water is [scarce]a in the desert.|L'eau est rare dans le désert.|~water sun
+C1|deplete|épuiser|We are [depleting]g our natural resources.|Nous épuisons nos ressources naturelles.|~tree ~water arrow-down
+C1|a sustainable solution|une solution durable|We need a [sustainable]a solution.|Il nous faut une solution durable.|tree ok
+C1|barren|aride, stérile|Nothing grows on this [barren]a land.|Rien ne pousse sur cette terre aride.|!tree sun
+C1|a carbon footprint|une empreinte carbone|Flying increases your [carbon footprint]n.|Prendre l'avion augmente ton empreinte carbone.|plane cloud arrow-up
+C1|thrive|prospérer, s'épanouir|These plants [thrive]v in the shade.|Ces plantes s'épanouissent à l'ombre.|tree ok
+C1|wither|se faner, dépérir|The flowers [withered]d in the heat.|Les fleurs ont fané avec la chaleur.|~tree sun
+C1|preserve|préserver|The law [preserves]s old forests.|La loi préserve les vieilles forêts.|gavel tree tree
+C1|a drizzle|une bruine|A light [drizzle]n fell all morning.|Une légère bruine est tombée toute la matinée.|nora.umbrella rain
+@ ville et transports
+B1|a pavement|un trottoir|Walk on the [pavement]n, not on the road.|Marche sur le trottoir, pas sur la route.|sam.walk car
+B1|traffic lights|les feux tricolores|Turn right at the [traffic lights]N.|Tourne à droite aux feux.|car arrow
+B1|a crossroads|un carrefour|The accident happened at the [crossroads]n.|L'accident a eu lieu au carrefour.|car car(red)
+B1|rush hour|l'heure de pointe|I avoid the metro at [rush hour]n.|J'évite le métro à l'heure de pointe.|train sam nora ravi clock(8:00)
+B1|a suburb|une banlieue|They moved to a quiet [suburb]n.|Ils ont déménagé dans une banlieue calme.|house tree house
+B1|downtown|au centre-ville|The office is [downtown]r, near the bank.|Le bureau est au centre-ville, près de la banque.|city bank
+B1|a car park|un parking|The [car park]n is full on Saturdays.|Le parking est complet le samedi.|car car car
+B1|a lorry|un camion|A [lorry]n blocked the road.|Un camion bloquait la route.|bus barrier
+B1|a fare|le prix d'un trajet|The bus [fare]n has gone up again.|Le prix du ticket de bus a encore augmenté.|bus money arrow-up
+B1|a platform|un quai|The train leaves from [platform]n two.|Le train part du quai numéro deux.|train sam.case
+B1|petrol|l'essence|We ran out of [petrol]n on the motorway.|Nous sommes tombés en panne d'essence sur l'autoroute.|sam.sad car
+B1|a tyre|un pneu|I have a flat [tyre]n.|J'ai un pneu à plat.|sam.sad car
+B1|a driving licence|un permis de conduire|He lost his [driving licence]n for speeding.|Il a perdu son permis pour excès de vitesse.|sam.sad !car
+B1|get on the bus|monter dans le bus|Hurry, [get on]v the bus!|Dépêche-toi, monte dans le bus !|sam.run bus
+B1|get off the train|descendre du train|I [got off]d at the wrong station.|Je suis descendu à la mauvaise gare.|sam.wow station
+B1|on time|à l'heure|The train arrived [on time]r.|Le train est arrivé à l'heure.|train clock(NOW) ok
+B1|abroad|à l'étranger|She has lived [abroad]r for ten years.|Elle vit à l'étranger depuis dix ans.|nora.case plane
+B1|a landmark|un monument, un repère|The tower is the city's main [landmark]n.|La tour est le principal monument de la ville.|building city
+B2|a pedestrian|un piéton|The driver stopped for the [pedestrian]n.|Le conducteur s'est arrêté pour le piéton.|car sam.walk
+B2|a bypass|une rocade|The new [bypass]n avoids the town centre.|La nouvelle rocade évite le centre-ville.|map car city
+B2|a shortcut|un raccourci|I know a [shortcut]n through the park.|Je connais un raccourci par le parc.|ravi.point tree
+B2|a neighbourhood|un quartier|This [neighbourhood]n is very lively.|Ce quartier est très vivant.|house shop music
+B2|lively|animé|The square is [lively]a in summer.|La place est animée en été.|sam nora ravi music
+B2|crowded|bondé|The beach was too [crowded]a.|La plage était trop bondée.|sam nora ravi max water
+B2|the outskirts|la périphérie|We live on the [outskirts]N of town.|Nous habitons en périphérie de la ville.|house tree city
+B2|a vehicle|un véhicule|No [vehicles]N are allowed here.|Aucun véhicule n'est autorisé ici.|!car sign(STOP)
+B2|a passer-by|un passant|A [passer-by]n called the police.|Un passant a appelé la police.|sam.phone thief
+B2|drop off|déposer|I'll [drop you off]v at school.|Je te dépose à l'école.|ravi car kid school
+B2|pick up|aller chercher|Can you [pick me up]v at six?|Peux-tu venir me chercher à six heures ?|nora.phone car clock(6:00)
+B2|set off|se mettre en route|We [set off]d before sunrise.|Nous nous sommes mis en route avant le lever du soleil.|sam.case car moon
+B2|hold up|retarder|The strike [held up]d every train.|La grève a retardé tous les trains.|train clock(NOW) ravi.mad
+C1|a thoroughfare|une grande artère|This is the main [thoroughfare]n of the city.|C'est l'artère principale de la ville.|city car bus
+C1|urban sprawl|l'étalement urbain|[Urban sprawl]n is eating up farmland.|L'étalement urbain grignote les terres agricoles.|house house house tree
+C1|gentrification|l'embourgeoisement d'un quartier|[Gentrification]n pushes poorer tenants out.|L'embourgeoisement chasse les locataires les plus pauvres.|shop arrow-up ~sam.case
+C1|congested|embouteillé|The centre is [congested]a every evening.|Le centre est embouteillé tous les soirs.|car bus car
+C1|a hub|une plaque tournante|The station is a major transport [hub]n.|La gare est une grande plaque tournante des transports.|station train bus

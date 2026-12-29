@@ -1,0 +1,338 @@
+@bite
+s: dog sam.wow
+2 The dog [bit] me last week. = Le chien m'a mordu la semaine dernière. # last week @ dog sam.sad
+3 He has [bitten] his tongue. = Il s'est mordu la langue. # has @ sam.wow pizza
+1 Does your cat [bite]? = Ton chat mord-il ? # Does @ nora.worry"Does_it?" cat
++2 The fish [bit] at dawn yesterday. = Les poissons ont mordu à l'aube hier. # yesterday @ ravi boat sun
+3 I was [bitten] by a spider. = J'ai été mordu par une araignée. # was @ sam.wow bed
+1 Don't [bite] your nails. = Ne te ronge pas les ongles. # Don't @ webb.stop kid.worry
+2 She [bit] into the apple an hour ago. = Elle a croqué la pomme il y a une heure. # an hour ago @ nora tree
+3 The snake had [bitten] twice. = Le serpent avait mordu deux fois. # had @ ravi.wow tree
+1 The cold can really [bite] in January. = Le froid peut vraiment mordre en janvier. # can @ sam.sad snow
+2 The new taxes [bit] hard in 2012. = Les nouveaux impôts ont fait mal en 2012. # in 2012 @ ~money sam.sad
+t: That dog [bites]. / That dog [bit] a boy yesterday. / That dog has [bitten] a boy. = Ce chien mord. / Ce chien a mordu un garçon hier. / Ce chien a mordu un garçon.
+@blow
+s: tree cloud
+2 The wind [blew] all night last night. = Le vent a soufflé toute la nuit dernière. # last night @ tree cloud moon
+3 The storm has [blown] the roof off. = La tempête a emporté le toit. # has @ house(hole) rain
+1 You must [blow] out the candles. = Tu dois souffler les bougies. # must @ kid.grin cake
++2 The referee [blew] his whistle at noon last Sunday. = L'arbitre a sifflé à midi dimanche dernier. # last Sunday @ judge clock(12:00)
+3 My hat was [blown] into the river. = Mon chapeau s'est envolé dans la rivière. # was @ sam.wow water
+1 A cold wind [blows] in winter. / blow:S / blowing:i = Un vent froid souffle en hiver. # A cold wind @ tree snow
+2 He [blew] his chance two years ago. = Il a gâché sa chance il y a deux ans. # two years ago @ sam.sad ~trophy
+3 A fuse has [blown]. = Un fusible a sauté. # has @ !lamp ravi
+1 Don't [blow] on the fire. = Ne souffle pas sur le feu. # Don't @ nora.stop fire
+2 They [blew] up the old bridge in 1944. = Ils ont fait sauter le vieux pont en 1944. # in 1944 @ fire water
+t: The wind [blows] hard. / The wind [blew] hard yesterday. / The wind has [blown] hard all day. = Le vent souffle fort. / Le vent a soufflé fort hier. / Le vent a soufflé fort toute la journée.
+@burn
+s: fire pizza
+2 I [burnt] the dinner last night. = J'ai brûlé le dîner hier soir. # last night @ sam.wow pizza fire
+3 She has [burnt] her hand. = Elle s'est brûlé la main. # has @ nora.sad fire
+1 Dry wood [burns] well. / burn:S / burning:i = Le bois sec brûle bien. # Dry wood @ fire tree
++2 The old theatre [burnt] down in 1980. = Le vieux théâtre a brûlé en 1980. # in 1980 @ house fire
+3 The letters were [burnt]. = Les lettres ont été brûlées. # were @ letter fire
+1 You can [burn] a lot of calories with boxing. = On peut brûler beaucoup de calories avec la boxe. # can @ max.gloves bag fire
+2 We [burnt] all our wood last winter. = Nous avons brûlé tout notre bois l'hiver dernier. # last winter @ fire snow
+3 The cake has [burnt]. = Le gâteau a brûlé. # has @ cake nora.sad
+1 Don't [burn] your bridges. = Ne coupe pas les ponts. # Don't @ nora.stop sam
+2 The sun [burnt] his back last July. = Le soleil lui a brûlé le dos en juillet dernier. # last July @ sam.sad sun water
+t: The toast [burns]. / The toast [burnt] this morning. / The toast has [burnt]. = Le pain grillé brûle. / Le pain grillé a brûlé ce matin. / Le pain grillé a brûlé.
+@dream
+s: sam.sleep moon
+2 I [dreamt] about the sea last night. = J'ai rêvé de la mer la nuit dernière. # last night @ sam.sleep water moon
+3 She has always [dreamt] of a house here. = Elle a toujours rêvé d'une maison ici. # has @ nora.think^house
+1 Do dogs [dream]? = Les chiens rêvent-ils ? # Do @ kid"Do_they?" dog
++2 The boy [dreamt] of being a pilot when he was six. = Le garçon rêvait d'être pilote quand il avait six ans. # when he was six @ kid.think^plane
+3 I've never [dreamt] of winning. = Je n'ai jamais rêvé de gagner. # 've @ max.think^trophy
+1 I wouldn't [dream] of it. = Je n'y songerais même pas. # wouldn't @ webb.stop
+2 He [dreamt] up this plan last summer. = Il a imaginé ce plan l'été dernier. # last summer @ sam.think^lamp map
+3 They had [dreamt] of this day. = Ils avaient rêvé de ce jour. # had @ sam.grin nora.grin heart
+1 Don't [dream] your life away. = Ne passe pas ta vie à rêver. # Don't @ ravi.point sam.sleep
+2 Nora [dreamt] in English two nights ago. = Nora a rêvé en anglais il y a deux nuits. # two nights ago @ nora.sleep flag
+t: I [dream] every night. / I [dreamt] about you last night. / I have [dreamt] about it. = Je rêve toutes les nuits. / J'ai rêvé de toi la nuit dernière. / J'en ai rêvé.
+@learn
+s: kid.book lamp
+2 We [learnt] a lot at the course last week. = Nous avons beaucoup appris au stage la semaine dernière. # last week @ sam.book school
+3 Have you [learnt] your lines? = As-tu appris ton texte ? # Have @ nora"Have_you?" sam.paper
+1 It's never too late to [learn]. = Il n'est jamais trop tard pour apprendre. # to @ webb.book school
++2 The boy [learnt] to swim last summer. = Le garçon a appris à nager l'été dernier. # last summer @ kid.grin water
+3 I've [learnt] from my mistakes. = J'ai appris de mes erreurs. # 've @ sam.think paper(torn)
+1 You must [learn] to wait. = Tu dois apprendre à attendre. # must @ webb.point kid.sad clock(NOW)
+2 She [learnt] the news from a friend two days ago. = Elle a appris la nouvelle par une amie il y a deux jours. # two days ago @ nora.wow phone
+3 He had [learnt] the code by heart. = Il avait appris le code par cœur. # had @ sam door(12) heart
+1 Children [learn] languages quickly. = Les enfants apprennent vite les langues. # Children @ kid.grin flag
+2 I [learnt] to box when I was fifteen. = J'ai appris à boxer quand j'avais quinze ans. # when I was fifteen @ kid.gloves bag
+t: He [learns] fast. / He [learnt] the song yesterday. / He has [learnt] the song. = Il apprend vite. / Il a appris la chanson hier. / Il a appris la chanson.
+@deal
+s: nora paper desk
+2 We [dealt] with the leak yesterday. = Nous nous sommes occupés de la fuite hier. # yesterday @ ravi house(hole)
+3 She has [dealt] with worse clients. = Elle a eu affaire à des clients pires que ça. # has @ nora.flat webb.mad
+1 I can't [deal] with this now. = Je ne peux pas m'occuper de ça maintenant. # can't @ sam.stop paper
++2 The court [dealt] with the case last Monday. = Le tribunal a traité l'affaire lundi dernier. # last Monday @ court gavel
+3 The matter was [dealt] with quickly. = L'affaire a été réglée rapidement. # was @ paper ok clock(NOW)
+1 This chapter [deals] with leases. / deal:S / dealing:i = Ce chapitre traite des baux. # This chapter @ book house
+2 He [dealt] the cards two minutes ago. = Il a distribué les cartes il y a deux minutes. # two minutes ago @ sam table paper
+3 Have you ever [dealt] with a strike? = As-tu déjà eu à gérer une grève ? # Have @ webb"Ever?" ravi.mad
+1 Who will [deal] with the bank? = Qui s'occupera de la banque ? # will @ nora"Who?" bank
+2 My father [dealt] in old furniture in the eighties. = Mon père faisait commerce de vieux meubles dans les années quatre-vingt. # in the eighties @ ravi.money chair table
+t: She [deals] with complaints. / She [dealt] with a complaint yesterday. / She has [dealt] with the complaint. = Elle s'occupe des réclamations. / Elle s'est occupée d'une réclamation hier. / Elle s'est occupée de la réclamation.
+@dig
+s: ravi arrow-down tree
+2 The dog [dug] a hole in the garden yesterday. = Le chien a creusé un trou dans le jardin hier. # yesterday @ dog tree arrow-down
+3 They have [dug] up the road again. = Ils ont encore creusé la route. # have @ barrier ravi.hammer car
+1 We need to [dig] deeper. = Il faut creuser plus profond. # to @ ravi.point arrow-down
++2 The workers [dug] for two days last week. = Les ouvriers ont creusé pendant deux jours la semaine dernière. # last week @ ravi.hammer wall
+3 A tunnel was [dug] under the wall. = Un tunnel a été creusé sous le mur. # was @ wall arrow-down thief
+1 Don't [dig] here: there are cables. = Ne creuse pas ici : il y a des câbles. # Don't @ ravi.stop barrier
+2 She [dug] out her old photos last night. = Elle a ressorti ses vieilles photos hier soir. # last night @ nora.grin box paper
+3 He has [dug] his own grave. = Il a creusé sa propre tombe. # has @ sam.sad arrow-down
+1 Can you [dig] a hole for the tree? = Peux-tu creuser un trou pour l'arbre ? # Can @ webb"Can_you?" ravi tree
+2 They [dug] these wells in 1870. = Ils ont creusé ces puits en 1870. # in 1870 @ water arrow-down
+t: He [digs] the garden. / He [dug] the garden last Sunday. / He has [dug] the garden. = Il bêche le jardin. / Il a bêché le jardin dimanche dernier. / Il a bêché le jardin.
+@feed
+s: nora cat milk
+2 I [fed] the cat an hour ago. = J'ai nourri le chat il y a une heure. # an hour ago @ sam cat milk
+3 Have you [fed] the baby? = As-tu nourri le bébé ? # Have @ nora"Have_you?" sam kid
+1 Please don't [feed] the lions. = Ne nourrissez pas les lions, s'il vous plaît. # don't @ sign(STOP) lion
++2 The neighbour [fed] our fish last summer. = Le voisin a nourri nos poissons l'été dernier. # last summer @ ravi water sun
+3 The dog hasn't been [fed] yet. = Le chien n'a pas encore été nourri. # been @ dog sam.wow
+1 This job can't [feed] a family. = Ce travail ne peut pas nourrir une famille. # can't @ ravi.sad kid ~money
+2 One cow [fed] the whole village in 1920. = Une seule vache nourrissait tout le village en 1920. # in 1920 @ milk house house
+3 We have [fed] the data into the system. = Nous avons entré les données dans le système. # have @ nora desk paper
+1 It's time to [feed] the kids. = Il est temps de faire manger les enfants. # to @ ravi.pizza kid clock(12:00)
+2 The rain [fed] the river last week. = La pluie a alimenté la rivière la semaine dernière. # last week @ water rain
+t: She [feeds] the birds. / She [fed] the birds yesterday. / She has [fed] the birds. = Elle nourrit les oiseaux. / Elle a nourri les oiseaux hier. / Elle a nourri les oiseaux.
+@forgive
+s: nora sam.sad heart
+2 She [forgave] him two years ago. = Elle lui a pardonné il y a deux ans. # two years ago @ nora sam.sad heart
+3 I have [forgiven] you. = Je t'ai pardonné. # have @ nora.grin sam
+1 I can't [forgive] a lie. = Je ne peux pas pardonner un mensonge. # can't @ webb.mad sam.sad
++2 The bank [forgave] the debt in 2010. = La banque a effacé la dette en 2010. # in 2010 @ bank ~money
+3 Has he [forgiven] his brother? = A-t-il pardonné à son frère ? # Has @ nora"Has_he?" ravi sam.sad
+1 Please [forgive] the delay. = Veuillez excuser le retard. # Please @ sam.sad clock(NOW) letter
+2 My mother [forgave] everyone at the wedding last June. = Ma mère a pardonné à tout le monde au mariage en juin dernier. # last June @ webb.grin heart
+3 They were never [forgiven]. = On ne leur a jamais pardonné. # were @ sam.sad webb.mad
+1 It's hard to [forgive] yourself. = C'est difficile de se pardonner à soi-même. # to @ sam.sad mirror
+2 He [forgave] me when I explained last night. = Il m'a pardonné quand je me suis expliqué hier soir. # last night @ max sam"…" moon
+t: He [forgives] easily. / He [forgave] her yesterday. / He has [forgiven] her. = Il pardonne facilement. / Il lui a pardonné hier. / Il lui a pardonné.
+@freeze
+s: water snow
+2 The lake [froze] last January. = Le lac a gelé en janvier dernier. # last January @ water snow
+3 The pipes have [frozen]. = Les tuyaux ont gelé. # have @ ravi.sad house snow
+1 Water doesn't [freeze] at ten degrees. = L'eau ne gèle pas à dix degrés. # doesn't @ water sun
++2 The screen [froze] during the call yesterday. = L'écran s'est figé pendant l'appel hier. # yesterday @ tv nora.wow
+3 His account was [frozen]. = Son compte a été bloqué. # was @ bank !money sam.wow
+1 You can [freeze] the leftovers. = Tu peux congeler les restes. # can @ nora.point box pizza
+2 I [froze] when I saw the lion in 2015. = Je me suis figé en voyant le lion en 2015. # in 2015 @ sam.wow lion
+3 They had [frozen] all salaries. = Ils avaient gelé tous les salaires. # had @ webb.stop money
+1 We'll [freeze] without a fire. = Nous allons geler sans feu. # 'll @ sam.sad nora.sad !fire snow
+2 The ground [froze] two nights ago. = Le sol a gelé il y a deux nuits. # two nights ago @ tree snow moon
+t: The road [freezes]. / The road [froze] last night. / The road has [frozen]. = La route gèle. / La route a gelé la nuit dernière. / La route a gelé.
+@light
+s: nora fire
+2 She [lit] a candle last night. = Elle a allumé une bougie hier soir. # last night @ nora lamp moon
+3 Who has [lit] the fire? = Qui a allumé le feu ? # has @ webb"Who?" fire
+1 We can't [light] a fire here. = Nous ne pouvons pas faire de feu ici. # can't @ ravi.stop !fire tree
++2 The moon [lit] the path two nights ago. = La lune éclairait le chemin il y a deux nuits. # two nights ago @ moon tree sam.walk
+3 The stairs are badly [lit]. = L'escalier est mal éclairé. # are @ !lamp nora.worry
+1 One lamp doesn't [light] the whole room. = Une seule lampe n'éclaire pas toute la pièce. # doesn't @ lamp sam
+2 His face [lit] up when he saw her last Sunday. = Son visage s'est illuminé quand il l'a vue dimanche dernier. # last Sunday @ sam.grin nora heart
+3 They had [lit] the oven too early. = Ils avaient allumé le four trop tôt. # had @ ravi.wow fire pizza
+1 Can you [light] the candles? = Peux-tu allumer les bougies ? # Can @ nora"Can_you?" cake
+2 Fireworks [lit] the sky last July. = Des feux d'artifice ont illuminé le ciel en juillet dernier. # last July @ kid.wow city moon
+t: He [lights] the fire. / He [lit] the fire an hour ago. / He has [lit] the fire. = Il allume le feu. / Il a allumé le feu il y a une heure. / Il a allumé le feu.
+@quit
+s: sam.box.walk building
+2 He [quit] his job last month. = Il a quitté son travail le mois dernier. # last month @ sam.box building
+3 She has [quit] smoking. = Elle a arrêté de fumer. # has @ nora.grin !fire
+1 Don't [quit] now. = N'abandonne pas maintenant. # Don't @ ravi.point max.sad ring
++2 The manager [quit] without notice last week. = Le directeur a démissionné sans préavis la semaine dernière. # last week @ webb.walk.case building
+3 I have never [quit] a fight. = Je n'ai jamais abandonné un combat. # have @ max.gloves ring
+1 I want to [quit] this game. = Je veux arrêter ce jeu. # to @ sam.flat table
+2 They [quit] the club two years ago. = Ils ont quitté le club il y a deux ans. # two years ago @ kid.sad gym
+3 Has the coach [quit]? = Le coach a-t-il démissionné ? # Has @ max"Has_he?" ~ravi
+1 You should [quit] while you are ahead. = Tu devrais t'arrêter tant que tu gagnes. # should @ nora.point sam.grin money
+2 Sam [quit] school when he was sixteen. = Sam a quitté l'école quand il avait seize ans. # when he was sixteen @ sam.walk school
+t: People [quit] every year. / Two people [quit] last year. / Two people have [quit]. = Des gens démissionnent chaque année. / Deux personnes ont démissionné l'an dernier. / Deux personnes ont démissionné.
+@shine
+s: sun water
+2 The sun [shone] all day yesterday. = Le soleil a brillé toute la journée hier. # yesterday @ sun tree house
+3 The moon has [shone] all night. = La lune a brillé toute la nuit. # has @ moon house
+1 Gold doesn't always [shine]. = L'or ne brille pas toujours. # doesn't @ crown trophy
++2 The young player [shone] in the final last Saturday. = Le jeune joueur a brillé en finale samedi dernier. # last Saturday @ kid.grin trophy
+3 His eyes had [shone] with joy. = Ses yeux avaient brillé de joie. # had @ sam.grin heart
+1 The sun will [shine] tomorrow. = Le soleil brillera demain. # will @ sun cal(TOMORROW)
+2 A light [shone] in the window last night. = Une lumière brillait à la fenêtre hier soir. # last night @ window moon
+3 She has always [shone] at school. = Elle a toujours brillé à l'école. # has @ kid.grin school trophy
+1 Stars [shine] brighter in the country. = Les étoiles brillent plus à la campagne. # Stars @ moon tree mountain
+2 The floor [shone] after the cleaning last Friday. = Le sol brillait après le ménage vendredi dernier. # last Friday @ nora.grin door ok
+t: The sun [shines]. / The sun [shone] yesterday. / The sun has [shone] all week. = Le soleil brille. / Le soleil a brillé hier. / Le soleil a brillé toute la semaine.
+@sink
+s: boat arrow-down water
+2 The ship [sank] in 1912. = Le navire a coulé en 1912. # in 1912 @ boat arrow-down water
+3 The boat has [sunk]. = Le bateau a coulé. # has @ ~boat water
+1 Wood doesn't [sink]. = Le bois ne coule pas. # doesn't @ box water
++2 The company [sank] into debt last year. = L'entreprise s'est enfoncée dans les dettes l'an dernier. # last year @ building arrow-down ~money
+3 The house had [sunk] ten centimetres. = La maison s'était enfoncée de dix centimètres. # had @ house arrow-down
+1 The boat will [sink] if we don't move. = Le bateau va couler si nous ne bougeons pas. # will @ sam.worry boat water
+2 My heart [sank] when I read the letter two days ago. = Mon cœur s'est serré en lisant la lettre il y a deux jours. # two days ago @ sam.sad letter
+3 They have [sunk] all their money into the shop. = Ils ont englouti tout leur argent dans la boutique. # have @ sam.worry ~money shop
+1 It's starting to [sink] in. = Je commence à réaliser. # to @ nora.think
+2 The sun [sank] behind the hills an hour ago. = Le soleil a disparu derrière les collines il y a une heure. # an hour ago @ sun mountain
+t: Stones [sink]. / The stone [sank] two minutes ago. / The stone has [sunk]. = Les pierres coulent. / La pierre a coulé il y a deux minutes. / La pierre a coulé.
+@smell
+s: nora pizza
+2 The room [smelt] of paint last week. = La pièce sentait la peinture la semaine dernière. # last week @ ravi.paint door
+3 I have never [smelt] anything so good. = Je n'ai jamais rien senti d'aussi bon. # have @ sam.grin pizza
+1 I can [smell] smoke. = Je sens de la fumée. # can @ nora.worry fire
++2 The dog [smelt] the food an hour ago. = Le chien a senti la nourriture il y a une heure. # an hour ago @ dog pizza
+3 She had [smelt] the gas in time. = Elle avait senti le gaz à temps. # had @ nora.wow door
+1 This milk [smells] bad. / smell:S / smelling:i = Ce lait sent mauvais. # This milk @ sam.sad milk
+2 The house [smelt] of coffee when we arrived yesterday. = La maison sentait le café quand nous sommes arrivés hier. # yesterday @ house coffee
+3 Have you [smelt] this flower? = As-tu senti cette fleur ? # Have @ webb"Have_you?" tree nora
+1 Cats [smell] fear. = Les chats sentent la peur. # Cats @ cat sam.worry
+2 His coat [smelt] of rain last night. = Son manteau sentait la pluie hier soir. # last night @ coat rain
+t: It [smells] good. / It [smelt] good last night. / It has always [smelt] good here. = Ça sent bon. / Ça sentait bon hier soir. / Ça a toujours senti bon ici.
+@spread
+s: ravi map arrow
+2 The fire [spread] to the roof last night. = Le feu s'est propagé au toit hier soir. # last night @ house fire
+3 The news has [spread] fast. = La nouvelle s'est vite répandue. # has @ nora"…" sam.wow ravi.wow
+1 Don't [spread] rumours. = Ne répands pas de rumeurs. # Don't @ webb.stop sam"…"
++2 The butter [spread] easily yesterday. = Le beurre s'étalait facilement hier. # yesterday @ ravi table sun
+3 The cost was [spread] over two years. = Le coût a été étalé sur deux ans. # was @ money cal(2_ANS)
+1 You can [spread] the payments. = Vous pouvez étaler les paiements. # can @ webb money money money
+2 The virus [spread] quickly in 2020. = Le virus s'est propagé rapidement en 2020. # in 2020 @ doctor.worry city
+3 The kids have [spread] their toys everywhere. = Les enfants ont étalé leurs jouets partout. # have @ kid.grin box box
+1 Fire [spreads] quickly in dry weather. / spread:S / spreading:i = Le feu se propage vite par temps sec. # Fire @ fire tree sun
+2 She [spread] the map on the table an hour ago. = Elle a étalé la carte sur la table il y a une heure. # an hour ago @ nora map table
+t: He [spreads] jam on his bread. / He [spread] jam on his bread yesterday. / He has [spread] jam on his bread. = Il étale de la confiture sur son pain. / Il a étalé de la confiture sur son pain hier. / Il a étalé de la confiture sur son pain.
+@split
+s: sam pizza nora
+2 We [split] the bill last night. = Nous avons partagé l'addition hier soir. # last night @ sam.money nora.money pizza
+3 They have [split] up. = Ils se sont séparés. # have @ sam.sad nora.sad !heart
+1 Let's [split] the cost. = Partageons les frais. # Let's @ sam.money ravi.money
++2 The party [split] in two in 1993. = Le parti s'est scindé en deux en 1993. # in 1993 @ webb arrow-left arrow ravi
+3 The flat has been [split] into two rooms. = L'appartement a été divisé en deux pièces. # been @ door(1) door(2) wall
+1 I don't want to [split] the group. = Je ne veux pas diviser le groupe. # to @ nora.stop sam max ravi
+2 The judge [split] the costs last Tuesday. = Le juge a partagé les frais mardi dernier. # last Tuesday @ judge money
+3 His trousers have [split]! = Son pantalon a craqué ! # have @ sam.wow
+1 Wood [splits] easily in winter. / split:S / splitting:i = Le bois se fend facilement en hiver. # Wood @ ravi tree snow
+2 The band [split] up two years ago. = Le groupe s'est séparé il y a deux ans. # two years ago @ !music sam.sad
+t: We [split] the rent. / We [split] the rent last year. / We have [split] the rent. = Nous partageons le loyer. / Nous avons partagé le loyer l'an dernier. / Nous avons partagé le loyer.
+@spell
+s: kid paper
+2 They [spelt] my name wrong last week. = Ils ont mal écrit mon nom la semaine dernière. # last week @ sam.mad letter
+3 She has [spelt] it correctly. = Elle l'a écrit correctement. # has @ kid.grin paper ok
+1 How do you [spell] your name? = Comment s'écrit ton nom ? # do @ judge"How?" sam
++2 The boy [spelt] every word yesterday. = Le garçon a épelé tous les mots hier. # yesterday @ kid.grin school
+3 This word is [spelt] with two Ls. = Ce mot s'écrit avec deux L. # is @ book kid.think
+1 I can't [spell] this word. = Je ne sais pas écrire ce mot. # can't @ sam.sad paper q
+2 He [spelt] out the rules last Monday. = Il a clairement expliqué les règles lundi dernier. # last Monday @ ravi.point paper
+3 You have [spelt] Leeds with one E. = Tu as écrit Leeds avec un seul E. # have @ nora.point paper
+1 That could [spell] trouble. = Ça pourrait annoncer des ennuis. # could @ webb.worry letter
+2 The report [spelt] disaster in 2008. = Le rapport annonçait la catastrophe en 2008. # in 2008 @ paper arrow-down
+t: He [spells] badly. / He [spelt] it badly yesterday. / He has [spelt] it badly. = Il écrit avec des fautes. / Il l'a mal écrit hier. / Il l'a mal écrit.
+@spill
+s: sam.wow coffee
+2 I [spilt] coffee on the contract yesterday. = J'ai renversé du café sur le contrat hier. # yesterday @ sam.wow coffee paper
+3 Someone has [spilt] milk on the floor. = Quelqu'un a renversé du lait par terre. # has @ webb.mad milk arrow-down
+1 Don't [spill] your tea. = Ne renverse pas ton thé. # Don't @ nora.point kid tea
++2 The waiter [spilt] wine on my coat last night. = Le serveur a renversé du vin sur mon manteau hier soir. # last night @ ravi.wow coat
+3 Oil was [spilt] into the sea. = Du pétrole a été déversé dans la mer. # was @ boat water
+1 Try not to [spill] anything. = Essaie de ne rien renverser. # to @ webb.point kid.cup
+2 The crowd [spilt] onto the street after the match last Sunday. = La foule s'est déversée dans la rue après le match dimanche dernier. # last Sunday @ sam max ravi city
+3 He has [spilt] the secret. = Il a révélé le secret. # has @ sam"Oops!" nora.wow
+1 Kids always [spill] things. = Les enfants renversent toujours tout. # always @ kid milk arrow-down
+2 She [spilt] paint on the stairs two days ago. = Elle a renversé de la peinture dans l'escalier il y a deux jours. # two days ago @ nora.wow paint
+t: He [spills] his drink. / He [spilt] his drink last night. / He has [spilt] his drink. = Il renverse son verre. / Il a renversé son verre hier soir. / Il a renversé son verre.
+@spoil
+s: sam.sad cake rain
+2 The rain [spoilt] our picnic last Sunday. = La pluie a gâché notre pique-nique dimanche dernier. # last Sunday @ sam.sad pizza rain
+3 You have [spoilt] the surprise! = Tu as gâché la surprise ! # have @ nora.mad kid box
+1 Don't [spoil] the end of the film. = Ne gâche pas la fin du film. # Don't @ nora.stop sam tv
++2 The noise [spoilt] the evening last night. = Le bruit a gâché la soirée hier. # last night @ webb.mad music
+3 Their son is completely [spoilt]. = Leur fils est complètement gâté. # is @ kid.mad crown
+1 Milk [spoils] quickly in summer. / spoil:S / spoiling:i = Le lait tourne vite en été. # Milk @ milk sun
+2 My grandparents [spoilt] me when I was small. = Mes grands-parents me gâtaient quand j'étais petit. # when I was small @ webb.gift kid.grin
+3 One mistake has [spoilt] everything. = Une seule erreur a tout gâché. # has @ sam.sad paper(torn)
+1 I don't want to [spoil] your day. = Je ne veux pas gâcher ta journée. # to @ sam.sad nora sun
+2 A fight [spoilt] the wedding two years ago. = Une bagarre a gâché le mariage il y a deux ans. # two years ago @ max.mad ravi.mad cake
+t: She [spoils] her dog. / She [spoilt] her dog last Christmas. / She has [spoilt] her dog. = Elle gâte son chien. / Elle a gâté son chien à Noël dernier. / Elle a gâté son chien.
+@swear
+s: sam judge book
+2 The witness [swore] to tell the truth yesterday. = Le témoin a juré de dire la vérité hier. # yesterday @ sam judge book
+3 He has [sworn] to come back. = Il a juré de revenir. # has @ max.wave plane
+1 Don't [swear] in front of the kids. = Ne dis pas de gros mots devant les enfants. # Don't @ webb.stop sam.mad kid
++2 The driver [swore] at us last night. = Le conducteur nous a insultés hier soir. # last night @ ravi.mad car sam.wow
+3 I could have [sworn] I locked the door. = J'aurais juré avoir fermé la porte à clé. # have @ sam.think door key
+1 I [swear] it's true. / swears:s / swearing:i = Je jure que c'est vrai. # I @ sam.stop heart
+2 She [swore] never to return when she left in 1999. = Elle a juré de ne jamais revenir en partant en 1999. # in 1999 @ nora.mad.case house
+3 The new judge was [sworn] in. = Le nouveau juge a prêté serment. # was @ judge book court
+1 Can you [swear] to that? = Peux-tu le jurer ? # Can @ judge"Can_you?" sam.worry
+2 They [swore] to stay friends in 2005. = Ils ont juré de rester amis en 2005. # in 2005 @ kid kid heart
+t: He [swears] a lot. / He [swore] a lot last night. / He has [sworn] never to do it again. = Il jure beaucoup. / Il a beaucoup juré hier soir. / Il a juré de ne plus recommencer.
+@sweep
+s: webb door
+2 Nora [swept] the floor yesterday. = Nora a balayé le sol hier. # yesterday @ nora door ok
+3 Have you [swept] the stairs? = As-tu balayé l'escalier ? # Have @ webb"Have_you?" sam.flat
+1 You must [sweep] the shop every evening. = Tu dois balayer la boutique tous les soirs. # must @ webb.point shop moon
++2 The flood [swept] the car away last winter. = L'inondation a emporté la voiture l'hiver dernier. # last winter @ water ~car rain
+3 The party has [swept] to victory. = Le parti a remporté une victoire écrasante. # has @ webb.grin trophy
+1 Don't [sweep] the problem under the carpet. = Ne cache pas le problème. # Don't @ nora.stop paper
+2 A cold wind [swept] through the town two nights ago. = Un vent froid a balayé la ville il y a deux nuits. # two nights ago @ city snow moon
+3 The path had been [swept]. = L'allée avait été balayée. # been @ tree house ok
+1 I [sweep] the gym after training. / sweeps:s / sweeping:i = Je balaie la salle après l'entraînement. # I @ max gym
+2 The police [swept] the area an hour ago. = La police a passé la zone au peigne fin il y a une heure. # an hour ago @ judge map city
+t: He [sweeps] the yard. / He [swept] the yard last Sunday. / He has [swept] the yard. = Il balaie la cour. / Il a balayé la cour dimanche dernier. / Il a balayé la cour.
+@swing
+s: kid tree
+2 Max [swung] at him and missed last night. = Max a essayé de le frapper et l'a raté hier soir. # last night @ max.gloves ravi.wow ring
+3 The door has [swung] open. = La porte s'est ouverte d'un coup. # has @ door sam.wow
+1 The bag shouldn't [swing] so much. = Le sac ne devrait pas se balancer autant. # shouldn't @ bag max.gloves
++2 The monkey [swung] from the tree yesterday. = Le singe se balançait à l'arbre hier. # yesterday @ tree kid.wow
+3 Public opinion had [swung] against him. = L'opinion publique s'était retournée contre lui. # had @ sam.sad webb.mad ravi.mad
+1 His mood can [swing] in a second. = Son humeur peut changer en une seconde. # can @ sam.grin arrow sam.mad
+2 The girl [swung] her bag as she walked last Monday. = La fille balançait son sac en marchant lundi dernier. # last Monday @ nora.walk.case tree
+3 The vote has [swung] in our favour. = Le vote a basculé en notre faveur. # has @ sign(VOTE) ok
+1 Try to [swing] your arms. = Essaie de balancer les bras. # to @ ravi.point max.run
+2 The gate [swung] in the wind two nights ago. = Le portail battait au vent il y a deux nuits. # two nights ago @ barrier tree moon
+t: The lamp [swings]. / The lamp [swung] during the storm last night. / The lamp has [swung] all night. = La lampe se balance. / La lampe s'est balancée pendant la tempête hier soir. / La lampe s'est balancée toute la nuit.
+@tear
+s: sam.mad paper(torn)
+2 He [tore] up the contract last week. = Il a déchiré le contrat la semaine dernière. # last week @ webb.mad paper(torn)
+3 I have [torn] my jacket. = J'ai déchiré ma veste. # have @ sam.wow coat
+1 Be careful, it can [tear] easily. = Attention, ça peut se déchirer facilement. # can @ nora.worry paper
++2 The boxer [tore] a muscle two days ago. = Le boxeur s'est déchiré un muscle il y a deux jours. # two days ago @ max.sad.cast doctor
+3 The page was [torn] out of the book. = La page a été arrachée du livre. # was @ paper(torn) book
+1 Don't [tear] the paper. = Ne déchire pas le papier. # Don't @ nora.stop kid paper
+2 They [tore] down the old cinema in 2003. = Ils ont démoli le vieux cinéma en 2003. # in 2003 @ ravi.hammer ~building
+3 She is [torn] between two jobs. = Elle est tiraillée entre deux emplois. # is @ nora.think building shop
+1 Cats [tear] the sofa to pieces. = Les chats mettent le canapé en pièces. # Cats @ cat bed webb.mad
+2 The dog [tore] my letter open yesterday. = Le chien a déchiré ma lettre hier. # yesterday @ dog letter sam.wow
+t: She [tears] the envelope. / She [tore] the envelope an hour ago. / She has [torn] the envelope. = Elle déchire l'enveloppe. / Elle a déchiré l'enveloppe il y a une heure. / Elle a déchiré l'enveloppe.
+@bend
+s: ravi arrow-down
+2 He [bent] down to tie his shoes a minute ago. = Il s'est baissé pour lacer ses chaussures il y a une minute. # a minute ago @ max arrow-down
+3 The key has [bent]. = La clé s'est tordue. # has @ sam.wow key
+1 I can't [bend] my knee. = Je n'arrive pas à plier le genou. # can't @ max.sad doctor
++2 The road [bent] to the left in the old days. = La route tournait à gauche autrefois. # in the old days @ map arrow-left tree
+3 The rules were [bent] for him. = On a assoupli les règles pour lui. # were @ judge sam.grin book
+1 You must [bend] your legs. = Tu dois plier les jambes. # must @ ravi.point max.gloves
+2 The tree [bent] in the wind last night. = L'arbre pliait sous le vent hier soir. # last night @ tree cloud moon
+3 She has [bent] over backwards to help. = Elle s'est mise en quatre pour aider. # has @ nora.box sam heart
+1 Metal [bends] when it is hot. / bend:S / bending:i = Le métal se plie quand il est chaud. # Metal @ ravi.hammer fire
+2 The nurse [bent] over the child last Monday. = L'infirmière s'est penchée sur l'enfant lundi dernier. # last Monday @ doctor kid.sleep
+t: He [bends] the rules. / He [bent] the rules last year. / He has [bent] the rules. = Il contourne les règles. / Il a contourné les règles l'an dernier. / Il a contourné les règles.
+@bet
+s: ravi money ring
+2 I [bet] ten pounds on Max last Saturday. = J'ai parié dix livres sur Max samedi dernier. # last Saturday @ sam.money max.gloves
+3 He has [bet] his house. = Il a parié sa maison. # has @ ravi.worry house
+1 Don't [bet] on it. = N'y compte pas trop. # Don't @ nora.stop sam.money
++2 The old man [bet] every week in the sixties. = Le vieil homme pariait toutes les semaines dans les années soixante. # in the sixties @ ravi.money cal(1965)
+3 We've never [bet] on a fight. = Nous n'avons jamais parié sur un combat. # 've @ sam.flat ring !money
+1 I [bet] she's late again. / bets:s / betting:i = Je parie qu'elle est encore en retard. # I @ webb clock(9:00) ~nora
+2 They [bet] against the euro in 2011. = Ils ont parié contre l'euro en 2011. # in 2011 @ bank arrow-down
+3 How much had you [bet]? = Combien avais-tu parié ? # had @ nora.wow"How_much?" sam.sad
+1 You can't [bet] more than fifty. = Tu ne peux pas parier plus de cinquante. # can't @ judge.stop money
+2 She [bet] me a coffee yesterday. = Elle m'a parié un café hier. # yesterday @ nora.grin coffee sam
+t: He [bets] on horses. / He [bet] on a horse last week. / He has [bet] on the wrong horse. = Il parie sur les chevaux. / Il a parié sur un cheval la semaine dernière. / Il a parié sur le mauvais cheval.

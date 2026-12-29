@@ -1,0 +1,230 @@
+@ maison et objets
+B1|a shelf|une étagère|Put the books back on the [shelf]n.|Remets les livres sur l'étagère.|book book sam
+B1|a drawer|un tiroir|The scissors are in the top [drawer]n.|Les ciseaux sont dans le tiroir du haut.|desk nora
+B1|a cupboard|un placard|The glasses are in the [cupboard]n.|Les verres sont dans le placard.|box tea nora.point
+B1|a curtain|un rideau|Draw the [curtains]N: the sun is in my eyes.|Ferme les rideaux : j'ai le soleil dans les yeux.|window sun
+B1|a carpet|un tapis, une moquette|The cat ruined the [carpet]n.|Le chat a abîmé le tapis.|cat house
+B1|a pillow|un oreiller|I can't sleep without my own [pillow]n.|Je ne peux pas dormir sans mon oreiller.|bed sam.sleep
+B1|a sheet|un drap|We change the [sheets]N every Saturday.|Nous changeons les draps tous les samedis.|bed cal(SAT)
+B1|a towel|une serviette|Bring a [towel]n to the gym.|Apporte une serviette à la salle.|max gym
+B1|a tap|un robinet|The kitchen [tap]n drips all night.|Le robinet de la cuisine goutte toute la nuit.|water moon sam.mad
+B1|a sink|un évier|Leave the plates in the [sink]n.|Laisse les assiettes dans l'évier.|water table
+B1|an oven|un four|The [oven]n is still hot.|Le four est encore chaud.|fire pizza
+B1|a fridge|un réfrigérateur|There is nothing in the [fridge]n.|Il n'y a rien dans le frigo.|sam.sad ~milk ~pizza
+B1|a frying pan|une poêle|Heat some oil in a [frying pan]n.|Fais chauffer de l'huile dans une poêle.|fire ravi
+B1|a bin|une poubelle|Throw it in the [bin]n.|Jette-le à la poubelle.|box paper(torn)
+B1|a plug|une prise (fiche électrique)|This [plug]n doesn't fit English sockets.|Cette fiche ne va pas dans les prises anglaises.|lamp sam.sad
+B1|a tool|un outil|Every plumber has his own [tools]N.|Chaque plombier a ses propres outils.|ravi.hammer box
+B1|a nail|un clou, un ongle|He hit the [nail]n and missed.|Il a tapé sur le clou et l'a raté.|ravi.hammer
+B1|a ladder|une échelle|Hold the [ladder]n while I climb.|Tiens l'échelle pendant que je monte.|sam wall ravi
+B1|a rope|une corde|They tied the boat with a [rope]n.|Ils ont attaché le bateau avec une corde.|boat sam
+B1|a bucket|un seau|Put a [bucket]n under the leak.|Mets un seau sous la fuite.|water house(hole)
+B1|a broom|un balai|Pass me the [broom]n, please.|Passe-moi le balai, s'il te plaît.|webb cat
+B1|a chimney|une cheminée|Smoke came out of the [chimney]n.|De la fumée sortait de la cheminée.|house cloud fire
+B1|a basement|un sous-sol|The boxing club is in the [basement]n.|Le club de boxe est au sous-sol.|building arrow-down max.gloves
+B1|an attic|un grenier|We found old letters in the [attic]n.|Nous avons trouvé de vieilles lettres au grenier.|house letter arrow-up
+B1|a fence|une clôture|The dog jumped over the [fence]n.|Le chien a sauté par-dessus la clôture.|dog barrier
+B1|sweep|balayer|He [sweeps]s the shop floor every evening.|Il balaie le sol de la boutique tous les soirs.|ravi shop moon
+B1|tidy up|ranger|Please [tidy up]v before dinner.|Range avant le dîner, s'il te plaît.|webb.point kid box
+B1|iron|repasser|Can you [iron]v this shirt for me?|Peux-tu me repasser cette chemise ?|sam coat nora
+B1|leak|fuir (eau)|The roof [leaks]s when it rains.|Le toit fuit quand il pleut.|house(hole) rain
+B1|lock|fermer à clé|Don't forget to [lock]v the door.|N'oublie pas de fermer la porte à clé.|door sam.key
+B1|unlock|déverrouiller|She [unlocked]d the door with an old key.|Elle a déverrouillé la porte avec une vieille clé.|nora.key door
+B1|switch off|éteindre (appareil)|[Switch off]v the lamp before you go.|Éteins la lampe avant de partir.|sam lamp door
+B1|a cosy room|une pièce douillette|The living room is small but [cosy]a.|Le salon est petit mais douillet.|chair lamp fire
+B1|messy|en désordre|His desk is always [messy]a.|Son bureau est toujours en désordre.|desk paper paper tea
+B2|furnished|meublé|They rent [furnished]a flats to students.|Ils louent des appartements meublés à des étudiants.|bed table chair
+B2|spacious|spacieux|The new office is bright and [spacious]a.|Le nouveau bureau est lumineux et spacieux.|desk window sun
+B2|cramped|exigu|Four people live in this [cramped]a studio.|Quatre personnes vivent dans ce studio exigu.|sam nora kid bed
+B2|insulation|l'isolation|Good [insulation]n halves your heating bill.|Une bonne isolation divise la facture de chauffage par deux.|house snow fire
+B2|mould|la moisissure|There is [mould]n behind the wardrobe.|Il y a de la moisissure derrière l'armoire.|wall nora.mad
+B2|a pipe|un tuyau|A [pipe]n burst during the night.|Un tuyau a éclaté pendant la nuit.|water house moon
+B2|a fuse|un fusible|The [fuse]n has blown again.|Le fusible a encore sauté.|~lamp sam.mad
+B2|a tile|un carreau, une tuile|Two [tiles]N fell off the roof.|Deux tuiles sont tombées du toit.|house arrow-down
+B2|a landing|un palier|Your parcel is on the [landing]n.|Ton colis est sur le palier.|door box
+B2|declutter|désencombrer|We need to [declutter]v the garage.|Il faut désencombrer le garage.|box box car
+B2|plug in|brancher|Have you [plugged in]p the phone?|As-tu branché le téléphone ?|phone lamp
+B2|wear out|s'user|The stairs have [worn out]p my knees.|Les escaliers m'ont usé les genoux.|ravi.sad building
+B2|put up shelves|poser des étagères|He [put up]d three shelves in an hour.|Il a posé trois étagères en une heure.|ravi.hammer book
+C1|dilapidated|délabré|They bought a [dilapidated]a farmhouse.|Ils ont acheté une ferme délabrée.|house(hole) tree
+C1|refurbish|remettre à neuf|The hotel was [refurbished]p last year.|L'hôtel a été remis à neuf l'an dernier.|building ravi.hammer
+C1|a fixture|un équipement fixe|The bath is a [fixture]n, so it stays.|La baignoire est un équipement fixe, donc elle reste.|water house
+C1|clutter|le bazar, l'encombrement|I can't think in all this [clutter]n.|Je ne peux pas réfléchir dans tout ce bazar.|sam.worry box box paper
+C1|spotless|impeccable|The kitchen was [spotless]a.|La cuisine était impeccable.|table nora.grin ok
+@ vêtements et apparence
+B1|a sleeve|une manche|Roll up your [sleeve]n, please.|Remontez votre manche, s'il vous plaît.|doctor.point sam
+B1|a belt|une ceinture|The champion showed his [belt]n to the crowd.|Le champion a montré sa ceinture au public.|max.grin trophy
+B1|a scarf|une écharpe|Take a [scarf]n, it's cold.|Prends une écharpe, il fait froid.|nora coat snow
+B1|gloves|des gants|My boxing [gloves]N are too small.|Mes gants de boxe sont trop petits.|max.gloves
+B1|a suit|un costume|He wore a grey [suit]n to court.|Il portait un costume gris au tribunal.|ravi court
+B1|a pocket|une poche|The key was in my [pocket]n all along.|La clé était dans ma poche depuis le début.|sam.key
+B1|a size|une taille|Do you have this in a bigger [size]n?|L'avez-vous dans une taille plus grande ?|sam coat shop
+B1|try on|essayer (un vêtement)|Can I [try on]v these shoes?|Puis-je essayer ces chaussures ?|nora shop
+B1|get dressed|s'habiller|He [got dressed]d in the dark.|Il s'est habillé dans le noir.|sam moon coat
+B1|take off|enlever|[Take off]v your shoes at the door.|Enlève tes chaussures à la porte.|webb.point door kid
+B1|suit|bien aller à|That colour [suits]s you.|Cette couleur te va bien.|nora.grin mirror
+B1|loose|ample, lâche|I wear [loose]a clothes to train.|Je porte des vêtements amples pour m'entraîner.|max
+B1|tight|serré|These jeans are too [tight]a.|Ce jean est trop serré.|sam.sad mirror
+B1|bald|chauve|My uncle has been [bald]a since thirty.|Mon oncle est chauve depuis ses trente ans.|ravi mirror
+B1|a beard|une barbe|He has grown a [beard]n.|Il s'est laissé pousser la barbe.|sam mirror
+B1|wrinkled|ridé, froissé|Your shirt is [wrinkled]a.|Ta chemise est froissée.|sam coat
+B1|slim|mince|He is tall and [slim]a.|Il est grand et mince.|sam mirror
+B2|scruffy|négligé|He looked [scruffy]a after the trip.|Il avait l'air négligé après le voyage.|sam.sad.case
+B2|elegant|élégant|She wore an [elegant]a black dress.|Elle portait une robe noire élégante.|nora.grin mirror
+B2|outdated|démodé, dépassé|The software is slow and [outdated]a.|Le logiciel est lent et dépassé.|desk clock(NOW) sam.mad
+B2|dress up|se mettre sur son trente et un|Do we have to [dress up]v for the gala?|Faut-il bien s'habiller pour le gala ?|nora mirror ring
+B2|match|être assorti à|Your tie doesn't [match]v your shirt.|Ta cravate n'est pas assortie à ta chemise.|webb.point sam mirror
+C1|threadbare|usé jusqu'à la corde|He wore the same [threadbare]a coat every winter.|Il portait tous les hivers le même manteau usé jusqu'à la corde.|ravi coat snow
+C1|well-groomed|soigné|Candidates should look [well-groomed]a.|Les candidats doivent avoir une allure soignée.|sam.grin mirror desk
+@ temps et quantité
+B1|a decade|une décennie|Prices have doubled in a [decade]n.|Les prix ont doublé en une décennie.|money arrow-up cal(2015)
+B1|a century|un siècle|The bridge is over a [century]n old.|Le pont a plus d'un siècle.|city cal(1900)
+B1|a fortnight|une quinzaine de jours|We're away for a [fortnight]n.|Nous partons quinze jours.|nora.case cal(14)
+B1|nowadays|de nos jours|[Nowadays]r, everyone has a phone.|De nos jours, tout le monde a un téléphone.|sam.phone nora.phone
+B1|recently|récemment|I haven't seen him [recently]r.|Je ne l'ai pas vu récemment.|sam.think ~ravi
+B1|eventually|finalement, au bout du compte|We [eventually]r found the house.|Nous avons fini par trouver la maison.|sam.grin map house
+B1|suddenly|soudain|[Suddenly]r, the lights went out.|Soudain, les lumières se sont éteintes.|~lamp sam.wow
+B1|immediately|immédiatement|Call me [immediately]r if he wakes up.|Appelle-moi immédiatement s'il se réveille.|nora.phone sam.sleep
+B1|rarely|rarement|She [rarely]r talks about herself.|Elle parle rarement d'elle.|nora
+B1|hardly ever|presque jamais|We [hardly ever]r go to the cinema.|Nous n'allons presque jamais au cinéma.|sam nora tv
+B1|once|une fois|I have met her only [once]r.|Je ne l'ai rencontrée qu'une fois.|sam nora cal(1)
+B1|twice|deux fois|He trains [twice]r a day.|Il s'entraîne deux fois par jour.|max.gloves sun moon
+B1|a dozen|une douzaine|She bought a [dozen]n eggs.|Elle a acheté une douzaine d'œufs.|nora shop
+B1|a couple of|deux ou trois, quelques|I'll be ready in a [couple]n of minutes.|Je serai prêt dans deux minutes.|nora clock(NOW)
+B1|plenty of|beaucoup de|Don't rush, we have [plenty]n of time.|Ne te presse pas, nous avons largement le temps.|sam.wave clock(NOW)
+B1|half|la moitié|I've only read [half]n of the book.|Je n'ai lu que la moitié du livre.|sam.book
+B1|enough|assez|Is there [enough]r milk?|Y a-t-il assez de lait ?|milk kid
+B1|almost|presque|We're [almost]r there.|Nous sommes presque arrivés.|car house
+B2|a while|un moment|It's been a [while]n since we last met.|Ça fait un moment qu'on ne s'est pas vus.|sam nora cal(2024)
+B2|overnight|du jour au lendemain, pendant la nuit|She became famous [overnight]r.|Elle est devenue célèbre du jour au lendemain.|nora.grin moon sun
+B2|in the meantime|en attendant|The lift is broken; use the stairs [in the meantime]r.|L'ascenseur est en panne ; en attendant, prenez l'escalier.|building sam.walk
+B2|sooner or later|tôt ou tard|He'll find out [sooner or later]r.|Il l'apprendra tôt ou tard.|sam.think clock(NOW)
+B2|for good|pour de bon|They left the city [for good]r.|Ils ont quitté la ville pour de bon.|sam.case nora.case city
+B2|prior to|avant (soutenu)|Read the contract [prior to]r the meeting.|Lisez le contrat avant la réunion.|paper desk clock(9:00)
+B2|the former|le premier (des deux)|Of the two flats, I prefer [the former]n.|Des deux appartements, je préfère le premier.|door(1) door(2)
+B2|a handful of|une poignée de|Only a [handful]n of people came.|Seule une poignée de gens est venue.|sam nora ravi
+B2|the majority|la majorité|The [majority]n of tenants agree.|La majorité des locataires est d'accord.|sam nora ravi ok
+B2|roughly|environ, à peu près|The house costs [roughly]r the same.|La maison coûte à peu près pareil.|house money
+B2|barely|à peine|I [barely]r slept last night.|J'ai à peine dormi la nuit dernière.|sam.sad moon bed
+B2|scarcely|à peine, guère|There was [scarcely]r any food left.|Il ne restait presque plus rien à manger.|table ~pizza
+B2|a shortage|une pénurie|There's a [shortage]n of nurses.|Il y a une pénurie d'infirmières.|~doctor hospital
+B2|exceed|dépasser|Rents must not [exceed]v this limit.|Les loyers ne doivent pas dépasser cette limite.|money arrow-up barrier
+C1|a glut|une surabondance|A [glut]n of oil pushed prices down.|Une surabondance de pétrole a fait baisser les prix.|money arrow-down
+C1|dwindle|diminuer peu à peu|The crowd [dwindled]d as night fell.|La foule s'est clairsemée à la tombée de la nuit.|sam ~nora ~ravi moon
+C1|a stint|une période (dans un poste)|He did a short [stint]n in the army.|Il a passé une courte période dans l'armée.|ravi cal(2010)
+C1|the upshot|le résultat final|The [upshot]n is that we're moving.|Le résultat, c'est que nous déménageons.|sam.box nora.box
+C1|henceforth|désormais (soutenu)|[Henceforth]r, all visits must be booked.|Désormais, toute visite doit être réservée.|door cal(NOW)
+C1|a myriad of|une myriade de|There is a [myriad]n of reasons.|Il y a une myriade de raisons.|sam.think q q
+C1|in due course|en temps voulu|You'll get a reply [in due course]r.|Vous recevrez une réponse en temps voulu.|letter cal(LATER)
+@ école et savoir
+B1|a pupil|un élève|There are thirty [pupils]N in the class.|Il y a trente élèves dans la classe.|kid kid school
+B1|a degree|un diplôme universitaire|She has a [degree]n in law.|Elle a un diplôme de droit.|nora.paper book
+B1|a mark|une note|He got a good [mark]n in maths.|Il a eu une bonne note en maths.|kid.grin paper
+B1|homework|les devoirs|I have too much [homework]n tonight.|J'ai trop de devoirs ce soir.|kid.sad book desk
+B1|revise|réviser|I must [revise]v for the exam.|Je dois réviser pour l'examen.|sam.book desk
+B1|fail an exam|rater un examen|She [failed]d her driving test twice.|Elle a raté son permis deux fois.|nora.sad car
+B1|pass an exam|réussir un examen|I'm sure you'll [pass]v.|Je suis sûr que tu réussiras.|sam.grin paper ok
+B1|sit an exam|passer un examen|We [sit]v the exam in September.|Nous passons l'examen en septembre.|sam desk cal(SEPT)
+B1|knowledge|les connaissances|His [knowledge]n of history is impressive.|Ses connaissances en histoire sont impressionnantes.|webb book castle
+B1|a skill|une compétence|Listening is a [skill]n you can learn.|Écouter est une compétence qui s'apprend.|sam nora"…"
+B1|a subject|une matière, un sujet|Biology was my favourite [subject]n.|La biologie était ma matière préférée.|kid.grin book
+B1|by heart|par cœur|Learn these three forms [by heart]r.|Apprends ces trois formes par cœur.|sam.think book heart
+B1|look up a word|chercher un mot (dans un dictionnaire)|[Look it up]v in the dictionary.|Cherche-le dans le dictionnaire.|sam.book q
+B1|handwriting|l'écriture à la main|I can't read the doctor's [handwriting]n.|Je n'arrive pas à lire l'écriture du médecin.|sam.think paper doctor
+B1|a mistake|une erreur|Everyone makes [mistakes]N at first.|Tout le monde fait des erreurs au début.|kid.sad paper
+B1|improve|améliorer, s'améliorer|My English has [improved]p a lot.|Mon anglais s'est beaucoup amélioré.|sam.grin arrow-up book
+B2|a scholarship|une bourse d'études|She won a [scholarship]n to Oxford.|Elle a obtenu une bourse pour Oxford.|nora.grin school money
+B2|a curriculum|un programme scolaire|Boxing is not on the [curriculum]n.|La boxe n'est pas au programme.|school !max.gloves
+B2|a lecture|un cours magistral|The [lecture]n lasted two hours.|Le cours magistral a duré deux heures.|webb"…" kid.sleep
+B2|a scholar|un érudit, un chercheur|He is a respected [scholar]n of law.|C'est un juriste érudit et respecté.|webb.book.glasses
+B2|literacy|l'alphabétisation|[Literacy]n rates have risen since 1950.|L'alphabétisation a progressé depuis 1950.|book arrow-up
+B2|drop out|abandonner ses études|He [dropped out]d of university.|Il a abandonné l'université.|sam.walk school
+B2|catch up|rattraper son retard|I need to [catch up]v on my work.|Je dois rattraper mon retard dans mon travail.|sam.run desk
+B2|insight|un éclairage, une compréhension fine|The book gives real [insight]n into prison life.|Le livre éclaire vraiment la vie en prison.|book lamp
+B2|grasp|saisir, comprendre|I didn't [grasp]v what he meant.|Je n'ai pas saisi ce qu'il voulait dire.|sam.think q
+B2|demanding|exigeant|It's a [demanding]a course.|C'est une formation exigeante.|sam.worry book book
+B2|gifted|doué|She's a [gifted]a musician.|C'est une musicienne douée.|nora music
+C1|rote learning|l'apprentissage par cœur|[Rote learning]n is not enough.|Le par-cœur ne suffit pas.|kid.sad book book
+C1|an aptitude|une aptitude|He shows an [aptitude]n for languages.|Il montre une aptitude pour les langues.|kid.grin"Hello"
+C1|erudite|érudit|Her [erudite]a speech lost half the audience.|Son discours érudit a perdu la moitié du public.|webb"…" sam.sleep
+C1|be well versed in|être très au fait de|She is [well versed]a in tax law.|Elle connaît très bien le droit fiscal.|nora.book money
+C1|decipher|déchiffrer|Nobody could [decipher]v the message.|Personne n'a pu déchiffrer le message.|sam.think letter q
+C1|a prodigy|un prodige|He was a chess [prodigy]n at six.|C'était un prodige des échecs à six ans.|kid.grin trophy
+C1|plagiarise|plagier|The minister had [plagiarised]p his thesis.|Le ministre avait plagié sa thèse.|webb.sad paper paper
+@ technologie et médias
+B1|a screen|un écran|Children spend too long in front of [screens]N.|Les enfants passent trop de temps devant les écrans.|kid tv
+B1|a password|un mot de passe|Never share your [password]n.|Ne donne jamais ton mot de passe.|sam.stop key phone
+B1|download|télécharger|You can [download]v the form online.|Vous pouvez télécharger le formulaire en ligne.|phone arrow-down paper
+B1|charge|recharger|I forgot to [charge]v my phone.|J'ai oublié de recharger mon téléphone.|sam.sad phone lamp
+B1|a battery|une batterie, une pile|The [battery]n lasts two days.|La batterie dure deux jours.|phone cal(+2)
+B1|a keyboard|un clavier|I spilt coffee on the [keyboard]n.|J'ai renversé du café sur le clavier.|sam.wow desk coffee
+B1|crash|planter (ordinateur)|The computer [crashed]d again.|L'ordinateur a encore planté.|sam.mad desk
+B1|delete|supprimer|Don't [delete]v this file.|Ne supprime pas ce fichier.|nora.stop paper
+B1|the news|les nouvelles, les infos|The [news]n is on at eight.|Les infos passent à huit heures.|tv clock(8:00)
+B1|a headline|un gros titre|I only read the [headlines]N.|Je ne lis que les gros titres.|sam.paper
+B1|a journalist|un journaliste|The [journalist]n asked a difficult question.|La journaliste a posé une question difficile.|nora"?" webb
+B1|an advert|une publicité|The [advert]n was funnier than the film.|La publicité était plus drôle que le film.|tv sam.grin
+B1|a survey|un sondage, une enquête|A recent [survey]n shows the opposite.|Une enquête récente montre le contraire.|paper q
+B1|a device|un appareil|Switch off all electronic [devices]N.|Éteignez tous les appareils électroniques.|!phone plane
+B1|broken|cassé, en panne|The printer is [broken]a.|L'imprimante est en panne.|sam.mad desk
+B2|broadcast live|diffuser en direct|The fight was [broadcast]p in twelve countries.|Le combat a été diffusé dans douze pays.|tv max.gloves ring
+B2|biased|partial|This article is clearly [biased]a.|Cet article est clairement partial.|nora.mad paper
+B2|fake news|les fausses informations|[Fake news]n spreads faster than the truth.|Les fausses informations se propagent plus vite que la vérité.|phone !ok
+B2|a source|une source|The reporter protected her [source]n.|La journaliste a protégé sa source.|nora.stop ~sam
+B2|a breakthrough|une percée, une avancée|It's a [breakthrough]n in cancer research.|C'est une avancée dans la recherche contre le cancer.|doctor.grin lamp
+B2|hack|pirater|Someone [hacked]d my account.|Quelqu'un a piraté mon compte.|thief phone
+B2|privacy|la vie privée|The app doesn't respect your [privacy]n.|L'appli ne respecte pas ta vie privée.|phone sam.mad
+B2|state-of-the-art|dernier cri|The hospital has [state-of-the-art]a equipment.|L'hôpital a un équipement dernier cri.|hospital doctor.grin
+B2|user-friendly|facile à utiliser|The new site is more [user-friendly]a.|Le nouveau site est plus facile à utiliser.|phone sam.grin
+B2|a drawback|un inconvénient|The main [drawback]n is the price.|Le principal inconvénient, c'est le prix.|sam.sad money
+B2|an update|une mise à jour|Install the [update]n tonight.|Installe la mise à jour ce soir.|phone arrow-up moon
+B2|go viral|devenir viral|Her video [went viral]d in a day.|Sa vidéo est devenue virale en un jour.|phone nora.wow arrow-up
+B2|artificial intelligence|l'intelligence artificielle|[Artificial intelligence]n can write simple letters.|L'intelligence artificielle sait écrire des lettres simples.|desk letter lamp
+C1|cutting-edge|à la pointe|They use [cutting-edge]a technology.|Ils utilisent une technologie de pointe.|desk lamp
+C1|obsolete|obsolète|Fax machines are almost [obsolete]a.|Les fax sont presque obsolètes.|~phone cal(1990)
+C1|ubiquitous|omniprésent|Smartphones are [ubiquitous]a.|Les smartphones sont partout.|sam.phone nora.phone ravi.phone
+C1|a data breach|une fuite de données|The bank hid the [data breach]n for months.|La banque a caché la fuite de données pendant des mois.|bank thief paper
+C1|tamper with|trafiquer, falsifier|Someone had [tampered with]p the lock.|Quelqu'un avait trafiqué la serrure.|thief door
+C1|a glitch|un petit bug|It was only a technical [glitch]n.|Ce n'était qu'un petit bug technique.|desk sam
+C1|a smear campaign|une campagne de dénigrement|He was the victim of a [smear campaign]n.|Il a été victime d'une campagne de dénigrement.|webb.sad paper paper
+C1|censorship|la censure|The film escaped [censorship]n.|Le film a échappé à la censure.|tv !paper
+C1|a whistleblower|un lanceur d'alerte|The law protects [whistleblowers]N.|La loi protège les lanceurs d'alerte.|nora"!" building gavel
+@ société
+B1|a citizen|un citoyen|Every [citizen]n has the right to vote.|Chaque citoyen a le droit de vote.|sam sign(VOTE)
+B1|vote for|voter pour|Who did you [vote]v for?|Pour qui as-tu voté ?|sam sign(VOTE) q
+B1|an election|une élection|The [election]n is in April.|L'élection est en avril.|sign(VOTE) cal(APRIL)
+B1|a government|un gouvernement|The [government]n promised new schools.|Le gouvernement a promis de nouvelles écoles.|building school
+B1|poverty|la pauvreté|One child in five lives in [poverty]n.|Un enfant sur cinq vit dans la pauvreté.|kid.sad ~money
+B1|homeless|sans abri|The centre helps [homeless]a people.|Le centre aide les personnes sans abri.|ravi.sad !house
+B1|a charity|une association caritative|She works for a [charity]n.|Elle travaille pour une association caritative.|nora heart box
+B1|a volunteer|un bénévole|We need [volunteers]N for the gala.|Il nous faut des bénévoles pour le gala.|sam nora ring
+B1|a neighbour|un voisin|Our new [neighbour]n plays the drums.|Notre nouveau voisin joue de la batterie.|ravi music wall
+B1|a crime|un crime, un délit|He was in prison for a [crime]n he didn't commit.|Il était en prison pour un crime qu'il n'avait pas commis.|sam.sad judge
+B1|steal|voler (dérober)|They [stole]d his bike in broad daylight.|Ils ont volé son vélo en plein jour.|thief.run bike sun
+B1|a prison|une prison|He spent two years in [prison]n.|Il a passé deux ans en prison.|thief.sad barrier
+B1|equal|égal|All are [equal]a before the law.|Tous sont égaux devant la loi.|sam nora judge
+B1|a wedding|un mariage (cérémonie)|The [wedding]n is at the town hall.|Le mariage a lieu à la mairie.|sam nora heart building
+B1|a strike|une grève|The drivers are on [strike]n.|Les conducteurs sont en grève.|ravi.mad !train
+B1|unemployed|au chômage|He has been [unemployed]a since March.|Il est au chômage depuis mars.|sam.sad ~desk
+B2|a refugee|un réfugié|The town welcomed forty [refugees]N.|La ville a accueilli quarante réfugiés.|nora.case kid.case city
+B2|the welfare state|l'État-providence|The [welfare state]n was built after the war.|L'État-providence a été construit après la guerre.|building heart money
+B2|a tax|un impôt|The new [tax]n affects small shops.|Le nouvel impôt touche les petites boutiques.|money shop arrow-up
+B2|inequality|les inégalités|[Inequality]n is growing in big cities.|Les inégalités augmentent dans les grandes villes.|city money ~money
+B2|a policy|une politique, une règle|The company has a strict [policy]n on delays.|L'entreprise a une règle stricte sur les retards.|building paper clock(NOW)
+B2|a reform|une réforme|The [reform]n of housing law starts in January.|La réforme du droit du logement commence en janvier.|gavel house cal(JAN)
+B2|a protest|une manifestation|Thousands joined the [protest]n.|Des milliers de gens ont rejoint la manifestation.|nora.mad ravi.mad sign(NO)
+B2|discrimination|la discrimination|The law forbids [discrimination]n in housing.|La loi interdit la discrimination dans le logement.|judge.stop house sam.sad
+B2|a law-abiding citizen|un citoyen respectueux des lois|They are [law-abiding]a people.|Ce sont des gens respectueux des lois.|sam nora gavel ok
+B2|carry out|mener, réaliser|They [carried out]d a survey of 500 tenants.|Ils ont mené une enquête auprès de 500 locataires.|nora.paper door door
+B2|crack down on|sévir contre|The city is [cracking down on]g illegal rentals.|La ville sévit contre les locations illégales.|judge.point city key
+B2|widespread|répandu|This problem is [widespread]a in old buildings.|Ce problème est répandu dans les vieux immeubles.|building building house(hole)
+C1|a grassroots movement|un mouvement né de la base|It began as a [grassroots]a movement.|Au départ, c'était un mouvement né de la base.|sam nora ravi sign(NO)
+C1|disenfranchised|privé de ses droits, exclu|Many young people feel [disenfranchised]a.|Beaucoup de jeunes se sentent exclus de la vie politique.|kid.sad !sign(VOTE)
+C1|a stigma|une stigmatisation, une honte sociale|There is still a [stigma]n around debt.|Il y a encore une honte sociale autour des dettes.|sam.sad ~money
+C1|underprivileged|défavorisé|The club trains [underprivileged]a children.|Le club entraîne des enfants défavorisés.|ravi kid.gloves
+C1|a backlash|un retour de bâton|The law caused a violent [backlash]n.|La loi a provoqué une réaction hostile violente.|gavel nora.mad ravi.mad
+C1|curb|freiner, limiter|The measure aims to [curb]v rent rises.|La mesure vise à freiner la hausse des loyers.|money arrow-up barrier
+C1|enforce|faire respecter (une loi)|Nobody [enforces]s this rule.|Personne ne fait respecter cette règle.|judge paper
+C1|marginalised|marginalisé|The project helps [marginalised]a families.|Le projet aide les familles marginalisées.|nora kid.sad house
+C1|unrest|l'agitation, les troubles|The price of bread caused [unrest]n.|Le prix du pain a provoqué des troubles.|ravi.mad nora.mad money
+C1|the ruling party|le parti au pouvoir|The [ruling party]n lost forty seats.|Le parti au pouvoir a perdu quarante sièges.|building arrow-down sign(VOTE)

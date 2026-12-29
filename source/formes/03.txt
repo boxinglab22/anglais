@@ -1,0 +1,279 @@
+@fo8
+T: Deuxième ou troisième forme ?
+P: Est-ce que je dis quand ?
+k: je dis quand, c'est fini : 2e forme ; je ne dis pas quand, ça compte maintenant : have + 3e forme
+F: I lost it yesterday=je dis quand ; I have lost it=le résultat compte
+r: I *broke* my arm *in May*. > Je dis quand : le passé terminé, la 2e forme toute seule. > max.sad cal(MAY) |tl .2=in May,x5,n.8
+r: I *have broken* my arm. > Je ne dis pas quand. Ce qui compte, c'est que je ne peux pas boxer aujourd'hui. > max.sad.cast cal(TODAY) |tl .2,~2-7,n.7
+r: « J'ai cassé » > Piège : le même passé composé a deux traductions. Demande-toi : est-ce que je dis quand ? > max.think |w quand = I broke|= pas quand|I have broken
+r: I *have eaten* today. I *ate* at noon. > Today n'est pas fini : have. At noon est fini : 2e forme. > sam pizza clock(12:00) |w today|have eaten|= at noon|*ate
+quand: Le moment est dit et il est fini : le passé terminé, sans have.
+bilan: On ne dit pas quand, et le résultat compte maintenant : have ou has + 3e forme.
+forme: Après have ou has, il faut la 3e forme.
+0 I [have lost] my keys, so I can't get in. / lose:bilan / have lose:forme = J'ai perdu mes clés, donc je ne peux pas entrer. # Est-ce que je dis quand ? ~ so I can't get in @ sam.worry^~key door(12)
+0 I [lost] my keys last night. / have lost:quand / have losed:quand = J'ai perdu mes clés hier soir. # Est-ce que je dis quand ? ~ last night @ sam.worry^~key moon
+0 She [bought] this car in 2019. / has bought:quand / has buyed:quand = Elle a acheté cette voiture en 2019. # Est-ce que je dis quand ? ~ in 2019 @ nora.key car cal(2019)
+0 She [has bought] a car: look, it's outside. / buys:bilan / has buy:forme = Elle a acheté une voiture : regarde, elle est dehors. # Est-ce que je dis quand ? ~ look @ nora.point car
+0 They [left] two hours ago. / have left:quand / have leaved:quand = Ils sont partis il y a deux heures. # Est-ce que je dis quand ? ~ two hours ago @ ~sam.case door clock(NOW)
+0 The guests [have left], so the house is quiet now. / leave:bilan / have leave:forme = Les invités sont partis, donc la maison est calme maintenant. # Est-ce que je dis quand ? ~ now @ house ~sam moon
+0 Max [has fought] ten times so far. / fights:bilan / has fight:forme = Max a combattu dix fois jusqu'ici. # Est-ce que je dis quand ? ~ so far @ max.gloves ring trophy
+0 Max [fought] in Leeds last month. / has fought:quand / has fighted:quand = Max a combattu à Leeds le mois dernier. # Est-ce que je dis quand ? ~ last month @ max.gloves ring cal(LAST_MONTH)
+0 We [saw] the flat on Tuesday. / have seen:quand / have saw:quand = Nous avons vu l'appartement mardi. # Est-ce que je dis quand ? ~ on Tuesday @ sam nora door cal(TUE)
+0 We [have seen] ten flats, and we are still looking. / see:bilan / have saw:forme = Nous avons vu dix appartements, et nous cherchons encore. # Est-ce que je dis quand ? ~ still @ sam.sad nora.sad block
+0 The rent [has risen]: it's now nine hundred. / rises:bilan / has rose:forme = Le loyer a augmenté : il est maintenant de neuf cents. # Est-ce que je dis quand ? ~ now @ house arrow-up money
+0 The rent [rose] in January. / has risen:quand / has rose:quand = Le loyer a augmenté en janvier. # Est-ce que je dis quand ? ~ in January @ house arrow-up cal(JAN)
+0 [Have you met] my wife? No? Come and say hello. / Do you meet:bilan / Have you meet:forme = As-tu déjà rencontré ma femme ? Non ? Viens la saluer. # Est-ce que je dis quand ? ~ Come and say hello @ ravi.wave nora sam
+0 [Did you meet] her at the party last Friday? / Have you met:quand / Did you met:did = L'as-tu rencontrée à la fête vendredi dernier ? # Est-ce que je dis quand ? ~ last Friday @ ravi"Did_you?" sam nora music
+did: Après did, le verbe revient à la forme de base.
+0 He [has written] three books, and the fourth is on its way. / writes:bilan / has wrote:forme = Il a écrit trois livres, et le quatrième arrive. # Est-ce que je dis quand ? ~ on its way @ sam.sign book book book
+0 He [wrote] his first book in 1995. / has written:quand / has wrote:quand = Il a écrit son premier livre en 1995. # Est-ce que je dis quand ? ~ in 1995 @ ravi.sign book cal(1995)
+0 I [ate] a pizza at noon yesterday. / have eaten:quand / have ate:quand = J'ai mangé une pizza à midi hier. # Est-ce que je dis quand ? ~ yesterday @ sam.pizza clock(12:00)
+0 I [have eaten], so I'm not hungry. / eat:bilan / have ate:forme = J'ai mangé, donc je n'ai pas faim. # Est-ce que je dis quand ? ~ so I'm not hungry @ sam.stop pizza
+0 The police [caught] him last night. / have caught:quand / have catched:quand = La police l'a attrapé hier soir. # Est-ce que je dis quand ? ~ last night @ thief.sad judge moon
+0 The police [have caught] him: we are safe now. / catch:bilan / have catch:forme = La police l'a attrapé : nous sommes en sécurité maintenant. # Est-ce que je dis quand ? ~ now @ thief.sad judge sam.grin
+0 She [has worked] here since 2005. / works:bilan / has work:forme = Elle travaille ici depuis 2005. # Est-ce que ça dure encore ? ~ since 2005 @ webb.book school
+0 She [worked] here from 2005 to 2010. / has worked:quand / has work:quand = Elle a travaillé ici de 2005 à 2010. # Est-ce que je dis quand ? ~ from 2005 to 2010 @ ~webb school cal(2010)
+0 [Did it rain] yesterday? / Has it rained:quand / Did it rained:did = A-t-il plu hier ? # Est-ce que je dis quand ? ~ yesterday @ kid"Did_it?" house rain
+0 It [has rained], so the road is wet. / rains:bilan / has rain:forme = Il a plu, donc la route est mouillée. # Est-ce que je dis quand ? ~ so the road is wet @ car sun water
+0 I [have never driven] a lorry. / have never drive:forme / have never drove:forme = Je n'ai jamais conduit de camion. # Est-ce que je dis quand ? ~ never @ sam.worry bus
+0 I [drove] a lorry when I was in the army. / have driven:quand / have drove:quand = Je conduisais un camion quand j'étais à l'armée. # Est-ce que je dis quand ? ~ when I was in the army @ ravi.key bus
+0 The company [has cut] jobs again this year. / cuts:bilan / has cutted:forme = L'entreprise a encore supprimé des emplois cette année. # L'année n'est pas finie ~ this year @ building ~sam cal(TODAY)
+0 The company [cut] fifty jobs in 2020. / has cut:quand / cutted:ed = L'entreprise a supprimé cinquante emplois en 2020. # Est-ce que je dis quand ? ~ in 2020 @ building ~sam cal(2020)
+ed: Ce verbe est irrégulier : il ne prend pas -ed.
+0 [Have you ever broken] your nose? / Do you ever broke:forme / Have you ever broke:forme = T'es-tu déjà cassé le nez ? # Est-ce que je dis quand ? ~ ever @ doctor"Ever?" max.cast
+0 When [did you break] it? / have you broken:quand / did you broke:did = Quand te l'es-tu cassé ? # When demande une date ~ When @ doctor"When?" max.cast.sad
+0 Our lawyer [sent] the letter on Monday. / has sent:quand / has sended:quand = Notre avocate a envoyé la lettre lundi. # Est-ce que je dis quand ? ~ on Monday @ nora letter cal(MON)
+0 Our lawyer [has sent] the letter, so now we wait. / sends:bilan / has send:forme = Notre avocate a envoyé la lettre, donc maintenant nous attendons. # Est-ce que je dis quand ? ~ now @ nora letter clock(NOW)
+0 They [have built] a new gym near here. Come and see! / build:bilan / have builded:forme = Ils ont construit une nouvelle salle près d'ici. Viens voir ! # Est-ce que je dis quand ? ~ Come and see @ max.point gym
+0 They [built] the castle in 1200. / have built:quand / builded:ed = Ils ont construit le château en 1200. # Est-ce que je dis quand ? ~ in 1200 @ castle cal(1200)
+0 I [have forgotten] his name. What is it? / have forget:forme / have forgot:forme = J'ai oublié son nom. C'est quoi ? # Est-ce que je dis quand ? ~ What is it? @ sam.think^q ravi
+0 I [forgot] his name during the speech last week. / have forgotten:quand / have forgot:quand = J'ai oublié son nom pendant le discours la semaine dernière. # Est-ce que je dis quand ? ~ last week @ sam.wow"…" ravi
+0 The film [has just begun]: hurry! / begins just:bilan / has just began:forme = Le film vient de commencer : dépêche-toi ! # Le résultat compte maintenant ~ hurry @ sam.run tv
+0 The film [began] ten minutes ago. / has begun:quand / has began:quand = Le film a commencé il y a dix minutes. # Est-ce que je dis quand ? ~ ten minutes ago @ tv clock(NOW)
+0 My father [has given] me his old car. It's in the garage. / gives:bilan / has gave:forme = Mon père m'a donné sa vieille voiture. Elle est au garage. # Est-ce que je dis quand ? ~ It's in the garage @ ravi.key sam.grin car
+0 My father [gave] me this watch when I was eighteen. / has given:quand / has gave:quand = Mon père m'a donné cette montre quand j'avais dix-huit ans. # Est-ce que je dis quand ? ~ when I was eighteen @ ravi clock(NOW) sam.grin
+
+@fo9
+T: For, since, already, never, just, yet
+P: Les petits mots qui vont avec have
+k: for + durée, since + point de départ ; already, never et just avant la 3e forme ; yet à la fin
+F: for ten years=pendant une durée ; since 2010=depuis un départ ; not … yet=pas encore ; just=à l'instant
+r: I've lived here *for* ten years. > For : on compte la durée. Ten years, two days, a long time. > sam house cal(10_ANS) |b 6=for ten years
+r: I've lived here *since* 2015. > Since : on donne le point de départ. 2015, Monday, I was a kid. > sam house cal(2015) |tl .2=since 2015,-2-8,n.8
+r: I've *already* paid. She has *never* flown. > Already, never et just se glissent entre have et la 3e forme. > sam.grin money |w have|*already|paid
+r: They haven't left *yet*. > Yet, dans une phrase qui dit non ou une question, se met tout à la fin. > ravi house q |w haven't|left|*yet
+duree: Après for, une durée : ten years, two days, a long time.
+depart: Après since, un point de départ : 2015, Monday, last summer.
+ago: Ago demande la 2e forme et se place après la durée. Avec have, on dit for.
+place: Already, never, ever et just se placent entre have et la 3e forme.
+yet: Yet se met à la fin, quand on dit « pas encore » ou « déjà ? ».
+sens: Ce mot change le sens de la phrase.
+0 I've known her [for] ten years. / since:duree / ago:ago = Je la connais depuis dix ans. # Une durée ou un point de départ ? ~ ten years @ sam nora cal(10_ANS)
+0 I've known her [since] 2015. / for:depart / ago:ago = Je la connais depuis 2015. # Une durée ou un point de départ ? ~ 2015 @ sam nora cal(2015)
+0 He has worked here [since] Monday. / for:depart / during:depart = Il travaille ici depuis lundi. # Une durée ou un point de départ ? ~ Monday @ sam desk cal(MON)
+0 It hasn't rained [for] two months. / since:duree / ago:ago = Il n'a pas plu depuis deux mois. # Une durée ou un point de départ ? ~ two months @ tree sun
+0 We've been friends [since] we were kids. / for:depart / ago:ago = Nous sommes amis depuis que nous sommes petits. # Une durée ou un point de départ ? ~ we were kids @ kid kid heart
+0 They've lived in this flat [for] a long time. / since:duree / already:sens = Ils vivent dans cet appartement depuis longtemps. # Une durée ou un point de départ ? ~ a long time @ ravi webb door
+0 I [have already paid] the bill. / have paid already yet:yet / already have pay:place = J'ai déjà payé la facture. # Où se place « déjà » ? ~ paid @ sam.grin money paper
+0 She has [never] seen the sea. / yet:sens / ever:sens = Elle n'a jamais vu la mer. # Le mot qui veut dire « jamais » ~ has @ nora water
+0 Have you [ever] eaten snails? / never:sens / yet:yet = As-tu déjà mangé des escargots ? # « Déjà », au sens de « une fois dans ta vie » ~ Have you @ ravi"Ever?" sam.worry
+0 The train has [just] left. / yet:sens / ever:sens = Le train vient de partir. # Le mot qui veut dire « venir de » ~ left @ sam.run.sad ~train
+0 I haven't finished [yet]. / already:yet / never:sens = Je n'ai pas encore fini. # « Pas encore », tout à la fin ~ haven't @ sam desk clock(NOW)
+0 Has the postman come [yet]? / ever:sens / since:sens = Le facteur est-il déjà passé ? # « Déjà ? », tout à la fin ~ Has @ webb"Yet?" door letter
+0 The gym has been closed [since] last week. / for:depart / ago:ago = La salle est fermée depuis la semaine dernière. # Une durée ou un point de départ ? ~ last week @ gym sign(CLOSED)
+0 I've had this cold [for] three days. / since:duree / during:duree = J'ai ce rhume depuis trois jours. # Une durée ou un point de départ ? ~ three days @ sam.sad bed
+0 We [have just signed] the lease. / have signed just:place / just have signed:place = Nous venons de signer le bail. # Où se place « just » ? ~ signed @ sam.sign nora.grin
+0 He [has never lost] a fight. / has lost never:place / never has lose:place = Il n'a jamais perdu un combat. # Où se place « never » ? ~ a fight @ max.gloves.grin trophy
+0 She has been a judge [since] 2008. / for:depart / from:depart = Elle est juge depuis 2008. # Une durée ou un point de départ ? ~ 2008 @ judge court cal(2008)
+0 The flat has been empty [for] six months. / since:duree / ago:ago = L'appartement est vide depuis six mois. # Une durée ou un point de départ ? ~ six months @ door(3) cal(6_MOIS)
+0 They haven't called me back [yet]. / already:yet / ago:ago = Ils ne m'ont pas encore rappelé. # « Pas encore », tout à la fin ~ haven't @ sam.sad phone
+0 You're too late: the shop has [already] closed. / yet:yet / ever:sens = Trop tard : la boutique est déjà fermée. # Le mot qui veut dire « déjà » ~ too late @ shop(stop) sam.sad
+0 Max has trained [since] he was eight. / for:depart / ago:ago = Max s'entraîne depuis l'âge de huit ans. # Une durée ou un point de départ ? ~ he was eight @ kid.gloves bag
+0 I haven't slept [for] two nights. / since:duree / yet:sens = Je n'ai pas dormi depuis deux nuits. # Une durée ou un point de départ ? ~ two nights @ sam.sad bed moon
+0 Have they signed the contract [yet]? / never:sens / for:sens = Ont-ils déjà signé le contrat ? # « Déjà ? », tout à la fin ~ Have @ webb"Yet?" paper
+0 I've [just] cleaned the floor, so don't come in. / yet:sens / ever:sens = Je viens de nettoyer le sol, donc n'entre pas. # Le mot qui veut dire « venir de » ~ cleaned @ nora.stop door
+0 It's the best film I've [ever] seen. / never:sens / yet:yet = C'est le meilleur film que j'aie jamais vu. # Après « le meilleur », le mot pour « jamais » ~ best @ sam.grin tv
+0 The tenants have [already] left. / yet:yet / ever:sens = Les locataires sont déjà partis. # Le mot qui veut dire « déjà » ~ left @ ~sam.case door
+0 We haven't seen him [since] the wedding. / for:depart / ago:ago = Nous ne l'avons pas vu depuis le mariage. # Une durée ou un point de départ ? ~ the wedding @ nora ~ravi heart
+0 This house has stood here [for] centuries. / since:duree / during:duree = Cette maison est là depuis des siècles. # Une durée ou un point de départ ? ~ centuries @ house tree
+0 I [have never been] to Rome. / have been never:place / never have be:place = Je ne suis jamais allé à Rome. # Où se place « never » ? ~ to Rome @ sam.think museum
+0 She has [just] had a baby. / yet:sens / since:sens = Elle vient d'avoir un bébé. # Le mot qui veut dire « venir de » ~ had @ nora.grin kid heart
+0 He has lived alone [since] his divorce. / for:depart / ago:ago = Il vit seul depuis son divorce. # Une durée ou un point de départ ? ~ his divorce @ ravi.sad house
+0 We've waited [for] an hour. / since:duree / ago:ago = Nous attendons depuis une heure. # Une durée ou un point de départ ? ~ an hour @ sam.sad nora.sad clock(1:00)
+0 Haven't you finished [yet]? / already:yet / ever:sens = Tu n'as pas encore fini ? # « Pas encore », tout à la fin ~ Haven't @ webb.mad"Yet?" sam desk
+0 Prices have fallen [since] January. / for:depart / ago:ago = Les prix ont baissé depuis janvier. # Une durée ou un point de départ ? ~ January @ house arrow-down cal(JAN)
+0 I [have already told] you twice. / have told already yet:yet / already have told:place = Je te l'ai déjà dit deux fois. # Où se place « déjà » ? ~ told @ webb.mad sam.worry
+0 Has he [ever] been late? / never:sens / yet:yet = A-t-il déjà été en retard ? # « Déjà », au sens de « une seule fois » ~ Has he @ judge"Ever?" sam clock(9:00)
+0 The roof has leaked [for] weeks. / since:duree / ago:ago = Le toit fuit depuis des semaines. # Une durée ou un point de départ ? ~ weeks @ house(hole) rain
+0 The verdict has [just] come in. / yet:sens / for:sens = Le verdict vient de tomber. # Le mot qui veut dire « venir de » ~ come in @ judge.paper court
+0 We haven't decided [yet]. / already:yet / since:sens = Nous n'avons pas encore décidé. # « Pas encore », tout à la fin ~ haven't @ sam.think nora.think q
+0 I've been awake [since] five o'clock. / for:depart / ago:ago = Je suis réveillé depuis cinq heures. # Une durée ou un point de départ ? ~ five o'clock @ sam.sad bed clock(5:00)
+
+@fo10
+T: L'action en cours dans le passé : was + -ing
+P: Le film au ralenti
+k: was ou were + -ing : c'était en train de se faire quand autre chose est arrivé
+F: I was sleeping=le décor, en cours ; the phone rang=l'évènement, 2e forme
+r: I *was sleeping*. > L'action était en train de se faire : was ou were, puis -ing. > sam.sleep moon |tl -2-7=sleeping,n.9
+r: I was sleeping when the phone *rang*. > Un évènement coupe l'action. Lui prend la 2e forme. > sam.wow bed phone |tl -1-6=sleeping,.4=rang,n.9
+r: They *were working* at eight. > À un moment précis, l'action n'était pas finie. > sam nora desk clock(8:00) |tl -2-7=working,.5=at eight,n.9
+r: « Je dormais quand il a appelé. » > L'imparfait du décor devient was + -ing. Le passé composé devient la 2e forme. > sam.sleep phone |w je dormais = was sleeping|*il a appelé = he called
+decor: L'action était en cours : was ou were + -ing.
+event: Cet évènement arrive d'un coup : le passé terminé, la 2e forme.
+be: La forme en -ing a besoin de was ou were juste avant.
+accord: Was va avec I, he, she, it. Were va avec you, we, they.
+0 I [was sleeping] when the phone rang. / sleeping:be / were sleeping:accord = Je dormais quand le téléphone a sonné. # L'action en cours ~ when the phone rang @ sam.wow bed phone
+0 We were eating when the lights [went] out. / were going:event / gone:trois = Nous mangions quand les lumières se sont éteintes. # L'évènement qui coupe ~ when @ sam nora !lamp
+trois: La 3e forme a besoin de have ou had juste avant.
+0 They [were waiting] outside when I arrived. / was waiting:accord / waiting:be = Ils attendaient dehors quand je suis arrivé. # L'action en cours ~ when I arrived @ ravi webb door
+0 She [was driving] home when it started to snow. / driving:be / were driving:accord = Elle rentrait en voiture quand il s'est mis à neiger. # L'action en cours ~ when it started @ nora car snow
+0 I was reading when someone [knocked] at the door. / was knocking:event / knock:base = Je lisais quand quelqu'un a frappé à la porte. # L'évènement qui coupe ~ when @ sam.book door
+base: C'est du passé : knock devient knocked, saw remplace see.
+0 What [were you doing] at midnight? / did you doing:be / was you doing:accord = Que faisais-tu à minuit ? # L'action en cours à un moment précis ~ at midnight @ judge"What?" sam.worry clock(12:00)
+0 Max [was training] when he hurt his hand. / training:be / were training:accord = Max s'entraînait quand il s'est blessé à la main. # L'action en cours ~ when he hurt @ max.gloves bag
+0 It [was raining], so we took a taxi. / raining:be / were raining:accord = Il pleuvait, alors nous avons pris un taxi. # Le décor ~ so we took a taxi @ sam nora car rain
+0 The thief [ran] away while the guard was sleeping. / was run:event / run:base2 = Le voleur s'est enfui pendant que le gardien dormait. # L'évènement ~ while the guard was sleeping @ thief.run ravi.sleep
+base2: C'est du passé : la 2e forme de run est ran.
+0 The kids [were playing] in the garden at noon. / was playing:accord / playing:be = Les enfants jouaient dans le jardin à midi. # L'action en cours à un moment précis ~ at noon @ kid kid tree clock(12:00)
+0 I [wasn't listening], sorry. / didn't listening:be / weren't listening:accord = Je n'écoutais pas, désolé. # L'action en cours, avec une négation ~ I @ sam.phone nora.mad
+0 [Were they living] here in 2010? / Did they living:be / Was they living:accord = Vivaient-ils ici en 2010 ? # L'action en cours, dans une question ~ in 2010 @ webb"Were_they?" house cal(2010)
+0 While I [was cooking], the cat ate the fish. / cooking:be / were cooking:accord = Pendant que je cuisinais, le chat a mangé le poisson. # L'action en cours ~ While @ sam table cat
+0 He was crossing the road when the bus [hit] him. / was hitting:event / hitted:ed = Il traversait la route quand le bus l'a renversé. # L'évènement qui coupe ~ when @ sam.cast bus
+ed: Ce verbe est irrégulier : il ne prend pas -ed.
+0 The lawyers [were still talking] at ten last night. / was still talking:accord / still talking:be = Les avocats parlaient encore à dix heures hier soir. # L'action en cours à un moment précis ~ at ten last night @ nora"…" webb"…" clock(10:00)
+0 I [met] my wife while I was working in Dublin. / was meeting:event / have met:have = J'ai rencontré ma femme quand je travaillais à Dublin. # L'évènement ~ while I was working @ ravi nora heart
+have: Le moment est fini : pas de have, seulement la 2e forme.
+0 She [was holding] a letter when I saw her. / holding:be / were holding:accord = Elle tenait une lettre quand je l'ai vue. # L'action en cours ~ when I saw her @ nora letter sam
+0 We were watching the fight when the TV [broke] down. / was breaking:event / broken:trois = Nous regardions le combat quand la télé est tombée en panne. # L'évènement qui coupe ~ when @ sam nora !tv
+0 The sun [was shining] when we left. / shining:be / were shining:accord = Le soleil brillait quand nous sommes partis. # Le décor ~ when we left @ sun sam.case house
+0 Why [was he shouting]? / did he shouting:be / were he shouting:accord = Pourquoi criait-il ? # L'action en cours, dans une question ~ Why @ nora"Why?" webb.mad
+0 My parents [were painting] the kitchen all weekend. / was painting:accord / painting:be = Mes parents ont passé le week-end à peindre la cuisine. # L'action a duré ~ all weekend @ ravi.paint webb wall(half)
+0 I was running for the bus when I [fell]. / was falling:event / fallen:trois = Je courais après le bus quand je suis tombé. # L'évènement qui coupe ~ when @ sam.run bus arrow-down
+0 You [were wearing] a red coat that day. / was wearing:accord / wearing:be = Tu portais un manteau rouge ce jour-là. # Le décor ~ that day @ nora coat
+0 The judge was speaking when a phone [rang]. / was ringing:event / rung:trois = Le juge parlait quand un téléphone a sonné. # L'évènement qui coupe ~ when @ judge"…" phone
+0 Nobody [was looking] when he took the money. / looking:be / were looking:accord = Personne ne regardait quand il a pris l'argent. # L'action en cours ~ when he took @ thief money ~judge
+0 At eight o'clock, I [was having] a shower. / having:be / were having:accord = À huit heures, je prenais une douche. # L'action en cours à un moment précis ~ At eight o'clock @ sam water clock(8:00)
+0 The company was growing when the crisis [began]. / was beginning:event / begun:trois = L'entreprise grandissait quand la crise a commencé. # L'évènement qui coupe ~ when @ building arrow-down
+0 They [weren't working] when the boss came in. / didn't working:be / wasn't working:accord = Ils ne travaillaient pas quand le patron est entré. # L'action en cours, avec une négation ~ when the boss came in @ sam.phone webb.mad desk
+0 I [found] this photo while I was moving house. / was finding:event / founded:ed = J'ai trouvé cette photo pendant que je déménageais. # L'évènement ~ while I was moving @ sam.box paper
+0 The baby [was crying] all night. / crying:be / were crying:accord = Le bébé a pleuré toute la nuit. # L'action a duré ~ all night @ kid.sad moon
+0 Who [were you talking] to? / did you talking:be / was you talking:accord = À qui parlais-tu ? # L'action en cours, dans une question ~ Who @ nora"Who?" sam.phone
+0 He [was wearing] gloves when they caught him. / wearing:be / were wearing:accord = Il portait des gants quand ils l'ont attrapé. # Le décor ~ when they caught him @ thief judge
+0 While she was sleeping, someone [stole] her bag. / was stealing:event / stolen:trois = Pendant qu'elle dormait, quelqu'un a volé son sac. # L'évènement ~ While she was sleeping @ nora.sleep thief.run
+0 Prices [were rising] when we bought the flat. / was rising:accord / rising:be = Les prix montaient quand nous avons acheté l'appartement. # Le décor ~ when we bought @ house arrow-up sam nora
+0 I [was thinking] about you when you called. / thinking:be / were thinking:accord = Je pensais à toi quand tu as appelé. # L'action en cours ~ when you called @ sam.think^nora phone
+0 The dog was barking when the thief [jumped] the wall. / was jumping:event / jump:base = Le chien aboyait quand le voleur a sauté le mur. # L'évènement qui coupe ~ when @ dog thief wall
+0 We [were having] dinner when the storm broke. / was having:accord / having:be = Nous dînions quand l'orage a éclaté. # L'action en cours ~ when the storm broke @ sam nora table rain
+0 The boxers [were warming] up at seven. / was warming:accord / warming:be = Les boxeurs s'échauffaient à sept heures. # L'action en cours à un moment précis ~ at seven @ max.run gym clock(7:00)
+0 She [saw] the accident while she was waiting for the bus. / was seeing:event / seen:trois = Elle a vu l'accident pendant qu'elle attendait le bus. # L'évènement ~ while she was waiting @ nora.wow car bus
+0 It [wasn't snowing] when the plane took off. / didn't snowing:be / weren't snowing:accord = Il ne neigeait pas quand l'avion a décollé. # Le décor, avec une négation ~ when the plane took off @ plane !snow
+
+@fo11
+T: Le passé avant le passé : had + 3e forme
+P: « J'avais oublié », « il était parti »
+k: had + 3e forme : c'était arrivé avant une autre action passée
+F: had left=la première chose ; I arrived=la deuxième, 2e forme
+r: The bus *left*. Then I *arrived*. > Deux actions passées, dans l'ordre. > sam.run bus |tl .2=left,.5=arrived,n.8
+r: When I arrived, the bus *had left*. > La première action, celle d'avant, prend had + 3e forme. > sam.sad ~bus |tl .2=had left,.5=arrived,n.8
+r: « Il était parti » : he *had* left. > Piège : le français dit « était ». L'anglais dit toujours had, jamais was. > nora.stop ~ravi door |w xhe was left|*he had left
+r: Had ne change jamais. > I had, she had, they had : la même forme pour tout le monde. > sam nora ravi |w I, she, they|*had
+had: L'action s'est passée avant l'autre : had + 3e forme.
+was: Le français dit « était parti », l'anglais dit had left.
+forme: Après had, il faut la 3e forme.
+bil: Have parle de maintenant. Ici, tout est passé : had.
+event: Cette action arrive en second : la 2e forme suffit.
+3 When we arrived, the film had [begun]. = Quand nous sommes arrivés, le film avait commencé. # had @ tv sam.run
+0 The train [had left] when I got to the station. / was left:was / had leave:forme = Le train était parti quand je suis arrivé à la gare. # Ce qui s'est passé en premier ~ when I got to the station @ sam.sad ~train station
+3 She was sad because her cat had [died]. / die:b / dying:i = Elle était triste parce que son chat était mort. # had @ nora.sad ~cat
+0 I couldn't get in because I [had forgotten] my keys. / was forgotten:was / had forgot:forme = Je ne pouvais pas entrer parce que j'avais oublié mes clés. # Ce qui s'est passé en premier ~ because @ sam.worry^~key door
+3 He had never [flown] before that trip. = Il n'avait jamais pris l'avion avant ce voyage. # had @ sam.worry plane
+0 When she opened the box, she [saw] a letter. / had seen:event / had see:event = Quand elle a ouvert la boîte, elle a vu une lettre. # Ce qui arrive en second ~ When she opened the box @ nora.wow box letter
+3 The thief had [gone] when the police came. = Le voleur était parti quand la police est arrivée. # had @ ~thief judge.run
+0 We [had already eaten], so we weren't hungry. / were already eaten:was / had already ate:forme = Nous avions déjà mangé, donc nous n'avions pas faim. # Ce qui s'est passé en premier ~ so we weren't hungry @ sam.stop nora.stop pizza
+3 I knew the street because I had [lived] there. / live:b / living:i = Je connaissais la rue parce que j'y avais habité. # had @ sam house city
+0 The tenants [had gone] by the time she came back. / have gone:bil / had went:forme = Les locataires étaient partis avant son retour. # Ce qui s'est passé en premier ~ by the time she came back @ webb.sad door ~sam
+3 They had [sold] the house before the crisis. = Ils avaient vendu la maison avant la crise. # had @ house sign(SOLD) arrow-down
+0 He told me he [had lost] his job. / was lost:was / had lose:forme = Il m'a dit qu'il avait perdu son travail. # Ce qui s'est passé en premier ~ He told me @ ravi.sad"…" sam
+3 It was wet because it had [rained]. / rain:b / raining:i = C'était mouillé parce qu'il avait plu. # had @ car sun water
+0 After he had signed, he [read] the contract! / had readed:event / was reading:event = Après avoir signé, il a lu le contrat ! # Ce qui arrive en second ~ After he had signed @ sam.wow paper(sign)
+3 Nora had [written] to him twice before he answered. = Nora lui avait écrit deux fois avant qu'il réponde. # had @ nora.sign letter letter
+0 The flat was a mess: they [hadn't cleaned] it. / weren't cleaned:was / hadn't clean:forme = L'appartement était en désordre : ils ne l'avaient pas nettoyé. # Ce qui s'est passé en premier ~ was a mess @ webb.mad door box
+3 By midnight, everyone had [left]. = À minuit, tout le monde était parti. # had @ house ~sam clock(12:00)
+0 [Had you met] him before the party? / Were you met:was / Had you meet:forme = L'avais-tu déjà rencontré avant la fête ? # Ce qui s'est passé en premier, dans une question ~ before the party @ nora"Had_you?" sam ravi
+3 I had [seen] the film, but I went with them. = J'avais vu le film, mais je suis allé avec eux. # had @ sam nora tv
+0 She recognised him because she [had seen] his photo. / was seen:was / had saw:forme = Elle l'a reconnu parce qu'elle avait vu sa photo. # Ce qui s'est passé en premier ~ because @ nora.wow ravi paper
+3 The river had [risen], and the road was closed. = La rivière était montée, et la route était fermée. # had @ water arrow-up barrier
+0 When the bell rang, Max [stood] up. / had stood:event / had stand:event = Quand la cloche a sonné, Max s'est levé. # Ce qui arrive en second ~ When the bell rang @ max.gloves chair ring
+3 He was tired because he had [driven] all night. = Il était fatigué parce qu'il avait conduit toute la nuit. # had @ ravi.sad car moon
+0 They were late: they [had taken] the wrong road. / were taken:was / had took:forme = Ils étaient en retard : ils s'étaient trompés de route. # Ce qui s'est passé en premier ~ They were late @ sam.worry car map
+3 Someone had [broken] the lock before we came. = Quelqu'un avait cassé la serrure avant notre arrivée. # had @ door key webb.wow
+0 I thanked her for what she [had done]. / was done:was / had did:forme = Je l'ai remerciée pour ce qu'elle avait fait. # Ce qui s'est passé en premier ~ I thanked her @ sam"Thanks!" nora
+3 The company had [spent] all its money by June. = En juin, l'entreprise avait dépensé tout son argent. # had @ building ~money cal(JUNE)
+0 He [had just sat] down when the phone rang. / was just sat:was / had just sit:forme = Il venait de s'asseoir quand le téléphone a sonné. # Ce qui s'est passé en premier ~ when the phone rang @ ravi chair phone
+3 We found the letter she had [hidden]. = Nous avons trouvé la lettre qu'elle avait cachée. # had @ sam.wow letter bed
+0 The match [had finished] before we found our seats. / was finish:was / had finish:forme = Le match était fini avant que nous trouvions nos places. # Ce qui s'est passé en premier ~ before we found our seats @ ring sam.sad ~chair
+3 I had [known] him for years before we became friends. = Je le connaissais depuis des années avant que nous devenions amis. # had @ sam ravi heart
+0 She [had never spoken] to him before that day. / was never spoken:was / had never spoke:forme = Elle ne lui avait jamais parlé avant ce jour-là. # Ce qui s'est passé en premier ~ before that day @ nora"Hello" max
+3 The snow had [begun] to melt. = La neige avait commencé à fondre. # had @ house snow sun
+0 The judge asked if I [had seen] the accident. / was seen:was / had saw:forme = Le juge a demandé si j'avais vu l'accident. # Ce qui s'est passé en premier ~ The judge asked @ judge"Did_you?" sam car
+3 They had [drunk] all the coffee before I woke up. = Ils avaient bu tout le café avant que je me réveille. # had @ ~coffee sam.wow bed
+0 When I called, he [answered] at once. / had answered:event / had answer:event = Quand j'ai appelé, il a répondu tout de suite. # Ce qui arrive en second ~ When I called @ sam.phone ravi.phone
+3 My father had [built] the house before I was born. = Mon père avait construit la maison avant ma naissance. # had @ ravi.hammer house
+0 The plane was full: we [hadn't booked]. / weren't booked us:was / hadn't book:forme = L'avion était plein : nous n'avions pas réservé. # Ce qui s'est passé en premier ~ was full @ sam.sad nora.sad plane
+3 He had [chosen] his words before the hearing. = Il avait choisi ses mots avant l'audience. # had @ sam.think"…" court
+0 I realised that I [had left] the oven on. / was left:was / had leave:forme = Je me suis rendu compte que j'avais laissé le four allumé. # Ce qui s'est passé en premier ~ I realised @ sam.wow fire house
+
+@fo12
+T: Le passif : be + 3e forme
+P: On parle de ce qui subit l’action
+k: be + 3e forme : ce qui compte, c'est la chose, pas celui qui agit
+F: was built=be au passé + 3e forme ; by Ravi=celui qui agit, si on veut le dire
+r: Ravi *built* the wall. > On part de celui qui agit : Ravi. > ravi.hammer wall(built)
+r: The wall *was built* by Ravi. > On part du mur. Le verbe devient be + 3e forme. > wall(built) ravi.hammer |w was|*built|by Ravi
+r: It *is* sold. It *was* sold. It *will be* sold. > C'est be qui dit le moment. La 3e forme ne bouge pas. > house sign(SOLD) |w is, was, will be|*sold
+r: « On m'a volé mon vélo. » > Le « on » français devient souvent un passif : my bike was stolen. > sam.sad ~bike |w on a volé = |*was stolen
+be: Il manque be : c'est lui qui fait le passif et qui dit le moment.
+forme: Après be, pour le passif, il faut la 3e forme.
+accord: Was avec une seule chose, were avec plusieurs.
+have: On n'a pas agi, on a subi : c'est be, pas have.
+by: Celui qui agit s'annonce avec by.
+3 The house was [built] in 1890. = La maison a été construite en 1890. # was @ house cal(1890)
+3 English is [spoken] all over the world. = On parle anglais dans le monde entier. # is @ flag map
+0 My bike [was stolen] last night. / stole:be / has stolen:have = On m'a volé mon vélo hier soir. # Le vélo a subi l'action ~ last night @ sam.sad ~bike moon
+3 The contract must be [signed] by Friday. / sign:b / signing:i = Le contrat doit être signé avant vendredi. # be @ paper(sign) cal(FRI)
+0 The letters [were sent] on Monday. / was sent:accord / were send:forme = Les lettres ont été envoyées lundi. # Les lettres ont subi l'action ~ The letters @ letter letter cal(MON)
+3 He was [bitten] by a dog. = Il a été mordu par un chien. # was @ dog sam.sad
+0 The flat was painted [by] my uncle. / from:by / of:by = L'appartement a été peint par mon oncle. # Le mot qui annonce celui qui agit ~ my uncle @ ravi.paint wall(half)
+3 The road is [closed]. / close:b / closing:i = La route est fermée. # is @ barrier car
+3 The window was [broken] by the storm. = La vitre a été cassée par la tempête. # was @ window rain
+0 Breakfast [is served] at seven. / serves:be / is serve:forme = Le petit-déjeuner est servi à sept heures. # Le petit-déjeuner subit l'action ~ at seven @ table coffee clock(7:00)
+3 They were [caught] by the police. = Ils ont été attrapés par la police. # were @ thief.sad judge
+3 This song was [sung] at our wedding. = Cette chanson a été chantée à notre mariage. # was @ music heart cake
+0 I [was told] to wait here. / told:be / have told:have = On m'a dit d'attendre ici. # J'ai subi l'action ~ to wait here @ sam chair clock(NOW)
+3 The money will be [paid] in June. = L'argent sera versé en juin. # be @ money cal(JUNE)
+3 The keys were [found] in the car. = Les clés ont été retrouvées dans la voiture. # were @ key car
+0 The champion [was beaten] in the last round. / was beat:forme / has beaten:have = Le champion a été battu au dernier round. # Le champion a subi l'action ~ in the last round @ max.gloves.sad ring
+3 The church was [destroyed] in the war. / destroy:b / destroying:i = L'église a été détruite pendant la guerre. # was @ house(hole) fire
+3 She was [chosen] from a hundred people. = Elle a été choisie parmi cent personnes. # was @ nora.grin webb.point
+0 The meeting [has been cancelled]. / has cancelled:be / has been cancel:forme = La réunion a été annulée. # La réunion a subi l'action ~ The meeting @ desk sign(CANCELLED)
+3 The clause was [written] by our lawyer. = La clause a été rédigée par notre avocate. # was @ nora.sign paper
+3 Dogs are not [allowed] here. / allow:b / allowing:i = Les chiens ne sont pas autorisés ici. # are @ !dog door
+0 [Was anyone hurt]? / Did anyone hurt:be / Was anyone hurted:forme = Quelqu'un a-t-il été blessé ? # Quelqu'un a-t-il subi l'action ? ~ anyone @ doctor"Anyone?" car
+3 The painting was [sold] for a million. = Le tableau a été vendu un million. # was @ paper money gavel
+3 The boat was [blown] out to sea. = Le bateau a été emporté au large par le vent. # was @ boat water cloud
+0 The works [will be finished] soon. / will finished:be / will be finish:forme = Les travaux seront bientôt finis. # Les travaux subissent l'action ~ soon @ ravi.hammer wall(built)
+3 He is [known] as a hard fighter. = Il est connu pour être un combattant coriace. # is @ max.gloves.mad ring
+3 Three people were [arrested]. / arrest:b / arresting:i = Trois personnes ont été arrêtées. # were @ thief.sad judge
+0 The tenants [were given] a month to leave. / was given:accord / were gave:forme = On a donné un mois aux locataires pour partir. # Les locataires ont subi l'action ~ The tenants @ sam.sad webb cal(1_MONTH)
+3 The film was [shot] in Ireland. = Le film a été tourné en Irlande. # was @ tv castle
+3 Rice is [grown] in this region. = On cultive du riz dans cette région. # is @ tree water
+0 The bridge [was built] by the Romans. / built:be / were built:accord = Le pont a été construit par les Romains. # Le pont a subi l'action ~ by the Romans @ water castle
+3 The coat was [worn] by a queen. = Le manteau a été porté par une reine. # was @ coat crown
+3 Our flight has been [delayed]. / delay:b / delaying:i = Notre vol a été retardé. # been @ sam.sad plane clock(NOW)
+0 How [is this word spelt]? / does this word spelt:be / is this word spell:forme = Comment s'écrit ce mot ? # Le mot subit l'action ~ this word @ kid"How?" book
+3 The old gym was [torn] down last year. = La vieille salle a été démolie l'an dernier. # was @ ~gym ravi.hammer
+3 The thief was [seen] near the bank. = Le voleur a été vu près de la banque. # was @ thief bank nora.wow
+0 Dinner [was being cooked] when we arrived. / was cooking us:be / was being cook:forme = Le dîner était en train d'être préparé quand nous sommes arrivés. # Le dîner subissait l'action ~ when we arrived @ ravi.pizza fire
+3 The decision was [taken] in secret. = La décision a été prise en secret. # was @ nora"Shh" webb desk
+3 The baby was [woken] by the noise. = Le bébé a été réveillé par le bruit. # was @ kid.sad music
+0 The rent [must be paid] on the first. / must paid:be / must be pay:forme = Le loyer doit être payé le premier du mois. # Le loyer subit l'action ~ on the first @ money house cal(1)

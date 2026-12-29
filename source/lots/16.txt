@@ -1,0 +1,321 @@
+@dr4
+k: he advised me to wait : la personne, puis to + verbe
+F: advise me to=me conseiller de ; warn me not to=me déconseiller de ; tell me to=me dire de ; encourage me to=m'encourager à
+r: « Attends. » Il m'a conseillé quoi ? > ravi"Wait!" sam
+r: He advised *me to* wait. > La personne d'abord, puis to + forme de base. > ravi sam |w He advised|*me|*to wait
+r: He warned me *not to* sign. > Le contraire : not to, dans cet ordre. > nora.stop sam.sign |w He warned me|*not to|sign
+a: Il faut nommer la personne juste après le verbe : advised me.
+b: Puis to + forme de base.
+c: Au négatif : not to, dans cet ordre.
+d: Suggest ne marche pas avec la personne + to : suggest that ou suggest + -ing.
+1: ravi sam
+2: nora.stop sam.sign
+3: judge.point thief
+1 He advised [me to wait]. / me wait:b / to me to wait:a = Il m'a conseillé d'attendre.
+2 She warned us [not to sign]. / to don't sign:c / don't sign:c = Elle nous a avertis de ne pas signer.
+3 The judge ordered him [to pay]. / pay:b / that he pay to:b = Le juge lui a ordonné de payer.
+1 My coach | [encouraged | me | to try]. / encouraged to me to try:a / encouraged me try:b = Mon entraîneur m'a encouragé à essayer.
+2 The sign tells you [not to] park here. / to not:c / don't:c = Le panneau dit de ne pas se garer ici.
+3 They asked [her to leave]. / to her to leave:a / her leave:b = Ils lui ont demandé de partir.
+1 He [suggested that I] wait. / suggested me to:d / suggested to me to:d = Il m'a suggéré d'attendre.
+2 I reminded [him to call]. / him call:b / to him to call:a = Je lui ai rappelé d'appeler.
+3 The law forbids [them to] enter. / to them to:a / them:b = La loi leur interdit d'entrer.
+1 She persuaded [us to stay]. / us stay:b / to us to stay:a = Elle nous a persuadés de rester.
+2 | I'd advise | [you | not to] | drive tonight. / you to don't:c / to you not to:a = Je te déconseille de conduire ce soir.
+3 The bank invited [me to] apply. / to me to:a / me for:b = La banque m'a invité à faire une demande.
+i: 1 > nora.grin sam.sign ok > not to sign : arrête ! > signe, c'est bon
+q: 0 nora What did your lawyer say about the offer?
+q: 1 max What did Nora say about the contract?
+
+@pn10
+k: always + be + -ing : une habitude qui agace
+F: he's always losing his keys=il perd toujours ses clés, c'est agaçant ; he always loses=un simple fait ; forever, constantly=même effet
+r: Encore les clés ! > sam.worry ~key nora.mad
+r: He *is always losing* his keys! > Be + always + -ing : ça revient, et ça agace. > sam.worry ~key nora.mad |w He|*is always|losing|his keys!
+r: He *always wears* a hat. > Un simple fait, sans agacement : le présent simple. > webb.grin |w He|*always|wears|a hat
+a: Pour l'agacement : be + always + -ing.
+b: Always se met entre be et le verbe en -ing.
+c: Un simple fait, ou un verbe d'état : le présent simple.
+1: sam.worry ~key nora.mad
+2: webb.mad kid music
+3: webb.grin sun
+1 He [is always losing] his keys! / always is losing:b / always losing:a = Il perd toujours ses clés !
+2 The kids [are constantly shouting]. / constantly are shouting:b / constantly shouting:a = Les enfants n'arrêtent pas de crier.
+3 She [always knows] the answer. / is always knowing:c / always know:c = Elle connaît toujours la réponse.
+1 | You | [are | always | complaining]! / always are complaining:b / always complaining:a = Tu te plains tout le temps !
+2 My neighbour [is forever borrowing] my tools. / forever is borrowing:b / forever borrowing:a = Mon voisin m'emprunte sans arrêt mes outils.
+3 The sun [always rises] in the east. / is always rising:c / always is rising:b = Le soleil se lève toujours à l'est.
+1 That car [is always breaking] down. / always is breaking:b / always breaking:a = Cette voiture tombe tout le temps en panne.
+2 They [were always arguing] about money. / always were arguing:b / was always arguing:a = Ils se disputaient sans cesse pour de l'argent.
+3 Water [always boils] at a hundred degrees here. / is always boiling:c / always boil:c = Ici, l'eau bout toujours à cent degrés.
+1 | Why | [are you | always | shouting]? / always are you shouting:b / you always shouting:a = Pourquoi cries-tu tout le temps ?
+2 He [is constantly checking] his phone. / constantly is checking:b / constantly checking:a = Il regarde sans arrêt son téléphone.
+3 We [always have] tea at five. / are always have:a / always has:c = Nous prenons toujours le thé à cinq heures.
+i: 0 > sam.grin.key > he's always losing them : encore ! > il les a, tout va bien
+q: 0 max Why is Nora angry with Sam?
+q: 1 nora Why is Mr Webb in a bad mood?
+
+@wa10
+k: it's time you went : le passé, mais pour maintenant
+F: it's time you went=il est temps que tu partes ; it's time to go=il est temps de partir ; it's high time=il est grand temps
+r: Minuit. Il est temps que tu partes. > clock(12:00) nora.point sam
+r: It's time you *went*. > Le passé dit : tu devrais déjà l'avoir fait. > clock(12:00) nora.point sam |w It's time|you|*went
+r: It's time *to go*. > Sans dire qui : to + forme de base. > clock(12:00) sam.walk |w It's time|*to go
+a: Avec une personne juste après time : le passé.
+b: Sans personne : to + forme de base.
+c: It's time for me to go : for + personne + to.
+d: L'expression est figée : it's high time, it's about time.
+1: clock(12:00) nora.point sam
+2: sam.walk door moon
+3: house(hole) ravi.hammer
+1 It's time you [went] home. / go:a / will go:a = Il est temps que tu rentres.
+2 It's time [to leave]. / leave:b / leaving:b = Il est temps de partir.
+3 It's high time they [repaired] the roof. / repair:a / will repair:a = Il est grand temps qu'ils réparent le toit.
+1 It's time the kids [were] in bed. / are:a / will be:a = Il est temps que les enfants soient au lit.
+2 It's time [for us to go]. / for us go:c / us to going:c = Il est temps pour nous de partir.
+3 It's [about time] he paid. / on time:d / time high:d = Il serait temps qu'il paie.
+1 | It's time | [we | told] | her | the truth. / we tell:a / we will tell:a = Il est temps que nous lui disions la vérité.
+2 Is it time [to eat] yet? / eat:b / for eat:b = C'est l'heure de manger ?
+3 It's [high] time someone did something. / big:d / great:d = Il est grand temps que quelqu'un fasse quelque chose.
+1 It's time I [bought] a new coat. / buy:a / am buying:a = Il est temps que je m'achète un nouveau manteau.
+2 It's not the time [to argue]. / argue:b / for argue:b = Ce n'est pas le moment de se disputer.
+3 | Isn't it time | [you | found] | a job? / you find:a / you will find:a = N'est-il pas temps que tu trouves un travail ?
+i: 0 > clock(6:00) sam nora.grin cake > it's time you went : il est tard > la soirée commence
+q: 0 max Can I have another drink?
+q: 2 sam The rain comes into the bedroom.
+
+@li10
+k: in case it rains : au cas où il pleuvrait
+F: in case it rains=au cas où, par précaution ; in case it rained=au passé ; if it rains=s'il pleut
+r: Il fait beau. Elle prend son parapluie. > nora.umbrella sun
+r: … *in case* it *rains*. > In case + présent : pas de will ni de would. > nora.umbrella sun |w take it|*in case|it rains
+r: *If* it rains, I'll stay. > If : on attend de voir. In case : on se prépare avant. > nora window rain |w *If|it rains,|I'll stay
+a: Après in case, le présent, même pour l'avenir : pas de will ni de would.
+b: On se prépare avant : in case.
+c: On n'agit que si ça arrive : if.
+d: Si l'histoire est au passé : in case + passé.
+1: nora.umbrella sun
+2: sam.phone fire
+3: webb key box
+1 Take an umbrella in case it [rains]. / will rain:a / would rain:a = Prends un parapluie au cas où il pleuvrait.
+2 Call me [if] there's a fire. / in case that will:c / in case of:c = Appelle-moi s'il y a un feu.
+3 I'll leave a key [in case] you come early. / if in:b / in the case:b = Je laisse une clé au cas où tu arriverais plus tôt.
+1 I took a coat in case it [got] cold. / will get:d / gets to:d = J'ai pris un manteau au cas où il ferait froid.
+2 | Write it down | [in | case | you | forget]. / in case you will forget:a / in case you would forget:a = Note-le, au cas où tu oublierais.
+3 He kept the box [just in case]. / just if case:b / only if:b = Il a gardé la boîte, au cas où.
+1 Bring some food in case we [are] hungry. / will be:a / would be:a = Apporte à manger au cas où nous aurions faim.
+2 If you [see] smoke, leave. / will see:a / would see:a = Si vous voyez de la fumée, partez.
+3 She wrote her number in case I [lost] it. / will lose:d / lose to:d = Elle a écrit son numéro au cas où je le perdrais.
+1 | We should leave now | [in | case | there | is] | traffic. / in case there will be:a / in case there would be:a = Nous devrions partir maintenant, au cas où il y aurait des bouchons.
+2 [In case of] fire, don't use the lift. / If of:b / In case:b = En cas d'incendie, n'utilisez pas l'ascenseur.
+3 Lock the door in case someone [comes]. / will come:a / would come:a = Ferme à clé au cas où quelqu'un viendrait.
+i: 0 > nora.umbrella rain > in case it rains : elle se prépare > il pleut déjà
+q: 0 max The sky is blue. Do I need anything?
+q: 1 sam When should I call you?
+
+@li11
+k: as if, as though : comme si ; le passé quand c'est faux
+F: as if he knew=comme s'il savait (il ne sait pas) ; as though it were=comme si c'était ; it looks as if=on dirait que
+r: Il parle comme un juge. Il n'en est pas un. > sam"…" judge
+r: He talks *as if* he *were* a judge. > Ce n'est pas vrai : le temps recule d'un cran. > sam"…" judge |w *as if|he|*were|a judge
+r: It looks as if it *is* going to rain. > C'est probable : le présent reste. > cloud nora |w It looks|*as if|it is going to rain
+a: « Comme si », devant une phrase : as if ou as though, pas like that ni how if.
+b: C'est faux, on fait semblant : le passé.
+c: C'est probable : on garde le présent.
+d: Comme si c'était déjà passé : had + 3e forme.
+1: sam"…" judge
+2: cloud nora
+3: webb.wow ~nora
+1 He talks [as if] he were a judge. / like that:a / how if:a = Il parle comme s'il était juge.
+2 It looks as if it [is going to] rain. / were to going:c / would:c = On dirait qu'il va pleuvoir.
+3 He looked at me as though he [had seen] a ghost. / has seen:d / sees:d = Il m'a regardé comme s'il avait vu un fantôme.
+1 Don't treat me as if I [were] a child. / would be:b / will be:b = Ne me traite pas comme si j'étais un enfant.
+2 | It smells | [as | though | something | is] | burning. / like that something is:a / as though something would be:c = On dirait que quelque chose brûle.
+3 She acted as if nothing [had happened]. / has happened:d / would happen:d = Elle a fait comme si rien ne s'était passé.
+1 He spends money [as though] he were rich. / as that:a / how though:a = Il dépense comme s'il était riche.
+2 You look [as if] you need a coffee. / as that:a / how if:a = On dirait que tu as besoin d'un café.
+3 I remember it as if it [were] yesterday. / will be:b / would be:b = Je m'en souviens comme si c'était hier.
+1 | They behave | [as | if | they | owned] | the place. / as if they would own:b / like that they own:a = Ils se comportent comme si l'endroit leur appartenait.
+2 It sounds as if they [are having] fun. / would having:c / had to have:c = On dirait qu'ils s'amusent bien.
+3 It's not [as if] you didn't know. / as that:a / how if:a = Ce n'est pas comme si tu ne savais pas.
+i: 0 > judge gavel > as if he were a judge : il fait semblant > un vrai juge
+q: 0 nora What's strange about Sam?
+q: 1 max Should I take my umbrella?
+
+@li12
+k: no matter what : quoi qu'il arrive ; whether you like it or not : que ça te plaise ou non
+F: no matter what=quoi que ; no matter who=qui que ce soit ; whether… or not=que… ou non
+r: Pluie, neige : il s'entraîne. > max.run rain
+r: *No matter what* happens, he trains. > No matter + what, who, where, how. Puis une phrase au présent. > max.run rain |w *No matter|what|happens
+r: *Whether* you like it *or not*. > Les deux cas donnent le même résultat. > nora.point kid.mad |w *Whether|you like it|*or not
+a: « Peu importe… » : no matter + what, who, where, how.
+b: « Que… ou non » : whether… or not.
+c: Après ces mots, le présent, pas will.
+d: If ne marche pas ici : le résultat est le même dans les deux cas.
+1: max.run rain
+2: nora.point kid.mad
+3: phone nora map
+1 [No matter what] happens, he trains. / No matter that:a / Not matter what:a = Quoi qu'il arrive, il s'entraîne.
+2 You're going to school, [whether] you like it or not. / that:b / what:b = Tu vas à l'école, que ça te plaise ou non.
+3 No matter where you [are], call me. / will be:c / would be:c = Où que tu sois, appelle-moi.
+1 [No matter who] calls, I'm not here. / No matter whom that:a / Not matter who:a = Qui que ce soit qui appelle, je ne suis pas là.
+2 | [Whether | it rains | or not], | we'll walk. / If it rains or not to:d / That it rains or not:b = Qu'il pleuve ou non, nous marcherons.
+3 No matter [how much] it costs, buy it. / that much:a / however to:a = Peu importe le prix, achète-le.
+1 No matter what he [says], don't sign. / will say:c / would say:c = Quoi qu'il dise, ne signe pas.
+2 The rent is due [whether or not] you live there. / if or not:d / that or not:b = Le loyer est dû, que vous y habitiez ou non.
+3 | He always wins, | [no | matter | who] | he fights. / no matter that who:a / not matter whom to:a = Il gagne toujours, peu importe son adversaire.
+1 I'll be there, no matter [what]. / that:a / which one what:a = Je serai là, quoi qu'il arrive.
+2 Whether he wins [or loses], I'm proud. / either loses:b / and lose:b = Qu'il gagne ou qu'il perde, je suis fier.
+3 No matter when you [arrive], we'll eat together. / will arrive:c / would arrive:c = Quelle que soit l'heure de ton arrivée, nous mangerons ensemble.
+i: 0 > max.sleep rain > no matter what : même sous la pluie > il reste au lit
+q: 0 nora Does Max train in bad weather?
+q: 1 max I hate school!
+
+@pa12
+k: nothing to do : je m'ennuie ; nothing to be done : aucune solution
+F: nothing to do=rien pour s'occuper ; nothing to be done=il n'y a rien à y faire ; nowhere to be found=introuvable
+r: « Il n'y a rien à faire. » Deux sens. > sam.flat chair q
+r: There's nothing *to do* here. > On s'ennuie : to do. > kid.sad chair |w nothing|*to do|here
+r: There's nothing *to be done*. > Aucune solution : to be + 3e forme. > ravi.sad car |w nothing|*to be done
+a: On n'a pas d'occupation, ou quelqu'un doit agir : to + forme de base.
+b: Aucune solution, ou introuvable : to be + 3e forme.
+c: Après to be, la 3e forme.
+1: kid.sad chair
+2: ravi.sad car
+3: nora ~cat q
+1 I'm bored: there's nothing [to do] here. / to be done:a / to doing:a = Je m'ennuie : il n'y a rien à faire ici.
+2 The car is dead. There's nothing [to be done]. / to be do:c / to being done:c = La voiture est morte. Il n'y a rien à y faire.
+3 The cat was nowhere to be [found]. / find:c / finding:c = Le chat était introuvable.
+1 I have two letters [to write] tonight. / to be wrote:c / writing to:a = J'ai deux lettres à écrire ce soir.
+2 Much remains | [to be | done]. / to be do:c / to being done:c = Il reste beaucoup à faire.
+3 These books are [to be returned] by Friday. / to be return:c / to returning:c = Ces livres doivent être rendus avant vendredi.
+1 Do you have anything [to drink]? / to be drunk by:a / drinking to:a = As-tu quelque chose à boire ?
+2 There was no one [to be seen]. / to be saw:c / to being seen:c = Il n'y avait personne en vue.
+3 | The best | [is yet | to | come]. / is yet to be come:a / is yet coming to:a = Le meilleur est à venir.
+1 There's a lot [to learn]. / to be learn:c / learning to:a = Il y a beaucoup à apprendre.
+2 Nothing was [to be gained] by waiting. / to be gain:c / to gaining:c = Il n'y avait rien à gagner à attendre.
+3 | The clause | [leaves much | to be | desired]. / leaves much to be desire:c / leaves much to being desired:c = La clause laisse beaucoup à désirer.
+i: 0 > kid.grin box bike > nothing to do : il s'ennuie > plein de jeux
+q: 0 nora Why are you so sad?
+q: 1 max Can you repair my car?
+
+@no20
+k: a blue-eyed girl, a well-known case : deux mots, un trait d'union
+F: blue-eyed=aux yeux bleus ; well-known=bien connu ; English-speaking=qui parle anglais ; ten-year-old=de dix ans
+r: Une fille aux yeux bleus. > nora
+r: A *blue-eyed* girl. > Adjectif + nom + -ed : ce qu'elle a. > nora |w a|*blue-eyed|girl
+r: A *well-known* case. > Well + 3e forme : ce qui a été fait. > court paper |w a|*well-known|case
+r: An *English-speaking* country. > Nom + -ing : ce que ça fait. > flag map |w an|*English-speaking|country
+a: Ce qu'on a (yeux, cheveux, mains) : adjectif + nom + -ed.
+b: Ce qui a été fait : well, badly ou un nom + 3e forme.
+c: Ce que ça fait : nom + -ing.
+d: Devant le nom, tout l'adjectif est invariable : pas de -s.
+1: nora kid
+2: court paper
+3: flag map
+1 She's a [blue-eyed] girl. / blue-eyes:a / eyed-blue:a = C'est une fille aux yeux bleus.
+2 It's a [well-known] case. / good-known:b / well-know:b = C'est une affaire bien connue.
+3 Ireland is an [English-speaking] country. / English-spoken to:c / speaking-English:c = L'Irlande est un pays anglophone.
+1 He's a [left-handed] boxer. / left-hands:a / left-hand's:a = C'est un boxeur gaucher.
+2 These are [home-made] cakes. / home-making:b / homes-made:d = Ce sont des gâteaux faits maison.
+3 | It was | a | [time-consuming] | job. / time-consumed:c / consuming-time:c = C'était un travail qui prend du temps.
+1 My [ten-year-old] daughter boxes. / ten-years-old:d / ten-year-olds:d = Ma fille de dix ans boxe.
+2 They live in a [badly-built] house. / bad-built:b / badly-building:b = Ils vivent dans une maison mal construite.
+3 We need a [long-lasting] solution. / long-lasted:c / lasting-long:c = Il nous faut une solution durable.
+1 He's a kind, | [warm-hearted] | man. / warm-heart:a / hearted-warm:a = C'est un homme gentil, au grand cœur.
+2 That's a [well-paid] job. / good-paid:b / well-paying to:b = C'est un travail bien payé.
+3 It's a [record-breaking] result. / record-broken:c / breaking-record:c = C'est un résultat qui bat tous les records.
+i: 1 > !paper ~court q > a well-known case : tout le monde en parle > personne ne la connaît
+q: 0 max What does your sister look like?
+q: 1 sam Why are there so many journalists?
+
+@no21
+k: kind, kindness ; able, ability ; treat, treatment : un nom avec une fin
+F: kindness=la gentillesse ; ability=la capacité ; treatment=le traitement ; decision=la décision
+r: Kind, able, treat, decide : et le nom ? > sam.think book
+r: Kind, kind*ness*. > Adjectif courant + -ness. > nora heart |w kind|*ness
+r: Able, abil*ity*. > Beaucoup d'adjectifs en -able, -al, -ive : -ity. > max.gloves |w abil|*ity
+r: Treat, treat*ment*. Educate, educa*tion*. > Verbe : -ment ou -tion. > doctor sam |w treat|*ment
+a: Avec cet adjectif, le nom se fait en -ness.
+b: Avec cet adjectif, le nom se fait en -ity.
+c: Avec ce verbe, le nom se fait en -ment.
+d: Avec ce verbe, le nom se fait en -tion ou -sion.
+e: Ici, il faut un nom : après the, his, a, of.
+1: nora heart sam
+2: max.gloves trophy
+3: doctor sam bed
+1 Thank you for your [kindness]. / kindity:a / kindment:a = Merci pour votre gentillesse.
+2 He has the [ability] to win. / ableness:b / ablement:b = Il a la capacité de gagner.
+3 The [treatment] lasts ten days. / treation:c / treatness:c = Le traitement dure dix jours.
+1 Her [happiness] was easy to see. / happity:a / happyment:a = Son bonheur se voyait.
+2 | There is | a | [possibility] | of rain. / possibleness:b / possiblement:b = Il y a une possibilité de pluie.
+3 We reached an [agreement]. / agreeation:c / agreeness:c = Nous sommes parvenus à un accord.
+1 [Darkness] fell at five. / Darkity:a / Dark to:e = La nuit est tombée à cinq heures.
+2 | The | [security] | of the building | is poor. / secureness:b / securement:b = La sécurité de l'immeuble est faible.
+3 They made a quick [decision]. / decidement:d / decide:e = Ils ont pris une décision rapide.
+1 His [illness] lasted a year. / illity:a / ill:e = Sa maladie a duré un an.
+2 What is your [nationality]? / nationalness:b / nationalment:b = Quelle est votre nationalité ?
+3 Good [education] is expensive. / educatement:d / educate:e = Une bonne éducation coûte cher.
+i: 2 > max.grin sun > treatment : on le soigne > il est en pleine forme
+q: 1 nora Why do you believe in Max?
+q: 2 max How long will it take?
+
+@ad26
+k: un-, in-, il-, im-, ir-, dis-, mis- : dire le contraire
+F: unfair=injuste ; illegal=illégal ; impossible=impossible ; dishonest=malhonnête ; misunderstand=mal comprendre
+r: Fair, legal, honest : et le contraire ? > judge q
+r: *Un*fair, *un*happy. > Un- : le plus fréquent. > sam.sad judge |w *un|fair
+r: *Il*legal, *im*possible, *ir*regular. > In- change devant l, m, p, r. > judge.stop sam |w *il|legal
+r: *Dis*honest, *mis*understand. > Dis- : pas du tout. Mis- : de travers. > thief.grin nora |w *dis|honest
+a: Avec ce mot, le contraire se fait avec un-.
+b: Avec ce mot, le contraire se fait avec dis-.
+c: In- s'adapte : il- devant l, im- devant m et p, ir- devant r.
+d: « De travers, à tort » : mis-.
+1: sam.sad judge
+2: judge.stop sam.key
+3: thief.grin nora.mad
+1 This decision is [unfair]. / infair:a / disfair:a = Cette décision est injuste.
+2 It's [illegal] to rent this room. / inlegal:c / unlegal:c = Il est illégal de louer cette pièce.
+3 He is [dishonest]. / unhonest:b / inhonest:b = Il est malhonnête.
+1 She was [unhappy] with the result. / inhappy:a / dishappy:a = Elle n'était pas contente du résultat.
+2 It's [impossible] to park here. / inpossible:c / unpossible:c = Il est impossible de se garer ici.
+3 | You | [misunderstood] | me. / disunderstood:d / ununderstood:d = Tu m'as mal compris.
+1 The door is [unlocked]. / dislocked:a / inlocked:a = La porte n'est pas fermée à clé.
+2 Buses are [irregular] at night. / inregular:c / unregular:c = Les bus sont irréguliers la nuit.
+3 I [disagree] with you. / unagree:b / misagree:b = Je ne suis pas d'accord avec toi.
+1 | He seems | [unable] | to stop. / inable:a / disable:a = Il semble incapable de s'arrêter.
+2 Don't be so [impatient]! / inpatient:c / unpatient:c = Ne sois pas si impatient !
+3 They [misjudged] the distance. / disjudged:d / unjudged:d = Ils ont mal évalué la distance.
+i: 0 > judge.grin sam.grin > unfair : injuste > une décision juste
+q: 0 nora What do you think of the fine?
+q: 1 max Can I rent this cellar?
+
+@ve15
+k: widen, strengthen, shorten : -en veut dire « rendre plus »
+F: wide, widen=large, élargir ; short, shorten=court, raccourcir ; strong, strengthen=fort, renforcer ; large, enlarge=grand, agrandir
+r: La route est trop étroite. > car bus
+r: They will *widen* it. > Adjectif + -en : « rendre plus large ». > ravi.hammer car |w wide|*widen
+r: Strong, *strength*en. > Strong et long passent par le nom : strength, length. > max.gloves bag |w strength|*en
+r: *En*large, *en*courage. > Quelques-uns mettent en- devant. > paint nora |w *en|large
+a: L'adjectif + -en fabrique le verbe.
+b: Avec strong et long, on part du nom : strengthen, lengthen.
+c: Ici, en- se met devant.
+d: Il faut un verbe ici, pas un adjectif.
+1: ravi.hammer car bus
+2: max.gloves bag
+3: paint nora sam
+1 They are going to [widen] the road. / wide:d / enwide:a = Ils vont élargir la route.
+2 This exercise [strengthens] your legs. / strongens:b / strongs:b = Cet exercice renforce les jambes.
+3 I'd like to [enlarge] this photo. / largen:c / large:d = J'aimerais agrandir cette photo.
+1 Can you [shorten] these trousers? / short:d / enshort:a = Pouvez-vous raccourcir ce pantalon ?
+2 They want to [lengthen] the runway. / longen:b / long:d = Ils veulent allonger la piste.
+3 His words [encouraged] me. / couragened:c / couraged:c = Ses paroles m'ont encouragé.
+1 The sky [darkened]. / darked:a / endarked:a = Le ciel s'est assombri.
+2 | The crisis | [weakened] | the company. / weaked:a / enweaked:a = La crise a affaibli l'entreprise.
+3 This law will [enable] tenants to stay. / ablen:c / able:d = Cette loi permettra aux locataires de rester.
+1 | Hold on: | [tighten] | your belt. / tight:d / entight:a = Tiens bon : serre ta ceinture.
+2 Sugar [sweetens] the coffee. / sweets:a / ensweets:a = Le sucre adoucit le café.
+3 The fence [ensures] their safety. / surens:c / sures:c = La clôture garantit leur sécurité.
+i: 0 > car tree sun > widen the road : on l'élargit > une petite route tranquille
+q: 0 nora Why is the street closed?
+q: 1 max Why do I have to do this?

@@ -1,0 +1,466 @@
+# Mots de la première liste : = anglais (tel que dans mots.txt) @ dessin ; puis trois phrases. Lettre après le crochet : sorte de réponse,
+# n nom, N pluriel, v base, s -s, d passé, g -ing, p 3e forme, a adjectif, r adverbe, e expression. Les erreurs viennent d'autres mots de même sorte.
+= a job interview @ nora desk webb
+I have a [job interview]n at nine tomorrow. | J'ai un entretien d'embauche à neuf heures demain.
+She wore a suit to her [job interview]n. | Elle portait un tailleur à son entretien d'embauche.
+How did your [job interview]n go? | Comment s'est passé ton entretien d'embauche ?
+= have a day off @ sam.grin chair sun
+I'd love to [have a day off]v this week. | J'aimerais bien avoir un jour de congé cette semaine.
+Nurses rarely [have a day off]v in December. | Les infirmières ont rarement un jour de congé en décembre.
+He took a [day off]n to move house. | Il a pris un jour de congé pour déménager.
+= be in charge of @ webb.point sam ravi
+Nora is [in charge of]a the whole project. | Nora est responsable de tout le projet.
+Who is [in charge of]a the keys? | Qui est responsable des clés ?
+He was put [in charge of]a the new team. | On l'a nommé responsable de la nouvelle équipe.
+= send an attachment @ nora.phone paper arrow
+I can't open the [attachment]n. | Je n'arrive pas à ouvrir la pièce jointe.
+You forgot the [attachment]n in your email. | Tu as oublié la pièce jointe dans ton mail.
+Please sign the [attachment]n and send it back. | Signez la pièce jointe et renvoyez-la, s'il vous plaît.
+= a colleague @ nora sam desk
+My [colleague]n speaks four languages. | Mon collègue parle quatre langues.
+I had lunch with a [colleague]n from Leeds. | J'ai déjeuné avec un collègue de Leeds.
+Her [colleagues]N gave her flowers. | Ses collègues lui ont offert des fleurs.
+= a full-time job @ sam desk clock(9:00)
+She found a [full-time job]n at the museum. | Elle a trouvé un emploi à plein temps au musée.
+He studies and has a [full-time job]n too. | Il étudie et il a aussi un emploi à plein temps.
+A [full-time job]n leaves little time to train. | Un emploi à plein temps laisse peu de temps pour s'entraîner.
+= meet a deadline @ sam.run paper cal(FRI)
+We worked all night to [meet the deadline]v. | Nous avons travaillé toute la nuit pour respecter la date limite.
+They never [meet a deadline]v without help. | Ils ne respectent jamais une date limite sans aide.
+The [deadline]n is Friday at noon. | La date limite est vendredi à midi.
+= apply for a job @ sam.sign letter building
+I'd like to [apply for]v this job. | J'aimerais postuler à cet emploi.
+Fifty people [applied for]d the post. | Cinquante personnes ont postulé à ce poste.
+You must [apply for]v a visa before May. | Tu dois demander un visa avant mai.
+= a pay rise @ sam.grin money arrow-up
+I asked my boss for a [pay rise]n. | J'ai demandé une augmentation à mon patron.
+The nurses finally got a [pay rise]n. | Les infirmières ont enfin eu une augmentation.
+A small [pay rise]n is better than nothing. | Une petite augmentation vaut mieux que rien.
+= run a business @ webb shop money
+My sister [runs a business]s from home. | Ma sœur dirige une entreprise depuis chez elle.
+It isn't easy to [run a business]v alone. | Ce n'est pas facile de diriger une entreprise tout seul.
+He learnt to [run a business]v from his father. | Il a appris à diriger une entreprise avec son père.
+= take minutes @ nora.sign desk webb
+Who is going to [take minutes]v today? | Qui va rédiger le compte rendu aujourd'hui ?
+Nora [took minutes]d during the whole meeting. | Nora a rédigé le compte rendu de toute la réunion.
+The [minutes]N of the meeting are on your desk. | Le compte rendu de la réunion est sur ton bureau.
+= be short of staff @ webb.worry shop ~sam
+The hospital is [short of staff]a this summer. | L'hôpital manque de personnel cet été.
+We are so [short of staff]a that I can't take a break. | Nous manquons tellement de personnel que je ne peux pas faire de pause.
+The restaurant closed because it was [short of staff]a. | Le restaurant a fermé parce qu'il manquait de personnel.
+= call it a day @ sam.wave desk moon
+It's late: let's [call it a day]v. | Il est tard : arrêtons-nous là pour aujourd'hui.
+After ten rounds, the coach decided to [call it a day]v. | Après dix rounds, le coach a décidé d'arrêter là.
+We were tired, so we [called it a day]d. | Nous étions fatigués, alors nous nous sommes arrêtés là.
+= work overtime @ sam desk moon
+I had to [work overtime]v every night last week. | J'ai dû faire des heures supplémentaires tous les soirs la semaine dernière.
+She is paid double when she [works overtime]s. | Elle est payée double quand elle fait des heures supplémentaires.
+Nobody can force you to [work overtime]v on Sunday. | Personne ne peut te forcer à faire des heures supplémentaires le dimanche.
+= hand in your notice @ sam letter webb
+I'm going to [hand in my notice]v on Monday. | Je vais donner ma démission lundi.
+He [handed in his notice]d after the argument. | Il a donné sa démission après la dispute.
+She found a better job and [handed in her notice]d. | Elle a trouvé un meilleur travail et a donné sa démission.
+= a training course @ sam.book school
+The company paid for my [training course]n. | L'entreprise a payé ma formation.
+I'm going on a [training course]n next week. | Je pars en formation la semaine prochaine.
+This [training course]n lasts three days. | Cette formation dure trois jours.
+= get promoted @ nora.grin arrow-up
+She [got promoted]d after only one year. | Elle a été promue au bout d'un an seulement.
+You have to work hard to [get promoted]v here. | Il faut travailler dur pour être promu ici.
+He wasn't good enough to [get promoted]v. | Il n'était pas assez bon pour être promu.
+= keep someone posted @ sam.phone nora.phone
+[Keep me posted]e about the sale. | Tiens-moi au courant pour la vente.
+I'll [keep you posted]v if anything changes. | Je te tiendrai au courant s'il y a du nouveau.
+Our lawyer has [kept us posted]p from the start. | Notre avocate nous tient au courant depuis le début.
+= a steep learning curve @ sam.worry mountain book
+A new job is always a [steep learning curve]n. | Un nouveau travail est toujours difficile à apprendre au début.
+It was a [steep learning curve]n, but I love it now. | C'était dur au début, mais j'adore ça maintenant.
+Starting law at forty is a [steep learning curve]n. | Se mettre au droit à quarante ans, c'est un apprentissage difficile.
+= a freelancer @ sam desk house
+I left the firm and became a [freelancer]n. | J'ai quitté l'entreprise et je suis devenu indépendant.
+The magazine hires [freelancers]N in summer. | Le magazine engage des indépendants l'été.
+As a [freelancer]n, she chooses her own hours. | En tant qu'indépendante, elle choisit ses horaires.
+= streamline a process @ nora.point arrow paper
+We need to [streamline]v the whole process. | Nous devons simplifier tout le processus.
+The new software [streamlined]d our work. | Le nouveau logiciel a simplifié notre travail.
+They hope to [streamline]v the planning rules. | Ils espèrent simplifier les règles d'urbanisme.
+= be made redundant @ sam.sad.box building
+Two hundred workers were [made redundant]p. | Deux cents ouvriers ont été licenciés.
+He was [made redundant]p when the factory closed. | Il a été licencié à la fermeture de l'usine.
+If I'm [made redundant]p, I'll open a gym. | Si je suis licencié, j'ouvrirai une salle de sport.
+= a setback @ max.sad arrow-down
+The injury was a serious [setback]n for Max. | La blessure a été un sérieux contretemps pour Max.
+Despite this [setback]n, the project will go on. | Malgré ce contretemps, le projet continuera.
+Every career has its [setbacks]N. | Toute carrière a ses revers.
+= get the ball rolling @ nora.point sam.run
+Let's [get the ball rolling]v with a quick call. | Lançons les choses avec un appel rapide.
+Who wants to [get the ball rolling]v? | Qui veut se lancer en premier ?
+I made the first offer to [get the ball rolling]v. | J'ai fait la première offre pour lancer les choses.
+= cut corners @ ravi.worry wall
+The builders [cut corners]d and the roof leaks. | Les ouvriers ont bâclé le travail et le toit fuit.
+Never [cut corners]v on safety. | Ne néglige jamais la sécurité pour aller plus vite.
+If you [cut corners]v now, you'll pay later. | Si tu bâcles maintenant, tu le paieras plus tard.
+= a stakeholder @ webb nora ravi desk
+Every [stakeholder]n must approve the plan. | Chaque partie prenante doit approuver le plan.
+We held a meeting with all the [stakeholders]N. | Nous avons tenu une réunion avec toutes les parties prenantes.
+The tenants are [stakeholders]N in this decision too. | Les locataires sont eux aussi parties prenantes dans cette décision.
+= delegate a task @ webb.point sam.paper
+A good manager knows how to [delegate]v. | Un bon responsable sait déléguer.
+She [delegates]s too little and works too much. | Elle délègue trop peu et travaille trop.
+I [delegated]d the phone calls to Sam. | J'ai délégué les appels à Sam.
+= the bottom line @ nora.point paper money
+The [bottom line]n is that we can't afford it. | L'essentiel, c'est que nous n'en avons pas les moyens.
+Forget the details and give me the [bottom line]n. | Oublie les détails et donne-moi l'essentiel.
+These costs will hurt our [bottom line]n. | Ces coûts vont peser sur notre résultat.
+= be snowed under @ sam.worry paper paper paper
+I can't help you: I'm [snowed under]a with work. | Je ne peux pas t'aider : je suis débordé de travail.
+The court is [snowed under]a at the moment. | Le tribunal est débordé en ce moment.
+She was [snowed under]a before the holidays. | Elle était débordée avant les vacances.
+= book a room @ sam.phone bed(hotel)
+I'd like to [book a room]v for two nights. | J'aimerais réserver une chambre pour deux nuits.
+We [booked a room]d with a view of the sea. | Nous avons réservé une chambre avec vue sur la mer.
+You should [book a room]v before you travel. | Tu devrais réserver une chambre avant de partir.
+= a return ticket @ sam.paper train arrow
+A [return ticket]n is cheaper than two singles. | Un aller-retour coûte moins cher que deux allers simples.
+I bought a [return ticket]n to Glasgow. | J'ai acheté un aller-retour pour Glasgow.
+Can I change the date on my [return ticket]n? | Puis-je changer la date de mon aller-retour ?
+= the luggage @ case case nora
+Our [luggage]n was lost in Madrid. | Nos bagages ont été perdus à Madrid.
+You can leave your [luggage]n at the hotel. | Vous pouvez laisser vos bagages à l'hôtel.
+How much [luggage]n can I take on the plane? | Combien de bagages puis-je prendre dans l'avion ?
+= get lost @ sam.worry map
+Take the map or you'll [get lost]v. | Prends le plan, ou tu vas te perdre.
+We [got lost]d in the old town. | Nous nous sommes perdus dans la vieille ville.
+It's easy to [get lost]v in this building. | On se perd facilement dans cet immeuble.
+= a delay @ train clock(NOW) sam.sad
+There is a two-hour [delay]n on our flight. | Notre vol a deux heures de retard.
+We are sorry for the [delay]n. | Nous sommes désolés du retard.
+The [delay]n cost us the contract. | Le retard nous a coûté le contrat.
+= go through customs @ judge case nora
+It took an hour to [go through customs]v. | Il a fallu une heure pour passer la douane.
+You have to [go through customs]v in Dover. | Il faut passer la douane à Douvres.
+We [went through customs]d without any problem. | Nous avons passé la douane sans problème.
+= a single ticket @ sam.paper train
+I need a [single ticket]n: I'm not coming back. | Il me faut un aller simple : je ne reviens pas.
+A [single ticket]n costs four pounds. | Un aller simple coûte quatre livres.
+She bought a [single ticket]n to Australia. | Elle a acheté un aller simple pour l'Australie.
+= take off @ plane arrow-up
+The plane will [take off]v in ten minutes. | L'avion va décoller dans dix minutes.
+We [took off]d an hour late. | Nous avons décollé avec une heure de retard.
+Phones must be off when we [take off]v. | Les téléphones doivent être éteints au décollage.
+= get a lift @ ravi car sam
+Can I [get a lift]v to the station? | Est-ce que quelqu'un peut m'emmener à la gare ?
+She [got a lift]d home from a colleague. | Un collègue l'a ramenée chez elle en voiture.
+I missed the bus, but I [got a lift]d. | J'ai raté le bus, mais on m'a emmené en voiture.
+= the departure gate @ door(12) plane nora.case
+Our [departure gate]n has changed. | Notre porte d'embarquement a changé.
+Be at the [departure gate]n by six. | Soyez à la porte d'embarquement à six heures au plus tard.
+The [departure gate]n is at the end of the hall. | La porte d'embarquement est au bout du hall.
+= a journey @ sam.case train map
+The [journey]n takes about three hours. | Le trajet prend environ trois heures.
+Have a safe [journey]n! | Fais bon voyage !
+We slept during the whole [journey]n. | Nous avons dormi pendant tout le trajet.
+= a travel agency @ shop plane map
+We booked the trip through a [travel agency]n. | Nous avons réservé le voyage dans une agence.
+The [travel agency]n lost our tickets. | L'agence de voyages a perdu nos billets.
+My aunt works in a [travel agency]n. | Ma tante travaille dans une agence de voyages.
+= be stuck in traffic @ sam.mad car bus car
+I'll be late: I'm [stuck in traffic]a. | Je serai en retard : je suis coincé dans les bouchons.
+We were [stuck in traffic]a for two hours. | Nous avons été coincés deux heures dans les bouchons.
+Leave early or you'll be [stuck in traffic]a. | Pars tôt, ou tu seras coincé dans les bouchons.
+= a day trip @ sam nora bus sun
+We went on a [day trip]n to the coast. | Nous sommes partis en excursion d'une journée sur la côte.
+A [day trip]n to London is expensive. | Une excursion d'une journée à Londres coûte cher.
+The school is planning a [day trip]n to the castle. | L'école prévoit une excursion d'une journée au château.
+= check in @ sam.case desk webb
+You can [check in]v online the day before. | Vous pouvez vous enregistrer en ligne la veille.
+We [checked in]d at the hotel at noon. | Nous nous sommes présentés à l'hôtel à midi.
+Please [check in]v two hours before the flight. | Présentez-vous à l'enregistrement deux heures avant le vol.
+= off the beaten track @ sam.walk tree mountain
+We found a village [off the beaten track]r. | Nous avons trouvé un village hors des sentiers battus.
+I like to travel [off the beaten track]r. | J'aime voyager hors des sentiers battus.
+The restaurant is [off the beaten track]r but worth it. | Le restaurant est à l'écart, mais il vaut le détour.
+= hire a car @ sam.key car
+You need a card to [hire a car]v. | Il faut une carte pour louer une voiture.
+We [hired a car]d for the weekend. | Nous avons loué une voiture pour le week-end.
+Is it cheaper to [hire a car]v at the airport? | Est-ce moins cher de louer une voiture à l'aéroport ?
+= a roundabout @ car map arrow
+Turn left at the [roundabout]n. | Tourne à gauche au rond-point.
+There is a big tree on the [roundabout]n. | Il y a un grand arbre sur le rond-point.
+In Britain you go round a [roundabout]n clockwise. | En Grande-Bretagne, on prend un rond-point dans le sens des aiguilles d'une montre.
+= a layover @ sam.sleep plane clock(3:00)
+We had a five-hour [layover]n in Dubai. | Nous avons eu une escale de cinq heures à Dubaï.
+A short [layover]n makes me nervous. | Une escale courte me rend nerveux.
+I slept on a bench during the [layover]n. | J'ai dormi sur un banc pendant l'escale.
+= jet lag @ sam.sad bed sun
+I woke up at three because of [jet lag]n. | Je me suis réveillé à trois heures à cause du décalage horaire.
+It takes days to get over [jet lag]n. | Il faut des jours pour se remettre du décalage horaire.
+Walking in the sun helps with [jet lag]n. | Marcher au soleil aide contre le décalage horaire.
+= travel light @ nora.walk.case
+We always [travel light]v: one bag each. | Nous voyageons toujours léger : un sac chacun.
+If you [travel light]v, you move faster. | Si tu voyages léger, tu te déplaces plus vite.
+She [travelled light]d and washed her clothes at night. | Elle voyageait léger et lavait ses vêtements le soir.
+= a hidden gem @ sam.wow castle tree
+This little café is a [hidden gem]n. | Ce petit café est une perle rare.
+Locals know the [hidden gems]N of the region. | Les gens du coin connaissent les perles rares de la région.
+The beach is a [hidden gem]n: no one goes there. | Cette plage est une perle rare : personne n'y va.
+= break down @ sam.sad car
+Our car [broke down]d on the motorway. | Notre voiture est tombée en panne sur l'autoroute.
+This lift [breaks down]s every month. | Cet ascenseur tombe en panne tous les mois.
+What if we [break down]v at night? | Et si on tombe en panne la nuit ?
+= commute @ sam train building
+I [commute]v to work by train. | Je vais au travail en train tous les jours.
+She [commutes]s two hours a day. | Elle fait deux heures de trajet par jour pour son travail.
+My [commute]n is too long. | Mon trajet domicile-travail est trop long.
+= a toll road @ car barrier money
+This is a [toll road]n, so have some coins ready. | C'est une route à péage, alors prépare des pièces.
+Avoid the [toll road]n if you are not in a hurry. | Évite la route à péage si tu n'es pas pressé.
+The new [toll road]n saves an hour. | La nouvelle route à péage fait gagner une heure.
+= be fully booked @ sam.sad bed(hotel)
+Sorry, the hotel is [fully booked]a tonight. | Désolé, l'hôtel est complet ce soir.
+The restaurant was [fully booked]a on Saturday. | Le restaurant était complet samedi.
+All the flights are [fully booked]a until May. | Tous les vols sont complets jusqu'en mai.
+= a stopgap @ ravi house(hole) box
+This flat is only a [stopgap]n. | Cet appartement n'est qu'une solution provisoire.
+We used a sheet as a [stopgap]n for the window. | Nous avons mis un drap sur la fenêtre en attendant.
+The loan is a [stopgap]n, not a solution. | Le prêt est un dépannage, pas une solution.
+= be stranded @ sam.sad.case sign(CANCELLED) snow
+Thousands of passengers were [stranded]a by the snow. | Des milliers de passagers ont été bloqués par la neige.
+We were [stranded]a on the island for two days. | Nous sommes restés bloqués deux jours sur l'île.
+The strike left us [stranded]a in Rome. | La grève nous a laissés bloqués à Rome.
+= a detour @ car arrow-left barrier
+We made a [detour]n to see the castle. | Nous avons fait un détour pour voir le château.
+The road was closed, so we took a [detour]n. | La route était fermée, alors nous avons fait un détour.
+It's only a ten-minute [detour]n. | Ce n'est qu'un détour de dix minutes.
+= the ground floor @ building arrow-down door
+We live on the [ground floor]n. | Nous habitons au rez-de-chaussée.
+The shop takes up the whole [ground floor]n. | La boutique occupe tout le rez-de-chaussée.
+[Ground floor]n flats are easier to sell to older buyers. | Les appartements au rez-de-chaussée se vendent mieux aux acheteurs âgés.
+= turn off the light @ sam !lamp
+[Turn off]v the light when you leave. | Éteins la lumière en partant.
+I forgot to [turn off]v the oven. | J'ai oublié d'éteindre le four.
+She [turned off]d her phone during the film. | Elle a éteint son téléphone pendant le film.
+= a fridge @ box milk pizza
+There's nothing in the [fridge]n. | Il n'y a rien dans le frigo.
+Put the milk back in the [fridge]n. | Remets le lait au frigo.
+The [fridge]n makes a strange noise. | Le frigo fait un drôle de bruit.
+= tidy up @ sam box ok
+We must [tidy up]v before the visit. | Nous devons ranger avant la visite.
+The kids never [tidy up]v their room. | Les enfants ne rangent jamais leur chambre.
+I [tidied up]d the kitchen while you were out. | J'ai rangé la cuisine pendant ton absence.
+= the neighbours @ ravi.wave house house
+Our [neighbours]N have three dogs. | Nos voisins ont trois chiens.
+The [neighbours]N complained about the noise. | Les voisins se sont plaints du bruit.
+My upstairs [neighbour]n plays the piano. | Mon voisin du dessus joue du piano.
+= lay the table @ nora table tea
+Can you [lay the table]v for four? | Peux-tu mettre la table pour quatre ?
+The kids [laid the table]d all by themselves. | Les enfants ont mis la table tout seuls.
+I'll cook if you [lay the table]v. | Je cuisine si tu mets la table.
+= a drawer @ desk key
+The keys are in the top [drawer]n. | Les clés sont dans le tiroir du haut.
+This [drawer]n doesn't close properly. | Ce tiroir ferme mal.
+She hid the letters in a [drawer]n. | Elle a caché les lettres dans un tiroir.
+= take out the rubbish @ sam.box door
+It's your turn to [take out the rubbish]v. | C'est ton tour de sortir les poubelles.
+He [takes out the rubbish]s on Mondays. | Il sort les poubelles le lundi.
+I [took out the rubbish]d this morning. | J'ai sorti les poubelles ce matin.
+= do the laundry @ nora coat water
+I [do the laundry]v on Sundays. | Je fais la lessive le dimanche.
+Who [did the laundry]d last week? | Qui a fait la lessive la semaine dernière ?
+There is no machine to [do the laundry]v. | Il n'y a pas de machine pour faire la lessive.
+= a leak @ house(hole) water
+There's a [leak]n under the sink. | Il y a une fuite sous l'évier.
+The [leak]n damaged the flat below. | La fuite a abîmé l'appartement du dessous.
+We called a plumber to fix the [leak]n. | Nous avons appelé un plombier pour réparer la fuite.
+= the ceiling @ wall arrow-up lamp
+There is a big stain on the [ceiling]n. | Il y a une grosse tache au plafond.
+These old rooms have high [ceilings]N. | Ces vieilles pièces ont de hauts plafonds.
+He is so tall that he touches the [ceiling]n. | Il est si grand qu'il touche le plafond.
+= a power cut @ !lamp sam.wow moon
+There was a [power cut]n during the storm. | Il y a eu une coupure de courant pendant l'orage.
+The lift stopped because of a [power cut]n. | L'ascenseur s'est arrêté à cause d'une coupure de courant.
+Keep a torch in case of a [power cut]n. | Garde une lampe de poche en cas de coupure de courant.
+= make yourself at home @ webb.wave sam chair
+Come in and [make yourself at home]v. | Entre et fais comme chez toi.
+He took off his shoes and [made himself at home]d. | Il a enlevé ses chaussures et a fait comme chez lui.
+Please [make yourself at home]v while I cook. | Fais comme chez toi pendant que je cuisine.
+= a blanket @ bed snow
+I need another [blanket]n: it's freezing. | Il me faut une autre couverture : on gèle.
+She put a [blanket]n over the baby. | Elle a mis une couverture sur le bébé.
+We sat by the fire under a warm [blanket]n. | Nous étions près du feu sous une couverture chaude.
+= move house @ sam.box nora.box house
+We are going to [move house]v in the spring. | Nous allons déménager au printemps.
+They have [moved house]p five times. | Ils ont déménagé cinq fois.
+It's stressful to [move house]v with children. | C'est stressant de déménager avec des enfants.
+= the heating @ fire house snow
+Turn the [heating]n on: it's cold in here. | Allume le chauffage : il fait froid ici.
+The [heating]n has stopped working. | Le chauffage ne marche plus.
+Is the [heating]n included in the rent? | Le chauffage est-il compris dans le loyer ?
+= a spare room @ bed door
+You can sleep in the [spare room]n. | Tu peux dormir dans la chambre d'amis.
+We turned the [spare room]n into an office. | Nous avons transformé la chambre d'amis en bureau.
+She lets her [spare room]n to a student. | Elle loue sa chambre d'amis à un étudiant.
+= get a new sofa delivered @ ravi.box chair door
+We [got]d a new sofa delivered yesterday. | Nous nous sommes fait livrer un nouveau canapé hier.
+You can get your shopping [delivered]p. | Tu peux te faire livrer tes courses.
+They [delivered]d the bed on the wrong day. | Ils ont livré le lit le mauvais jour.
+= do some DIY @ sam.hammer wall
+I [do some DIY]v at the weekend. | Je bricole le week-end.
+She is good at [DIY]n: she built these shelves. | Elle est douée en bricolage : elle a fait ces étagères.
+The [DIY]n shop closes at seven. | Le magasin de bricolage ferme à sept heures.
+= a chore @ sam.sad box water
+Ironing is the [chore]n I hate most. | Le repassage est la corvée que je déteste le plus.
+We share the household [chores]N. | Nous partageons les tâches ménagères.
+Do your [chores]N before you go out. | Fais tes corvées avant de sortir.
+= a draught @ window cloud nora.sad
+There's a cold [draught]n from that window. | Il y a un courant d'air froid qui vient de cette fenêtre.
+Close the door: I can feel a [draught]n. | Ferme la porte : je sens un courant d'air.
+Old houses are full of [draughts]N. | Les vieilles maisons sont pleines de courants d'air.
+= fix a tap @ ravi.kneel water
+Can you [fix]v the kitchen tap? | Peux-tu réparer le robinet de la cuisine ?
+The bathroom [tap]n has been dripping for days. | Le robinet de la salle de bains goutte depuis des jours.
+Turn off the [tap]n while you brush your teeth. | Ferme le robinet pendant que tu te brosses les dents.
+= be cluttered @ box box chair lamp
+The room is so [cluttered]a that I can't move. | La pièce est si encombrée que je ne peux pas bouger.
+A [cluttered]a flat looks smaller. | Un appartement encombré paraît plus petit.
+Her desk is always [cluttered]a with papers. | Son bureau est toujours encombré de papiers.
+= a cosy place @ chair fire lamp
+The pub is small but [cosy]a. | Le pub est petit mais douillet.
+We spent a [cosy]a evening by the fire. | Nous avons passé une soirée douillette près du feu.
+She made the attic warm and [cosy]a. | Elle a rendu le grenier chaud et douillet.
+= unblock the sink @ ravi.kneel water ok
+The plumber came to [unblock]v the sink. | Le plombier est venu déboucher l'évier.
+I [unblocked]d it with hot water. | Je l'ai débouché avec de l'eau chaude.
+The kitchen [sink]n is full of dishes. | L'évier de la cuisine est plein de vaisselle.
+= a home from home @ sam.grin gym house
+This gym is a [home from home]n for me. | Cette salle est un second chez-moi.
+The hotel feels like a [home from home]n. | On se sent dans cet hôtel comme chez soi.
+Their garden was my [home from home]n as a child. | Leur jardin était mon second chez-moi quand j'étais petit.
+= be run-down @ house(hole) tree
+They bought a [run-down]a house near the port. | Ils ont acheté une maison délabrée près du port.
+This area was [run-down]a ten years ago. | Ce quartier était délabré il y a dix ans.
+The building is too [run-down]a to rent. | L'immeuble est trop délabré pour être loué.
+= do up a flat @ ravi.paint sam.paint wall(half)
+We are going to [do up]v the flat before we sell it. | Nous allons retaper l'appartement avant de le vendre.
+She [does up]s old houses for a living. | Elle retape de vieilles maisons pour gagner sa vie.
+They [did up]d the whole building in a year. | Ils ont retapé tout l'immeuble en un an.
+= a housewarming party @ music house cake
+You're invited to our [housewarming party]n. | Vous êtes invités à notre pendaison de crémaillère.
+They gave us a plant at our [housewarming party]n. | Ils nous ont offert une plante à notre pendaison de crémaillère.
+Is it too late to have a [housewarming party]n? | Est-il trop tard pour faire une pendaison de crémaillère ?
+= have a headache @ sam.sad music
+Turn the music down: I [have a headache]v. | Baisse la musique : j'ai mal à la tête.
+She often [has a headache]s after work. | Elle a souvent mal à la tête après le travail.
+The noise gave me a [headache]n. | Le bruit m'a donné mal à la tête.
+= make an appointment @ sam.phone cal(FRI) doctor
+I'd like to [make an appointment]v with the doctor. | J'aimerais prendre rendez-vous avec le médecin.
+She [made an appointment]d for Friday. | Elle a pris rendez-vous pour vendredi.
+I'm sorry, I missed my [appointment]n. | Je suis désolé, j'ai raté mon rendez-vous.
+= feel sick @ sam.sad boat
+I always [feel sick]v on boats. | J'ai toujours envie de vomir en bateau.
+He [felt sick]d after the third cake. | Il a eu envie de vomir après le troisième gâteau.
+Stop the car: the kids [feel sick]v. | Arrête la voiture : les enfants ont envie de vomir.
+= a cough @ nora.sad doctor
+I've had this [cough]n for two weeks. | J'ai cette toux depuis deux semaines.
+Honey is good for a [cough]n. | Le miel est bon contre la toux.
+That [cough]n sounds bad: see a doctor. | Cette toux n'annonce rien de bon : va voir un médecin.
+= take a painkiller @ sam.sad doctor ok
+Don't [take a painkiller]v before the fight. | Ne prends pas d'antidouleur avant le combat.
+She [took a painkiller]d and went to bed. | Elle a pris un antidouleur et est allée se coucher.
+These [painkillers]N make you sleepy. | Ces antidouleurs donnent envie de dormir.
+= be allergic to @ sam.stop cat
+I'm [allergic to]a cats. | Je suis allergique aux chats.
+Is anyone here [allergic to]a nuts? | Quelqu'un ici est-il allergique aux noix ?
+She found out she was [allergic to]a penicillin. | Elle a découvert qu'elle était allergique à la pénicilline.
+= get better @ sam.grin sun hospital
+I hope you [get better]v soon. | J'espère que tu te rétabliras vite.
+He is slowly [getting better]g. | Il se rétablit peu à peu.
+She [got better]d after a week in bed. | Elle s'est rétablie après une semaine au lit.
+= a prescription @ doctor.paper sam
+You need a [prescription]n for this medicine. | Il faut une ordonnance pour ce médicament.
+The doctor wrote me a [prescription]n. | Le médecin m'a fait une ordonnance.
+I left my [prescription]n at the chemist's. | J'ai laissé mon ordonnance à la pharmacie.
+= be out of breath @ max.sad.run mountain
+I was [out of breath]a after the stairs. | J'étais essoufflé après l'escalier.
+He arrived [out of breath]a and sat down. | Il est arrivé essoufflé et s'est assis.
+If you're [out of breath]a, slow down. | Si tu es essoufflé, ralentis.
+= twist your ankle @ max.sad doctor
+She [twisted her ankle]d on the stairs. | Elle s'est tordu la cheville dans l'escalier.
+Be careful not to [twist your ankle]v. | Fais attention à ne pas te tordre la cheville.
+My [ankle]n is still swollen. | Ma cheville est encore enflée.
+= a side effect @ doctor.worry sam.sad
+Sleepiness is a common [side effect]n. | L'envie de dormir est un effet secondaire courant.
+This drug has no serious [side effects]N. | Ce médicament n'a pas d'effets secondaires graves.
+Did they warn you about the [side effects]N? | T'ont-ils prévenu des effets secondaires ?
+= have a sore throat @ nora.sad"…" tea
+I [have a sore throat]v and I can't sing. | J'ai mal à la gorge et je ne peux pas chanter.
+Hot tea is good for a [sore throat]n. | Le thé chaud est bon pour le mal de gorge.
+She woke up with a [sore throat]n. | Elle s'est réveillée avec un mal de gorge.
+= get some rest @ sam.sleep moon
+You look tired: [get some rest]v. | Tu as l'air fatigué : repose-toi.
+The doctor told him to [get some rest]v. | Le médecin lui a dit de se reposer.
+I [got some rest]d on the train. | Je me suis reposé dans le train.
+= be in good shape @ max.grin gym
+Max is [in good shape]a for the fight. | Max est en forme pour le combat.
+You must be [in good shape]a to climb that. | Il faut être en forme pour grimper ça.
+She keeps [in good shape]a by swimming. | Elle reste en forme grâce à la natation.
+= a surgeon @ doctor hospital
+The [surgeon]n operated for six hours. | Le chirurgien a opéré pendant six heures.
+Her brother is a heart [surgeon]n. | Son frère est chirurgien du cœur.
+Ask the [surgeon]n about the risks. | Interroge le chirurgien sur les risques.
+= under the weather @ sam.sad cloud
+I'm feeling a bit [under the weather]a today. | Je suis un peu patraque aujourd'hui.
+She stayed home because she was [under the weather]a. | Elle est restée chez elle parce qu'elle était patraque.
+You look [under the weather]a: are you all right? | Tu as l'air patraque : ça va ?
+= lose weight @ max arrow-down
+Max must [lose weight]v before the weigh-in. | Max doit perdre du poids avant la pesée.
+He [lost weight]d during his illness. | Il a perdu du poids pendant sa maladie.
+The cat has [lost weight]p since March. | Le chat a perdu du poids depuis mars.
+= an injury @ max.cast.sad
+The [injury]n kept him out for a month. | La blessure l'a éloigné pendant un mois.
+He had a serious head [injury]n. | Il a eu une grave blessure à la tête.
+Most [injuries]N happen in training. | La plupart des blessures arrivent à l'entraînement.
+= recover from @ sam.grin hospital sun
+She is [recovering from]g an operation. | Elle se remet d'une opération.
+It took him a year to [recover from]v the accident. | Il lui a fallu un an pour se remettre de l'accident.
+The town never [recovered from]d the war. | La ville ne s'est jamais remise de la guerre.
+= be sore @ max.sad gym
+My legs are [sore]a after yesterday's run. | J'ai les jambes courbaturées après la course d'hier.
+I'm always [sore]a after the first session. | J'ai toujours des courbatures après la première séance.
+Her eyes were red and [sore]a. | Elle avait les yeux rouges et douloureux.
+= faint @ sam.sleep arrow-down doctor
+He [fainted]d when he saw the blood. | Il s'est évanoui en voyant le sang.
+Sit down or you'll [faint]v. | Assieds-toi, ou tu vas t'évanouir.
+She nearly [fainted]d in the heat. | Elle a failli s'évanouir avec la chaleur.
+= a check-up @ doctor max ok
+You should have a [check-up]n every year. | Tu devrais faire un bilan de santé tous les ans.
+The [check-up]n showed nothing wrong. | Le bilan de santé n'a rien montré d'anormal.
+I'm going for a [check-up]n tomorrow. | Je vais faire un bilan de santé demain.
+= heal @ max.cast clock(NOW) ok
+The cut will [heal]v in a few days. | La coupure va cicatriser en quelques jours.
+Broken bones [heal]v slowly. | Les os cassés guérissent lentement.
+The wound has [healed]p well. | La blessure a bien cicatrisé.
+= be exhausted @ sam.sad moon desk
+I was [exhausted]a after the move. | J'étais épuisé après le déménagement.
+She looks [exhausted]a: let her sleep. | Elle a l'air épuisée : laisse-la dormir.
+The [exhausted]a boxers could hardly stand. | Les boxeurs épuisés tenaient à peine debout.
+= a bruise @ max.sad doctor
+He had a big [bruise]n on his arm. | Il avait un gros bleu sur le bras.
+The [bruise]n turned yellow after a week. | Le bleu est devenu jaune au bout d'une semaine.
+Boxers are used to [bruises]N. | Les boxeurs ont l'habitude des bleus.
+= be on the mend @ sam.grin bed sun
+She was ill, but she's [on the mend]a now. | Elle était malade, mais elle va de mieux en mieux.
+My knee is [on the mend]a at last. | Mon genou va enfin mieux.
+The economy is [on the mend]a. | L'économie se rétablit.
+= a chronic illness @ sam bed doctor clock(NOW)
+Diabetes is a [chronic illness]n. | Le diabète est une maladie chronique.
+She has lived with a [chronic illness]n for years. | Elle vit avec une maladie chronique depuis des années.
+A [chronic illness]n changes your daily life. | Une maladie chronique change le quotidien.
+= soothe the pain @ doctor sam ok
+Ice will [soothe]v the pain. | La glace va apaiser la douleur.
+This cream [soothes]s dry skin. | Cette crème apaise les peaux sèches.
+She sang to [soothe]v the baby. | Elle chantait pour apaiser le bébé.
+= be prone to @ sam.worry house
+He is [prone to]a colds in winter. | Il est sujet aux rhumes en hiver.
+Tired drivers are [prone to]a mistakes. | Les conducteurs fatigués sont sujets aux erreurs.
+This area is [prone to]a flooding. | Cette zone est sujette aux inondations.

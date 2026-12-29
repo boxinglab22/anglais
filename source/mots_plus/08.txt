@@ -1,0 +1,235 @@
+@ mots fréquents B2
+B2|military|militaire|He comes from a [military]a family.|Il vient d'une famille de militaires.|ravi flag house
+B2|chief|principal|My [chief]a concern is the roof.|Mon principal souci est le toit.|house(hole) sam.worry
+B2|a response|une réponse|We're still waiting for a [response]n.|Nous attendons toujours une réponse.|sam letter clock(NOW)
+B2|additional|supplémentaire|There is no [additional]a charge.|Il n'y a pas de frais supplémentaires.|!money ok
+B2|an association|une association|The tenants set up an [association]n.|Les locataires ont créé une association.|sam nora ravi building
+B2|capital|le capital, des capitaux|You need some [capital]n to start.|Il faut un peu de capital pour commencer.|money shop
+B2|civil|civil|It's a [civil]a case, not a criminal one.|C'est une affaire civile, pas pénale.|court sam nora
+B2|commercial|commercial|This is a [commercial]a lease.|C'est un bail commercial.|shop paper(sign)
+B2|a commission|une commission|The [commission]n meets every month.|La commission se réunit tous les mois.|webb nora ravi table
+B2|established|établi, reconnu|It's a well-[established]a firm.|C'est une entreprise bien établie.|building cal(1950) ok
+B2|associated with|lié à|What are the risks [associated with]p this deal?|Quels sont les risques liés à cet accord ?|nora.think paper fire
+B2|a division|une division, un désaccord|There's a [division]n of opinion.|Les avis sont partagés.|sam.mad nora.mad
+B2|previously|auparavant|He had [previously]r worked in a bank.|Il avait auparavant travaillé dans une banque.|sam bank arrow-left
+B2|a scale|une échelle|They build on a large [scale]n.|Ils construisent à grande échelle.|building building ravi.hammer
+B2|a foundation|une fondation, une base|The house has solid [foundations]N.|La maison a des fondations solides.|house wall ok
+B2|a function|une fonction|What's the [function]n of this button?|À quoi sert ce bouton ?|sam"?" phone
+B2|leadership|la capacité à diriger|She showed real [leadership]n.|Elle a montré qu'elle savait diriger.|nora.point sam ravi
+B2|a connection|un lien, une connexion|There's no [connection]n between the two cases.|Il n'y a aucun lien entre les deux affaires.|paper !arrow paper
+B2|a strategy|une stratégie|We changed our [strategy]n after the second round.|Nous avons changé de stratégie après le deuxième round.|ravi.point max.gloves map
+B2|nuclear|nucléaire|The town lives off its [nuclear]a plant.|La ville vit de sa centrale nucléaire.|city building cloud
+B2|the presence|la présence|Your [presence]n is not required.|Votre présence n'est pas obligatoire.|~sam table webb
+B2|initial|initial|My [initial]a reaction was to refuse.|Ma réaction initiale a été de refuser.|sam.stop paper
+B2|a zone|une zone|This is a flood [zone]n.|C'est une zone inondable.|water map house
+B2|a governor|un gouverneur|The [governor]n signed the bill.|Le gouverneur a signé la loi.|webb.sign gavel
+B2|labour|la main-d'œuvre, le travail|[Labour]n costs more than materials.|La main-d'œuvre coûte plus cher que les matériaux.|ravi.hammer money
+B2|supreme|suprême|The case went to the [supreme]a court.|L'affaire est allée devant la cour suprême.|court judge arrow-up
+B2|affairs|les affaires (publiques)|He is an expert in foreign [affairs]N.|C'est un expert en affaires étrangères.|webb map flag
+B2|abuse|un abus|It's an [abuse]n of power.|C'est un abus de pouvoir.|webb.mad gavel
+B2|internal|interne|It's an [internal]a matter.|C'est une affaire interne.|building door
+B2|a sector|un secteur|The public [sector]n is hiring.|Le secteur public embauche.|building sam.grin desk
+B2|corporate|d'entreprise|I don't like [corporate]a culture.|Je n'aime pas la culture d'entreprise.|building sam.flat
+B2|a requirement|une exigence, une condition|Speaking English is a [requirement]n.|Parler anglais est une condition.|sam"Hello" paper
+B2|a resident|un résident, un habitant|The [residents]N complained about the bin.|Les résidents se sont plaints de la poubelle.|nora.mad ravi.mad box
+B2|basically|en gros, au fond|It's [basically]r the same flat.|C'est en gros le même appartement.|door(1) door(2)
+B2|coverage|la couverture|The policy offers full [coverage]n.|Le contrat offre une couverture complète.|paper umbrella ok
+B2|funding|le financement|The project lost its [funding]n.|Le projet a perdu son financement.|~money paper sam.sad
+B2|conservative|conservateur, prudent|That's a [conservative]a estimate.|C'est une estimation prudente.|webb.think money
+B2|a medium|un support, un moyen|Radio is still a powerful [medium]n.|La radio reste un média puissant.|music sam
+B2|statistics|les statistiques|[Statistics]N can be misleading.|Les statistiques peuvent être trompeuses.|paper sam.think
+B2|a corporation|une grande société|The [corporation]n owns half the town.|Cette grande société possède la moitié de la ville.|building city money
+B2|a delivery|une livraison|The [delivery]n is late again.|La livraison est encore en retard.|ravi.box clock(NOW)
+B2|an instance|un cas, un exemple|This is one [instance]n among many.|C'est un cas parmi d'autres.|paper paper paper
+B2|a resolution|une résolution|My [resolution]n is to train every day.|Ma résolution, c'est de m'entraîner tous les jours.|max cal(JAN)
+B2|dedicated|dévoué|She's a [dedicated]a teacher.|C'est une enseignante dévouée.|nora kid heart
+B2|a representative|un représentant|A [representative]n of the owner was there.|Un représentant du propriétaire était là.|webb.paper house
+B2|academic|universitaire, scolaire|His [academic]a results are poor.|Ses résultats scolaires sont faibles.|kid.sad paper school
+B2|a constitution|une constitution|The [constitution]n guarantees this right.|La constitution garantit ce droit.|book flag gavel
+B2|a consumer|un consommateur|The law protects [consumers]N.|La loi protège les consommateurs.|gavel nora shop
+B2|depression|la dépression|He talks openly about his [depression]n.|Il parle ouvertement de sa dépression.|sam.sad rain nora
+B2|employment|l'emploi|[Employment]n rose in the spring.|L'emploi a augmenté au printemps.|sam.grin desk arrow-up
+B2|exclusive|exclusif|They have [exclusive]a rights to the sale.|Ils ont les droits exclusifs sur la vente.|webb.key house
+B2|a perspective|un point de vue, une perspective|Travel changes your [perspective]n.|Voyager change le regard.|sam.case plane lamp
+B2|legislation|la législation|New [legislation]n is expected in March.|Une nouvelle législation est attendue en mars.|gavel paper cal(MARCH)
+B2|maintenance|l'entretien|The lift is closed for [maintenance]n.|L'ascenseur est fermé pour entretien.|ravi.hammer building sign(STOP)
+B2|relief|le soulagement|What a [relief]n!|Quel soulagement !|nora.grin phone
+B2|retail|la vente au détail|He works in [retail]n.|Il travaille dans le commerce de détail.|sam shop
+B2|somewhat|quelque peu|I was [somewhat]r surprised.|J'ai été quelque peu surpris.|sam.wow
+B2|heavily|fortement, lourdement|It was raining [heavily]r.|Il pleuvait à verse.|rain sam.umbrella
+B2|peak|le sommet, le pic|Prices reached a [peak]n in 2022.|Les prix ont atteint un pic en 2022.|money arrow-up cal(2022)
+B2|ultimately|en fin de compte|[Ultimately]r, the choice is yours.|En fin de compte, le choix t'appartient.|webb.point sam.think
+B2|pressure|une pression|She works well under [pressure]n.|Elle travaille bien sous pression.|nora desk clock(NOW)
+B2|principal|principal|His [principal]a argument was the cost.|Son principal argument était le coût.|sam"…" money
+B2|recognition|la reconnaissance|He deserves more [recognition]n.|Il mérite plus de reconnaissance.|ravi trophy
+B2|contemporary|contemporain|The museum shows [contemporary]a art.|Le musée expose de l'art contemporain.|museum paint
+B2|extensive|étendu, important|The fire caused [extensive]a damage.|L'incendie a causé des dégâts importants.|fire house(hole)
+B2|primarily|avant tout|This is [primarily]r a legal question.|C'est avant tout une question juridique.|gavel q
+B2|stable|stable|The patient is in a [stable]a condition.|Le patient est dans un état stable.|doctor sam bed
+B2|a circuit|un circuit|The race is run on a closed [circuit]n.|La course se déroule sur un circuit fermé.|car(red) arrow arrow-left
+B2|immigration|l'immigration|She is a specialist in [immigration]n law.|C'est une spécialiste du droit de l'immigration.|nora book flag
+B2|a province|une province|They moved to a distant [province]n.|Ils ont déménagé dans une province lointaine.|map house car
+B2|an assessment|une évaluation|The doctor made a quick [assessment]n.|Le médecin a fait une évaluation rapide.|doctor.paper sam
+B2|an element|un élément|There's an [element]n of luck in every fight.|Il y a une part de chance dans tout combat.|max.gloves q
+B2|infrastructure|les infrastructures|The country needs better [infrastructure]n.|Le pays a besoin de meilleures infrastructures.|city train car
+B2|offensive|choquant, offensant|I found his joke [offensive]a.|J'ai trouvé sa blague offensante.|nora.mad webb.grin
+B2|a transition|une transition|The [transition]n to electric cars is slow.|La transition vers la voiture électrique est lente.|car arrow car(red)
+B2|administrative|administratif|It was an [administrative]a error.|C'était une erreur administrative.|paper building sam.mad
+B2|anxiety|l'anxiété|Breathing helps to reduce [anxiety]n.|Respirer aide à réduire l'anxiété.|sam.worry sun
+B2|gross|brut|The rent is a third of her [gross]a salary.|Le loyer représente un tiers de son salaire brut.|money nora house
+B2|a penalty|une pénalité, une sanction|There's a [penalty]n for late payment.|Il y a une pénalité en cas de retard de paiement.|judge.point money clock(NOW)
+B2|an assault|une agression|He was charged with [assault]n.|Il a été inculpé pour agression.|thief judge
+B2|a component|un composant, un élément|Sleep is a key [component]n of recovery.|Le sommeil est un élément clé de la récupération.|max.sleep bed
+B2|exposure|l'exposition (au soleil, au risque)|Avoid long [exposure]n to the sun.|Évite une longue exposition au soleil.|sam sun arrow-down
+B2|a commitment|un engagement|Buying a house is a long-term [commitment]n.|Acheter une maison est un engagement à long terme.|house paper(sign) heart
+B2|boost|stimuler, augmenter|Music [boosts]s my energy.|La musique me donne de l'énergie.|max music arrow-up
+B2|ban|interdire|They want to [ban]v cars from the centre.|Ils veulent interdire les voitures dans le centre.|!car city sign(NO)
+B2|abandoned|abandonné|We found an [abandoned]a factory.|Nous avons trouvé une usine abandonnée.|building house(hole)
+B2|confirm|confirmer|Please [confirm]v your address.|Merci de confirmer votre adresse.|webb.paper house ok
+B2|decent|décent, correct|Everyone has a right to a [decent]a home.|Chacun a droit à un logement décent.|house heart gavel
+B2|a decline|un déclin, une baisse|There has been a [decline]n in sales.|Il y a eu une baisse des ventes.|shop arrow-down
+B2|elite|d'élite|He trains with [elite]a athletes.|Il s'entraîne avec des athlètes d'élite.|max trophy gym
+B2|a string|une série, une ficelle|He had a [string]n of bad tenants.|Il a eu une série de mauvais locataires.|webb.sad sam ravi
+B2|efficiency|l'efficacité, le rendement|We need to improve our [efficiency]n.|Nous devons améliorer notre efficacité.|desk clock(NOW) arrow-up
+B2|increasingly|de plus en plus|It's [increasingly]r hard to find a flat.|Il est de plus en plus difficile de trouver un appartement.|sam.sad door arrow-up
+B2|the pace|le rythme, l'allure|She walks at a fast [pace]n.|Elle marche d'un bon pas.|nora.walk clock(NOW)
+B2|possession|la possession|The keys are in my [possession]n.|Les clés sont en ma possession.|sam.key
+B2|rapid|rapide|There was a [rapid]a rise in rents.|Il y a eu une hausse rapide des loyers.|house money arrow-up
+B2|agriculture|l'agriculture|[Agriculture]n uses most of the water.|L'agriculture utilise la majeure partie de l'eau.|tree water sun
+B2|a currency|une monnaie|The pound is an old [currency]n.|La livre est une vieille monnaie.|money crown
+B2|monitor|surveiller|Doctors [monitor]v her heart day and night.|Les médecins surveillent son cœur jour et nuit.|doctor heart moon
+B2|an achievement|une réussite, un exploit|Finishing was an [achievement]n in itself.|Finir était déjà un exploit.|max.sad.run trophy
+B2|comprehensive|complet|She wrote a [comprehensive]a guide.|Elle a écrit un guide complet.|nora book
+B2|destruction|la destruction|The storm left total [destruction]n behind it.|La tempête a tout détruit derrière elle.|house(hole) rain cloud
+B2|extraordinary|extraordinaire|It was an [extraordinary]a piece of luck.|Ce fut une chance extraordinaire.|sam.wow money
+B2|fate|le destin, le sort|A jury will decide his [fate]n.|Un jury décidera de son sort.|sam.worry judge
+B2|the headquarters|le siège social|The [headquarters]N are in Leeds.|Le siège social est à Leeds.|building map
+B2|heritage|le patrimoine|The bridge is part of our [heritage]n.|Le pont fait partie de notre patrimoine.|city castle heart
+B2|an initiative|une initiative|She took the [initiative]n and called him.|Elle a pris l'initiative de l'appeler.|nora.phone
+B2|corruption|la corruption|The mayor was accused of [corruption]n.|Le maire a été accusé de corruption.|webb money judge.point
+B2|fancy|chic, sophistiqué|We ate in a [fancy]a restaurant.|Nous avons mangé dans un restaurant chic.|sam nora table lamp
+B2|gorgeous|magnifique|The view from the terrace is [gorgeous]a.|La vue de la terrasse est magnifique.|nora.wow water sun
+B2|an impression|une impression|He made a good [impression]n.|Il a fait bonne impression.|sam.grin webb.grin
+B2|indicate|indiquer|The signs [indicate]v the way out.|Les panneaux indiquent la sortie.|sign(EXIT) arrow door
+B2|a luxury|un luxe|Time is a [luxury]n I don't have.|Le temps est un luxe que je n'ai pas.|clock(NOW) sam.sad
+B2|a contribution|une contribution|Your [contribution]n was essential.|Ta contribution a été essentielle.|nora sam ok
+B2|a punishment|une punition|The [punishment]n is too severe.|La punition est trop sévère.|judge.mad kid.sad
+B2|a root|une racine|The [roots]N of the tree broke the pipe.|Les racines de l'arbre ont cassé le tuyau.|tree water arrow-down
+B2|upcoming|prochain, à venir|Are you ready for the [upcoming]a trial?|Êtes-vous prête pour le prochain procès ?|nora cal(+7) court
+B2|the density|la densité|The population [density]n is very high.|La densité de population est très élevée.|city building building
+B2|ethnic|ethnique|The area has a rich [ethnic]a mix.|Le quartier a une grande diversité ethnique.|sam nora ravi kid
+B2|fundamental|fondamental|It's a [fundamental]a change.|C'est un changement fondamental.|arrow gavel
+B2|a genius|un génie|You don't have to be a [genius]n.|Pas besoin d'être un génie.|sam.grin lamp
+B2|guidance|des conseils, un accompagnement|Young boxers need [guidance]n.|Les jeunes boxeurs ont besoin d'être guidés.|ravi.point kid.gloves
+B2|an infection|une infection|The cut led to an [infection]n.|La coupure a provoqué une infection.|max.sad doctor
+B2|an intention|une intention|I have no [intention]n of selling.|Je n'ai aucune intention de vendre.|webb.stop house
+B2|precious|précieux|Every minute is [precious]a.|Chaque minute est précieuse.|clock(NOW) heart
+B2|a reward|une récompense|There's a [reward]n for finding the cat.|Il y a une récompense pour qui retrouvera le chat.|cat money sign(LOST)
+B2|substantial|considérable|They paid a [substantial]a sum.|Ils ont payé une somme considérable.|money money sam
+B2|aggressive|agressif|The letter had an [aggressive]a tone.|La lettre avait un ton agressif.|letter webb.mad
+B2|desperate|désespéré|He made a [desperate]a attempt to escape.|Il a fait une tentative désespérée pour s'échapper.|thief.run barrier
+B2|diversity|la diversité|The city is proud of its [diversity]n.|La ville est fière de sa diversité.|sam nora ravi city
+B2|feedback|un retour, des remarques|Can you give me some [feedback]n?|Peux-tu me faire un retour ?|nora paper sam"…"
+B2|humanity|l'humanité|He showed great [humanity]n.|Il a fait preuve d'une grande humanité.|ravi heart kid
+B2|innovation|l'innovation|[Innovation]n often comes from small firms.|L'innovation vient souvent des petites entreprises.|lamp shop
+B2|an instrument|un instrument|Which [instrument]n do you play?|De quel instrument joues-tu ?|music kid
+B2|ongoing|en cours|The investigation is [ongoing]a.|L'enquête est en cours.|judge paper clock(NOW)
+B2|preparation|la préparation|Half the work is in the [preparation]n.|La moitié du travail est dans la préparation.|ravi.paint wall
+B2|a release|une sortie, une libération|The [release]n of the film was delayed.|La sortie du film a été retardée.|tv cal(LATER)
+B2|sufficient|suffisant|We don't have [sufficient]a evidence.|Nous n'avons pas de preuves suffisantes.|judge.think paper
+B2|suspend|suspendre|The judge [suspended]d the sale.|Le juge a suspendu la vente.|judge.stop house
+B2|a disorder|un trouble|She has a sleep [disorder]n.|Elle a un trouble du sommeil.|nora.sad moon bed
+B2|engagement|des fiançailles, un engagement|They announced their [engagement]n.|Ils ont annoncé leurs fiançailles.|sam nora heart
+B2|explore|explorer|Let's [explore]v the old town.|Explorons la vieille ville.|sam.walk nora.walk castle
+B2|a restriction|une restriction|There are [restrictions]N on noise after ten.|Il y a des restrictions sur le bruit après dix heures.|!music moon clock(10:00)
+B2|stability|la stabilité|Children need [stability]n.|Les enfants ont besoin de stabilité.|kid house heart
+B2|cooperation|la coopération|Thank you for your [cooperation]n.|Merci de votre coopération.|judge.wave sam
+B2|darkness|l'obscurité|We walked home in total [darkness]n.|Nous sommes rentrés dans l'obscurité totale.|sam.walk moon
+B2|a celebrity|une célébrité|He became a [celebrity]n in a week.|Il est devenu une célébrité en une semaine.|max.grin tv
+B2|distinct|distinct, net|There's a [distinct]a smell of gas.|Il y a une nette odeur de gaz.|nora.worry fire
+B2|eligible|qui remplit les conditions|Are you [eligible]a for this benefit?|Remplissez-vous les conditions pour cette aide ?|webb.paper sam.think
+B2|a franchise|une franchise|She opened a coffee [franchise]n.|Elle a ouvert une franchise de cafés.|nora coffee shop
+B2|intelligent|intelligent|Crows are surprisingly [intelligent]a.|Les corbeaux sont étonnamment intelligents.|tree lamp
+B2|an interaction|une interaction|Every [interaction]n with a client matters.|Chaque échange avec un client compte.|sam"…" nora
+B2|a lifestyle|un mode de vie|Boxing changed my [lifestyle]n.|La boxe a changé mon mode de vie.|max.grin.gloves sun
+B2|a sacrifice|un sacrifice|Parents make many [sacrifices]N.|Les parents font beaucoup de sacrifices.|nora kid ~money
+B2|collaboration|la collaboration|The book was written in [collaboration]n with a judge.|Le livre a été écrit en collaboration avec une juge.|nora judge book
+B2|mature|mûr, mature|She is very [mature]a for her age.|Elle est très mûre pour son âge.|kid.book
+B2|promote|promouvoir|They [promote]v the gala on the radio.|Ils font la promotion du gala à la radio.|ring music ravi"…"
+B2|revenge|la vengeance|He never looked for [revenge]n.|Il n'a jamais cherché à se venger.|sam.walk webb.mad
+B2|satisfied|satisfait|Are you [satisfied]a with the result?|Es-tu satisfait du résultat ?|nora"?" sam.grin
+B2|a specialist|un spécialiste|My doctor sent me to a [specialist]n.|Mon médecin m'a envoyé chez un spécialiste.|doctor sam letter
+B2|submit|soumettre, déposer|[Submit]v your application before Friday.|Déposez votre dossier avant vendredi.|paper cal(FRI) webb
+B2|chaos|le chaos|The strike caused [chaos]n at the station.|La grève a provoqué le chaos à la gare.|station train ravi.mad
+B2|concentration|la concentration|Chess demands [concentration]n.|Les échecs demandent de la concentration.|sam.think table
+B2|frequent|fréquent|Buses are less [frequent]a at night.|Les bus sont moins fréquents la nuit.|bus moon
+B2|hilarious|hilarant|His story was [hilarious]a.|Son histoire était hilarante.|sam"…" nora.grin
+B2|a mechanism|un mécanisme|The [mechanism]n of the lock is broken.|Le mécanisme de la serrure est cassé.|door key ravi.hammer
+B2|moderate|modéré|Do some [moderate]a exercise every day.|Fais un peu d'exercice modéré chaque jour.|webb.walk sun
+B2|psychological|psychologique|The damage is mostly [psychological]a.|Les dégâts sont surtout psychologiques.|sam.sad heart
+B2|radiation|les radiations|The suit protects against [radiation]n.|La combinaison protège des radiations.|doctor coat cloud
+B2|an encounter|une rencontre|It was a strange [encounter]n.|Ce fut une étrange rencontre.|sam.wow lion
+B2|mutual|mutuel|The respect is [mutual]a.|Le respect est mutuel.|max ravi heart
+B2|terror|la terreur|She screamed in [terror]n.|Elle a crié de terreur.|nora.wow moon
+B2|a boundary|une limite, une frontière|The river marks the [boundary]n of the land.|La rivière marque la limite du terrain.|water tree map
+B2|considerable|considérable|It took a [considerable]a amount of time.|Ça a pris un temps considérable.|clock(NOW) cal(+30)
+B2|a guideline|une directive|The [guidelines]N are not binding.|Les directives ne sont pas contraignantes.|paper sam.think
+B2|oxygen|l'oxygène|The patient needs [oxygen]n.|Le patient a besoin d'oxygène.|doctor sam bed
+B2|a trigger|un déclencheur|Stress is a common [trigger]n.|Le stress est un déclencheur fréquent.|sam.worry fire
+B2|a tribute|un hommage|The song is a [tribute]n to his father.|La chanson est un hommage à son père.|music ravi heart
+B2|accuracy|la précision, l'exactitude|He throws every punch with [accuracy]n.|Il place chaque coup avec précision.|max.gloves bag ok
+B2|beneath|sous|There's a cellar [beneath]r the house.|Il y a une cave sous la maison.|house arrow-down
+B2|diverse|varié|The menu is quite [diverse]a.|Le menu est assez varié.|pizza cake table
+B2|isolated|isolé|Many old people feel [isolated]a.|Beaucoup de personnes âgées se sentent isolées.|webb.sad window
+B2|municipal|municipal|The [municipal]a pool closes in August.|La piscine municipale ferme en août.|building water cal(AUG)
+B2|neutral|neutre|A judge must stay [neutral]a.|Un juge doit rester neutre.|judge.flat
+B2|sacred|sacré|This place is [sacred]a to them.|Ce lieu est sacré pour eux.|mountain sun
+B2|actively|activement|He is [actively]r looking for work.|Il cherche activement du travail.|sam.run desk
+B2|an arrangement|un arrangement, une disposition|We came to an [arrangement]n.|Nous avons trouvé un arrangement.|sam webb ok
+B2|discipline|la discipline|Boxing taught me [discipline]n.|La boxe m'a appris la discipline.|ravi.point max.gloves
+B2|dominant|dominant|She is the [dominant]a player.|C'est la joueuse dominante.|nora.grin trophy
+B2|an expense|une dépense|Keep a record of every [expense]n.|Note chaque dépense.|sam.sign money
+B2|instantly|instantanément|I recognised her [instantly]r.|Je l'ai reconnue instantanément.|sam.wow nora
+B2|legendary|légendaire|It was a [legendary]a fight.|C'était un combat légendaire.|max.gloves ring trophy
+B2|a substance|une substance|The police found an illegal [substance]n.|La police a trouvé une substance illégale.|judge box q
+B2|accidentally|accidentellement|I [accidentally]r locked the cat outside.|J'ai enfermé le chat dehors par accident.|sam.wow cat door
+B2|affordable|abordable|There are few [affordable]a flats left.|Il reste peu d'appartements abordables.|door money sam
+B2|an employer|un employeur|My [employer]n pays half the ticket.|Mon employeur paie la moitié du billet.|webb money train
+B2|an explosion|une explosion|The [explosion]n broke every window.|L'explosion a brisé toutes les vitres.|fire window
+B2|imagination|l'imagination|The child has a lot of [imagination]n.|L'enfant a beaucoup d'imagination.|kid.think^castle
+B2|a transaction|une transaction|The [transaction]n was refused.|La transaction a été refusée.|!money bank
+B2|a veteran|un vétéran|He's a [veteran]n of the ring.|C'est un vétéran du ring.|webb.gloves ring
+B2|a diagnosis|un diagnostic|The [diagnosis]n was wrong.|Le diagnostic était faux.|doctor.think !ok
+B2|implement|mettre en œuvre|They will [implement]v the plan in May.|Ils mettront le plan en œuvre en mai.|nora.paper cal(MAY)
+B2|loyal|loyal, fidèle|He has a [loyal]a friend in Max.|Max est pour lui un ami fidèle.|sam max heart
+B2|a privilege|un privilège|It was a [privilege]n to train you.|Ce fut un privilège de t'entraîner.|ravi max.gloves
+B2|resist|résister à|I can't [resist]v chocolate cake.|Je ne peux pas résister au gâteau au chocolat.|sam.grin cake
+B2|humour|l'humour|She has a dry sense of [humour]n.|Elle a un humour pince-sans-rire.|nora.flat sam.grin
+B2|partially|partiellement|The road is [partially]r closed.|La route est partiellement fermée.|car barrier
+B2|qualify|se qualifier|They [qualified]d for the final.|Ils se sont qualifiés pour la finale.|max.grin ravi.grin trophy
+B2|a scenario|un scénario, une hypothèse|What's the worst-case [scenario]n?|Quel est le pire des scénarios ?|nora.worry q
+B2|tobacco|le tabac|The shop no longer sells [tobacco]n.|La boutique ne vend plus de tabac.|shop !fire
+B2|a weakness|une faiblesse|Chocolate is my [weakness]n.|Le chocolat est ma faiblesse.|sam.grin cake heart
+B2|accessible|accessible|The museum is [accessible]a by bus.|Le musée est accessible en bus.|museum bus
+B2|conscious|conscient|He was [conscious]a when we found him.|Il était conscient quand nous l'avons trouvé.|sam bed doctor
+B2|garbage|les ordures (US)|Take out the [garbage]n, please.|Sors les poubelles, s'il te plaît.|box sam door
+B2|perception|la perception|Colour changes our [perception]n of space.|La couleur change notre perception de l'espace.|paint wall sam.think
+B2|proceed|avancer, continuer|We can now [proceed]v with the sale.|Nous pouvons maintenant poursuivre la vente.|house paper arrow
+B2|unnecessary|inutile, superflu|Avoid [unnecessary]a costs.|Évite les frais inutiles.|!money sam.stop
+B2|anonymous|anonyme|I got an [anonymous]a letter.|J'ai reçu une lettre anonyme.|sam.worry letter q
+B2|artistic|artistique|The family is very [artistic]a.|La famille est très artiste.|nora.paint kid music
+B2|contrary to|contrairement à|[Contrary to]r popular belief, he can cook.|Contrairement à ce qu'on croit, il sait cuisiner.|ravi table fire
+B2|grammar|la grammaire|English [grammar]n is not so hard.|La grammaire anglaise n'est pas si dure.|book sam.grin
+B2|loyalty|la loyauté|He was rewarded for his [loyalty]n.|Il a été récompensé pour sa loyauté.|sam.grin trophy heart
+B2|mysterious|mystérieux|A [mysterious]a car was parked outside.|Une voiture mystérieuse était garée dehors.|car moon q
+B2|simultaneously|simultanément|They both spoke [simultaneously]r.|Ils ont parlé tous les deux en même temps.|sam"…" nora"…"
+B2|a substitute|un remplaçant|There is no [substitute]n for practice.|Rien ne remplace la pratique.|max.gloves bag
+B2|surveillance|la surveillance|The bank is under [surveillance]n.|La banque est sous surveillance.|bank judge.glasses
+B2|a treasure|un trésor|The kids are looking for [treasure]n.|Les enfants cherchent un trésor.|kid map crown
+B2|apologise|s'excuser|You should [apologise]v to her.|Tu devrais lui présenter tes excuses.|sam.sad nora.mad
+B2|embrace|accueillir, étreindre|The firm [embraced]d the change.|L'entreprise a accueilli le changement à bras ouverts.|building arrow heart
+B2|emerge|émerger, apparaître|New details [emerged]d during the trial.|De nouveaux détails sont apparus pendant le procès.|court paper lamp
+B2|infinite|infini|Her patience seems [infinite]a.|Sa patience semble infinie.|nora kid clock(NOW)
+B2|preliminary|préliminaire|These are only [preliminary]a results.|Ce ne sont que des résultats préliminaires.|doctor.paper q
+B2|a scratch|une rayure, une égratignure|There's a [scratch]n on my new car.|Il y a une rayure sur ma nouvelle voiture.|sam.mad car(red)
+B2|sunshine|le soleil, l'ensoleillement|We had three days of [sunshine]n.|Nous avons eu trois jours de soleil.|sun nora.grin cal(3)

@@ -210,3 +210,77 @@ C1	dl5	Null and void	Les doublets figés du contrat
 C1	dl6	Bring a claim, settle a case	« Faire un procès » : pas make a process
 C1	dl7	Écrire à une partie adverse	Without prejudice, yours faithfully : le bon registre
 C1	fa3	Faux amis juridiques	Jurisdiction, delay, prescription, tribunal
+Bases	ba1	Qui fait quoi : l'ordre de la phrase	Sujet, verbe, complément : I like tea, jamais I tea like
+Bases	ba2	I, you, he, she, it, we, they	« Il » pour un objet devient it, et « tu » et « vous » se disent you
+Bases	ba3	I am, you are, he is	Le verbe être change avec la personne
+Bases	ba4	A ou an, puis the	« Un » devant un son voyelle : an hour, mais a university
+Bases	ba5	Two keys : le pluriel	Le -s s'entend en anglais, et the ne change pas
+Bases	ba6	I work, you work : dire ce qu'on fait	Un verbe a toujours un sujet : it rains, pas seulement rains
+Bases	ba7	I'm not, I don't	« Ne… pas » : not après be, don't devant les autres verbes
+Bases	ba8	Are you ready? Is she here?	Avec be, on échange simplement les deux premiers mots
+Bases	ba9	My, your, our, their	« Son, sa, ses » dépend de la personne qui possède
+Bases	ba10	I can swim	Can ne change jamais et le verbe qui suit reste nu
+C1	pp14	I had hoped to, I had meant to	« J'avais espéré, j'avais eu l'intention de » : un projet qui a échoué
+C1	pp15	It's the first time I've seen	« C'est la première fois que je vois » : have, pas le présent
+C1	pp16	No sooner had, hardly had	« À peine était-il parti que » : no sooner… than, hardly… when
+C1	fu10	Be to : the parties are to meet	« Les parties doivent se réunir » : un programme officiel
+C1	fu11	On the verge of, set to	« Sur le point de, en passe de » au-delà de about to
+C1	if9	If it were not for, if it hadn't been for	« Si ce n'était pour, sans » avec un vrai verbe
+C1	if10	Provided, on condition that, as long as	Quatre façons de poser une condition, du contrat au quotidien
+C1	if11	If only you would, if you will	Les rares cas où will et would suivent if
+C1	mo15	May as well, might as well	« Autant faire » : résignation ou bon sens
+C1	mo16	Be bound to, be liable to, be apt to	« C'est sûr de, risque de, a tendance à »
+C1	mo17	Would-be, could-do, must-have	Un modal qui devient adjectif ou nom
+C1	ig15	To have done, to be doing	L'infinitif qui dit avant ou pendant
+C1	ig16	There being no objection	« Aucune objection n'ayant été soulevée » : there being
+C1	ig17	Far from being, short of doing	« Loin d'être, à moins de » : la préposition garde -ing
+C1	pa10	Get it done, have him do it	Faire faire, avec ou sans la personne qui agit
+C1	pa11	It is believed that, there is said to be	« On croit que, il y aurait » sans on
+C1	wa8	I'd sooner, I'd just as soon	« J'aimerais mieux » plus fort que I'd rather
+C1	wa9	See to it that, make sure that	« Veiller à ce que » : le présent, pas le futur
+C1	re11	Whoever signs, whatever happens	Le relatif qui sert de sujet : whoever, jamais whomever signs
+C1	re12	The extent to which, the way in which	« La mesure dans laquelle » : la préposition devant which
+C1	re13	The only one to, the first to	« Le seul qui sache » : to + verbe, sans subjonctif
+C1	co12	Little did he know, little hope	Little sans a : « presque pas »
+C1	co13	A great deal of, a wealth of	« Énormément de » selon ce qui se compte ou non
+C1	no16	The accused, the deceased, the undersigned	Un participe devient une personne, au singulier ou au pluriel
+C1	no17	One's, oneself	« Son, soi-même » en général : one's rights
+C1	ad21	Such as it is, much as I'd like	« Tel qu'il est, j'ai beau vouloir »
+C1	ad22	By far, nowhere near, nothing like	« De loin, loin d'être » : graduer une comparaison
+C1	ad23	However hard he tries	« Il a beau essayer » : however + adjectif ou adverbe
+C1	pr16	In the event of, in light of, on behalf of	Les prépositions en trois mots de l'écrit professionnel
+C1	pr17	Come up with, get away with, live up to	Les verbes à deux particules : on ne les sépare pas
+C1	li9	Lest, for fear that	« De peur que » : lest he forget
+C1	em6	So much so that, let alone	« À tel point que, et encore moins »
+B1	ve11	See, look, watch	« Voir, regarder » : see arrive tout seul, look et watch demandent un effort
+B1	ve12	Hope, wait, expect	« Espérer, attendre, s'attendre à » : trois verbes, trois constructions
+B1	ve13	Fit, suit, match	« Ça me va » : la taille, l'allure ou la couleur
+B1	mo18	Would you mind waiting?	« Ça vous dérangerait de… ? » : mind + -ing, et no veut dire oui
+B1	no18	Everyone has a key	« Tout le monde a » : le verbe est au singulier, le possessif est their
+B1	no19	Somewhere, anywhere else	« Quelque part, nulle part, ailleurs »
+B1	pr18	Over, above, under, below	« Au-dessus, au-dessous » : quatre mots, deux idées
+B1	pr19	In front of, opposite, behind, next to	« Devant » n'est pas « en face »
+B1	ad24	Slowly, here, today : l'ordre à la fin	Comment, où, quand : dans cet ordre
+B1	co14	Twice a week, ten pounds an hour	« Par » ne se traduit pas : a week, an hour
+B1	nb3	Half, two thirds, the 1990s	« La moitié, les deux tiers, les années 90 »
+B2	dr4	He advised me to wait	« Il m'a conseillé d'attendre » : la personne, puis to
+B2	pn10	He's always losing his keys	« Il perd toujours ses clés ! » : always + -ing quand ça agace
+B2	wa10	It's time you went	« Il est temps que tu partes » : le passé pour parler de maintenant
+B2	li10	In case it rains	« Au cas où il pleuvrait » : in case + présent
+B2	li11	As if, as though	« Comme si » : le temps recule d'un cran quand c'est faux
+B2	li12	No matter what, whether or not	« Peu importe, que… ou non »
+B2	pa12	Nothing to do, nothing to be done	« Rien à faire » : deux sens en français, deux formes en anglais
+B2	no20	A blue-eyed girl, a well-known case	Fabriquer un adjectif avec deux mots
+B2	no21	Kindness, ability, treatment	Fabriquer un nom : -ness, -ity, -ment, -tion
+B2	ad26	Unfair, illegal, dishonest, misunderstand	Dire le contraire avec un début de mot
+B2	ve15	Widen, strengthen, shorten	« Rendre plus large, plus fort » : -en fabrique un verbe
+C1	em7	So great was the noise that	« Si grand était le bruit que » : so et such en tête
+C1	em8	Only then did I understand	« C'est alors seulement que » : only en tête, puis on échange
+C1	li13	If so, if not, if need be	« Si oui, sinon, au besoin » : la phrase sans son verbe
+C1	em9	To do so, in so doing	« Le faire, ce faisant » : so remplace toute l'action
+C1	ad27	Arguably, supposedly, allegedly	« On peut soutenir que, soi-disant, paraît-il »
+C1	if12	If he were to sell	« S'il venait à vendre » : were to, pour une simple hypothèse
+C1	fa4	Faux amis du C1	Versatile, candid, comprehensive : ils ressemblent, ils trompent
+C1	dl8	In good faith, without prejudice	Les formules de la négociation
+C1	dl9	Under the lease, in breach of, pursuant to	« Aux termes du bail, en violation de, conformément à »
+C1	dl10	Ordered to pay, held liable, awarded damages	Lire une décision de justice

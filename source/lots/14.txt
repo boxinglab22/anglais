@@ -1,0 +1,406 @@
+@re11
+k: whoever signs : celui qui signe, quel qu'il soit
+F: whoever=quiconque, celui qui ; whatever=tout ce qui, quoi que ; whichever=celui des deux que
+r: Peu importe qui signe : il paiera. > q paper(sign) money
+r: *Whoever* signs must pay. > Whoever est le sujet de signs, au singulier. > sam.sign money |w *Whoever|signs|must pay
+r: *Whatever* happens, call me. > Une chose : whatever. > nora.phone fire |w *Whatever|happens
+a: Une personne, sujet du verbe : whoever.
+b: Une chose, quoi que ce soit : whatever.
+c: Un choix entre quelques-uns : whichever.
+d: Après whoever ou whatever, le verbe est au singulier et sans it.
+1: sam.sign money
+2: nora.phone fire
+3: sam.think door(1) door(2)
+1 [Whoever] signs the lease must pay the rent. / Whomever:a / Whatever:a = Celui qui signe le bail doit payer le loyer.
+2 [Whatever] happens, call me. / Whoever:b / However:b = Quoi qu'il arrive, appelle-moi.
+3 Take [whichever] room you like. / whoever:c / however:c = Prends la chambre que tu veux.
+1 I'll speak to whoever [is] in charge. / are:d / it is:d = Je parlerai à la personne responsable, quelle qu'elle soit.
+2 | Do | [whatever | is] | necessary. / whoever is:b / whatever it is:d = Fais tout ce qui est nécessaire.
+3 [Whichever] of the two wins will fight Max. / Whatever:c / However:c = Celui des deux qui gagnera combattra Max.
+1 | [Whoever | told] | you that | was lying. / Whomever told:a / Whatever told:a = Celui qui t'a dit ça mentait.
+2 [Whatever] you decide, I'll support you. / Whoever:b / However:b = Quoi que tu décides, je te soutiendrai.
+3 Come on Monday or Tuesday, [whichever] suits you. / whoever:c / however:c = Viens lundi ou mardi, comme ça t'arrange.
+1 Give the keys to [whoever] opens the door. / whomever:a / whatever:a = Donne les clés à la personne qui ouvrira la porte.
+2 She laughs at whatever he [says]. / say:d / says it:d = Elle rit de tout ce qu'il dit.
+3 Whoever [wants] to leave can leave now. / want:d / they want:d = Que ceux qui veulent partir partent maintenant.
+i: 1 > nora.sleep moon > whatever happens, call me : même en cas de feu > tout est calme, elle dort
+q: 0 nora Who will pay the rent?
+q: 1 max What should I do if there's a problem?
+
+@re12
+k: the extent to which ; the way in which ; the point at which
+F: the extent to which=la mesure dans laquelle ; the way in which=la façon dont ; the speed at which=la vitesse à laquelle
+r: La mesure « dans laquelle ». > nora.think paper
+r: The extent *to which*… > On dit to some extent, donc to which. > nora.think paper |w the extent|*to which
+r: The way *in which*, the speed *at which*. > Chaque nom garde sa préposition, et la place devant which. > car clock(NOW) |w the speed|*at which
+a: Extent va avec to : to some extent, donc to which.
+b: Way va avec in : in this way, donc in which.
+c: Speed, point, price vont avec at.
+d: Après une préposition, which, pas that ni what.
+1: nora.think paper
+2: webb"…" sam
+3: car clock(NOW)
+1 We don't know the extent [to which] he is responsible. / in which:a / to that:d = Nous ne savons pas dans quelle mesure il est responsable.
+2 I like the way [in which] she explains things. / to which:b / in that:d = J'aime la façon dont elle explique les choses.
+3 The speed [at which] he learns is amazing. / in which:c / at that:d = La vitesse à laquelle il apprend est étonnante.
+1 It depends on the extent | [to | which] | the roof is damaged. / of which:a / to what:d = Ça dépend de l'étendue des dégâts du toit.
+2 The manner [in which] he spoke shocked her. / at which:b / in what:d = La manière dont il a parlé l'a choquée.
+3 There is a point [at which] you must stop. / to which:c / at that:d = Il y a un moment où il faut s'arrêter.
+1 The extent [to which] prices rose surprised us. / at which:a / to that:d = L'ampleur de la hausse des prix nous a surpris.
+2 | That's | the way | [in which] | the law | is applied. / of which:b / in that:d = C'est la façon dont la loi est appliquée.
+3 This is the price [at which] they would sell. / in which:c / at what:d = C'est le prix auquel ils vendraient.
+1 The degree [to which] he helped is not clear. / in which:a / to what:d = On ne sait pas bien à quel degré il a aidé.
+2 There are cases [in which] this rule does not apply. / at which:b / in that:d = Il y a des cas dans lesquels cette règle ne s'applique pas.
+3 The rate [at which] ice melts is rising. / to which:c / at that:d = La vitesse à laquelle la glace fond augmente.
+i: 2 > sam.sleep.book > the speed at which he learns : il va vite > il dort sur son livre
+q: 0 nora Is Mr Webb responsible for the damage?
+q: 1 sam Why do you like this teacher?
+
+@re13
+k: the only one to know ; the first to arrive : to + verbe
+F: the only one to know=le seul à savoir ; the first to arrive=le premier à arriver ; the last to leave=le dernier à partir
+r: « Le premier à arriver ». > max.run.grin trophy
+r: The first *to arrive*. > Après first, last, only : to + forme de base. > max.run.grin trophy |w the first|*to arrive
+r: The only one *to have won* twice. > Déjà fait avant : to have + 3e forme. > nora trophy trophy |w the only one|*to have won
+a: Après the first, the last, the only one : to + forme de base.
+b: L'action est déjà faite : to have + 3e forme.
+c: Une phrase avec who marche aussi, mais il faut un verbe conjugué juste après.
+1: max.run.grin trophy
+2: nora trophy trophy
+3: sam.walk door moon
+1 Max was the first [to arrive]. / arriving to:a / arrive:a = Max a été le premier à arriver.
+2 She is the only woman [to have won] twice. / to won:b / have won:b = Elle est la seule femme à avoir gagné deux fois.
+3 Who was the last person | [to | leave]? / leave:a / to leaving:a = Qui a été la dernière personne à partir ?
+1 He's always the first [to complain]. / complain:a / for complain:a = C'est toujours le premier à se plaindre.
+2 You're the only one [to know] the truth. / know:a / for knowing:a = Tu es le seul à connaître la vérité.
+3 You are the second person [to ask] me that. / ask:a / to asking:a = Tu es la deuxième personne à me demander ça.
+1 | He was | the youngest | [to | sign] | a contract. / sign:a / for signing to:a = Il a été le plus jeune à signer un contrat.
+2 It's the only house [to have survived] the fire. / to survived:b / have survived:b = C'est la seule maison à avoir survécu à l'incendie.
+3 She'll be the last [to agree]. / agree:a / for agree:a = Elle sera la dernière à être d'accord.
+1 Who will be the next [to try]? / try:a / to trying:a = Qui sera le prochain à essayer ?
+2 He's the only player who [has scored] twice. / to have scored:c / scoring:c = C'est le seul joueur qui ait marqué deux fois.
+3 You were the first [to believe] in me. / believe:a / to believing:a = Tu as été le premier à croire en moi.
+i: 0 > max.sad.run clock(NOW) > the first to arrive : premier > il arrive bien après
+q: 0 nora Who won the race?
+q: 1 max What's so special about Nora?
+
+@co12
+k: little, few sans a : presque pas ; little did he know
+F: little hope=presque pas d'espoir ; a little hope=un peu d'espoir ; few people=presque personne
+r: Un verre presque vide, ou un peu d'eau ? > tea sam.think
+r: There is *little* hope. > Sans a, c'est négatif : presque pas. > nora.sad |w There is|*little|hope
+r: *Few* people came. > Ce qui se compte : few. > sam chair chair chair |w *Few|people came
+r: *Little did* he know. > En tête de phrase, on échange : did he know. > sam.grin fire |w *Little|did he|know
+a: « Presque pas », sans se compter : little.
+b: « Presque pas de » avec un pluriel : few.
+c: « Un peu, quelques », positif : a little, a few.
+d: Little en tête : on échange, did + sujet + forme de base.
+1: nora.sad doctor
+2: sam chair chair chair
+3: sam.grin fire
+1 There is [little] hope left. / few:a / a few:a = Il reste peu d'espoir.
+2 [Few] people came to the show, so it was cancelled. / Little:b / A little:b = Peu de gens sont venus au spectacle, alors il a été annulé.
+3 Little [did he know] what was coming. / he knew:d / he did know:d = Il était loin de se douter de ce qui arrivait.
+1 We have a [little] time: sit down. / few:c / lot:c = Nous avons un peu de temps : assieds-toi.
+2 | He has | [few] | friends | and feels alone. / little:b / a little:b = Il a peu d'amis et se sent seul.
+3 Little [did I think] I would win. / I thought:d / I did think:d = J'étais loin de penser que je gagnerais.
+1 She said very [little] during dinner. / few:a / a few:a = Elle a très peu parlé pendant le dîner.
+2 I need [a few] minutes, then I'm ready. / a little:c / few:c = J'ai besoin de quelques minutes, puis je suis prêt.
+3 There's [little] point in waiting. / few:a / a few:a = Ça ne sert pas à grand-chose d'attendre.
+1 There was [little] we could do. / few:a / a few:a = Nous ne pouvions pas faire grand-chose.
+2 Very [few] tenants know this rule. / little:b / a little:b = Très peu de locataires connaissent cette règle.
+3 | Little | [did | they | expect] | to see him again. / they expected:d / they did expect:d = Ils ne s'attendaient guère à le revoir.
+i: 1 > sam nora ravi ring > few people came : presque personne > beaucoup de monde
+q: 0 max Will the old man get better?
+q: 1 nora Why is there no show tonight?
+
+@co13
+k: a great deal of + ce qui ne se compte pas ; a wealth of ; a host of + pluriel
+F: a great deal of time=énormément de temps ; a large number of people=un grand nombre de gens ; a wealth of=une mine de
+r: Du temps, des gens : ça se compte ? > clock(NOW) sam nora
+r: *A great deal of* time. > Ne se compte pas : a great deal of, a large amount of. > clock(NOW) paper |w *A great deal of|time
+r: *A large number of* people. > Se compte : a large number of, a host of, dozens of. > sam nora ravi kid |w *A large number of|people
+a: Ce qui ne se compte pas : a great deal of, a large amount of.
+b: Ce qui se compte, au pluriel : a large number of, a host of.
+c: L'expression est figée : {a}.
+d: Avec a large number of, le verbe est au pluriel.
+1: clock(NOW) paper sam.worry
+2: sam nora ravi kid
+3: webb.book book book
+1 It took [a great deal of] time. / a large number of:a / a great many of:c = Ça a pris énormément de temps.
+2 [A large number of] people came. / A great deal of:b / A large amount of:b = Un grand nombre de gens sont venus.
+3 He has a [wealth] of experience. / rich:c / richness:c = Il a une très riche expérience.
+1 She spent a large [amount] of money. / number:a / many:a = Elle a dépensé une grosse somme d'argent.
+2 A number of tenants | [have] | complained. / has:d / is:d = Un certain nombre de locataires se sont plaints.
+3 We faced a [host] of problems. / hosts:c / deal:b = Nous avons rencontré une foule de problèmes.
+1 | It caused | [a great | deal | of] | trouble. / a large number of:a / a great deals of:c = Ça a causé énormément d'ennuis.
+2 A great [many] people agree with you. / much:b / deal:b = Un très grand nombre de gens sont d'accord avec toi.
+3 [Dozens of] books were lost. / Dozen of:c / A dozens:c = Des dizaines de livres ont été perdus.
+1 We need [plenty of] water. / a large number of:a / plenty:c = Il nous faut beaucoup d'eau.
+2 A growing [number] of families live here. / amount:b / deal:b = De plus en plus de familles vivent ici.
+3 There's a [vast] amount of work to do. / many:c / number:c = Il y a une énorme quantité de travail à faire.
+i: 1 > webb chair chair > a large number of people : une foule > une seule personne
+q: 0 nora Was the report difficult to write?
+q: 1 sam Was the meeting a success?
+
+@no16
+k: the accused, the deceased : un participe qui désigne une personne
+F: the accused=l'accusé, les accusés ; the undersigned=le soussigné ; the insured=l'assuré
+r: Un accusé, trois accusés. > thief judge
+r: *The accused* is guilty. > The + 3e forme désigne la personne, sans -s. > thief judge |w *The accused|is guilty
+r: The accused *are* guilty. > Au pluriel, le mot ne change pas : c'est le verbe qui le montre. > thief sam.sad judge |w The accused|*are|guilty
+a: Pas de -s : le mot est invariable.
+b: Il faut the devant.
+c: C'est la 3e forme qu'il faut.
+d: Le verbe montre s'il y a une personne ou plusieurs.
+1: thief judge
+2: webb.sign paper(sign)
+3: nora.sad letter house
+1 [The accused] is in court today. / The accuseds:a / Accused:b = L'accusé est au tribunal aujourd'hui.
+2 I, [the undersigned], agree to pay. / undersigned:b / the undersigning:c = Je soussigné, accepte de payer.
+3 [The deceased] left a house in Leeds. / The deceasing:c / Deceased:b = Le défunt a laissé une maison à Leeds.
+1 Both accused | [were] | found guilty. / was:d / is:d = Les deux accusés ont été déclarés coupables.
+2 [The insured] must keep all receipts. / The insureds:a / Insured:b = L'assuré doit conserver tous les reçus.
+3 The family [of the deceased] was there. / of the deceaseds:a / of deceased:b = La famille du défunt était là.
+1 The three accused [have] the same lawyer. / has:d / is having:d = Les trois accusés ont le même avocat.
+2 | [The | undersigned] | declare | that this is true. / The undersigneds:a / The undersigning:c = Les soussignés déclarent que ceci est exact.
+3 The missing [are] still being looked for. / is:d / was:d = On recherche toujours les disparus.
+1 The accused [denies] everything: he says he was home. / deny:d / are denying:d = L'accusé nie tout : il dit qu'il était chez lui.
+2 The policy protects [the insured]. / the insuring:c / insureds:a = Le contrat protège l'assuré.
+3 The injured [were] taken to hospital. / was:d / is:d = Les blessés ont été emmenés à l'hôpital.
+i: 0 > judge gavel > the accused : celui qu'on juge > le juge
+q: 0 nora Who is in court today?
+q: 2 max What did the old lady leave?
+
+@no17
+k: one, one's, oneself : « on », en général
+F: one=on, chacun ; one's rights=ses droits ; oneself=soi-même
+r: « On doit connaître ses droits. » > nora.book gavel
+r: *One* must know *one's* rights. > En style soutenu : one, puis one's. > nora.book gavel |w One|must know|*one's|rights
+r: To look after *oneself*. > « Soi-même » : oneself, en un seul mot. > max.sleep bed |w to look after|*oneself
+r: *You* must know *your* rights. > Au quotidien, on dit plutôt you… your. > sam nora.book |w *You|must know|*your|rights
+a: One's correspond à « son, sa, ses » en général.
+b: Oneself s'écrit en un seul mot, sans s.
+c: Si le sujet est you, on garde your et yourself.
+d: One est au singulier : one has, one is.
+1: nora.book gavel
+2: max.sleep bed
+3: webb mirror
+1 One must know [one's] rights. / his one:a / ones:a = On doit connaître ses droits.
+2 It's important to look after [oneself]. / one self:b / ones:b = C'est important de prendre soin de soi.
+3 It's hard to laugh at [oneself]. / one's:b / one self:b = C'est dur de rire de soi-même.
+1 You should always read [your] contract. / one's own the:c / ones:c = On devrait toujours lire son contrat.
+2 One [has] to rest after a fight. / have:d / are:d = On doit se reposer après un combat.
+3 | To know | [one's | limits] | is a strength. / ones limits:a / one limits:a = Connaître ses limites est une force.
+1 It's a way of protecting [one's] family. / one:a / oneself:a = C'est une façon de protéger sa famille.
+2 If you train alone, you can hurt [yourself]. / oneself:c / your self one:c = Si on s'entraîne seul, on peut se blesser.
+3 Living by [oneself] is not always easy. / one's:b / one self:b = Vivre seul n'est pas toujours facile.
+1 | [One | is] | innocent | until proven guilty. / One are:d / Ones is:d = On est innocent jusqu'à preuve du contraire.
+2 Doing [one's] best is enough. / ones:a / oneself:a = Faire de son mieux suffit.
+3 One never sees [one's own] mistakes. / ones own:a / oneself own:a = On ne voit jamais ses propres erreurs.
+i: 1 > max.run rain clock(3:00) > to look after oneself : se reposer > courir à trois heures sous la pluie
+q: 0 sam Why should I read this book?
+q: 1 nora What did the doctor say?
+
+@ad21
+k: such as it is : tel qu'il est ; much as I'd like to : j'ai beau vouloir
+F: such as it is=tel qu'il est, sans prétention ; much as I like him=j'ai beau l'aimer ; as it is=déjà, dans l'état actuel
+r: Une petite maison, sans prétention. > sam house
+r: This is my house, *such as it is*. > « Telle qu'elle est » : on s'excuse un peu. > sam house |w my house,|*such as|it is
+r: *Much as* I like him, I can't agree. > « J'ai beau l'aimer » : much as + phrase. > nora ravi.sad |w *Much as|I like him
+a: « Tel quel » : such as it is.
+b: « J'ai beau » : much as + sujet + verbe.
+c: « Déjà, dans l'état actuel » : as it is.
+d: Pas de but en plus : much as suffit.
+1: sam house
+2: nora ravi.sad
+3: sam.worry clock(11:00)
+1 This is my flat, [such as it is]. / such that it is:a / so as it is:a = Voici mon appartement, tel qu'il est.
+2 [Much as] I like him, I can't agree. / Many as:b / Much that:b = J'ai beau l'aimer, je ne peux pas être d'accord.
+3 Don't add more work: I'm late [as it is]. / such it is:c / as is it:c = N'ajoute pas de travail : je suis déjà en retard.
+1 You can use my car, [such as it is]. / so as it is:a / such that is:a = Tu peux prendre ma voiture, telle qu'elle est.
+2 | [Much | as | I'd like] | to stay, | I must go. / Much that I'd like:b / Many as I'd like:b = J'aimerais bien rester, mais je dois partir.
+3 We have enough problems [as it is]. / such it is:c / as is it:c = Nous avons déjà assez de problèmes comme ça.
+1 The evidence, [such as it is], proves nothing. / such that it is:a / so as it is:a = Les preuves, si on peut les appeler ainsi, ne prouvent rien.
+2 Much as she tried, [she] couldn't sleep. / but she:d / that she:d = Elle a eu beau essayer, elle n'a pas pu dormir.
+3 The rent is high | [as | it | is]. / such it is:c / as is it:c = Le loyer est déjà élevé comme ça.
+1 Dinner, [such as it was], was on the table. / such that it was:a / so as it was:a = Le dîner, si on peut dire, était sur la table.
+2 [Much as] I hate it, I need this job. / Much that:b / As many:b = J'ai beau le détester, j'ai besoin de ce travail.
+3 Much as I respect him, [he] is wrong. / but he:d / that he:d = J'ai beau le respecter, il a tort.
+i: 0 > castle crown > such as it is : modeste > un château !
+q: 0 nora Where do you live?
+q: 1 max Will you vote for Ravi?
+
+@ad22
+k: by far the best ; nowhere near as good ; nothing like as good
+F: by far the best=de loin le meilleur ; nowhere near as good as=loin d'être aussi bon ; nothing like as good=même sens
+r: Max gagne. Et de loin. > max.grin trophy kid.sad
+r: He is *by far* the best. > By far devant the + superlatif. > max.grin trophy |w He is|*by far|the best
+r: I'm *nowhere near as* good. > Loin d'être : nowhere near as… as. > kid.sad.gloves max.gloves |w I'm|*nowhere near|as good
+a: « De loin » : by far, devant the + superlatif.
+b: « Loin d'être aussi… » : nowhere near as + adjectif.
+c: « Rien à voir » : nothing like as + adjectif.
+d: Avec un comparatif : far better, pas by far better.
+1: max.grin trophy
+2: kid.sad.gloves max.gloves
+3: house castle
+1 Max is [by far] the best. / from far:a / of far:a = Max est de loin le meilleur.
+2 I'm [nowhere near as] good as him. / nowhere near so than:b / near nowhere as:b = Je suis loin d'être aussi bon que lui.
+3 Our house is nothing | [like | as | big]. / like so bigger:c / as like big:c = Notre maison est loin d'être aussi grande.
+1 It's [by far] the cheapest flat. / from far:a / far by:a = C'est de loin l'appartement le moins cher.
+2 The test was nowhere near [as hard] as I feared. / harder:b / so harder:b = Le test était loin d'être aussi dur que je le craignais.
+3 This road is [far] better. / by far more:d / from far:d = Cette route est bien meilleure.
+1 | She is | [by far | the fastest] | in the club. / from far the fastest:a / by far faster the:d = Elle est de loin la plus rapide du club.
+2 We're nowhere [near] ready. / next:b / close by:b = Nous sommes loin d'être prêts.
+3 He's nothing [like] his brother. / as:c / alike:c = Il ne ressemble en rien à son frère.
+1 That was [by far] the longest day of my life. / from far:a / of far:a = C'était de loin la plus longue journée de ma vie.
+2 There's [nowhere near] enough food. / near nowhere:b / nowhere close by:b = Il est loin d'y avoir assez à manger.
+3 It's nothing like as [expensive] as they say. / more expensive:c / expensiver:c = C'est loin d'être aussi cher qu'on le dit.
+i: 0 > max kid sam > by far the best : il domine > ils sont au même niveau
+q: 0 nora Who's the best boxer here?
+q: 1 ravi Can you beat Max?
+
+@ad23
+k: however hard he tries : il a beau essayer
+F: however hard=aussi dur que, avoir beau ; however rich=si riche que ; no matter how hard=même sens, plus courant
+r: Il pousse, il pousse… rien ne bouge. > sam.push box
+r: *However hard* he tries, it won't move. > However se colle à l'adjectif ou à l'adverbe. > sam.push box |w *However|*hard|he tries
+r: *No matter how* hard he tries… > Le même sens, au quotidien. > sam.push box |w *No matter how|hard|he tries
+a: However, puis tout de suite l'adjectif ou l'adverbe.
+b: No matter how + adjectif ou adverbe.
+c: Pas de but dans la suite : however suffit.
+d: L'ordre reste sujet + verbe, sans échange.
+1: sam.push box
+2: webb.money house(hole)
+3: sam.sad moon bed
+1 [However hard] he tries, the box won't move. / However he tries hard:a / How hard ever:a = Il a beau essayer, la caisse ne bouge pas.
+2 However rich [he is], he can't buy friends. / is he:d / he be is:d = Si riche soit-il, il ne peut pas s'acheter des amis.
+3 No matter [how] tired I am, I can't sleep. / that:b / however:b = J'ai beau être fatigué, je n'arrive pas à dormir.
+1 However heavy it is, [we] will carry it. / but we:c / so we:c = Aussi lourd que ce soit, nous le porterons.
+2 | [However | much | it | costs], | I'll pay. / However it costs much:a / How much ever costs it:d = Quel que soit le prix, je paierai.
+3 However late it [is], call me. / is it:d / be is:d = Même s'il est très tard, appelle-moi.
+1 No matter [how hard] I push, nothing happens. / that hard:b / however hard:b = J'ai beau pousser, rien ne se passe.
+2 [However small] the flat is, it's mine. / However the flat small:a / How small ever:a = Si petit que soit l'appartement, il est à moi.
+3 However often I explain, [he] forgets. / but he:c / that he:c = J'ai beau expliquer, il oublie.
+1 | No matter | [how | long | it takes], | I'll wait. / how it takes long:b / that long it takes:b = Peu importe le temps que ça prendra, j'attendrai.
+2 However [clever] he is, he needs help. / cleverly:a / much clever:a = Si malin soit-il, il a besoin d'aide.
+3 However early [she gets] up, she's late. / does she get:d / gets she:d = Elle a beau se lever tôt, elle est en retard.
+i: 0 > sam.grin.box > it won't move : rien à faire > il la porte sans peine
+q: 0 nora Why doesn't Sam move the box?
+q: 1 max Does money make him happy?
+
+@pr16
+k: in the event of, in light of, on behalf of : trois mots, un seul sens
+F: in the event of fire=en cas de ; in light of=à la lumière de ; on behalf of=au nom de
+r: En cas d'incendie… > fire door
+r: *In the event of* fire, use this door. > « En cas de » : in the event of + nom. > fire door |w *In the event of|fire
+r: *On behalf of* my client… > « Au nom de » : on behalf of. > nora letter judge |w *On behalf of|my client
+r: *In light of* this letter… > « Au vu de » : in light of. > lamp letter judge.think |w *In light of|this letter
+a: « En cas de » : in the event of.
+b: « Au nom de, pour » : on behalf of.
+c: « Au vu de, à la lumière de » : in light of.
+d: L'expression est figée : la préposition ne change pas.
+1: fire door
+2: nora letter judge
+3: lamp letter judge.think
+1 [In the event of] fire, use this door. / On behalf of:a / In light of:a = En cas d'incendie, utilisez cette porte.
+2 I am writing [on behalf of] my client. / in the event of:b / from behalf of:d = J'écris au nom de mon client.
+3 [In light of] this letter, the judge changed his mind. / In the event of:c / At light of:d = Au vu de cette lettre, le juge a changé d'avis.
+1 [In the event of] rain, the match will be moved. / At the event of:d / On behalf of:a = En cas de pluie, le match sera déplacé.
+2 Thank you, | [on | behalf | of] | the whole team. / in light of:b / of behalf to:d = Merci, au nom de toute l'équipe.
+3 We must act [in accordance with] the law. / on behalf of:d / in accordance to:d = Nous devons agir conformément à la loi.
+1 [In case of] emergency, call this number. / In light of:a / On case of:d = En cas d'urgence, appelez ce numéro.
+2 She signed on her husband's [behalf]. / half:d / part of:d = Elle a signé au nom de son mari.
+3 [In light of] recent events, we are closed. / On behalf of:c / By light of:d = Compte tenu des événements récents, nous sommes fermés.
+1 In the event [of] a dispute, this court decides. / that:d / for:d = En cas de litige, c'est ce tribunal qui décide.
+2 He spoke | [on | behalf | of] | the tenants. / in the event of:b / at behalf of:d = Il a parlé au nom des locataires.
+3 [With regard to] your complaint, we need more time. / With regard of:d / In regard at:d = En ce qui concerne votre réclamation, il nous faut plus de temps.
+i: 0 > nora letter door > in the event of fire : au feu ! > tout est calme
+q: 0 sam What is this door for?
+q: 1 judge Why are you writing to the court?
+
+@pr17
+k: come up with, get away with, live up to, put up with : on ne sépare rien
+F: come up with an idea=trouver ; get away with it=s'en tirer ; live up to=être à la hauteur ; put up with=supporter
+r: Verbe + deux petits mots. > nora.grin lamp
+r: She *came up with* an idea. > Les trois mots restent collés, l'objet vient après. > nora.grin lamp |w She|*came up with|an idea
+r: He *got away with* it. > Même un pronom vient après. > thief.run.grin |w He|*got away with|it
+a: Trouver une idée : come up with.
+b: S'en tirer sans punition : get away with.
+c: Être à la hauteur : live up to. Supporter : put up with.
+d: On ne sépare pas : l'objet vient après les trois mots.
+1: nora.grin lamp
+2: thief.run.grin
+3: webb.mad music
+1 She came [up with] a great idea. / up to:a / away with:a = Elle a trouvé une excellente idée.
+2 He stole a car and [got away with it]. / got it away with:d / got up with it:b = Il a volé une voiture et s'en est tiré.
+3 I can't put [up with] this noise. / away with:c / up to:c = Je ne supporte pas ce bruit.
+1 | Who | [came | up with] | this plan? / came it up with:d / lived up to:a = Qui a trouvé ce plan ?
+2 You won't [get away with] this. / get this away with:d / live up to:b = Tu ne t'en tireras pas comme ça.
+3 The hotel didn't [live up to] its name. / put up with:c / live up with:c = L'hôtel n'était pas à la hauteur de son nom.
+1 We must come [up with] an answer. / up for:a / out to:a = Nous devons trouver une réponse.
+2 I'm looking | [forward | to] | the match. / forward at:c / forward for:c = J'ai hâte de voir le match.
+3 How do you put up [with him]? / him with:d / to him:c = Comment fais-tu pour le supporter ?
+1 They [ran out of] money in March. / ran up to:c / ran money out of:d = Ils n'ont plus eu d'argent en mars.
+2 He tried to cheat, but he didn't [get away with it]. / get it away with:d / come up with it:b = Il a essayé de tricher, mais il ne s'en est pas tiré.
+3 It's hard to live up [to] her expectations. / with:c / at:c = C'est dur d'être à la hauteur de ses attentes.
+i: 1 > thief.sad judge > he got away with it : il est libre > il s'est fait prendre
+q: 0 max How did Nora solve the problem?
+q: 1 nora What happened to the thief?
+
+@li9
+k: lest he forget : de peur qu'il oublie
+F: lest he forget=de peur qu'il oublie ; for fear that he might=même sens ; for fear of losing=de peur de perdre
+r: Il l'écrit, de peur d'oublier. > sam.sign paper
+r: He writes it down *lest* he *forget*. > Lest + forme de base : pas de -s à la troisième personne. > sam.sign paper |w *lest|he|*forget
+r: … *for fear of* forget*ting*. > For fear of + -ing : plus courant. > sam.sign paper |w *for fear of|forgetting
+a: Après lest, la forme de base, sans -s ; ou should + forme de base.
+b: Après for fear of, le verbe prend -ing.
+c: Lest est déjà négatif : pas de not.
+d: For fear that + phrase, for fear of + -ing ou nom.
+1: sam.sign paper
+2: nora kid.sleep
+3: thief.walk moon
+1 He writes everything down lest he [forget]. / forgets:a / will forget:a = Il note tout de peur d'oublier.
+2 She whispered for fear of [waking] the baby. / wake:b / to wake:b = Elle chuchotait de peur de réveiller le bébé.
+3 He left at night lest he [be seen]. / is seen:a / not be seen:c = Il est parti la nuit de peur d'être vu.
+1 | Keep | the receipt | [lest | you | need] | it. / lest you not need:c / lest you will need:a = Garde le reçu, au cas où tu en aurais besoin.
+2 I said nothing [for fear that] he might be angry. / for fear of:d / for fear to:d = Je n'ai rien dit de peur qu'il soit fâché.
+3 He ran lest the police [catch] him. / catches:a / not catch:c = Il a couru de peur que la police l'attrape.
+1 They locked the door for fear of [losing] everything. / lose:b / to lose:b = Ils ont fermé à clé de peur de tout perdre.
+2 She checked twice lest she [make] a mistake. / makes:a / not make:c = Elle a vérifié deux fois de peur de se tromper.
+3 | He wore a hat | [for | fear | of] | being recognised. / for fear that:d / lest of:d = Il portait un chapeau de peur d'être reconnu.
+1 Lest there [be] any doubt, I have written it here. / is:a / not be:c = Pour qu'il n'y ait aucun doute, je l'ai écrit ici.
+2 Many tenants stay silent for fear [of] eviction. / that:d / to:d = Beaucoup de locataires se taisent par peur de l'expulsion.
+3 Drive slowly lest you [hit] a child. / will hit:a / not hit:c = Roule doucement de peur de heurter un enfant.
+i: 1 > nora music kid.mad > for fear of waking the baby : elle chuchote > musique à fond
+q: 0 nora Why does Sam have a notebook?
+q: 1 max Why are you speaking so quietly?
+
+@em6
+k: so much so that : à tel point que ; let alone : et encore moins
+F: so much so that=à tel point que ; let alone=et encore moins ; not to mention=sans parler de
+r: Il adore la boxe. À tel point qu'il en rêve. > max.sleep^trophy
+r: He loves boxing, *so much so that* he dreams of it. > So much so that : les quatre mots ensemble. > max.sleep^trophy |w *so much so|that|he dreams
+r: He can't walk, *let alone* run. > Du plus facile au plus difficile, après une négation. > max.cast.sad |w can't walk,|*let alone|run
+a: « À tel point que » : so much so that.
+b: « Et encore moins » : let alone, après une négation, avec la même forme de verbe.
+c: « Sans parler de » : not to mention + nom ou -ing.
+1: max.sleep^trophy
+2: max.cast.sad bed
+3: sam.worry money car
+1 He loves boxing, [so much so that] he dreams of it. / so much that so:a / such much that:a = Il aime la boxe, à tel point qu'il en rêve.
+2 He can't walk, [let alone] run. / let only:b / leave alone to:b = Il ne peut pas marcher, et encore moins courir.
+3 A car is expensive, [not to mention] the insurance. / not mention:c / let to mention:c = Une voiture coûte cher, sans parler de l'assurance.
+1 It was cold, [so much so] that the pipes froze. / so much:a / such so:a = Il faisait froid, à tel point que les tuyaux ont gelé.
+2 I can't boil an egg, let alone | [cook | a meal]. / cooking a meal:b / to cook a meal:b = Je ne sais pas faire cuire un œuf, et encore moins préparer un repas.
+3 She has three jobs, not to [mention] two kids. / mentioning:c / mentioned:c = Elle a trois emplois, sans parler de deux enfants.
+1 He was tired, so much so [that] he fell asleep. / as:a / than:a = Il était fatigué, à tel point qu'il s'est endormi.
+2 They can't pay the rent, [let alone] buy a flat. / let aside:b / even less to:b = Ils ne peuvent pas payer le loyer, et encore moins acheter un appartement.
+3 | It's far, | [not | to | mention] | dangerous. / not mentioning to:c / let mention:c = C'est loin, sans parler du danger.
+1 She was angry, so much [so] that she left. / as:a / such:a = Elle était en colère, à tel point qu'elle est partie.
+2 | He has never left | the town, | [let | alone] | the country. / let only:b / leave alone:b = Il n'a jamais quitté la ville, et encore moins le pays.
+3 The roof leaks, not to mention [the walls]. / that the walls:c / of the walls:c = Le toit fuit, sans parler des murs.
+i: 1 > max.run sun > he can't walk, let alone run : jambe cassée > il court déjà
+q: 0 nora Does Max really like boxing?
+q: 1 sam How is Max's leg?

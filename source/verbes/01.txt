@@ -1,0 +1,350 @@
+# Une ligne : forme (1, 2, 3), phrase [réponse], erreurs écrites à la main s'il y en a (/ mot:code), = traduction, # indice, @ dessin.
+# + devant : la phrase sert aussi à passer à la négation et à la question. Les phrases 0, 1 et 2 sont les exemples yesterday, have et didn't.
+# t: la même phrase aujourd'hui / hier / avec have = les trois traductions
+@go
+s: nora.walk bus
++2 Yesterday we [went] to the station on foot. = Hier, nous sommes allés à la gare à pied. # Yesterday @ nora.walk sam.walk station
+3 Max isn't here: he has [gone] to the gym. = Max n'est pas là : il est allé à la salle. # has @ sam.point ~max gym
+1 I was tired, so I didn't [go] to the party. = J'étais fatigué, alors je ne suis pas allé à la fête. # didn't @ sam.sleep music
++2 Nora [went] to court on Monday morning. = Nora est allée au tribunal lundi matin. # on Monday morning @ nora.walk court cal(MON)
+1 We usually [go] to Spain in August. / goes:s / going:i = D'habitude, nous allons en Espagne en août. # usually @ sam.case plane sun
+3 The tenants have [gone], and the flat is empty. = Les locataires sont partis et l'appartement est vide. # have @ webb.key door(3) ~sam
+2 Everything [went] well at the interview last week. = Tout s'est bien passé à l'entretien la semaine dernière. # last week @ nora.grin desk webb
+1 Did you [go] to the doctor this morning? / went:p / gone:t = Es-tu allé chez le médecin ce matin ? # Did @ sam"Did_you?" doctor
+3 Have you ever [gone] on holiday alone? = Es-tu déjà parti seul en vacances ? # Have @ nora"?" sam.case boat
+2 My father [went] back to work two days ago. = Mon père est retourné au travail il y a deux jours. # two days ago @ ravi.walk building cal(-2_DAYS)
+1 You should [go] home and rest. = Tu devrais rentrer et te reposer. # should @ doctor.point sam.sad house
+3 The price has [gone] up again. = Le prix a encore augmenté. # has @ house arrow-up money
++2 The kids [went] to bed late last night. = Les enfants se sont couchés tard hier soir. # last night @ kid.sleep moon
+1 This road doesn't [go] to the airport. / goes:s / went:p = Cette route ne va pas à l'aéroport. # doesn't @ car sign(NO_ENTRY) ~plane
+3 By the time I arrived, the last bus had [gone]. = Quand je suis arrivé, le dernier bus était parti. # had @ sam.run.sad ~bus moon
+2 The contract [went] missing last month. = Le contrat a disparu le mois dernier. # last month @ nora.wow ~paper cal(LAST_MONTH)
+1 He [goes] running every morning. / go:S / going:i = Il va courir tous les matins. # He @ max.run tree sun
+3 Something has [gone] wrong with the boiler. = Il y a eu un problème avec la chaudière. # has @ ravi.kneel box !fire
+1 Are you ready to [go]? / going:i / gone:t = Es-tu prêt à partir ? # to @ nora.case"Ready?" sam.case
+2 We [went] over the lease with a lawyer on Tuesday. = Nous avons relu le bail avec une avocate mardi. # on Tuesday @ sam.paper nora.paper cal(TUE)
+3 Mrs Webb has [gone] away for the weekend. = Mrs Webb est partie pour le week-end. # has @ ~webb.case house cal(SAT)
+1 Where did they [go] after the fight? = Où sont-ils allés après le combat ? # did @ nora"Where?" ~max ring
+2 The lights [went] out at nine o'clock last night. = Les lumières se sont éteintes à neuf heures hier soir. # last night @ !lamp clock(9:00) sam.wow
+3 All the good seats have [gone]. = Toutes les bonnes places sont parties. # have @ sam.sad ~chair ~chair ring
+t: They [go] to work by train. / Last week they [went] to work by train. / They have [gone] to work by train all week. = Ils vont au travail en train. / La semaine dernière, ils sont allés au travail en train. / Ils sont allés au travail en train toute la semaine.
+t: The rent [goes] up every year. / The rent [went] up last year. / The rent has [gone] up twice. = Le loyer augmente chaque année. / Le loyer a augmenté l'an dernier. / Le loyer a augmenté deux fois.
+
+@see
+s: sam^house
+2 I [saw] Max at the market yesterday. = J'ai vu Max au marché hier. # yesterday @ nora^max shop cal(HIER)
+3 We have [seen] this film before. = Nous avons déjà vu ce film. # have @ sam nora tv
+1 The driver didn't [see] the bike. = Le conducteur n'a pas vu le vélo. # didn't @ car bike !sam
++2 The witness [saw] the thief at midnight. = Le témoin a vu le voleur à minuit. # at midnight @ nora.wow thief.run clock(12:00) moon
+1 From here, you can [see] the sea. = D'ici, on peut voir la mer. # can @ sam.point water boat
+3 Has the doctor [seen] your results yet? = Le médecin a-t-il déjà vu tes résultats ? # Has @ sam"?" doctor.paper
+2 They [saw] three flats last Saturday. = Ils ont vu trois appartements samedi dernier. # last Saturday @ sam nora building block cal(SAT)
+1 Did you [see] the look on his face? = As-tu vu la tête qu'il a faite ? # Did @ nora"Look!" max.wow
+3 I have never [seen] so much snow. = Je n'ai jamais vu autant de neige. # have @ sam.wow house snow
+2 Mrs Webb [saw] the leak two hours ago. = Mrs Webb a vu la fuite il y a deux heures. # two hours ago @ webb.wow house(hole) rain
+1 I don't [see] the point of this clause. / sees:s / saw:p = Je ne vois pas l'intérêt de cette clause. # don't @ nora.think paper q
+3 The judge had [seen] the photos before the hearing. = Le juge avait vu les photos avant l'audience. # had @ judge paper court
++2 Nora [saw] a lion on her trip last summer. = Nora a vu un lion pendant son voyage l'été dernier. # last summer @ nora.wow lion tree
+1 We need to [see] some ID, please. = Il nous faut voir une pièce d'identité, s'il vous plaît. # to @ judge.stop sam.paper
+3 Have they [seen] the new gym? = Ont-ils vu la nouvelle salle ? # Have @ max.point gym
+2 I [saw] a doctor about my knee in May. = J'ai vu un médecin pour mon genou en mai. # in May @ max.sad doctor cal(MAY)
+1 She [sees] her parents every Sunday. / see:S / seeing:i = Elle voit ses parents tous les dimanches. # She @ nora webb ravi cal(SUN)
+3 He hasn't [seen] his daughter since Friday. = Il n'a pas vu sa fille depuis vendredi. # hasn't @ ravi.sad ~kid cal(FRI)
++2 The buyers [saw] the cracks on their first visit last week. = Les acheteurs ont vu les fissures à leur première visite la semaine dernière. # last week @ sam.wow nora.point wall(half)
+1 Will I [see] you at the weigh-in? = Est-ce que je te verrai à la pesée ? # Will @ max"See_you?" sam gym
+3 Nobody has [seen] the keys. = Personne n'a vu les clés. # has @ sam.worry^~key nora.flat
+1 What did you [see] in Rome? = Qu'as-tu vu à Rome ? # did @ sam"Rome?" nora.case museum
+2 We [saw] the sunrise from the plane last Sunday. = Nous avons vu le lever du soleil depuis l'avion dimanche dernier. # last Sunday @ plane sun
+3 I've [seen] better offers than this one. = J'ai vu de meilleures offres que celle-ci. # 've @ webb.flat paper !money
+t: I [see] my coach on Fridays. / I [saw] my coach last Friday. / I have [seen] my coach today. = Je vois mon coach le vendredi. / J'ai vu mon coach vendredi dernier. / J'ai vu mon coach aujourd'hui.
+t: They [see] a lawyer every year. / They [saw] a lawyer in March. / They have [seen] a lawyer twice. = Ils voient un avocat chaque année. / Ils ont vu un avocat en mars. / Ils ont vu un avocat deux fois.
+
+@write
+s: nora.sign desk
+2 Sam [wrote] to his landlady yesterday. = Sam a écrit à sa propriétaire hier. # yesterday @ sam.sign letter ~webb
+3 She has [written] three books about law. = Elle a écrit trois livres de droit. # has @ nora.book book book
+1 You didn't [write] your name on the form. = Tu n'as pas écrit ton nom sur le formulaire. # didn't @ webb.point paper sam.wow
++2 The agent [wrote] the advert last Thursday. = L'agent a écrit l'annonce jeudi dernier. # last Thursday @ sam.sign house sign(FOR_SALE)
+1 Please [write] your address here. / writing:i / written:t = Écrivez votre adresse ici, s'il vous plaît. # Please @ nora.point paper(sign) house
+3 Have you [written] the report yet? = As-tu déjà écrit le rapport ? # Have @ webb"Yet?" sam.wow desk
+1 I must [write] to the bank today. = Je dois écrire à la banque aujourd'hui. # must @ sam.sign letter bank
+2 My grandmother [wrote] me a letter every week when I was a student. = Ma grand-mère m'écrivait une lettre chaque semaine quand j'étais étudiant. # when I was a student @ webb.sign letter ~sam.book
+3 The clause was [written] by a lawyer. = La clause a été écrite par une avocate. # was @ nora.sign paper gavel
+1 Did he [write] this himself? = A-t-il écrit ça lui-même ? # Did @ nora"Did_he?" kid paper
+2 I [wrote] down the code a minute ago. = J'ai noté le code il y a une minute. # a minute ago @ sam.sign door(12) key
+3 He had [written] his speech before the wedding. = Il avait écrit son discours avant le mariage. # had @ ravi.paper heart
+1 They [write] to us once a month. / writes:s / writing:i = Ils nous écrivent une fois par mois. # once a month @ letter arrow nora
++2 The tenant [wrote] a complaint in January. = Le locataire a écrit une réclamation en janvier. # in January @ sam.mad letter cal(JAN)
+3 I've [written] her number on the fridge. = J'ai écrit son numéro sur le frigo. # 've @ sam.point paper phone
+1 It's hard to [write] a good contract. = C'est difficile d'écrire un bon contrat. # to @ nora.think paper desk
+2 Who [wrote] this email last night? = Qui a écrit ce mail hier soir ? # last night @ webb"Who?" letter moon
+3 Nothing has been [written] down. = Rien n'a été noté. # been @ judge.flat !paper
+1 She [writes] everything in a small notebook. / write:S / writing:i = Elle écrit tout dans un petit carnet. # She @ nora.book
+2 Max [wrote] his training plan on Sunday. = Max a écrit son programme d'entraînement dimanche. # on Sunday @ max paper bag cal(SUN)
+3 We haven't [written] the invitations. = Nous n'avons pas écrit les invitations. # haven't @ sam nora !letter cake
+1 Can you [write] in English? = Sais-tu écrire en anglais ? # Can @ sam"Can_you?" kid flag
++2 The lawyer [wrote] back within an hour yesterday. = L'avocate a répondu en moins d'une heure hier. # yesterday @ nora.phone clock(1:00) letter
+3 The offer must be [written] and signed. = L'offre doit être écrite et signée. # be @ paper(sign) sam nora.sign
+t: I [write] ten emails a day. / I [wrote] ten emails yesterday. / I have [written] ten emails today. = J'écris dix mails par jour. / J'ai écrit dix mails hier. / J'ai écrit dix mails aujourd'hui.
+t: He [writes] for a newspaper. / He [wrote] for a newspaper in 2015. / He has [written] for three newspapers. = Il écrit pour un journal. / Il écrivait pour un journal en 2015. / Il a écrit pour trois journaux.
+
+@fall
+s: sam.wow arrow-down
+2 The boxer [fell] in the first round yesterday. / fallen:t / felt:c = Le boxeur est tombé au premier round hier. # yesterday @ max.gloves ring arrow-down
+3 A tree has [fallen] on the road. / fell:p / felt:c = Un arbre est tombé sur la route. # has @ car sam.stop tree
+1 Hold my hand and you won't [fall]. / fell:p / feel:c = Tiens ma main et tu ne tomberas pas. # won't @ nora kid bike
++2 Prices [fell] by ten percent last year. / fallen:t / felt:c = Les prix ont baissé de dix pour cent l'an dernier. # last year @ house arrow-down money
+1 Leaves [fall] in autumn. / falls:s / falling:i = Les feuilles tombent en automne. # in autumn @ tree arrow-down
+3 He has [fallen] in love with London. = Il est tombé amoureux de Londres. # has @ sam.grin heart flag
+2 I [fell] off my bike when I was ten. / fallen:t / feeled:c = Je suis tombé de vélo quand j'avais dix ans. # when I was ten @ kid.sad bike
+1 Did the glass [fall] by itself? / fell:p / felt:c = Le verre est-il tombé tout seul ? # Did @ webb"Did_it?" table sam.worry
+3 Part of the ceiling had [fallen] before we moved in. = Une partie du plafond était tombée avant notre emménagement. # had @ sam.box house(hole)
+2 The kids [fell] asleep in the car an hour ago. / fallen:t / fall:b = Les enfants se sont endormis dans la voiture il y a une heure. # an hour ago @ kid.sleep car moon
+1 Be careful, you could [fall]. / fell:p / feel:c = Attention, tu pourrais tomber. # could @ ravi"Careful!" sam.paint
+3 My phone has [fallen] into the water. / fell:p / falled:d = Mon téléphone est tombé dans l'eau. # has @ sam.wow phone water
++2 The picture [fell] off the wall last night. / fallen:t / felt:c = Le tableau est tombé du mur hier soir. # last night @ sam.wow wall arrow-down moon
+1 Interest rates may [fall] next year. / fallen:t / falls:s = Les taux d'intérêt baisseront peut-être l'an prochain. # may @ bank arrow-down
+3 Have you ever [fallen] in the ring? = Es-tu déjà tombé sur le ring ? # Have @ kid"Ever?" max.gloves ring
+2 Snow [fell] all night on Christmas Eve. / fallen:t / fall:b = La neige est tombée toute la nuit, la veille de Noël. # on Christmas Eve @ house tree snow
+1 She [falls] ill every winter. / fall:S / falling:i = Elle tombe malade chaque hiver. # She @ nora.sad snow doctor
+3 The rent hasn't [fallen] since March. / fell:p / fall:b = Le loyer n'a pas baissé depuis mars. # hasn't @ sam.sad !arrow-down money cal(MARCH)
+2 Sam [fell] down the stairs in 2019. / fallen:t / falled:d = Sam est tombé dans les escaliers en 2019. # in 2019 @ sam.cast hospital cal(2019)
+1 It's easy to [fall] into debt. / fell:p / feel:c = Il est facile de tomber dans les dettes. # to @ sam.worry^~money bank
+3 The deadline has [fallen] on a Sunday. / fell:p / felled:d = La date limite est tombée un dimanche. # has @ nora.wow paper cal(SUN)
+1 Why did he [fall]? / fell:p / felt:c = Pourquoi est-il tombé ? # did @ doctor"Why?" sam.sad.cast
++2 The company [fell] behind with the rent in June. / fallen:t / felt:c = La société a pris du retard dans le loyer en juin. # in June @ webb.mad building ~money cal(JUNE)
+3 Three trees had [fallen] during the storm. = Trois arbres étaient tombés pendant la tempête. # had @ tree tree ravi.wow rain
+t: Rain [falls] all day. / Rain [fell] all day yesterday. / Rain has [fallen] all day. = La pluie tombe toute la journée. / La pluie est tombée toute la journée hier. / La pluie est tombée toute la journée.
+t: The kids [fall] asleep early. / The kids [fell] asleep early last night. / The kids have [fallen] asleep. = Les enfants s'endorment tôt. / Les enfants se sont endormis tôt hier soir. / Les enfants se sont endormis.
+
+@buy
+s: nora.money shop
+2 Nora [bought] a new coat yesterday. / buyed:d / buy:b = Nora a acheté un nouveau manteau hier. # yesterday @ nora.money coat shop
+3 They have [bought] their first flat. = Ils ont acheté leur premier appartement. # have @ sam.key nora.grin building
+1 We didn't [buy] any bread. = Nous n'avons pas acheté de pain. # didn't @ sam.flat shop(stop)
++2 Mrs Webb [bought] the building in 2015. = Mrs Webb a acheté l'immeuble en 2015. # in 2015 @ webb.money building cal(2015)
+1 I can't [buy] it: it's too expensive. = Je ne peux pas l'acheter : c'est trop cher. # can't @ sam.sad car(red) ~money
+3 Has Max [bought] his gloves yet? = Max a-t-il déjà acheté ses gants ? # Has @ nora"Yet?" max shop
+2 I [bought] this car from my uncle last spring. = J'ai acheté cette voiture à mon oncle au printemps dernier. # last spring @ ravi.key sam.money car
+1 Where did you [buy] those shoes? = Où as-tu acheté ces chaussures ? # did @ nora"Where?" max shop
+3 She had already [bought] the tickets. = Elle avait déjà acheté les billets. # had @ nora.paper plane
+1 Tourists [buy] too many souvenirs. / buys:s / buying:i = Les touristes achètent trop de souvenirs. # Tourists @ sam.gift flag shop
+2 We [bought] a round of drinks after the match last Saturday. = Nous avons payé une tournée après le match samedi dernier. # last Saturday @ sam.cup max.cup cal(SAT)
+3 The land was [bought] by a developer. = Le terrain a été acheté par un promoteur. # was @ webb.money sign(SOLD) tree
+1 He wants to [buy] a house by the sea. = Il veut acheter une maison au bord de la mer. # to @ ravi^house water
++2 The company [bought] its main competitor last year. = L'entreprise a racheté son principal concurrent l'an dernier. # last year @ building arrow building
+3 I've [bought] you a present. = Je t'ai acheté un cadeau. # 've @ sam.gift nora.wow
+1 Will they [buy] the house without a survey? = Achèteront-ils la maison sans expertise ? # Will @ ravi"Will_they?" house q
+2 My parents [bought] me a bike when I was six. = Mes parents m'ont acheté un vélo quand j'avais six ans. # when I was six @ ravi nora kid.grin bike
+3 Nobody has [bought] the painting. = Personne n'a acheté le tableau. # has @ paper(sign) !money sam.flat
+1 She [buys] her vegetables at the market. / buy:S / buying:i = Elle achète ses légumes au marché. # She @ webb.money shop tree
++2 Ravi [bought] the wrong paint this morning. = Ravi a acheté la mauvaise peinture ce matin. # this morning @ ravi.paint.wow wall(half)
+3 Have you ever [bought] anything at an auction? = As-tu déjà acheté quelque chose aux enchères ? # Have @ nora"Ever?" gavel sam.money
+1 You should [buy] insurance before you travel. = Tu devrais prendre une assurance avant de voyager. # should @ nora.paper plane case
+2 The museum [bought] the statue two months ago. = Le musée a acheté la statue il y a deux mois. # two months ago @ museum money
+3 We haven't [bought] the furniture yet. = Nous n'avons pas encore acheté les meubles. # haven't @ sam nora ~table ~chair ~bed
+t: I [buy] fresh fish on Fridays. / I [bought] fresh fish last Friday. / I have [bought] fresh fish for tonight. = J'achète du poisson frais le vendredi. / J'ai acheté du poisson frais vendredi dernier. / J'ai acheté du poisson frais pour ce soir.
+t: He [buys] old flats. / He [bought] an old flat in May. / He has [bought] five old flats. = Il achète de vieux appartements. / Il a acheté un vieil appartement en mai. / Il a acheté cinq vieux appartements.
+
+@think
+s: sam.think^house
+2 Yesterday I [thought] it was Sunday. = Hier, je croyais qu'on était dimanche. # Yesterday @ sam.think^cal(SUN) cal(MON)
+3 Have you [thought] about my offer? = As-tu réfléchi à mon offre ? # Have @ webb"Well?" sam.think paper
+1 She didn't [think] the plan would work. = Elle ne pensait pas que le plan marcherait. # didn't @ nora.think map q
++2 The judge [thought] about the case all last week. = Le juge a réfléchi à l'affaire toute la semaine dernière. # last week @ judge.think gavel book
+1 I [think] you're right. / thinks:s / thinking:i = Je pense que tu as raison. # I @ sam"Yes!" nora ok
+3 I've never [thought] of moving abroad. = Je n'ai jamais pensé à partir vivre à l'étranger. # 've @ sam.think plane flag
+2 When I was a child, I [thought] the moon was made of cheese. = Quand j'étais enfant, je croyais que la lune était en fromage. # When I was a child @ kid.think moon
+1 What do you [think] of the flat? / thinks:s / thought:p = Que penses-tu de l'appartement ? # do @ webb"Well?" sam.think door(4)
+3 He had [thought] of everything before the trip. = Il avait pensé à tout avant le voyage. # had @ sam.case map umbrella
+2 We [thought] the fight was over at the bell last night. = Nous pensions que le combat était fini au gong, hier soir. # last night @ max.gloves ring clock(9:00)
+1 You must [think] before you sign. = Tu dois réfléchir avant de signer. # must @ nora.stop sam.sign
+3 The clause was badly [thought] out. = La clause était mal pensée. # was @ nora.flat paper q
++2 Nora [thought] about changing jobs last winter. = Nora a pensé à changer de travail l'hiver dernier. # last winter @ nora.think^building desk snow
+1 Did you [think] I was joking? = As-tu cru que je plaisantais ? # Did @ max"Joking?" sam.wow
+3 Has anyone [thought] about the cost? = Quelqu'un a-t-il pensé au coût ? # Has @ nora"Cost?" sam.think money
+1 He [thinks] in English now. / think:S / thinking:i = Il pense en anglais maintenant. # He @ sam.think^flag
+2 I [thought] of you two days ago. = J'ai pensé à toi il y a deux jours. # two days ago @ nora.think^max cal(-2_DAYS)
+3 We have [thought] it over, and we accept. = Nous y avons bien réfléchi et nous acceptons. # have @ sam nora.grin paper(sign)
+1 I need time to [think]. = J'ai besoin de temps pour réfléchir. # to @ sam.think clock(NOW)
++2 The buyers [thought] the price was too high last month. = Les acheteurs trouvaient le prix trop élevé le mois dernier. # last month @ sam.flat house arrow-up
+3 I hadn't [thought] about parking. = Je n'avais pas pensé au stationnement. # hadn't @ sam.wow car sign(NO_ENTRY)
+1 Don't [think] about it now. / thought:p / thinking:i = N'y pense pas maintenant. # Don't @ nora.stop sam.worry moon
+2 Everyone [thought] Max was the winner in 2019. = Tout le monde croyait que Max était le vainqueur en 2019. # in 2019 @ max.gloves trophy cal(2019)
+3 She has always [thought] big. = Elle a toujours vu grand. # has @ nora.think^building city
+t: I [think] about work at night. / I [thought] about work last night. / I have [thought] about work all day. = Je pense au travail la nuit. / J'ai pensé au travail la nuit dernière. / J'ai pensé au travail toute la journée.
+t: She [thinks] of her son. / She [thought] of her son yesterday. / She has [thought] of her son all morning. = Elle pense à son fils. / Elle a pensé à son fils hier. / Elle a pensé à son fils toute la matinée.
+
+@feel
+s: sam.sad heart
+2 I [felt] much better yesterday. / fell:c / feeled:d = Je me sentais bien mieux hier. # yesterday @ sam.grin sun cal(HIER)
+3 She has [felt] ill since Monday. / feel:b / feeled:d = Elle se sent malade depuis lundi. # has @ nora.sad doctor cal(MON)
+1 Max didn't [feel] the punch. / felt:p / fall:c = Max n'a pas senti le coup. # didn't @ max.gloves bag
++2 Nora [felt] nervous before the trial last week. / fell:c / feel:b = Nora se sentait nerveuse avant le procès la semaine dernière. # last week @ nora.worry court
+1 I [feel] cold in this room. / feels:s / feeling:i = J'ai froid dans cette pièce. # I @ sam.worry window snow
+3 Have you ever [felt] lonely in a big city? / fallen:c / feel:b = T'es-tu déjà senti seul dans une grande ville ? # Have @ sam.sad city
+2 We [felt] at home as soon as we arrived last night. / fell:c / feeled:d = Nous nous sommes sentis chez nous dès notre arrivée hier soir. # last night @ sam.grin nora.grin house moon
+1 Did you [feel] the earthquake? / felt:p / fell:c = As-tu senti le tremblement de terre ? # Did @ nora.wow"Did_you?" house(hole)
+3 He had [felt] tired all day. / fallen:c / feel:b = Il s'était senti fatigué toute la journée. # had @ ravi.sad chair clock(6:00)
+1 You will [feel] better tomorrow. / felt:p / to feel:o = Tu te sentiras mieux demain. # will @ doctor.point sam.sad sun
+2 The tenants [felt] trapped after the fire in 2018. / fell:c / feeled:d = Les locataires se sont sentis pris au piège après l'incendie de 2018. # in 2018 @ sam.wow building fire
+3 I've never [felt] so proud. / fallen:c / feel:b = Je ne me suis jamais senti aussi fier. # 've @ max.gloves.grin trophy
+1 This jacket [feels] too small. / feel:S / feeling:i = Cette veste a l'air trop petite quand on la porte. # This jacket @ max.flat coat mirror
++2 The witness [felt] sick during the hearing on Tuesday. / feeled:d / feel:b = Le témoin s'est senti mal pendant l'audience de mardi. # on Tuesday @ sam.sad judge cal(TUE)
+3 The effects are [felt] by every family. / fallen:c / feel:b = Toutes les familles en ressentent les effets. # are @ ravi.sad nora.sad kid.sad arrow-up
+1 How do you [feel] after the fight? / feels:s / felt:p = Comment te sens-tu après le combat ? # do @ nora"How?" max.sad ring
+2 Mrs Webb [felt] sorry for him a month ago. / fell:c / feeled:d = Mrs Webb a eu de la peine pour lui il y a un mois. # a month ago @ webb.sad sam.sad ~money
+3 We have always [felt] welcome here. / fallen:c / feeled:d = Nous nous sommes toujours sentis bien accueillis ici. # have @ webb.wave nora sam house
+1 I don't want to [feel] guilty. / felt:p / fall:c = Je ne veux pas me sentir coupable. # to @ sam.worry judge
++2 Sam [felt] a cat on the bed last night. / fell:c / feel:b = Sam a senti un chat sur le lit hier soir. # last night @ sam.wow bed cat moon
+3 Has Max [felt] any pain today? / fallen:c / feel:b = Max a-t-il ressenti une douleur aujourd'hui ? # Has @ doctor"Any_pain?" max.sad
+1 People often [feel] tired in winter. / feels:s / feeling:i = Les gens se sentent souvent fatigués en hiver. # often @ sam.sad ravi.sad snow
+2 My legs [felt] heavy after training this morning. / fell:c / feeled:d = J'avais les jambes lourdes après l'entraînement ce matin. # this morning @ max.sad gym
+3 They hadn't [felt] safe in that street. / fallen:c / feel:b = Ils ne s'étaient pas sentis en sécurité dans cette rue. # hadn't @ sam.worry thief lamp moon
+t: I [feel] good in the ring. / I [felt] good in the ring last night. / I have [felt] good in the ring all year. = Je me sens bien sur le ring. / Je me suis senti bien sur le ring hier soir. / Je me suis senti bien sur le ring toute l'année.
+t: He [feels] ready. / He [felt] ready last Friday. / He has [felt] ready for weeks. = Il se sent prêt. / Il se sentait prêt vendredi dernier. / Il se sent prêt depuis des semaines.
+
+@put
+s: sam.box table
+2 Yesterday I [put] the keys in the drawer. = Hier, j'ai mis les clés dans le tiroir. # Yesterday @ sam.key desk cal(HIER)
+3 She has [put] the contract on your desk. = Elle a posé le contrat sur ton bureau. # has @ nora.point paper desk
+1 You didn't [put] any sugar in my tea. / putted:d / puts:s = Tu n'as pas mis de sucre dans mon thé. # didn't @ ravi.flat tea
++2 Ravi [put] a new roof on the house last summer. = Ravi a posé un nouveau toit sur la maison l'été dernier. # last summer @ ravi.hammer house sun
+1 I always [put] my phone away at dinner. / puts:s / putting:i = Je range toujours mon téléphone au dîner. # always @ sam !phone table
+3 Have you [put] the bins out? = As-tu sorti les poubelles ? # Have @ webb"Have_you?" sam.box
+2 Max [put] his gloves on five minutes ago. = Max a mis ses gants il y a cinq minutes. # five minutes ago @ max.gloves clock(NOW)
+1 Where did they [put] the ladder? / putted:d / puts:s = Où ont-ils mis l'échelle ? # did @ ravi"Where?" wall
+3 The meeting has been [put] off until Friday. = La réunion a été repoussée à vendredi. # been @ desk arrow cal(FRI)
+1 Can you [put] that in writing? / putted:d / to put:o = Peux-tu mettre ça par écrit ? # Can @ nora"Can_you?" sam.sign
++2 The owner [put] the flat up for sale last April. = La propriétaire a mis l'appartement en vente en avril dernier. # last April @ webb.point sign(FOR_SALE) block
+3 I've [put] on two kilos. = J'ai pris deux kilos. # 've @ max.wow cake arrow-up
+1 She [puts] her children first. / put:S / putting:i = Elle fait passer ses enfants en premier. # She @ nora heart kid
+2 We [put] the tent under a tree last night. = Nous avons monté la tente sous un arbre hier soir. # last night @ sam ravi tree moon
+3 He had [put] his savings into the business. = Il avait mis ses économies dans l'entreprise. # had @ sam.money building
+1 You must [put] a stamp on it. / putted:d / to put:o = Tu dois mettre un timbre dessus. # must @ nora.point letter
+2 Someone [put] a notice on the door this morning. = Quelqu'un a mis une affiche sur la porte ce matin. # this morning @ sam.wow door paper
+3 The lawyers have [put] a new clause in the lease. = Les avocats ont mis une nouvelle clause dans le bail. # have @ nora.sign paper arrow-down
+1 Don't [put] the box there! / putted:d / putting:i = Ne mets pas le carton là ! # Don't @ ravi.stop sam.box
++2 The coach [put] Max in the first fight last Saturday. = Le coach a mis Max sur le premier combat samedi dernier. # last Saturday @ ravi.point max.gloves ring cal(SAT)
+3 Has anyone [put] the heating on? = Quelqu'un a-t-il allumé le chauffage ? # Has @ nora.worry"Anyone?" fire snow
+1 I want to [put] some money aside. / putted:d / puts:s = Je veux mettre de l'argent de côté. # to @ sam^money bank
+2 The kids [put] their boots by the fire on Christmas Eve. = Les enfants ont mis leurs bottes près du feu, la veille de Noël. # on Christmas Eve @ kid box fire snow
+3 They haven't [put] the price on the sign. = Ils n'ont pas mis le prix sur la pancarte. # haven't @ sign(FOR_SALE) !money sam.think
+t: I [put] milk in my coffee. / I [put] milk in my coffee yesterday. / I have [put] milk in your coffee. = Je mets du lait dans mon café. / J'ai mis du lait dans mon café hier. / J'ai mis du lait dans ton café.
+t: She [puts] her bag on the chair. / She [put] her bag on the chair an hour ago. / She has [put] her bag on the chair. = Elle met son sac sur la chaise. / Elle a mis son sac sur la chaise il y a une heure. / Elle a mis son sac sur la chaise.
+
+@cut
+s: ravi !paper
+2 Sam [cut] his finger yesterday. = Sam s'est coupé le doigt hier. # yesterday @ sam.sad.cast table cal(HIER)
+3 They have [cut] the price in half. = Ils ont divisé le prix par deux. # have @ cake(50) money arrow-down
+1 I didn't [cut] the cake. / cutted:d / cuts:s = Je n'ai pas coupé le gâteau. # didn't @ kid.worry cake
++2 The company [cut] forty jobs last month. = L'entreprise a supprimé quarante postes le mois dernier. # last month @ building !sam cal(LAST_MONTH)
+1 Can you [cut] my hair on Friday? / cutted:d / to cut:o = Peux-tu me couper les cheveux vendredi ? # Can @ sam"Can_you?" nora mirror
+3 The boxer had [cut] his eye in training. = Le boxeur s'était ouvert l'arcade à l'entraînement. # had @ max.sad doctor gym
+2 We [cut] our holiday short in August. = Nous avons écourté nos vacances en août. # in August @ sam.sad.case plane cal(AUG)
+1 This knife doesn't [cut] very well. / cuts:s / cutted:d = Ce couteau ne coupe pas très bien. # doesn't @ ravi.flat table pizza
+3 The electricity has been [cut] off. = L'électricité a été coupée. # been @ !lamp sam.worry moon
+1 We need to [cut] costs. / cutted:d / cuts:s = Il faut réduire les coûts. # to @ webb.point money arrow-down
++2 Ravi [cut] a hole in the wall on Tuesday. = Ravi a percé un trou dans le mur mardi. # on Tuesday @ ravi.hammer wall(half) cal(TUE)
+3 I've [cut] sugar out of my diet. = J'ai supprimé le sucre de mon alimentation. # 've @ max !cake
+1 She [cuts] the grass every Saturday. / cut:S / cutting:i = Elle tond la pelouse tous les samedis. # She @ webb tree house cal(SAT)
+2 The judge [cut] him short during the hearing yesterday. = Le juge l'a interrompu pendant l'audience d'hier. # yesterday @ judge.stop sam"But…"
+3 Have you [cut] the pizza yet? = As-tu déjà coupé la pizza ? # Have @ kid"Yet?" ravi.pizza
+1 You shouldn't [cut] corners on safety. / cutted:d / to cut:o = Il ne faut pas bâcler la sécurité. # shouldn't @ ravi.stop fire barrier
+2 My sister [cut] all her hair off when she was twelve. = Ma sœur s'est coupé tous les cheveux quand elle avait douze ans. # when she was twelve @ kid.wow mirror
+3 The scene was [cut] from the film. = La scène a été coupée du film. # was @ tv !music sam
+1 Did they [cut] the tree down? / cutted:d / cuts:s = Ont-ils abattu l'arbre ? # Did @ nora"Did_they?" ~tree ravi
++2 The bank [cut] its rates two weeks ago. = La banque a baissé ses taux il y a deux semaines. # two weeks ago @ bank arrow-down
+3 Nora has [cut] the contract down to two pages. = Nora a réduit le contrat à deux pages. # has @ nora.grin paper paper
+1 I [cut] the bread and you make the coffee. / cuts:s / cutting:i = Je coupe le pain et toi, tu fais le café. # I @ sam table nora.cup
+2 The storm [cut] the phone lines last night. = La tempête a coupé les lignes téléphoniques hier soir. # last night @ !phone tree rain
+3 They haven't [cut] the ribbon yet. = Ils n'ont pas encore coupé le ruban. # haven't @ webb barrier gym
+t: They [cut] the grass in May. / They [cut] the grass last weekend. / They have [cut] the grass. = Ils tondent la pelouse en mai. / Ils ont tondu la pelouse le week-end dernier. / Ils ont tondu la pelouse.
+t: He [cuts] wood for the fire. / He [cut] wood for the fire yesterday. / He has [cut] enough wood for the fire. = Il coupe du bois pour le feu. / Il a coupé du bois pour le feu hier. / Il a coupé assez de bois pour le feu.
+
+@have
+s: nora.key house
+2 We [had] dinner with Nora yesterday. / have:n / haved:d = Nous avons dîné avec Nora hier. # yesterday @ sam nora table pizza
+3 I have [had] this car for ten years. / have:b / haved:d = J'ai cette voiture depuis dix ans. # have @ sam.key car cal(10_ANS)
+1 They didn't [have] any questions. / had:p / has:s = Ils n'avaient aucune question. # didn't @ sam.flat nora.flat !q
++2 Max [had] a fight in Paris last month. / has:n / haved:d = Max a eu un combat à Paris le mois dernier. # last month @ max.gloves ring cal(LAST_MONTH)
+1 I [have] two sisters. / has:s / having:i = J'ai deux sœurs. # I @ sam.grin nora kid
+3 She has [had] three jobs since 2020. / have:b / haved:d = Elle a eu trois emplois depuis 2020. # has @ nora.case building desk shop
+2 The flat [had] a big kitchen when we bought it. / has:n / haved:d = L'appartement avait une grande cuisine quand nous l'avons acheté. # when we bought it @ sam.key table chair lamp
+1 Can I [have] a coffee, please? / had:p / to have:o = Puis-je avoir un café, s'il vous plaît ? # Can @ sam"Please!" coffee nora
+3 Have you [had] lunch yet? / have:b / has:s = As-tu déjà déjeuné ? # Have @ nora"Yet?" sam pizza
+1 Did you [have] a good trip? / had:p / has:s = As-tu fait bon voyage ? # Did @ webb"Did_you?" nora.case plane
++2 Sam [had] a cold last week. / has:n / haved:d = Sam avait un rhume la semaine dernière. # last week @ sam.sad bed doctor
+1 She [has] a meeting at nine every Monday. / have:S / having:i = Elle a une réunion à neuf heures tous les lundis. # She @ nora desk clock(9:00)
+3 He had [had] enough of the noise. / have:b / haved:d = Il en avait assez du bruit. # He had @ webb.mad music wall
+2 I [had] to pay a deposit last September. / have:n / haved:d = J'ai dû verser une caution en septembre dernier. # last September @ sam.money webb.key cal(SEPT)
+1 You will [have] an answer by Friday. / had:p / to have:o = Vous aurez une réponse d'ici vendredi. # will @ nora.phone letter cal(FRI)
+3 We've [had] a lot of rain this month. / have:b / haved:d = Nous avons eu beaucoup de pluie ce mois-ci. # 've @ nora.umbrella house rain
+2 My grandparents [had] a farm in the sixties. / have:n / haved:d = Mes grands-parents avaient une ferme dans les années soixante. # in the sixties @ webb ravi dog tree
+1 He doesn't [have] time to train. / has:s / had:p = Il n'a pas le temps de s'entraîner. # doesn't @ max.sad clock(8:00) desk
+3 The building has [had] four owners. / have:b / haved:d = L'immeuble a eu quatre propriétaires. # has @ building webb.key ravi.key
++2 The tenants [had] a problem with the lock yesterday morning. / have:n / haved:d = Les locataires ont eu un problème avec la serrure hier matin. # yesterday morning @ sam.worry door(5) key
+1 It's nice to [have] a garden. / had:p / has:s = C'est agréable d'avoir un jardin. # to @ nora.cup tree house sun
+3 I haven't [had] a holiday since May. / have:b / haved:d = Je n'ai pas pris de vacances depuis mai. # haven't @ sam.sad desk ~plane cal(MAY)
+2 We [had] fun at the wedding last Saturday. / have:n / haved:d = Nous nous sommes bien amusés au mariage samedi dernier. # last Saturday @ nora.grin sam.grin cake music
+1 What time do you [have] breakfast? / has:s / had:p = À quelle heure prends-tu ton petit-déjeuner ? # do @ nora"When?" sam.cup clock(7:30)
+t: I [have] a shower at seven. / I [had] a shower at seven yesterday. / I have [had] a shower. = Je prends une douche à sept heures. / J'ai pris une douche à sept heures hier. / J'ai pris une douche.
+t: She [has] a lot of clients. / She [had] a lot of clients last year. / She has [had] a lot of clients this week. = Elle a beaucoup de clients. / Elle avait beaucoup de clients l'an dernier. / Elle a eu beaucoup de clients cette semaine.
+
+@do
+s: sam desk ok
+2 I [did] my homework yesterday. / done:t / do:b = J'ai fait mes devoirs hier. # yesterday @ kid.book desk cal(HIER)
+3 She has [done] a great job. / did:p / do:b = Elle a fait un excellent travail. # has @ nora.grin paper ok
+1 He didn't [do] the washing-up. / did:p / done:t = Il n'a pas fait la vaisselle. # didn't @ sam.flat table tea
++2 Ravi [did] the electrics last week. / done:t / do:b = Ravi a fait l'électricité la semaine dernière. # last week @ ravi.hammer lamp wall
+1 We [do] the shopping on Saturdays. / does:s / doing:i = Nous faisons les courses le samedi. # on Saturdays @ sam nora shop cal(SAT)
+3 Have you [done] your tax return? / did:p / do:b = As-tu fait ta déclaration d'impôts ? # Have @ nora"Have_you?" sam.worry paper
+2 Max [did] two hundred press-ups this morning. / done:t / do:b = Max a fait deux cents pompes ce matin. # this morning @ max.run gym sun
+1 What did you [do] last weekend? / did:p / done:t = Qu'as-tu fait le week-end dernier ? # did @ webb"What?" sam cal(SAT)
+3 The work was [done] in three days. / did:p / do:b = Le travail a été fait en trois jours. # was @ ravi.grin wall(built) cal(3_JOURS)
+1 I can't [do] this on my own. / did:p / to do:o = Je ne peux pas faire ça tout seul. # can't @ sam.worry box box
+2 The bank [did] nothing to help us in 2020. / done:t / does:n = La banque n'a rien fait pour nous aider en 2020. # in 2020 @ sam.sad bank cal(2020)
+3 They've already [done] the inventory. / did:p / do:b = Ils ont déjà fait l'état des lieux. # 've @ webb.paper sam.key door(2)
+1 She [does] yoga before work. / do:S / doing:i = Elle fait du yoga avant le travail. # She @ nora sun building
++2 The lawyer [did] the research last night. / done:t / do:b = L'avocate a fait les recherches hier soir. # last night @ nora.book lamp moon
+3 He had [done] nothing wrong. / did:p / do:b = Il n'avait rien fait de mal. # had @ sam.stop judge
+1 You should [do] some exercise. / did:p / to do:o = Tu devrais faire un peu d'exercice. # should @ doctor.point sam.flat bike
+3 I've [done] this route many times. / did:p / do:b = J'ai fait cet itinéraire de nombreuses fois. # 've @ ravi map car
+1 How do you [do] that? / did:p / does:s = Comment fais-tu ça ? # do @ kid.wow"How?" max.gloves
+2 My brother [did] the cooking on Sunday. / done:t / do:b = Mon frère a fait la cuisine dimanche. # on Sunday @ ravi.pizza table cal(SUN)
+3 Nothing has been [done] about the leak. / did:p / do:b = Rien n'a été fait pour la fuite. # been @ webb.mad house(hole) rain
+1 There is a lot to [do]. / did:p / does:s = Il y a beaucoup à faire. # to @ sam.worry desk paper paper
++2 The students [did] a test last Friday. / done:t / do:b = Les étudiants ont fait un contrôle vendredi dernier. # last Friday @ kid paper school cal(FRI)
+3 We haven't [done] the paperwork. / did:p / do:b = Nous n'avons pas fait les papiers. # haven't @ sam.worry !paper desk
+1 Will you [do] me a favour? / did:p / to do:o = Me rendras-tu un service ? # Will @ nora"Will_you?" ravi heart
+t: I [do] my best. / I [did] my best yesterday. / I have [done] my best. = Je fais de mon mieux. / J'ai fait de mon mieux hier. / J'ai fait de mon mieux.
+t: He [does] the housework. / He [did] the housework this morning. / He has [done] the housework. = Il fait le ménage. / Il a fait le ménage ce matin. / Il a fait le ménage.
+
+@be
+s: nora house sun
+2 I [was] at home yesterday. / were:a / am:n = J'étais chez moi hier. # yesterday @ sam house cal(HIER)
+3 She has [been] ill for a week. / was:p / be:b = Elle est malade depuis une semaine. # has @ nora.sad bed doctor
+1 The bus is late, so don't [be] angry. / are:m / was:p = Le bus est en retard, alors ne te fâche pas. # don't @ nora.stop sam.mad bus
++2 The judge [was] late last Monday. / were:a / is:n = Le juge était en retard lundi dernier. # last Monday @ judge.run court cal(MON)
+2 We [were] in Spain last summer. / was:a / are:n = Nous étions en Espagne l'été dernier. # last summer @ sam nora sun water
+1 It will [be] sunny tomorrow. / is:m / to be:o = Il fera beau demain. # will @ sam.grin tree sun
+3 Have you ever [been] to Scotland? / were:p / be:b = Es-tu déjà allé en Écosse ? # Have @ nora"Ever?" sam castle
+2 The keys [were] on the table yesterday morning. / was:a / are:n = Les clés étaient sur la table hier matin. # yesterday morning @ sam.think ~key table
+1 You must [be] on time for the trial. / are:m / to be:o = Tu dois être à l'heure pour le procès. # must @ nora.point court clock(9:00)
+3 The flat had [been] empty for months. / was:p / be:b = L'appartement était vide depuis des mois. # had @ door(6) ~sam cal(6_MOIS)
++2 Max [was] champion in 2019. / were:a / is:n = Max était champion en 2019. # in 2019 @ max.gloves.grin trophy cal(2019)
+1 They [are] our new neighbours. / is:a2 / be:q = Ce sont nos nouveaux voisins. # They @ ravi.wave kid house
+3 It has [been] a long day. / was:p / be:b = La journée a été longue. # has @ sam.sad moon clock(9:00)
+2 My parents [were] teachers in the eighties. / was:a / are:n = Mes parents étaient professeurs dans les années quatre-vingt. # in the eighties @ ravi.book webb school
+1 I want to [be] a lawyer. / am:m / was:p = Je veux être avocat. # to @ kid^gavel court
+3 The offer has [been] accepted. / was:p / be:b = L'offre a été acceptée. # has @ webb.grin paper(sign) ok
++2 The gym [was] closed last week. / were:a / is:n = La salle était fermée la semaine dernière. # last week @ max.sad gym sign(CLOSED)
+1 He [is] thirty years old. / are:a2 / be:q = Il a trente ans. # He @ ravi cake cal(30_ANS)
+3 I've [been] here since eight o'clock. / was:p / be:b = Je suis ici depuis huit heures. # 've @ sam.flat chair clock(8:00)
+2 There [was] a fire in the building in 2021. / were:a / is:n = Il y a eu un incendie dans l'immeuble en 2021. # in 2021 @ building fire sam.wow
+1 Can it [be] true? / is:m / was:p = Est-ce que ça peut être vrai ? # Can @ nora.think"True?" paper
+2 You [were] right about the contract last time. / was:a / are:n = Tu avais raison pour le contrat la dernière fois. # last time @ sam.point nora.grin paper
+3 We haven't [been] to the cinema this year. / were:p / be:b = Nous ne sommes pas allés au cinéma cette année. # haven't @ sam nora ~tv cal(TODAY)
+1 This room should [be] warmer. / is:m / to be:o = Cette pièce devrait être plus chaude. # should @ nora.worry window snow
+t: I [am] tired. / I [was] tired last night. / I have [been] tired all week. = Je suis fatigué. / J'étais fatigué hier soir. / Je suis fatigué depuis le début de la semaine.
+t: They [are] in court. / They [were] in court yesterday. / They have [been] in court since nine. = Ils sont au tribunal. / Ils étaient au tribunal hier. / Ils sont au tribunal depuis neuf heures.

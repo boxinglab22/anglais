@@ -1,0 +1,162 @@
+# Les 160 verbes irréguliers, des plus utilisés aux plus rares. Les 60 premiers sont les essentiels.
+# forme de base | 2e forme | 3e forme | traduction | variante ou piège (facultatif)
+be|was, were|been|être|Was avec I, he, she, it. Were avec you, we, they.
+have|had|had|avoir
+do|did|done|faire|Did tout seul est la 2e forme. Done a besoin de have.
+say|said|said|dire|Said se prononce comme « sèd ».
+go|went|gone|aller|Went ne ressemble pas à go. Gone a besoin de have.
+get|got|got|obtenir, devenir|En anglais américain, la 3e forme est souvent gotten.
+make|made|made|fabriquer, faire
+know|knew|known|savoir, connaître
+think|thought|thought|penser
+take|took|taken|prendre
+see|saw|seen|voir|Saw tout seul, seen avec have.
+come|came|come|venir|La 3e forme est la même que la forme de base.
+give|gave|given|donner
+find|found|found|trouver
+tell|told|told|raconter, dire à
+put|put|put|mettre, poser
+leave|left|left|quitter, partir, laisser
+feel|felt|felt|ressentir, se sentir|À ne pas confondre avec fell, qui vient de fall (tomber).
+bring|brought|brought|apporter|À ne pas confondre avec bought, qui vient de buy (acheter).
+begin|began|begun|commencer
+keep|kept|kept|garder, continuer
+let|let|let|laisser, permettre
+write|wrote|written|écrire
+meet|met|met|rencontrer, retrouver
+hear|heard|heard|entendre
+run|ran|run|courir, diriger|La 3e forme est la même que la forme de base.
+pay|paid|paid|payer
+sit|sat|sat|être assis, s'asseoir
+stand|stood|stood|être debout
+speak|spoke|spoken|parler
+read|read|read|lire|Les trois s'écrivent pareil. La 2e et la 3e se prononcent comme « rèd ».
+buy|bought|bought|acheter|À ne pas confondre avec brought, qui vient de bring (apporter).
+lose|lost|lost|perdre
+send|sent|sent|envoyer
+spend|spent|spent|dépenser, passer (du temps)
+understand|understood|understood|comprendre
+mean|meant|meant|vouloir dire
+become|became|become|devenir|La 3e forme est la même que la forme de base.
+eat|ate|eaten|manger
+drink|drank|drunk|boire
+sleep|slept|slept|dormir
+drive|drove|driven|conduire
+break|broke|broken|casser
+choose|chose|chosen|choisir
+fall|fell|fallen|tomber|À ne pas confondre avec felt, qui vient de feel (ressentir).
+win|won|won|gagner
+sell|sold|sold|vendre
+forget|forgot|forgotten|oublier
+cut|cut|cut|couper
+cost|cost|cost|coûter
+hold|held|held|tenir, organiser
+show|showed|shown|montrer|Showed existe aussi comme 3e forme, plus rare.
+build|built|built|construire
+wear|wore|worn|porter (un vêtement)
+teach|taught|taught|enseigner
+catch|caught|caught|attraper
+fly|flew|flown|voler, prendre l'avion
+grow|grew|grown|grandir, faire pousser
+lie|lay|lain|être allongé|Sa 2e forme, lay, est aussi la forme de base de lay (poser). Lie, mentir, est régulier : lied.
+rise|rose|risen|monter, se lever|Rise monte tout seul. Raise (raised), c'est quelqu'un qui augmente quelque chose.
+lay|laid|laid|poser, étendre|On pose quelque chose. Lie, c'est être allongé.
+lead|led|led|mener, diriger
+set|set|set|fixer, régler
+draw|drew|drawn|dessiner, tirer
+throw|threw|thrown|jeter, lancer
+sing|sang|sung|chanter
+swim|swam|swum|nager
+ring|rang|rung|sonner, appeler
+hit|hit|hit|frapper, heurter
+hurt|hurt|hurt|blesser, faire mal
+shut|shut|shut|fermer
+steal|stole|stolen|voler, dérober
+wake|woke|woken|réveiller, se réveiller
+fight|fought|fought|combattre, se battre
+shake|shook|shaken|secouer
+hide|hid|hidden|cacher
+ride|rode|ridden|monter à cheval, faire du vélo
+shoot|shot|shot|tirer, filmer
+stick|stuck|stuck|coller, coincer
+strike|struck|struck|frapper, faire grève
+hang|hung|hung|accrocher, pendre|Hanged s'emploie seulement pour une exécution.
+seek|sought|sought|chercher, demander
+lend|lent|lent|prêter
+beat|beat|beaten|battre|La 2e forme est la même que la forme de base.
+bite|bit|bitten|mordre
+blow|blew|blown|souffler
+burn|burnt|burnt|brûler|Burned existe aussi.
+dream|dreamt|dreamt|rêver|Dreamed existe aussi.
+learn|learnt|learnt|apprendre|Learned existe aussi, surtout en anglais américain.
+deal|dealt|dealt|traiter, s'occuper de
+dig|dug|dug|creuser
+feed|fed|fed|nourrir
+forgive|forgave|forgiven|pardonner
+freeze|froze|frozen|geler
+light|lit|lit|allumer|Lighted existe aussi.
+quit|quit|quit|arrêter, démissionner
+shine|shone|shone|briller
+sink|sank|sunk|couler
+smell|smelt|smelt|sentir (une odeur)|Smelled existe aussi.
+spread|spread|spread|étaler, se répandre
+split|split|split|partager, fendre
+spell|spelt|spelt|épeler|Spelled existe aussi.
+spill|spilt|spilt|renverser (un liquide)|Spilled existe aussi.
+spoil|spoilt|spoilt|gâcher, gâter|Spoiled existe aussi.
+swear|swore|sworn|jurer
+sweep|swept|swept|balayer
+swing|swung|swung|se balancer
+tear|tore|torn|déchirer
+bend|bent|bent|plier, se pencher
+bet|bet|bet|parier
+bind|bound|bound|lier, attacher
+bleed|bled|bled|saigner
+breed|bred|bred|élever (des animaux)
+broadcast|broadcast|broadcast|diffuser
+burst|burst|burst|éclater
+cast|cast|cast|jeter, distribuer un rôle
+cling|clung|clung|s'accrocher
+creep|crept|crept|ramper, avancer sans bruit
+flee|fled|fled|fuir
+forbid|forbade|forbidden|interdire
+foresee|foresaw|foreseen|prévoir
+grind|ground|ground|moudre
+kneel|knelt|knelt|s'agenouiller|Kneeled existe aussi.
+lean|leant|leant|s'appuyer, se pencher|Leaned existe aussi.
+leap|leapt|leapt|bondir|Leaped existe aussi.
+mistake|mistook|mistaken|confondre, se tromper
+overcome|overcame|overcome|surmonter|La 3e forme est la même que la forme de base.
+overtake|overtook|overtaken|doubler, dépasser
+prove|proved|proven|prouver|Proved existe aussi comme 3e forme.
+rebuild|rebuilt|rebuilt|reconstruire
+rewrite|rewrote|rewritten|réécrire
+sew|sewed|sewn|coudre
+shrink|shrank|shrunk|rétrécir
+slide|slid|slid|glisser
+repay|repaid|repaid|rembourser
+sow|sowed|sown|semer
+speed|sped|sped|foncer, accélérer|Speeded existe aussi, surtout dans speeded up.
+spin|spun|spun|tourner sur soi-même
+spit|spat|spat|cracher
+spring|sprang|sprung|jaillir, bondir
+sting|stung|stung|piquer
+stink|stank|stunk|puer
+shed|shed|shed|perdre (ses feuilles), verser
+swell|swelled|swollen|gonfler, enfler
+tread|trod|trodden|marcher sur
+undergo|underwent|undergone|subir
+undertake|undertook|undertaken|entreprendre, s'engager à
+undo|undid|undone|défaire, annuler
+upset|upset|upset|contrarier, bouleverser
+weave|wove|woven|tisser
+weep|wept|wept|pleurer
+wind|wound|wound|enrouler, serpenter
+withdraw|withdrew|withdrawn|retirer
+withstand|withstood|withstood|résister à
+wring|wrung|wrung|essorer, tordre
+arise|arose|arisen|survenir
+bear|bore|borne|supporter|Born, sans e, ne sert que pour la naissance : I was born.
+bid|bid|bid|enchérir, faire une offre
+overhear|overheard|overheard|entendre par hasard
+misunderstand|misunderstood|misunderstood|mal comprendre

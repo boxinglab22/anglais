@@ -1,0 +1,285 @@
+@ adjectifs
+B1|available|disponible|Is the flat still [available]a?|L'appartement est-il encore disponible ?|door key sam.phone
+B1|careful|prudent|Be [careful]a with that glass.|Fais attention avec ce verre.|nora kid tea
+B1|careless|négligent|One [careless]a driver caused the crash.|Un conducteur négligent a causé l'accident.|car car(red) sam.sad
+B1|common|courant, fréquent|It's a very [common]a mistake.|C'est une erreur très courante.|paper sam nora
+B1|convenient|pratique, qui arrange|Is Tuesday [convenient]a for you?|Mardi vous convient-il ?|nora.phone cal(TUE)
+B1|dangerous|dangereux|Boxing without a guard is [dangerous]a.|Boxer sans protection est dangereux.|max.gloves judge.stop
+B1|deep|profond|The water is ten metres [deep]a here.|L'eau fait dix mètres de profondeur ici.|water boat arrow-down
+B1|delicious|délicieux|The soup was [delicious]a.|La soupe était délicieuse.|sam.grin table
+B1|disgusting|dégoûtant|The smell in the lift is [disgusting]a.|L'odeur dans l'ascenseur est dégoûtante.|nora.mad building cloud
+B1|efficient|efficace|The new system is more [efficient]a.|Le nouveau système est plus efficace.|desk ok clock(NOW)
+B1|enormous|énorme|They live in an [enormous]a house.|Ils vivent dans une maison énorme.|castle sam.wow
+B1|exciting|passionnant, palpitant|The last round was really [exciting]a.|Le dernier round était vraiment palpitant.|max.gloves ring nora.wow
+B1|familiar|familier|Your face looks [familiar]a.|Votre visage m'est familier.|sam.think nora q
+B1|flat|plat|The land is completely [flat]a.|Le terrain est complètement plat.|tree sun
+B1|foreign|étranger|She speaks three [foreign]a languages.|Elle parle trois langues étrangères.|nora"Hello" flag
+B1|generous|généreux|It was a very [generous]a gift.|C'était un cadeau très généreux.|ravi.box.grin nora.wow
+B1|guilty|coupable|Do you feel [guilty]a?|Te sens-tu coupable ?|judge.point sam.sad
+B1|handmade|fait main|These shoes are [handmade]a.|Ces chaussures sont faites main.|ravi.hammer shop
+B1|huge|immense|There's a [huge]a crowd outside.|Il y a une foule immense dehors.|door sam nora ravi max
+B1|ill|malade|He has been [ill]a since Sunday.|Il est malade depuis dimanche.|sam.sad bed
+B1|important|important|Sleep is as [important]a as training.|Le sommeil est aussi important que l'entraînement.|max.sleep bed
+B1|impossible|impossible|It's [impossible]a to park here.|Il est impossible de se garer ici.|car sign(STOP) sam.mad
+B1|impressive|impressionnant|Her record is [impressive]a.|Son palmarès est impressionnant.|nora.gloves trophy trophy
+B1|independent|indépendant|My daughter is very [independent]a.|Ma fille est très indépendante.|kid.walk bag
+B1|lovely|charmant, adorable|What a [lovely]a garden!|Quel jardin charmant !|nora.grin tree sun
+B1|lucky|chanceux|You were [lucky]a to find it.|Tu as eu de la chance de le trouver.|sam.grin key
+B1|noisy|bruyant|Our street is [noisy]a at night.|Notre rue est bruyante la nuit.|music moon sam.mad
+B1|obvious|évident|The answer is [obvious]a.|La réponse est évidente.|sam.grin lamp
+B1|ordinary|ordinaire|It began like an [ordinary]a day.|La journée a commencé comme une autre.|sam coffee sun
+B1|patient|patient|Be [patient]a: it takes time.|Sois patient : ça prend du temps.|webb kid clock(NOW)
+B1|polite|poli|He was cold but [polite]a.|Il était froid mais poli.|webb.flat sam.wave
+B1|popular|populaire|This café is [popular]a with lawyers.|Ce café est apprécié des avocats.|coffee nora sam court
+B1|private|privé|This is a [private]a road.|C'est une route privée.|sign(PRIVATE) car
+B1|proper|convenable, approprié|You need [proper]a shoes for this walk.|Il te faut de bonnes chaussures pour cette marche.|sam mountain
+B1|public|public|The hearing is [public]a.|L'audience est publique.|court sam nora ravi
+B1|sensible|raisonnable, sensé|That's a [sensible]a decision.|C'est une décision raisonnable.|webb.grin ok paper
+B1|sensitive|sensible (émotif)|He is very [sensitive]a to noise.|Il est très sensible au bruit.|sam.sad music
+B1|silly|bête, idiot|Don't be [silly]a!|Ne sois pas bête !|nora.grin kid
+B1|similar|semblable|The two flats are quite [similar]a.|Les deux appartements sont assez semblables.|door(1) door(2)
+B1|strange|étrange|I heard a [strange]a noise upstairs.|J'ai entendu un bruit étrange à l'étage.|sam.worry house moon
+B1|strict|strict|The rules are very [strict]a.|Les règles sont très strictes.|judge.point paper
+B1|surprised|surpris|I was [surprised]a by the bill.|J'ai été surpris par la facture.|sam.wow paper money
+B1|terrible|affreux|We had [terrible]a weather.|Nous avons eu un temps affreux.|rain cloud nora.sad
+B1|typical|typique|It's a [typical]a Breton house.|C'est une maison bretonne typique.|house rain
+B1|unusual|inhabituel|It's [unusual]a for him to be late.|Ce n'est pas dans ses habitudes d'être en retard.|sam.think clock(9:20)
+B1|useful|utile|This app is really [useful]a.|Cette appli est vraiment utile.|sam.phone.grin ok
+B1|useless|inutile|The map was completely [useless]a.|La carte était complètement inutile.|map sam.mad
+B1|weak|faible|I felt [weak]a after the flu.|Je me sentais faible après la grippe.|sam.sad bed
+B1|wet|mouillé|Your coat is all [wet]a.|Ton manteau est tout mouillé.|coat rain
+B1|wise|sage|A [wise]a man listens first.|Un homme sage écoute d'abord.|webb.think sam"…"
+B1|worth it|qui en vaut la peine|It was hard, but it was [worth it]a.|C'était dur, mais ça en valait la peine.|max.grin trophy
+B2|accurate|exact, précis|The figures are not [accurate]a.|Les chiffres ne sont pas exacts.|paper !ok webb.glasses
+B2|appropriate|approprié|Is this joke [appropriate]a at work?|Cette blague est-elle appropriée au travail ?|sam.grin webb.flat desk
+B2|awkward|gênant, maladroit|There was an [awkward]a silence.|Il y a eu un silence gênant.|sam.worry nora.flat
+B2|aware of|conscient de, au courant de|Are you [aware of]a the risks?|Es-tu conscient des risques ?|nora"?" sam fire
+B2|complex|complexe|The case is more [complex]a than it seems.|L'affaire est plus complexe qu'il n'y paraît.|webb.think court paper
+B2|consistent|régulier, cohérent|Be [consistent]a: train every day.|Sois régulier : entraîne-toi chaque jour.|max.run cal(7/7)
+B2|controversial|controversé|The new law is highly [controversial]a.|La nouvelle loi est très controversée.|gavel nora.mad sam.grin
+B2|crucial|crucial|The first week is [crucial]a.|La première semaine est cruciale.|cal(1) sam.point
+B2|current|actuel|What's your [current]a address?|Quelle est votre adresse actuelle ?|house webb.paper
+B2|effective|efficace, qui marche|It's a simple but [effective]a method.|C'est une méthode simple mais efficace.|paper ok sam.grin
+B2|eager|très désireux de|She is [eager]a to start.|Elle est impatiente de commencer.|nora.run.grin door
+B2|enthusiastic|enthousiaste|The kids were [enthusiastic]a about boxing.|Les enfants étaient enthousiastes à l'idée de boxer.|kid.gloves.grin kid.grin
+B2|essential|essentiel|Trust is [essential]a in a team.|La confiance est essentielle dans une équipe.|max ravi heart
+B2|fair|juste, équitable|That isn't [fair]a!|Ce n'est pas juste !|kid.mad cake
+B2|flexible|souple|My hours are quite [flexible]a.|Mes horaires sont assez souples.|sam.grin clock(NOW) cal(MAY)
+B2|former|ancien, ex-|He is a [former]a champion.|C'est un ancien champion.|webb trophy cal(1990)
+B2|genuine|authentique, sincère|Is this signature [genuine]a?|Cette signature est-elle authentique ?|webb.glasses.paper q
+B2|inevitable|inévitable|Mistakes are [inevitable]a at first.|Les erreurs sont inévitables au début.|kid.sad paper
+B2|keen on|qui aime bien, passionné de|He is very [keen on]a history.|Il est passionné d'histoire.|sam.book castle
+B2|likely|probable|It's [likely]a to rain tonight.|Il va probablement pleuvoir ce soir.|cloud moon rain
+B2|misleading|trompeur|The photos were [misleading]a.|Les photos étaient trompeuses.|sam.mad house(hole) paper
+B2|outstanding|remarquable, exceptionnel|She gave an [outstanding]a performance.|Elle a fait une prestation exceptionnelle.|nora.grin music trophy
+B2|pointless|inutile, vain|It's [pointless]a to argue with him.|Il est vain de discuter avec lui.|webb.mad sam.flat
+B2|precise|précis|I need a [precise]a date.|J'ai besoin d'une date précise.|nora.point cal(14)
+B2|relevant|pertinent|This article isn't [relevant]a to our case.|Cet article n'est pas pertinent pour notre affaire.|paper !ok court
+B2|reluctant|réticent|He was [reluctant]a to answer.|Il était réticent à répondre.|sam.worry judge
+B2|remarkable|remarquable|It's a [remarkable]a story.|C'est une histoire remarquable.|book nora.wow
+B2|severe|grave, sévère|He suffered [severe]a injuries.|Il a subi de graves blessures.|sam.cast bed doctor
+B2|sincere|sincère|My apologies were [sincere]a.|Mes excuses étaient sincères.|sam.sad heart nora
+B2|smooth|lisse, sans accroc|The move was surprisingly [smooth]a.|Le déménagement s'est étonnamment bien passé.|box house nora.grin
+B2|steady|régulier, stable|She has a [steady]a job.|Elle a un emploi stable.|nora desk ok
+B2|sudden|soudain|There was a [sudden]a change of plan.|Il y a eu un changement de plan soudain.|map arrow-left sam.wow
+B2|suitable|adapté|The film isn't [suitable]a for children.|Le film n'est pas adapté aux enfants.|tv !kid
+B2|suspicious|méfiant, suspect|The guard was [suspicious]a of him.|Le gardien se méfiait de lui.|judge.mad thief
+B2|temporary|temporaire|It's only a [temporary]a solution.|Ce n'est qu'une solution temporaire.|house(hole) box cal(1)
+B2|tough|dur, coriace|It was a [tough]a fight.|C'était un combat difficile.|max.gloves ravi.gloves ring
+B2|unbearable|insupportable|The heat was [unbearable]a.|La chaleur était insupportable.|sam.sad sun
+B2|unexpected|inattendu|We had an [unexpected]a visitor.|Nous avons eu une visite inattendue.|door nora.wow webb.case
+B2|valuable|précieux, de valeur|It's a [valuable]a painting.|C'est un tableau de valeur.|paint money museum
+B2|vulnerable|vulnérable|The law protects [vulnerable]a tenants.|La loi protège les locataires vulnérables.|gavel webb.sad door
+B2|willing to|prêt à, disposé à|Are you [willing to]a move abroad?|Es-tu prêt à partir à l'étranger ?|sam.case plane q
+B2|worthwhile|qui vaut la peine|The course was [worthwhile]a.|La formation en valait la peine.|sam.grin.book ok
+C1|adamant|catégorique, inflexible|She was [adamant]a that he had lied.|Elle était catégorique : il avait menti.|nora.mad sam.worry
+C1|ambivalent|partagé, hésitant|I feel [ambivalent]a about the offer.|Je suis partagé sur cette offre.|sam.think arrow arrow-left
+C1|arduous|ardu, pénible|It was a long and [arduous]a journey.|Ce fut un voyage long et pénible.|sam.sad.case mountain
+C1|blatant|flagrant|That is a [blatant]a lie.|C'est un mensonge flagrant.|webb"…" nora.mad
+C1|blunt|direct, brutal (franc)|Let me be [blunt]a: it won't work.|Je vais être direct : ça ne marchera pas.|webb"No." sam.sad
+C1|compelling|convaincant, captivant|She made a [compelling]a argument.|Elle a avancé un argument convaincant.|nora"…" judge.grin
+C1|conspicuous|bien visible, voyant|His absence was [conspicuous]a.|Son absence n'est pas passée inaperçue.|~sam nora table chair
+C1|cumbersome|encombrant, lourd|The procedure is slow and [cumbersome]a.|La procédure est lente et lourde.|paper paper sam.box
+C1|daunting|intimidant, décourageant|Learning C1 vocabulary looks [daunting]a.|Apprendre le vocabulaire C1 paraît intimidant.|sam.worry book book
+C1|detrimental|préjudiciable|Lack of sleep is [detrimental]a to learning.|Le manque de sommeil nuit à l'apprentissage.|sam.sad book moon
+C1|disingenuous|hypocrite, de mauvaise foi|His surprise seemed [disingenuous]a.|Sa surprise sonnait faux.|webb.wow nora.flat
+C1|elusive|insaisissable|Peace remains [elusive]a.|La paix reste insaisissable.|~heart nora.sad
+C1|exhaustive|exhaustif|This list is not [exhaustive]a.|Cette liste n'est pas exhaustive.|paper q
+C1|farfetched|tiré par les cheveux|His excuse sounds [farfetched]a.|Son excuse paraît tirée par les cheveux.|sam"…" nora.flat
+C1|flawed|imparfait, défectueux|The reasoning is deeply [flawed]a.|Le raisonnement est profondément erroné.|paper !ok webb.point
+C1|foolproof|infaillible|No system is [foolproof]a.|Aucun système n'est infaillible.|key thief door
+C1|futile|vain|All resistance was [futile]a.|Toute résistance était vaine.|sam.sad judge
+C1|impending|imminent|He knew nothing of the [impending]a sale.|Il ignorait tout de la vente imminente.|house sign(FOR_SALE) sam
+C1|inherent|inhérent|Risk is [inherent]a in any investment.|Le risque est inhérent à tout investissement.|money q building
+C1|intricate|complexe, minutieux|The plot is very [intricate]a.|L'intrigue est très complexe.|book q sam.think
+C1|ludicrous|grotesque, ridicule|The price they ask is [ludicrous]a.|Le prix qu'ils demandent est ridicule.|money arrow-up sam.wow
+C1|mundane|banal, terre à terre|Lawyers spend hours on [mundane]a tasks.|Les avocats passent des heures sur des tâches banales.|nora paper desk
+C1|nuanced|nuancé|Her view is more [nuanced]a.|Son point de vue est plus nuancé.|nora.think arrow arrow-left
+C1|overt|ouvert, non dissimulé|There was no [overt]a hostility.|Il n'y avait pas d'hostilité ouverte.|sam.flat webb.flat
+C1|paramount|primordial|Safety is [paramount]a.|La sécurité est primordiale.|max.gloves judge ok
+C1|plausible|plausible|That's a [plausible]a explanation.|C'est une explication plausible.|sam.think lamp ok
+C1|pristine|impeccable, intact|The car is in [pristine]a condition.|La voiture est comme neuve.|car(red) sun ok
+C1|redundant|superflu|The second sentence is [redundant]a.|La seconde phrase est superflue.|paper nora.point
+C1|rife|très répandu (négatif)|Rumours are [rife]a in small towns.|Les rumeurs courent vite dans les petites villes.|house house nora"…"
+C1|robust|solide|Their evidence is not very [robust]a.|Leurs preuves ne sont pas très solides.|paper(torn) judge.think
+C1|scathing|cinglant|The report was [scathing]a.|Le rapport était cinglant.|paper webb.mad sam.sad
+C1|sheer|pur, absolu|It was [sheer]a luck.|C'était de la pure chance.|sam.wow money
+C1|staunch|loyal, inconditionnel|He is a [staunch]a defender of tenants.|C'est un défenseur inconditionnel des locataires.|nora.mad gavel door
+C1|subtle|subtil|There is a [subtle]a difference.|Il y a une différence subtile.|q sam.think nora
+C1|tentative|provisoire, hésitant|We have a [tentative]a agreement.|Nous avons un accord provisoire.|paper q sam nora
+C1|unprecedented|sans précédent|The rise in prices is [unprecedented]a.|La hausse des prix est sans précédent.|money arrow-up nora.wow
+C1|unwavering|inébranlable|Thank you for your [unwavering]a support.|Merci pour votre soutien inébranlable.|sam nora heart
+C1|vague|vague|The clause is deliberately [vague]a.|La clause est volontairement vague.|paper q webb.grin
+C1|versatile|polyvalent|He's a [versatile]a fighter.|C'est un combattant polyvalent.|max.gloves trophy
+C1|viable|viable|There is no [viable]a alternative.|Il n'y a pas d'autre solution viable.|webb.think !arrow
+C1|volatile|instable|The market is extremely [volatile]a.|Le marché est extrêmement instable.|money arrow-up arrow-down
+C1|wary|méfiant, prudent|Be [wary]a of offers that look too good.|Méfie-toi des offres trop belles.|sam.think money q
+@ adverbes et mots de liaison
+B1|actually|en fait|[Actually]r, I'm not hungry.|En fait, je n'ai pas faim.|sam pizza
+B1|although|bien que|[Although]r it was late, she stayed.|Bien qu'il fût tard, elle est restée.|nora clock(11:00) moon
+B1|anyway|de toute façon|It's raining, but let's go [anyway]r.|Il pleut, mais allons-y quand même.|sam.umbrella rain
+B1|apparently|apparemment|[Apparently]r, the shop has closed.|Apparemment, la boutique a fermé.|shop(stop) nora
+B1|besides|d'ailleurs, en plus|It's too far; [besides]r, I have no car.|C'est trop loin ; en plus, je n'ai pas de voiture.|sam ~car map
+B1|carefully|soigneusement|Read the lease [carefully]r.|Lis le bail attentivement.|nora.glasses.paper
+B1|completely|complètement|I [completely]r forgot.|J'ai complètement oublié.|sam.wow cal(MON)
+B1|definitely|sans aucun doute|I'll [definitely]r come.|Je viendrai, c'est sûr.|sam.grin ok
+B1|especially|surtout|I love fruit, [especially]r apples.|J'adore les fruits, surtout les pommes.|sam.grin table
+B1|exactly|exactement|That's [exactly]r what I wanted.|C'est exactement ce que je voulais.|kid.grin box
+B1|however|cependant|It's expensive; [however]r, it's well located.|C'est cher ; cependant, c'est bien situé.|house money map
+B1|instead|à la place|There was no tea, so I had coffee [instead]r.|Il n'y avait pas de thé, alors j'ai pris un café à la place.|!tea coffee sam
+B1|luckily|heureusement|[Luckily]r, nobody was hurt.|Heureusement, personne n'a été blessé.|car nora.grin ok
+B1|mainly|principalement|He [mainly]r trains beginners.|Il entraîne principalement des débutants.|ravi kid.gloves
+B1|otherwise|sinon|Hurry up; [otherwise]r we'll be late.|Dépêche-toi, sinon nous serons en retard.|nora.run clock(NOW)
+B1|perhaps|peut-être|[Perhaps]r he missed the bus.|Peut-être a-t-il raté le bus.|bus ~sam
+B1|probably|probablement|She's [probably]r at home.|Elle est probablement chez elle.|house nora
+B1|properly|correctement|The door doesn't close [properly]r.|La porte ne ferme pas correctement.|door sam.mad
+B1|quite|assez, plutôt|The flat is [quite]r small.|L'appartement est assez petit.|door bed
+B1|slightly|légèrement|The price is [slightly]r higher.|Le prix est légèrement plus élevé.|money arrow-up
+B1|therefore|par conséquent|He didn't pay; [therefore]r, he must leave.|Il n'a pas payé ; par conséquent, il doit partir.|~money sam.case door
+B1|though|pourtant, quand même|It's a nice car. It's old, [though]r.|C'est une belle voiture. Elle est vieille, quand même.|car(red) cal(1995)
+B1|unfortunately|malheureusement|[Unfortunately]r, the flat is taken.|Malheureusement, l'appartement est pris.|door nora.sad key
+B1|unless|à moins que|I won't go [unless]r you come too.|Je n'irai pas à moins que tu viennes aussi.|sam nora door
+B1|whereas|alors que, tandis que|He likes the city, [whereas]r I like the sea.|Il aime la ville, alors que moi, j'aime la mer.|sam city nora water
+B1|whether|si (oui ou non)|I don't know [whether]r he agreed.|Je ne sais pas s'il a accepté.|sam.think q
+B2|accordingly|en conséquence|The law changed, and rents rose [accordingly]r.|La loi a changé, et les loyers ont augmenté en conséquence.|gavel money arrow-up
+B2|according to|selon|[According to]r the police, he left at nine.|Selon la police, il est parti à neuf heures.|judge"…" clock(9:00)
+B2|altogether|au total, tout à fait|That's fifty pounds [altogether]r.|Ça fait cinquante livres au total.|money shop
+B2|deliberately|exprès|He [deliberately]r broke the window.|Il a cassé la vitre exprès.|sam.mad window
+B2|despite|malgré|She won [despite]r her injury.|Elle a gagné malgré sa blessure.|nora.cast trophy
+B2|due to|en raison de|The flight was cancelled [due to]r fog.|Le vol a été annulé en raison du brouillard.|plane cloud
+B2|furthermore|de plus|The flat is small. [Furthermore]r, it's damp.|L'appartement est petit. De plus, il est humide.|door wall rain
+B2|gradually|peu à peu|The pain [gradually]r disappeared.|La douleur a peu à peu disparu.|sam.grin arrow-down doctor
+B2|in spite of|en dépit de|We went out [in spite of]r the storm.|Nous sommes sortis en dépit de la tempête.|sam.umbrella rain
+B2|merely|simplement, seulement|I was [merely]r asking.|Je demandais, c'est tout.|sam"?" nora.mad
+B2|moreover|en outre|He was late; [moreover]r, he was rude.|Il était en retard ; en outre, il a été impoli.|webb.mad clock(9:30)
+B2|nevertheless|néanmoins|It was risky; [nevertheless]r, they tried.|C'était risqué ; néanmoins, ils ont essayé.|sam nora fire
+B2|on behalf of|au nom de|I'm writing [on behalf of]r my client.|J'écris au nom de mon client.|nora letter sam
+B2|on purpose|exprès, volontairement|I didn't do it [on purpose]r.|Je ne l'ai pas fait exprès.|sam.worry tea
+B2|provided that|à condition que|You can stay, [provided that]r you pay.|Vous pouvez rester, à condition de payer.|webb.key sam.money
+B2|rather than|plutôt que|I'd walk [rather than]r wait for the bus.|Je préfère marcher plutôt que d'attendre le bus.|sam.walk bus
+B2|regardless of|sans tenir compte de|He's hired [regardless of]r his age.|On l'embauche quel que soit son âge.|webb desk ok
+B2|respectively|respectivement|Max and Sam came first and third [respectively]r.|Max et Sam sont arrivés respectivement premier et troisième.|max.grin sam trophy
+B2|so far|jusqu'à présent|We've sold ten tickets [so far]r.|Nous avons vendu dix billets jusqu'à présent.|ring money sam
+B2|thoroughly|à fond, minutieusement|Clean the kitchen [thoroughly]r.|Nettoie la cuisine à fond.|table water ok
+B2|thus|ainsi|He signed and [thus]r accepted the terms.|Il a signé et a ainsi accepté les conditions.|sam.sign paper
+B2|whereby|par lequel, selon lequel|It's a deal [whereby]r both sides win.|C'est un accord où les deux parties gagnent.|sam.grin nora.grin paper(sign)
+C1|albeit|quoique|It was a victory, [albeit]r a small one.|C'était une victoire, quoique petite.|max.grin trophy
+C1|allegedly|prétendument, à ce qu'on dit|He [allegedly]r stole the painting.|Il aurait volé le tableau.|thief paint q
+C1|conversely|à l'inverse|Cheap flats rent fast; [conversely]r, big ones stay empty.|Les petits prix se louent vite ; à l'inverse, les grands logements restent vides.|door(1) sam ~nora door(2)
+C1|hence|d'où, par conséquent|He lost his key, [hence]r the broken window.|Il a perdu sa clé, d'où la vitre cassée.|~key window sam
+C1|inadvertently|par inadvertance|I [inadvertently]r deleted your message.|J'ai supprimé votre message par inadvertance.|sam.wow phone
+C1|insofar as|dans la mesure où|It's legal [insofar as]r everyone agrees.|C'est légal dans la mesure où tout le monde est d'accord.|gavel sam nora ok
+C1|lest|de peur que|He whispered [lest]r he wake the baby.|Il chuchotait de peur de réveiller le bébé.|sam kid.sleep
+C1|likewise|de même|She refused, and her sister did [likewise]r.|Elle a refusé, et sa sœur a fait de même.|nora.stop webb.stop
+C1|notwithstanding|nonobstant, malgré|[Notwithstanding]r the delay, we finished on time.|Malgré le retard, nous avons fini à temps.|clock(NOW) ok sam.grin
+C1|ostensibly|soi-disant, en apparence|He came [ostensibly]r to help.|Il est venu soi-disant pour aider.|webb.grin box sam.flat
+C1|overwhelmingly|massivement|They voted [overwhelmingly]r in favour.|Ils ont voté massivement pour.|sam nora ravi sign(YES)
+C1|scarcely had|à peine|[Scarcely]r had we left when it rained.|À peine étions-nous partis qu'il a plu.|sam.walk nora.walk rain
+C1|seldom|rarement|Such cases are [seldom]r simple.|De telles affaires sont rarement simples.|court q
+C1|seemingly|apparemment, en apparence|A [seemingly]r simple question took hours.|Une question en apparence simple a pris des heures.|sam.think q clock(NOW)
+C1|to some extent|dans une certaine mesure|I agree with you [to some extent]r.|Je suis d'accord avec vous dans une certaine mesure.|sam.think nora ok
+C1|vastly|considérablement|The two reports are [vastly]r different.|Les deux rapports sont radicalement différents.|paper paper nora.wow
+C1|vehemently|avec véhémence|She [vehemently]r denied it.|Elle l'a nié avec véhémence.|nora.mad.stop judge
+C1|virtually|pratiquement, quasiment|It's [virtually]r impossible to win.|C'est quasiment impossible de gagner.|max.sad ring
+@ noms abstraits
+B1|an advantage|un avantage|His height is an [advantage]n in the ring.|Sa taille est un avantage sur le ring.|max.gloves arrow-up ring
+B1|an aim|un but|The [aim]n of the game is to stay calm.|Le but du jeu est de rester calme.|sam.think
+B1|an attitude|une attitude|I don't like his [attitude]n.|Je n'aime pas son attitude.|nora.mad webb.flat
+B1|a behaviour|un comportement|Her [behaviour]n in class has changed.|Son comportement en classe a changé.|kid.grin school
+B1|a belief|une croyance|It's an old [belief]n in this region.|C'est une vieille croyance dans la région.|webb moon book
+B1|a challenge|un défi|I need a new [challenge]n.|J'ai besoin d'un nouveau défi.|max.gloves mountain
+B1|a choice|un choix|You leave me no [choice]n.|Tu ne me laisses pas le choix.|sam.sad !arrow
+B1|confidence|la confiance en soi|Boxing gave him [confidence]n.|La boxe lui a donné confiance en lui.|kid.gloves.grin
+B1|courage|le courage|It takes [courage]n to say no.|Il faut du courage pour dire non.|nora"No." webb
+B1|a dream|un rêve|My [dream]n is to live by the sea.|Mon rêve est de vivre au bord de la mer.|sam^house water
+B1|an effort|un effort|Make an [effort]n: smile!|Fais un effort : souris !|nora.grin sam.flat
+B1|an example|un exemple|Can you give me an [example]n?|Peux-tu me donner un exemple ?|sam"?" nora.paper
+B1|a feeling|un sentiment|I have a strange [feeling]n about this.|J'ai un drôle de pressentiment.|sam.worry heart q
+B1|freedom|la liberté|[Freedom]n of speech has limits.|La liberté d'expression a des limites.|nora"…" judge
+B1|friendship|l'amitié|Their [friendship]n began in the ring.|Leur amitié est née sur le ring.|max ravi ring
+B1|a habit|une habitude|Biting your nails is a bad [habit]n.|Se ronger les ongles est une mauvaise habitude.|sam.worry
+B1|happiness|le bonheur|Money can't buy [happiness]n.|L'argent ne fait pas le bonheur.|~money heart
+B1|health|la santé|[Health]n comes before work.|La santé passe avant le travail.|heart doctor desk
+B1|honesty|l'honnêteté|I value [honesty]n above all.|J'accorde de la valeur à l'honnêteté avant tout.|sam heart nora
+B1|an idea|une idée|That's a brilliant [idea]n!|C'est une idée brillante !|nora.grin lamp
+B1|a joke|une blague|Nobody understood his [joke]n.|Personne n'a compris sa blague.|sam.grin nora.flat webb.flat
+B1|a lie|un mensonge|One [lie]n leads to another.|Un mensonge en entraîne un autre.|sam"…" nora.mad
+B1|luck|la chance|Good [luck]n with your exam!|Bonne chance pour ton examen !|nora.grin sam desk
+B1|a memory|un souvenir|I have good [memories]N of that summer.|J'ai de bons souvenirs de cet été-là.|sam.think^sun water
+B1|an opportunity|une occasion, une opportunité|Don't miss this [opportunity]n.|Ne rate pas cette occasion.|webb.point door sun
+B1|a purpose|un but, une raison d'être|What is the [purpose]n of your visit?|Quel est le but de votre visite ?|judge"?" sam.case
+B1|a reason|une raison|Give me one good [reason]n.|Donne-moi une seule bonne raison.|nora.mad sam.think
+B1|a relationship|une relation|They have a good [relationship]n.|Ils ont une bonne relation.|sam nora heart
+B1|a secret|un secret|Can you keep a [secret]n?|Sais-tu garder un secret ?|nora"…" sam key
+B1|a success|un succès|The gala was a great [success]n.|Le gala a été un grand succès.|ring trophy ravi.grin
+B1|a failure|un échec|He sees every [failure]n as a lesson.|Il voit chaque échec comme une leçon.|max.sad book
+B1|the truth|la vérité|Tell me the [truth]n.|Dis-moi la vérité.|nora.point sam.worry
+B1|violence|la violence|The film contains scenes of [violence]n.|Le film contient des scènes de violence.|tv !kid
+B2|an ability|une capacité|She has the [ability]n to listen.|Elle a la capacité d'écouter.|nora sam"…"
+B2|an approach|une approche|We need a different [approach]n.|Il nous faut une approche différente.|sam.think arrow-left arrow
+B2|an assumption|une supposition|That's a dangerous [assumption]n.|C'est une supposition dangereuse.|nora.stop webb.think q
+B2|an awareness|une prise de conscience|There is more [awareness]n of the problem now.|On est plus conscient du problème aujourd'hui.|sam nora lamp
+B2|a barrier|un obstacle|Language is still a [barrier]n.|La langue est encore un obstacle.|sam"Hello" barrier webb
+B2|a benefit|un avantage, un bienfait|One [benefit]n of sport is better sleep.|Un des bienfaits du sport, c'est un meilleur sommeil.|max bed sam.sleep
+B2|a bias|un parti pris|We all have some [bias]n.|Nous avons tous un parti pris.|sam.think webb.think
+B2|a concern|une inquiétude|I understand your [concerns]N.|Je comprends vos inquiétudes.|nora sam.worry
+B2|a consequence|une conséquence|Every choice has [consequences]N.|Chaque choix a des conséquences.|sam arrow q
+B2|criticism|la critique, les critiques|He can't take [criticism]n.|Il ne supporte pas la critique.|webb.mad nora"…"
+B2|curiosity|la curiosité|I opened it out of [curiosity]n.|Je l'ai ouvert par curiosité.|sam box q
+B2|dignity|la dignité|She left with [dignity]n.|Elle est partie avec dignité.|nora.walk door
+B2|a dilemma|un dilemme|I'm facing a [dilemma]n.|Je suis face à un dilemme.|sam.think door(1) door(2)
+B2|an expectation|une attente|The result was below our [expectations]N.|Le résultat était en dessous de nos attentes.|nora.sad arrow-down
+B2|a flaw|un défaut|The plan has one serious [flaw]n.|Le plan a un défaut sérieux.|map !ok webb.point
+B2|a hint|un indice, une allusion|Give me a [hint]n.|Donne-moi un indice.|kid.think nora lamp
+B2|the influence|l'influence|He was under the [influence]n of alcohol.|Il était sous l'influence de l'alcool.|sam.cup judge
+B2|an issue|un problème, une question|Housing is a major [issue]n here.|Le logement est une question majeure ici.|house q city
+B2|the mood|l'humeur|She's in a good [mood]n today.|Elle est de bonne humeur aujourd'hui.|nora.grin sun
+B2|an outcome|un résultat, une issue|Nobody expected this [outcome]n.|Personne ne s'attendait à cette issue.|nora.wow gavel
+B2|patience|la patience|My [patience]n has limits.|Ma patience a des limites.|webb.mad clock(NOW)
+B2|perseverance|la persévérance|His [perseverance]n paid off.|Sa persévérance a payé.|max.grin trophy
+B2|a prejudice|un préjugé|The film fights [prejudice]n against the poor.|Le film combat les préjugés contre les pauvres.|tv heart sam.sad
+B2|a threat|une menace|He took the [threat]n seriously.|Il a pris la menace au sérieux.|letter sam.worry
+B2|a trend|une tendance|The [trend]n is towards smaller flats.|La tendance est aux appartements plus petits.|door arrow-down city
+B2|a warning|un avertissement|The referee gave him a [warning]n.|L'arbitre lui a donné un avertissement.|judge.point max.gloves
+C1|an anomaly|une anomalie|The auditor found an [anomaly]n.|L'auditeur a trouvé une anomalie.|webb.glasses.paper q
+C1|a caveat|une réserve, une mise en garde|I agree, with one [caveat]n.|Je suis d'accord, avec une réserve.|nora ok q
+C1|a conundrum|un casse-tête|It's a legal [conundrum]n.|C'est un casse-tête juridique.|webb.think gavel q
+C1|a deterrent|un moyen de dissuasion|The dog is a good [deterrent]n.|Le chien est un bon moyen de dissuasion.|dog thief house
+C1|a discrepancy|une divergence, un écart|There's a [discrepancy]n between the two versions.|Il y a un écart entre les deux versions.|paper paper q
+C1|the gist|l'essentiel|I got the [gist]n of the speech.|J'ai compris l'essentiel du discours.|sam.grin webb"…"
+C1|a hurdle|un obstacle|The last [hurdle]n is the bank.|Le dernier obstacle, c'est la banque.|sam.run barrier bank
+C1|hypocrisy|l'hypocrisie|I can't stand his [hypocrisy]n.|Je ne supporte pas son hypocrisie.|nora.mad webb.grin
+C1|an incentive|une incitation|Tax cuts are an [incentive]n to renovate.|Les baisses d'impôts incitent à rénover.|money ravi.hammer house
+C1|integrity|l'intégrité|She is a judge of great [integrity]n.|C'est une juge d'une grande intégrité.|judge ok gavel
+C1|leeway|une marge de manœuvre|The law leaves the judge some [leeway]n.|La loi laisse au juge une marge de manœuvre.|judge.think arrow arrow-left
+C1|a mindset|un état d'esprit|You need a winner's [mindset]n.|Il faut un état d'esprit de gagnant.|max.think^trophy
+C1|a paradox|un paradoxe|It's a [paradox]n: the more I rest, the more tired I feel.|C'est un paradoxe : plus je me repose, plus je suis fatigué.|sam.sad bed q
+C1|a pitfall|un piège, un écueil|Avoid this common [pitfall]n.|Évite cet écueil fréquent.|sam.walk nora.stop
+C1|the rationale|la justification, le raisonnement|What's the [rationale]n behind this rule?|Quelle est la justification de cette règle ?|sam"?" paper lamp
+C1|resentment|la rancœur|Years of [resentment]n came out at dinner.|Des années de rancœur sont ressorties au dîner.|nora.mad webb.mad table
+C1|scrutiny|un examen rigoureux|The deal is under close [scrutiny]n.|L'accord est examiné de très près.|webb.glasses paper(sign)
+C1|a stalemate|une impasse|Talks ended in [stalemate]n.|Les discussions ont abouti à une impasse.|sam.flat nora.flat table
+C1|a tenet|un principe fondamental|It's a basic [tenet]n of our law.|C'est un principe fondamental de notre droit.|gavel book
+C1|turmoil|le tumulte, la tourmente|The country is in [turmoil]n.|Le pays est en pleine tourmente.|city fire ravi.mad
+C1|a vantage point|un point de vue, un poste d'observation|From this [vantage point]n you see the whole port.|De ce point de vue, on voit tout le port.|sam mountain boat
+C1|the wake of|le sillage, la suite de|In the [wake]n of the scandal, he resigned.|À la suite du scandale, il a démissionné.|webb.sad letter paper

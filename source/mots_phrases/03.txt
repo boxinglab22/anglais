@@ -1,0 +1,704 @@
+= pay by card @ sam shop money
+Can I [pay by card]v? | Puis-je payer par carte ?
+We [paid by card]d because we had no cash. | Nous avons payé par carte parce que nous n'avions pas d'argent liquide.
+It's safer to [pay by card]v online. | C'est plus sûr de payer par carte en ligne.
+= a receipt @ paper money shop
+Keep the [receipt]n in case it breaks. | Garde le reçu au cas où ça casserait.
+Could I have a [receipt]n, please? | Puis-je avoir un reçu, s'il vous plaît ?
+Without a [receipt]n, they won't refund you. | Sans reçu, ils ne te rembourseront pas.
+= save money @ sam^money bank
+We're [saving money]g for a house. | Nous économisons pour une maison.
+You can [save money]v by cooking at home. | Tu peux économiser en cuisinant chez toi.
+She [saved]d enough to travel for a year. | Elle a économisé assez pour voyager un an.
+= be worth @ webb.think money house
+This painting [is worth]s a fortune. | Ce tableau vaut une fortune.
+The flat isn't [worth]a the asking price. | L'appartement ne vaut pas le prix demandé.
+The museum is [worth]a a visit. | Le musée vaut une visite.
+= the change @ sam.money shop
+Keep the [change]n. | Gardez la monnaie.
+Do you have [change]n for a twenty? | As-tu la monnaie sur vingt ?
+He gave me the wrong [change]n. | Il m'a mal rendu la monnaie.
+= a bill @ sam.worry paper money
+The heating [bill]n was huge this winter. | La facture de chauffage était énorme cet hiver.
+Can we have the [bill]n, please? | L'addition, s'il vous plaît.
+I pay my [bills]N on the first. | Je paie mes factures le premier du mois.
+= owe someone money @ sam.worry webb ~money
+You still [owe]v me fifty pounds. | Tu me dois encore cinquante livres.
+He [owes]s money to half the street. | Il doit de l'argent à la moitié de la rue.
+How much do we [owe]v you? | Combien vous devons-nous ?
+= get a refund @ sam.grin money shop
+I want to [get a refund]v for this coat. | Je veux me faire rembourser ce manteau.
+We [got a refund]d because the flight was cancelled. | Nous avons été remboursés parce que le vol a été annulé.
+They don't give [refunds]N on sale items. | Ils ne remboursent pas les articles soldés.
+= a loan @ bank money sam
+The bank refused me a [loan]n. | La banque m'a refusé un prêt.
+She paid back her student [loan]n. | Elle a remboursé son prêt étudiant.
+We took out a [loan]n to buy the car. | Nous avons pris un prêt pour acheter la voiture.
+= be broke @ sam.sad ~money
+I can't come: I'm [broke]a. | Je ne peux pas venir : je suis fauché.
+He's always [broke]a at the end of the month. | Il est toujours fauché à la fin du mois.
+We were young, happy and [broke]a. | Nous étions jeunes, heureux et fauchés.
+= a bargain @ sam.grin money arrow-down
+This coat was a real [bargain]n. | Ce manteau était une vraie bonne affaire.
+She loves hunting for [bargains]N. | Elle adore chasser les bonnes affaires.
+At that price, the flat is a [bargain]n. | À ce prix, l'appartement est une bonne affaire.
+= the fees @ nora money paper
+The lawyer's [fees]N were higher than expected. | Les honoraires de l'avocat étaient plus élevés que prévu.
+School [fees]N go up every year. | Les frais de scolarité augmentent chaque année.
+Are the agency [fees]N included? | Les frais d'agence sont-ils compris ?
+= pay in instalments @ sam money money money
+You can [pay in instalments]v over ten months. | Vous pouvez payer en plusieurs fois sur dix mois.
+We [paid]d for the sofa in instalments. | Nous avons payé le canapé en plusieurs fois.
+The last [instalment]n is due in June. | Le dernier versement est dû en juin.
+= a savings account @ bank money lamp
+I opened a [savings account]n for my daughter. | J'ai ouvert un compte épargne pour ma fille.
+Her [savings account]n pays two percent. | Son compte épargne rapporte deux pour cent.
+Put the money in a [savings account]n. | Mets l'argent sur un compte épargne.
+= cost a fortune @ sam.wow car(red) money
+Weddings [cost a fortune]v these days. | Les mariages coûtent une fortune de nos jours.
+The new roof will [cost a fortune]v. | Le nouveau toit va coûter une fortune.
+It must have [cost a fortune]p. | Ça a dû coûter une fortune.
+= withdraw cash @ sam money bank
+Where can I [withdraw cash]v near here? | Où puis-je retirer de l'argent près d'ici ?
+I [withdrew]d a hundred pounds this morning. | J'ai retiré cent livres ce matin.
+There's a fee when you [withdraw cash]v abroad. | Il y a des frais quand on retire de l'argent à l'étranger.
+= be free of charge @ sam.grin !money ok
+Parking is [free of charge]a on Sundays. | Le stationnement est gratuit le dimanche.
+The first lesson is [free of charge]a. | Le premier cours est gratuit.
+We replaced it [free of charge]a. | Nous l'avons remplacé gratuitement.
+= make ends meet @ nora.worry ~money cal(30)
+With two kids, it's hard to [make ends meet]v. | Avec deux enfants, c'est dur de joindre les deux bouts.
+She has two jobs to [make ends meet]v. | Elle a deux emplois pour joindre les deux bouts.
+They barely [make ends meet]v in winter. | Ils joignent à peine les deux bouts en hiver.
+= an income @ nora money arrow
+Her [income]n has doubled in five years. | Son revenu a doublé en cinq ans.
+The flat gives him a second [income]n. | L'appartement lui procure un second revenu.
+What is your monthly [income]n? | Quel est votre revenu mensuel ?
+= a tax return @ sam.worry paper paper
+Have you done your [tax return]n? | As-tu fait ta déclaration d'impôts ?
+The [tax return]n is due in May. | La déclaration d'impôts est à rendre en mai.
+I made a mistake on my [tax return]n. | J'ai fait une erreur dans ma déclaration d'impôts.
+= a down payment @ sam.money house
+We saved for years for the [down payment]n. | Nous avons économisé des années pour l'apport.
+The bank wants a twenty percent [down payment]n. | La banque veut un apport de vingt pour cent.
+He made a [down payment]n on a car. | Il a versé un acompte pour une voiture.
+= be in debt @ sam.sad ~money arrow-down
+Half the country is [in debt]a. | La moitié du pays est endettée.
+He was deeply [in debt]a when he sold the shop. | Il était très endetté quand il a vendu la boutique.
+I never want to be [in debt]a again. | Je ne veux plus jamais être endetté.
+= raise funds @ kid money heart
+The club [raised funds]d for a new ring. | Le club a collecté des fonds pour un nouveau ring.
+We need to [raise funds]v before the summer. | Nous devons lever des fonds avant l'été.
+The start-up is trying to [raise funds]v. | La jeune entreprise essaie de lever des fonds.
+= break even @ shop money ok
+The gala only just [broke even]d. | Le gala a tout juste équilibré ses comptes.
+We hope to [break even]v in the second year. | Nous espérons atteindre l'équilibre la deuxième année.
+You need fifty clients to [break even]v. | Il te faut cinquante clients pour être à l'équilibre.
+= the overheads @ building lamp paper money
+Rent is the biggest of our [overheads]N. | Le loyer est la plus grosse part de nos frais généraux.
+Working from home cuts your [overheads]N. | Travailler chez soi réduit les frais généraux.
+High [overheads]N killed the business. | Des frais généraux élevés ont tué l'entreprise.
+= a rip-off @ sam.mad money shop
+Ten pounds for a coffee? What a [rip-off]n! | Dix livres pour un café ? Quelle arnaque !
+That garage is a [rip-off]n. | Ce garage est une arnaque.
+The tour was a complete [rip-off]n. | La visite était une arnaque totale.
+= write off a debt @ bank !money sam.grin
+The bank agreed to [write off]v the debt. | La banque a accepté d'annuler la dette.
+They [wrote off]d half of what he owed. | Ils ont annulé la moitié de ce qu'il devait.
+We can't [write off]v such a large sum. | Nous ne pouvons pas annuler une somme aussi importante.
+= be well off @ webb.grin house car(red)
+Her parents are quite [well off]a. | Ses parents sont plutôt aisés.
+You don't have to be [well off]a to invest. | Il n'est pas nécessaire d'être aisé pour investir.
+They were [well off]a before the crisis. | Ils étaient aisés avant la crise.
+= a windfall @ sam.wow money money
+The inheritance was an unexpected [windfall]n. | L'héritage a été une rentrée d'argent inattendue.
+He spent the [windfall]n in a week. | Il a dépensé cette rentrée d'argent en une semaine.
+What would you do with a [windfall]n? | Que ferais-tu d'une grosse somme inattendue ?
+= be proud of @ ravi.grin kid.grin trophy
+I'm so [proud of]a you. | Je suis si fier de toi.
+She is [proud of]a her work. | Elle est fière de son travail.
+You should be [proud of]a what you've done. | Tu devrais être fier de ce que tu as fait.
+= cheer up @ nora sam.sad sun
+[Cheer up]e! It's only a game. | Courage ! Ce n'est qu'un jeu.
+We brought cake to [cheer her up]v. | Nous avons apporté un gâteau pour lui remonter le moral.
+He [cheered up]d when he heard the news. | Il a retrouvé le sourire en apprenant la nouvelle.
+= be upset @ nora.sad letter
+She was [upset]a about the letter. | Elle était contrariée par la lettre.
+Don't be [upset]a: it was an accident. | Ne sois pas contrarié : c'était un accident.
+The kids were [upset]a when the dog died. | Les enfants étaient bouleversés à la mort du chien.
+= look forward to @ sam.think^plane cal(JUNE)
+I'm [looking forward to]g the holidays. | J'ai hâte d'être en vacances.
+We [look forward to]v meeting you. | Nous avons hâte de vous rencontrer.
+She [looked forward to]d it all week. | Elle a attendu ça toute la semaine.
+= be scared of @ sam.worry dog
+He is [scared of]a the dark. | Il a peur du noir.
+Are you [scared of]a flying? | As-tu peur de l'avion ?
+I was [scared of]a dogs as a child. | J'avais peur des chiens quand j'étais petit.
+= have fun @ kid.grin sam.grin music
+Did you [have fun]v at the party? | Tu t'es bien amusé à la fête ?
+We [had fun]d on the beach. | Nous nous sommes bien amusés à la plage.
+The kids are [having fun]g in the snow. | Les enfants s'amusent dans la neige.
+= be disappointed @ sam.sad cake
+I was [disappointed]a by the film. | J'ai été déçu par le film.
+Don't be [disappointed]a if they say no. | Ne sois pas déçu s'ils disent non.
+The [disappointed]a fans went home early. | Les fans déçus sont rentrés tôt.
+= feel guilty @ sam.sad !cake
+I [feel guilty]v about the broken window. | Je me sens coupable pour la vitre cassée.
+She [felt guilty]d for leaving early. | Elle se sentait coupable d'être partie tôt.
+You shouldn't [feel guilty]v about resting. | Tu ne devrais pas culpabiliser de te reposer.
+= be jealous of @ sam.mad nora max heart
+He is [jealous of]a his brother's success. | Il est jaloux du succès de son frère.
+Are you [jealous of]a me? | Es-tu jaloux de moi ?
+She was never [jealous of]a other women. | Elle n'a jamais été jalouse des autres femmes.
+= calm down @ nora.stop webb.mad
+[Calm down]e and tell me what happened. | Calme-toi et raconte-moi ce qui s'est passé.
+It took him an hour to [calm down]v. | Il lui a fallu une heure pour se calmer.
+The sea [calmed down]d after the storm. | La mer s'est calmée après la tempête.
+= get on someone's nerves @ webb.mad kid music
+That noise [gets on my nerves]s. | Ce bruit me tape sur les nerfs.
+He [got on everyone's nerves]d at the meeting. | Il a tapé sur les nerfs de tout le monde à la réunion.
+Stop it, you're [getting on my nerves]g! | Arrête, tu me tapes sur les nerfs !
+= be embarrassed @ sam.worry nora.grin
+I was so [embarrassed]a that I left. | J'étais si gêné que je suis parti.
+Don't be [embarrassed]a: it happens to everyone. | Ne sois pas gêné : ça arrive à tout le monde.
+He looked [embarrassed]a by the question. | Il avait l'air gêné par la question.
+= trust someone @ sam nora heart
+I [trust]v him completely. | Je lui fais entièrement confiance.
+Never [trust]v a man who hates dogs. | Ne fais jamais confiance à un homme qui déteste les chiens.
+She [trusted]d the wrong person. | Elle a fait confiance à la mauvaise personne.
+= burst into tears @ nora.sad letter
+He [burst into tears]d when he saw his son. | Il a fondu en larmes en voyant son fils.
+She was ready to [burst into tears]v. | Elle était prête à fondre en larmes.
+The child [bursts into tears]s for no reason. | L'enfant fond en larmes sans raison.
+= be fed up with @ sam.mad rain
+I'm [fed up with]a this rain. | J'en ai marre de cette pluie.
+The tenants are [fed up with]a the noise. | Les locataires en ont marre du bruit.
+She got [fed up with]a waiting and left. | Elle en a eu marre d'attendre et elle est partie.
+= be grateful for @ sam nora.gift heart
+I'm [grateful for]a your help. | Je vous suis reconnaissant de votre aide.
+We are [grateful for]a every client. | Nous sommes reconnaissants envers chaque client.
+Be [grateful for]a what you have. | Sois reconnaissant de ce que tu as.
+= feel lonely @ sam.sad window moon
+Old people often [feel lonely]v at Christmas. | Les personnes âgées se sentent souvent seules à Noël.
+She [felt lonely]d in the big city. | Elle se sentait seule dans la grande ville.
+You can [feel lonely]v in a crowd. | On peut se sentir seul dans une foule.
+= lose your temper @ webb.mad sam.worry
+He [lost his temper]d with the referee. | Il s'est mis en colère contre l'arbitre.
+Try not to [lose your temper]v. | Essaie de ne pas te mettre en colère.
+My father never [loses his temper]s. | Mon père ne se met jamais en colère.
+= be relieved @ nora.grin phone ok
+I was [relieved]a to hear your voice. | J'étais soulagé d'entendre ta voix.
+She looked [relieved]a after the exam. | Elle avait l'air soulagée après l'examen.
+We are [relieved]a that no one was hurt. | Nous sommes soulagés que personne n'ait été blessé.
+= be over the moon @ nora.grin moon heart
+She was [over the moon]a about the baby. | Elle était aux anges pour le bébé.
+Max is [over the moon]a: he won! | Max est aux anges : il a gagné !
+They'll be [over the moon]a when they hear. | Ils seront aux anges quand ils l'apprendront.
+= a grudge @ webb.mad sam.sad cal(1990)
+He holds a [grudge]n against his old boss. | Il garde rancune à son ancien patron.
+I don't bear [grudges]N. | Je ne suis pas rancunier.
+It's just an old family [grudge]n. | Ce n'est qu'une vieille rancune de famille.
+= be overwhelmed @ sam.worry paper paper desk
+I felt [overwhelmed]a by all the paperwork. | Je me sentais submergé par toute cette paperasse.
+New parents are often [overwhelmed]a. | Les jeunes parents sont souvent dépassés.
+She was [overwhelmed]a by their kindness. | Elle était bouleversée par leur gentillesse.
+= have mixed feelings @ nora.think heart q
+I [have mixed feelings]v about the move. | Je suis partagé au sujet du déménagement.
+She [had mixed feelings]d about winning. | Elle était partagée à l'idée d'avoir gagné.
+Many people [have mixed feelings]v about this law. | Beaucoup de gens sont partagés au sujet de cette loi.
+= be thrilled @ kid.grin box
+We are [thrilled]a with the new flat. | Nous sommes ravis du nouvel appartement.
+He was [thrilled]a to meet the champion. | Il était ravi de rencontrer le champion.
+I'd be [thrilled]a to join you. | Je serais ravi de me joindre à vous.
+= cope with @ nora.worry kid paper
+How do you [cope with]v the stress? | Comment fais-tu face au stress ?
+She [coped with]d the news very well. | Elle a très bien fait face à la nouvelle.
+He can't [cope with]v two jobs. | Il ne s'en sort pas avec deux emplois.
+= be taken aback @ sam.wow webb"…"
+I was [taken aback]p by her question. | J'ai été pris de court par sa question.
+He was [taken aback]p when they refused. | Il a été pris de court par leur refus.
+We were [taken aback]p by the price. | Le prix nous a laissés sans voix.
+= a gut feeling @ nora.think heart
+My [gut feeling]n tells me he is lying. | Mon intuition me dit qu'il ment.
+Trust your [gut feeling]n. | Fie-toi à ton intuition.
+It was only a [gut feeling]n, but I was right. | Ce n'était qu'une intuition, mais j'avais raison.
+= resent @ sam.mad ravi.grin
+He [resents]s his brother for selling the house. | Il en veut à son frère d'avoir vendu la maison.
+I [resented]d being treated like a child. | Je supportais mal d'être traité comme un enfant.
+Do you [resent]v her success? | Son succès te reste-t-il en travers de la gorge ?
+= keep a straight face @ sam.flat max.grin
+I couldn't [keep a straight face]v. | Je n'arrivais pas à garder mon sérieux.
+She [kept a straight face]d during the whole joke. | Elle a gardé son sérieux pendant toute la blague.
+Try to [keep a straight face]v when he sings. | Essaie de garder ton sérieux quand il chante.
+= Never mind. @ sam.wave !cake nora
+“I broke your cup.” “[Never mind]e.” | « J'ai cassé ta tasse. » « Ce n'est pas grave. »
+[Never mind]e, we'll try again tomorrow. | Tant pis, on réessaiera demain.
+You can't come? [Never mind]e. | Tu ne peux pas venir ? Ce n'est pas grave.
+= What do you mean? @ sam"?" nora
+“It's complicated.” “[What do you mean]e?” | « C'est compliqué. » « Qu'est-ce que tu veux dire ? »
+[What do you mean]e by “soon”? | Que veux-tu dire par « bientôt » ?
+I'm sorry, [what do you mean]e exactly? | Pardon, que voulez-vous dire exactement ?
+= Help yourself. @ webb.wave cake tea
+There's plenty of food: [help yourself]e. | Il y a plein à manger : sers-toi.
+[Help yourself]e to coffee. | Sers-toi du café.
+“May I have a biscuit?” “[Help yourself]e!” | « Je peux prendre un biscuit ? » « Sers-toi ! »
+= It depends on @ sam.think cloud sun
+It [depends on]s the weather. | Ça dépend du temps.
+The price [depends on]s the size of the flat. | Le prix dépend de la taille de l'appartement.
+Does it [depend on]v me? | Est-ce que ça dépend de moi ?
+= Take care. @ nora.wave sam.walk
+Goodbye, and [take care]e! | Au revoir, et prends soin de toi !
+[Take care]e on the road: it's icy. | Sois prudent sur la route : il y a du verglas.
+“See you next week.” “[Take care]e.” | « À la semaine prochaine. » « Prends soin de toi. »
+= by the way @ sam"…" nora
+[By the way]e, did you call the bank? | Au fait, as-tu appelé la banque ?
+I saw Max, [by the way]e. | J'ai vu Max, au fait.
+[By the way]e, what's your name? | Au fait, comment t'appelles-tu ?
+= change your mind @ nora.think arrow arrow-left
+You can still [change your mind]v. | Tu peux encore changer d'avis.
+The buyer [changed his mind]d at the last minute. | L'acheteur a changé d'avis à la dernière minute.
+She always [changes her mind]s. | Elle change toujours d'avis.
+= make sense @ sam.think^lamp
+This sentence doesn't [make sense]v. | Cette phrase n'a pas de sens.
+His story [makes sense]s now. | Son histoire se tient maintenant.
+Does it [make sense]v to buy now? | Est-ce logique d'acheter maintenant ?
+= have a chat @ nora.cup webb.cup
+Come in, let's [have a chat]v. | Entre, on va bavarder.
+We [had a chat]d about the old days. | Nous avons bavardé du bon vieux temps.
+Can I [have a chat]v with you after class? | Je peux te parler un peu après le cours ?
+= Fair enough. @ sam ok nora
+“I'm tired, I'll stay home.” “[Fair enough]e.” | « Je suis fatigué, je reste. » « D'accord, je comprends. »
+You paid last time? [Fair enough]e, my turn. | Tu as payé la dernière fois ? D'accord, à mon tour.
+“It's my flat, I decide.” “[Fair enough]e.” | « C'est mon appartement, je décide. » « Ça se défend. »
+= keep in touch @ sam.phone nora.phone heart
+We must [keep in touch]v after the course. | Il faut qu'on reste en contact après la formation.
+I [keep in touch]v with my old coach. | Je reste en contact avec mon ancien coach.
+They [kept in touch]d for forty years. | Ils sont restés en contact pendant quarante ans.
+= It's up to you. @ webb.point sam.think
+Red or blue? [It's up to you]e. | Rouge ou bleu ? C'est toi qui décides.
+We can stay or go: [it's up to you]e. | On peut rester ou partir : c'est toi qui vois.
+[It's up to you]e to choose the date. | C'est à toi de choisir la date.
+= a misunderstanding @ sam.think^q nora.think^q
+It was only a [misunderstanding]n. | Ce n'était qu'un malentendu.
+We cleared up the [misunderstanding]n over coffee. | Nous avons dissipé le malentendu autour d'un café.
+A small [misunderstanding]n started the fight. | Un petit malentendu a déclenché la dispute.
+= to be honest @ sam heart nora
+[To be honest]e, I didn't like the film. | Pour être honnête, je n'ai pas aimé le film.
+I'm a bit lost, [to be honest]e. | Je suis un peu perdu, pour être honnête.
+[To be honest]e, the price is too high. | Pour être honnête, le prix est trop élevé.
+= speak up @ judge"Louder!" sam"…"
+Could you [speak up]v? I can't hear you. | Pourriez-vous parler plus fort ? Je ne vous entends pas.
+You must [speak up]v in court. | Il faut parler fort au tribunal.
+She [spoke up]d for the tenants. | Elle a pris la parole pour défendre les locataires.
+= pretend @ sam.sleep nora.think
+He [pretended]d to be asleep. | Il a fait semblant de dormir.
+Don't [pretend]v you didn't know. | Ne fais pas semblant de ne pas savoir.
+The kids [pretend]v to be boxers. | Les enfants jouent à être boxeurs.
+= get the point @ sam.grin^lamp nora"…"
+I [get the point]v: you want a discount. | J'ai compris l'idée : vous voulez une remise.
+He explained it twice, but I didn't [get the point]v. | Il l'a expliqué deux fois, mais je n'ai pas saisi l'idée.
+You're [missing the point]g. | Tu passes à côté de l'essentiel.
+= I couldn't agree more. @ nora.grin sam.grin ok
+“This law is unfair.” “[I couldn't agree more]e.” | « Cette loi est injuste. » « Je suis entièrement d'accord. »
+“We need a break.” “[I couldn't agree more]e.” | « Il nous faut une pause. » « Tout à fait d'accord. »
+[I couldn't agree more]e with what you said. | Je suis entièrement d'accord avec ce que tu as dit.
+= bring up a subject @ nora"…" webb
+I didn't dare to [bring up]v the subject. | Je n'ai pas osé aborder le sujet.
+She [brought up]d the question of money. | Elle a abordé la question de l'argent.
+Please don't [bring that up]v at dinner. | S'il te plaît, n'aborde pas ça à table.
+= beat around the bush @ sam"Well…" tree nora.flat
+Stop [beating around the bush]g and tell me. | Arrête de tourner autour du pot et dis-moi.
+He never [beats around the bush]s. | Il ne tourne jamais autour du pot.
+I won't [beat around the bush]v: you're fired. | Je ne vais pas tourner autour du pot : vous êtes renvoyé.
+= point out @ nora.point paper
+I'd like to [point out]v a mistake on page two. | J'aimerais signaler une erreur page deux.
+She [pointed out]d that the lease had ended. | Elle a fait remarquer que le bail était terminé.
+As you [pointed out]d, the roof is old. | Comme tu l'as fait remarquer, le toit est vieux.
+= take something for granted @ sam.sleep nora.box
+Don't [take your health for granted]v. | Ne tiens pas ta santé pour acquise.
+We [took it for granted]d that he would pay. | Nous tenions pour acquis qu'il paierait.
+She felt [taken for granted]p at work. | Elle avait l'impression qu'on ne la voyait plus au travail.
+= be on the same page @ sam nora paper ok
+Let's make sure we're [on the same page]a. | Vérifions que nous sommes sur la même longueur d'onde.
+The two lawyers are [on the same page]a. | Les deux avocats sont d'accord sur tout.
+We weren't [on the same page]a about the date. | Nous n'avions pas compris la même chose pour la date.
+= jump to conclusions @ judge.think sam.worry q
+Don't [jump to conclusions]v. | Ne tire pas de conclusions hâtives.
+He always [jumps to conclusions]s. | Il tire toujours des conclusions trop vite.
+The papers [jumped to conclusions]d about the case. | Les journaux ont tiré des conclusions hâtives sur l'affaire.
+= That rings a bell. @ sam.think^q webb
+“Webb? [That rings a bell]e.” | « Webb ? Ça me dit quelque chose. »
+[That rings a bell]e, but I can't say why. | Ça me dit quelque chose, mais je ne sais pas pourquoi.
+Baker Street? Yes, [that rings a bell]e. | Baker Street ? Oui, ça me dit quelque chose.
+= a white lie @ sam"Lovely!" nora coat
+I told a [white lie]n about the present. | J'ai dit un petit mensonge au sujet du cadeau.
+It was only a [white lie]n. | Ce n'était qu'un petit mensonge sans gravité.
+Everyone tells [white lies]N sometimes. | Tout le monde dit de petits mensonges parfois.
+= play devil's advocate @ nora"But…" webb judge
+Let me [play devil's advocate]v for a minute. | Laisse-moi me faire l'avocat du diable une minute.
+She likes to [play devil's advocate]v in meetings. | Elle aime se faire l'avocat du diable en réunion.
+I was only [playing devil's advocate]g. | Je me faisais seulement l'avocat du diable.
+= get straight to the point @ nora.point clock(NOW)
+I'll [get straight to the point]v: we're selling. | Je vais droit au but : nous vendons.
+She [got straight to the point]d. | Elle est allée droit au but.
+Please [get straight to the point]v; I have five minutes. | Allez droit au but, j'ai cinq minutes.
+= a slip of the tongue @ sam.wow"Oops!" nora.mad
+Sorry, it was a [slip of the tongue]n. | Pardon, c'était un lapsus.
+One [slip of the tongue]n revealed the secret. | Un seul lapsus a révélé le secret.
+He called her “Mum”: a [slip of the tongue]n. | Il l'a appelée « maman » : un lapsus.
+= win a match @ max.grin trophy
+We must [win this match]v to stay first. | Nous devons gagner ce match pour rester premiers.
+They [won the match]d in the last minute. | Ils ont gagné le match à la dernière minute.
+He hasn't [won a match]p since March. | Il n'a pas gagné un match depuis mars.
+= score a goal @ kid.run ok
+She [scored a goal]d in the first minute. | Elle a marqué un but à la première minute.
+We didn't [score a goal]v all season. | Nous n'avons pas marqué un but de la saison.
+He [scores]s in almost every match. | Il marque presque à chaque match.
+= a coach @ ravi.point max.gloves
+My [coach]n trained two champions. | Mon entraîneur a formé deux champions.
+The [coach]n stopped the fight in time. | L'entraîneur a arrêté le combat à temps.
+She works as a boxing [coach]n. | Elle est entraîneuse de boxe.
+= go for a run @ max.run sun tree
+I [go for a run]v before breakfast. | Je vais courir avant le petit-déjeuner.
+Let's [go for a run]v along the river. | Allons courir le long de la rivière.
+She [went for a run]d in the rain. | Elle est allée courir sous la pluie.
+= a team @ max ravi kid
+Our [team]n lost the final. | Notre équipe a perdu la finale.
+There are eleven players in a [team]n. | Il y a onze joueurs dans une équipe.
+She's the best in the [team]n. | C'est la meilleure de l'équipe.
+= the changing room @ door max.gloves coat
+Your bag is in the [changing room]n. | Ton sac est dans le vestiaire.
+The [changing rooms]N are next to the ring. | Les vestiaires sont à côté du ring.
+Nobody spoke in the [changing room]n after the defeat. | Personne ne parlait dans le vestiaire après la défaite.
+= beat an opponent @ max.gloves.grin kid.gloves.sad
+He can [beat any opponent]v in his class. | Il peut battre n'importe quel adversaire de sa catégorie.
+Max [beat his opponent]d in two rounds. | Max a battu son adversaire en deux rounds.
+Study your [opponent]n before the fight. | Étudie ton adversaire avant le combat.
+= a draw @ max.gloves ravi.gloves judge
+The fight ended in a [draw]n. | Le combat s'est terminé par un match nul.
+A [draw]n is not enough to win the title. | Un match nul ne suffit pas pour gagner le titre.
+After three [draws]N, they finally won. | Après trois matchs nuls, ils ont enfin gagné.
+= throw a punch @ max.gloves arrow
+He didn't [throw a punch]v in the first round. | Il n'a pas donné un coup de poing au premier round.
+She [threw a punch]d and missed. | Elle a donné un coup de poing et a raté.
+Breathe out when you [throw a punch]v. | Expire quand tu donnes un coup de poing.
+= the referee @ judge ring
+The [referee]n stopped the fight. | L'arbitre a arrêté le combat.
+Never argue with the [referee]n. | Ne discute jamais avec l'arbitre.
+The [referee]n counted to eight. | L'arbitre a compté jusqu'à huit.
+= work out @ max gym bag
+I [work out]v three times a week. | Je fais du sport trois fois par semaine.
+She [worked out]d before going to court. | Elle s'est entraînée avant d'aller au tribunal.
+He [works out]s at home with a rope. | Il s'entraîne chez lui avec une corde.
+= skip rope @ max.run gym
+Boxers [skip rope]v to warm up. | Les boxeurs sautent à la corde pour s'échauffer.
+I [skipped rope]d for ten minutes. | J'ai sauté à la corde pendant dix minutes.
+Can you [skip rope]v on one leg? | Sais-tu sauter à la corde sur une jambe ?
+= give up @ max.sad ring
+Never [give up]v before the last round. | N'abandonne jamais avant le dernier round.
+He [gave up]d after two months. | Il a abandonné au bout de deux mois.
+She nearly [gave up]d, but her coach helped. | Elle a failli abandonner, mais son coach l'a aidée.
+= a weight class @ max arrow ravi
+They are not in the same [weight class]n. | Ils ne sont pas dans la même catégorie de poids.
+He moved up to a heavier [weight class]n. | Il est passé dans une catégorie plus lourde.
+Which [weight class]n do you fight in? | Dans quelle catégorie de poids combats-tu ?
+= get your breath back @ max.sad chair
+Sit down and [get your breath back]v. | Assieds-toi et reprends ton souffle.
+He [got his breath back]d between rounds. | Il a repris son souffle entre les rounds.
+Give me a minute to [get my breath back]v. | Laisse-moi une minute pour reprendre mon souffle.
+= train hard @ max.gloves bag clock(6:00)
+You must [train hard]v before a big fight. | Il faut s'entraîner dur avant un grand combat.
+They [trained hard]d all winter. | Ils se sont entraînés dur tout l'hiver.
+She [trains hard]s, but she rests too. | Elle s'entraîne dur, mais elle se repose aussi.
+= a warm-up @ max.run sun gym
+A good [warm-up]n prevents injuries. | Un bon échauffement évite les blessures.
+We did a ten-minute [warm-up]n. | Nous avons fait dix minutes d'échauffement.
+Don't skip the [warm-up]n. | Ne saute pas l'échauffement.
+= dodge a punch @ max.gloves ravi.gloves arrow-left
+Move your head to [dodge the punch]v. | Bouge la tête pour esquiver le coup.
+He [dodged the punch]d by an inch. | Il a esquivé le coup d'un cheveu.
+She [dodged]d the question. | Elle a esquivé la question.
+= a sparring partner @ max.gloves kid.gloves gym
+My [sparring partner]n is heavier than me. | Mon partenaire d'entraînement est plus lourd que moi.
+I need a [sparring partner]n for Tuesday. | Il me faut un partenaire d'entraînement pour mardi.
+Good [sparring partners]N are hard to find. | Les bons partenaires d'entraînement sont durs à trouver.
+= build up stamina @ max.run arrow-up
+Running helps you [build up stamina]v. | Courir aide à développer l'endurance.
+It takes months to [build up stamina]v. | Il faut des mois pour développer son endurance.
+He has speed, but no [stamina]n. | Il a de la vitesse, mais pas d'endurance.
+= be knocked out @ max.sleep ring
+He was [knocked out]p in the third round. | Il a été mis K.-O. au troisième round.
+She has never been [knocked out]p. | Elle n'a jamais été mise K.-O.
+Two boxers were [knocked out]p that night. | Deux boxeurs ont été mis K.-O. ce soir-là.
+= pull a muscle @ max.sad doctor
+I [pulled a muscle]d in my back. | Je me suis froissé un muscle du dos.
+You'll [pull a muscle]v if you don't warm up. | Tu vas te froisser un muscle si tu ne t'échauffes pas.
+He stopped because he had [pulled a muscle]p. | Il s'est arrêté parce qu'il s'était froissé un muscle.
+= throw in the towel @ ravi.sad max.sad ring
+His coach [threw in the towel]d. | Son coach a jeté l'éponge.
+Don't [throw in the towel]v now! | Ne jette pas l'éponge maintenant !
+After ten refusals, she [threw in the towel]d. | Après dix refus, elle a jeté l'éponge.
+= a rematch @ max.gloves ravi.gloves cal(JUNE)
+Max wants a [rematch]n in June. | Max veut une revanche en juin.
+The [rematch]n sold out in an hour. | Les billets de la revanche sont partis en une heure.
+He lost the [rematch]n too. | Il a perdu la revanche aussi.
+= be neck and neck @ max.run kid.run
+The two runners are [neck and neck]a. | Les deux coureurs sont au coude à coude.
+The candidates were [neck and neck]a until midnight. | Les candidats étaient au coude à coude jusqu'à minuit.
+With one round left, they're [neck and neck]a. | À un round de la fin, ils sont au coude à coude.
+= set a record @ max.run trophy arrow-up
+She [set a record]d that still stands. | Elle a établi un record qui tient toujours.
+He hopes to [set a record]v in Paris. | Il espère établir un record à Paris.
+No one has [set a record]p this year. | Personne n'a établi de record cette année.
+= the underdog @ kid.gloves max.gloves
+Everyone loves the [underdog]n. | Tout le monde aime celui que personne ne voit gagner.
+He was the [underdog]n, but he won. | Personne ne le voyait gagner, mais il a gagné.
+As the [underdog]n, she had nothing to lose. | Donnée perdante, elle n'avait rien à perdre.
+= be on a winning streak @ max.grin trophy trophy trophy
+Max is [on a winning streak]a. | Max enchaîne les victoires.
+The team was [on a winning streak]a until Sunday. | L'équipe enchaînait les victoires jusqu'à dimanche.
+Don't change anything when you're [on a winning streak]a. | Ne change rien quand tu enchaînes les victoires.
+= punch above your weight @ kid.gloves.grin max.gloves
+This tiny firm [punches above its weight]s. | Cette toute petite entreprise joue dans la cour des grands.
+You have to [punch above your weight]v to succeed. | Il faut viser plus haut que son niveau pour réussir.
+The club has always [punched above its weight]p. | Le club a toujours fait mieux que sa taille ne le laissait espérer.
+= rent a flat @ sam.key door money
+We want to [rent a flat]v near the port. | Nous voulons louer un appartement près du port.
+She [rented a flat]d for two years. | Elle a loué un appartement pendant deux ans.
+It's cheaper to [rent]v than to buy. | C'est moins cher de louer que d'acheter.
+= the landlord @ webb.key house
+The [landlord]n refused to fix the roof. | Le propriétaire a refusé de réparer le toit.
+My [landlord]n lives upstairs. | Mon propriétaire habite au-dessus.
+Call the [landlord]n about the leak. | Appelle le propriétaire pour la fuite.
+= the tenant @ sam.key door
+The [tenant]n pays on the first. | Le locataire paie le premier du mois.
+The last [tenant]n left the flat clean. | Le dernier locataire a laissé l'appartement propre.
+The [tenants]N signed a petition. | Les locataires ont signé une pétition.
+= the rent @ sam.money webb house
+The [rent]n is due on Monday. | Le loyer est à payer lundi.
+Is the [rent]n negotiable? | Le loyer est-il négociable ?
+They raised the [rent]n by five percent. | Ils ont augmenté le loyer de cinq pour cent.
+= a two-bedroom flat @ door bed bed
+We are looking for a [two-bedroom flat]n. | Nous cherchons un appartement avec deux chambres.
+A [two-bedroom flat]n costs a lot here. | Un appartement avec deux chambres coûte cher ici.
+They share a [two-bedroom flat]n. | Ils partagent un appartement avec deux chambres.
+= for sale @ house sign(FOR_SALE)
+The whole building is [for sale]a. | Tout l'immeuble est à vendre.
+Is this chair [for sale]a? | Cette chaise est-elle à vendre ?
+Her heart is not [for sale]a. | Son cœur n'est pas à vendre.
+= move in @ sam.box nora.key door
+When can we [move in]v? | Quand pouvons-nous emménager ?
+They [moved in]d last Saturday. | Ils ont emménagé samedi dernier.
+The new tenant [moves in]s on Friday. | Le nouveau locataire emménage vendredi.
+= pay a deposit @ sam.money webb.key
+You must [pay a deposit]v of one month's rent. | Il faut verser une caution d'un mois de loyer.
+We [paid a deposit]d and signed the lease. | Nous avons versé une caution et signé le bail.
+She never got her [deposit]n back. | Elle n'a jamais récupéré sa caution.
+= an estate agent @ webb.point house sign(FOR_SALE)
+The [estate agent]n showed us six houses. | L'agent immobilier nous a montré six maisons.
+Ask the [estate agent]n about the roof. | Interroge l'agent immobilier sur le toit.
+He works as an [estate agent]n in Bristol. | Il est agent immobilier à Bristol.
+= the owner @ webb.key building
+The [owner]n lives abroad. | Le propriétaire vit à l'étranger.
+Who is the [owner]n of this car? | Qui est le propriétaire de cette voiture ?
+The new [owners]N want to build a garage. | Les nouveaux propriétaires veulent construire un garage.
+= sign a lease @ sam.sign webb.key
+We [signed a lease]d for three years. | Nous avons signé un bail de trois ans.
+Don't [sign a lease]v without reading it. | Ne signe pas un bail sans le lire.
+The [lease]n ends in December. | Le bail se termine en décembre.
+= make an offer @ sam.money house
+I'd like to [make an offer]v on this house. | J'aimerais faire une offre pour cette maison.
+They [made an offer]d the same day. | Ils ont fait une offre le jour même.
+Has anyone [made an offer]p yet? | Quelqu'un a-t-il déjà fait une offre ?
+= view a property @ sam nora house
+We'd like to [view the property]v on Saturday. | Nous aimerions visiter le bien samedi.
+They [viewed]d ten flats in one day. | Ils ont visité dix appartements en un jour.
+The [viewing]n is at noon. | La visite est à midi.
+= a mortgage @ bank house money
+They have a twenty-year [mortgage]n. | Ils ont un prêt immobilier sur vingt ans.
+The bank approved our [mortgage]n. | La banque a accepté notre prêt immobilier.
+She paid off her [mortgage]n early. | Elle a remboursé son prêt immobilier en avance.
+= be in good condition @ house ok ravi.grin
+The roof is [in good condition]a. | Le toit est en bon état.
+The car is old but [in good condition]a. | La voiture est vieille mais en bon état.
+Leave the flat [in good condition]a. | Laissez l'appartement en bon état.
+= the building work @ ravi.hammer wall(built) building
+The [building work]n will last six months. | Les travaux dureront six mois.
+The [building work]n starts at eight every morning. | Les travaux commencent à huit heures tous les matins.
+Who pays for the [building work]n? | Qui paie les travaux ?
+= an empty flat @ door ~sam ~chair
+An [empty flat]n loses money every month. | Un appartement vide perd de l'argent chaque mois.
+Our steps sounded loud in the [empty flat]n. | Nos pas résonnaient dans l'appartement vide.
+There are three [empty flats]N in the building. | Il y a trois appartements vides dans l'immeuble.
+= the asking price @ house sign(FOR_SALE) money
+The [asking price]n is too high. | Le prix demandé est trop élevé.
+We offered ten percent below the [asking price]n. | Nous avons proposé dix pour cent de moins que le prix demandé.
+It sold for the full [asking price]n. | Ça s'est vendu au prix demandé.
+= the square footage @ door map nora
+What is the [square footage]n of the flat? | Quelle est la surface de l'appartement ?
+The [square footage]n is wrong in the advert. | La surface est fausse dans l'annonce.
+Rent depends on the [square footage]n. | Le loyer dépend de la surface.
+= the inventory @ webb.paper door sam
+We did the [inventory]n together. | Nous avons fait l'état des lieux ensemble.
+The [inventory]n mentions a broken window. | L'état des lieux mentionne une vitre cassée.
+Take photos during the [inventory]n. | Prends des photos pendant l'état des lieux.
+= give notice @ sam letter webb
+You must [give notice]v three months before leaving. | Il faut donner son préavis trois mois avant de partir.
+The tenant [gave notice]d in March. | Le locataire a donné son préavis en mars.
+She left without [giving notice]g. | Elle est partie sans donner de préavis.
+= service charges @ building lamp money
+[Service charges]N are paid every quarter. | Les charges se paient tous les trimestres.
+Are the [service charges]N included in the rent? | Les charges sont-elles comprises dans le loyer ?
+The lift makes the [service charges]N higher. | L'ascenseur augmente les charges.
+= be overpriced @ sam.wow house arrow-up
+This flat is [overpriced]a. | Cet appartement est trop cher pour ce qu'il est.
+[Overpriced]a houses stay on the market for months. | Les maisons trop chères restent des mois en vente.
+The food was cold and [overpriced]a. | La nourriture était froide et trop chère.
+= renovate a building @ ravi.hammer building
+They plan to [renovate]v the whole building. | Ils prévoient de rénover tout l'immeuble.
+The town [renovated]d the old theatre. | La ville a rénové le vieux théâtre.
+The flat was completely [renovated]p in 2020. | L'appartement a été entièrement rénové en 2020.
+= the rental yield @ building money arrow-up
+The [rental yield]n is around six percent. | Le rendement locatif est d'environ six pour cent.
+A low price means a better [rental yield]n. | Un prix bas donne un meilleur rendement locatif.
+Compare the [rental yield]n before you invest. | Compare le rendement locatif avant d'investir.
+= sublet a room @ sam.key nora.case door
+You can't [sublet]v without permission. | Tu ne peux pas sous-louer sans autorisation.
+He [sublets]s a room to a friend. | Il sous-loue une chambre à un ami.
+She wants to [sublet]v her flat for the summer. | Elle veut sous-louer son appartement pour l'été.
+= evict a tenant @ judge.point sam.sad.case door
+It's illegal to [evict]v a tenant without a court order. | Il est illégal d'expulser un locataire sans décision de justice.
+They were [evicted]p after a year of unpaid rent. | Ils ont été expulsés après un an de loyers impayés.
+The bank [evicted]d the family. | La banque a expulsé la famille.
+= the title deed @ paper(sign) house
+The [title deed]n proves you own the land. | Le titre de propriété prouve que la terre t'appartient.
+We found the [title deed]n in a drawer. | Nous avons trouvé le titre de propriété dans un tiroir.
+The lawyer checked the [title deed]n. | L'avocate a vérifié le titre de propriété.
+= a listed building @ castle sign(STOP) ravi
+You can't change the windows of a [listed building]n. | On ne peut pas changer les fenêtres d'un immeuble classé.
+Our school is a [listed building]n. | Notre école est un bâtiment classé.
+[Listed buildings]N are expensive to repair. | Les immeubles classés coûtent cher à réparer.
+= the arrears @ sam.worry ~money paper
+The tenant is in [arrears]N. | Le locataire a des loyers en retard.
+He paid the [arrears]N in full. | Il a payé tous les impayés.
+Two months of [arrears]N can lead to court. | Deux mois d'impayés peuvent mener au tribunal.
+= break the law @ thief judge
+You [broke the law]d by lying to the court. | Tu as enfreint la loi en mentant au tribunal.
+He didn't know he was [breaking the law]g. | Il ne savait pas qu'il enfreignait la loi.
+Companies that [break the law]v pay fines. | Les entreprises qui enfreignent la loi paient des amendes.
+= sign a contract @ nora.sign paper(sign)
+Read everything before you [sign a contract]v. | Lis tout avant de signer un contrat.
+They [signed the contract]d in Dublin. | Ils ont signé le contrat à Dublin.
+The [contract]n ends in two years. | Le contrat se termine dans deux ans.
+= a lawyer @ nora.paper court
+You should talk to a [lawyer]n. | Tu devrais parler à un avocat.
+Her [lawyer]n asked for more time. | Son avocat a demandé plus de temps.
+The two [lawyers]N reached a deal. | Les deux avocats ont trouvé un accord.
+= the police @ judge thief
+Call the [police]n! | Appelle la police !
+The [police]n are looking for a witness. | La police recherche un témoin.
+She reported the theft to the [police]n. | Elle a signalé le vol à la police.
+= be against the law @ judge.stop sam
+Driving without insurance is [against the law]a. | Conduire sans assurance est interdit par la loi.
+Is it [against the law]a to record a call? | Est-ce interdit par la loi d'enregistrer un appel ?
+That clause is [against the law]a. | Cette clause est contraire à la loi.
+= a witness @ sam judge court
+The [witness]n saw everything from the window. | Le témoin a tout vu de la fenêtre.
+We need a [witness]n to sign here. | Il nous faut un témoin pour signer ici.
+The [witnesses]N told different stories. | Les témoins ont raconté des histoires différentes.
+= be allowed to @ judge ok sam
+You are not [allowed to]a park here. | Tu n'as pas le droit de te garer ici.
+Are we [allowed to]a have a dog? | Avons-nous le droit d'avoir un chien ?
+Tenants are [allowed to]a paint the walls. | Les locataires ont le droit de peindre les murs.
+= go to court @ nora.walk court
+They threatened to [go to court]v. | Ils ont menacé d'aller au tribunal.
+We [went to court]d and won. | Nous sommes allés au tribunal et nous avons gagné.
+Nobody wants to [go to court]v over ten pounds. | Personne ne veut aller au tribunal pour dix livres.
+= a judge @ judge gavel
+The [judge]n listened to both sides. | Le juge a écouté les deux parties.
+Her aunt became a [judge]n at forty. | Sa tante est devenue juge à quarante ans.
+The [judges]N gave the round to Max. | Les juges ont donné le round à Max.
+= a complaint @ webb.mad letter
+I'd like to make a [complaint]n. | Je voudrais faire une réclamation.
+The neighbours filed a [complaint]n about the noise. | Les voisins ont déposé une plainte pour le bruit.
+We received ten [complaints]N in a week. | Nous avons reçu dix réclamations en une semaine.
+= a fine @ sam.sad money judge
+He got a [fine]n for speeding. | Il a eu une amende pour excès de vitesse.
+The [fine]n is a hundred pounds. | L'amende est de cent livres.
+The company paid a huge [fine]n. | L'entreprise a payé une énorme amende.
+= reach an agreement @ sam nora paper(sign) ok
+The two sides [reached an agreement]d at midnight. | Les deux parties sont parvenues à un accord à minuit.
+We hope to [reach an agreement]v before Friday. | Nous espérons parvenir à un accord avant vendredi.
+The [agreement]n was signed in public. | L'accord a été signé en public.
+= be guilty of @ judge.point thief.sad
+He was found [guilty of]a theft. | Il a été déclaré coupable de vol.
+She isn't [guilty of]a anything. | Elle n'est coupable de rien.
+We are all [guilty of]a small lies. | Nous sommes tous coupables de petits mensonges.
+= sue a company @ sam.mad building gavel
+She is going to [sue]v the company. | Elle va poursuivre l'entreprise en justice.
+He [sued]d his landlord and won. | Il a attaqué son propriétaire en justice et a gagné.
+You can't [sue]v everyone who annoys you. | Tu ne peux pas poursuivre tous ceux qui t'agacent.
+= give evidence @ sam"…" judge book
+Three people will [give evidence]v tomorrow. | Trois personnes vont témoigner demain.
+She [gave evidence]d against her boss. | Elle a témoigné contre son patron.
+There is no [evidence]n that he lied. | Il n'y a aucune preuve qu'il a menti.
+= settle a dispute @ nora sam.mad webb.mad ok
+A mediator helped to [settle the dispute]v. | Un médiateur a aidé à régler le litige.
+They [settled the dispute]d without a trial. | Ils ont réglé le litige sans procès.
+The [dispute]n is about a wall. | Le litige porte sur un mur.
+= legal advice @ nora book sam.worry
+You should get [legal advice]n first. | Tu devrais d'abord prendre un conseil juridique.
+Free [legal advice]n is available on Mondays. | Des conseils juridiques gratuits sont donnés le lundi.
+He signed without [legal advice]n. | Il a signé sans conseil juridique.
+= a right @ nora.mad paper sign(VOTE)
+You have the [right]n to remain silent. | Vous avez le droit de garder le silence.
+Tenants have [rights]N too. | Les locataires ont des droits, eux aussi.
+Housing is a basic [right]n. | Le logement est un droit fondamental.
+= breach a contract @ paper(torn) webb.mad
+They [breached the contract]d by leaving early. | Ils n'ont pas respecté le contrat en partant plus tôt.
+If you [breach the contract]v, you must pay. | Si vous ne respectez pas le contrat, vous devez payer.
+Late payment is a [breach]n of contract. | Un retard de paiement est un manquement au contrat.
+= be liable for @ webb.worry house(hole) money
+The owner is [liable for]a the damage. | Le propriétaire est responsable des dégâts.
+You are not [liable for]a your partner's debts. | Vous n'êtes pas responsable des dettes de votre associé.
+Who is [liable for]a the repairs? | Qui est responsable des réparations ?
+= a claim @ sam.paper judge
+She made a [claim]n against the insurance. | Elle a fait une demande auprès de l'assurance.
+The court rejected his [claim]n. | Le tribunal a rejeté sa demande.
+Your [claim]n must be sent within a month. | Votre réclamation doit être envoyée sous un mois.
+= terminate a contract @ nora.stop paper(torn)
+Either party may [terminate the contract]v. | Chaque partie peut résilier le contrat.
+They [terminated the contract]d without warning. | Ils ont résilié le contrat sans prévenir.
+The lease was [terminated]p in June. | Le bail a été résilié en juin.
+= the defendant @ thief.sad judge court
+The [defendant]n denied everything. | Le défendeur a tout nié.
+The [defendant]n must pay the costs. | Le défendeur doit payer les frais.
+The judge asked the [defendant]n to stand. | Le juge a demandé au défendeur de se lever.
+= appeal against a decision @ nora paper court arrow-up
+We will [appeal against]v this decision. | Nous ferons appel de cette décision.
+He [appealed against]d the fine. | Il a contesté l'amende en appel.
+The [appeal]n was heard in May. | L'appel a été jugé en mai.
+= be entitled to @ sam.grin paper money
+You are [entitled to]a a refund. | Vous avez droit à un remboursement.
+Every worker is [entitled to]a a break. | Tout salarié a droit à une pause.
+She isn't [entitled to]a any help. | Elle n'a droit à aucune aide.
+= a loophole @ nora.think paper q
+They found a [loophole]n in the law. | Ils ont trouvé une faille dans la loi.
+Big companies use [loopholes]N to pay less tax. | Les grandes entreprises utilisent des failles pour payer moins d'impôts.
+The new law closed the [loophole]n. | La nouvelle loi a comblé la faille.
+= the burden of proof @ judge paper sam.box
+The [burden of proof]n is on the landlord. | La charge de la preuve pèse sur le propriétaire.
+The [burden of proof]n lies with the accuser. | La charge de la preuve incombe à l'accusateur.
+This law shifts the [burden of proof]n. | Cette loi renverse la charge de la preuve.
+= be null and void @ !paper judge.stop
+The clause is [null and void]a. | La clause est nulle et non avenue.
+Without a signature, the deal is [null and void]a. | Sans signature, l'accord est nul et non avenu.
+The court declared the marriage [null and void]a. | Le tribunal a déclaré le mariage nul et non avenu.
+= a landmark case @ court gavel trophy
+It was a [landmark case]n for tenants. | Cette affaire a fait date pour les locataires.
+Students still study this [landmark case]n. | Les étudiants étudient encore cette affaire qui a fait date.
+The [landmark case]n changed the law. | Cette affaire marquante a changé la loi.
+= waive a right @ nora.stop paper sam
+You can't [waive this right]v in advance. | Vous ne pouvez pas renoncer à ce droit d'avance.
+She [waived her right]d to a lawyer. | Elle a renoncé à son droit à un avocat.
+The bank agreed to [waive]v the fees. | La banque a accepté de renoncer aux frais.

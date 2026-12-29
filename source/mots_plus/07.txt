@@ -1,0 +1,250 @@
+@ mots très fréquents
+B1|human|humain|To make mistakes is [human]a.|L'erreur est humaine.|sam.sad paper
+B1|a community|une communauté, un quartier uni|The whole [community]n helped them.|Toute la communauté les a aidés.|sam nora ravi heart
+B1|development|le développement|The [development]n of the port took years.|Le développement du port a pris des années.|boat building
+B1|education|l'éducation|[Education]n is free until sixteen.|L'éducation est gratuite jusqu'à seize ans.|school kid
+B1|a program|un programme|The training [program]n lasts ten weeks.|Le programme d'entraînement dure dix semaines.|max cal(10) gym
+B1|space|la place, l'espace|There isn't enough [space]n for a table.|Il n'y a pas assez de place pour une table.|sam table chair
+B1|a department|un service, un rayon|She runs the legal [department]n.|Elle dirige le service juridique.|nora building gavel
+B2|the army|l'armée|He joined the [army]n at eighteen.|Il est entré dans l'armée à dix-huit ans.|ravi flag
+B1|safety|la sécurité|[Safety]n comes first on a building site.|La sécurité passe avant tout sur un chantier.|ravi.hammer sign(STOP)
+B1|an industry|une industrie, un secteur|The fishing [industry]n is in crisis.|Le secteur de la pêche est en crise.|boat ravi.sad
+B1|the middle|le milieu|He stood in the [middle]n of the ring.|Il se tenait au milieu du ring.|max ring
+B1|a guess|une supposition|Have a [guess]n!|Devine !|nora"?" kid.think
+B1|a society|une société|We live in an ageing [society]n.|Nous vivons dans une société vieillissante.|webb ravi sam city
+B1|certain|certain|I'm not [certain]a about the date.|Je ne suis pas certain de la date.|sam.think cal(14)
+B1|stuff|des trucs, des affaires|Leave your [stuff]n in the hall.|Laisse tes affaires dans l'entrée.|bag box door
+B1|an amount|un montant, une quantité|Write the [amount]n in letters.|Écris le montant en toutes lettres.|sam.sign money
+B1|amazing|incroyable, génial|What an [amazing]a fight!|Quel combat incroyable !|max.gloves ring nora.wow
+B1|entire|entier|She read the [entire]a contract.|Elle a lu le contrat en entier.|nora.paper
+B1|a situation|une situation|It's a difficult [situation]n.|C'est une situation difficile.|sam.worry rain
+B1|financial|financier|They have [financial]a problems.|Ils ont des problèmes financiers.|sam.sad nora.sad ~money
+B1|modern|moderne|I prefer [modern]a buildings.|Je préfère les bâtiments modernes.|building city sam
+B1|access|l'accès|Tenants have [access]n to the garden.|Les locataires ont accès au jardin.|sam door tree
+B1|culture|la culture|I love the food and the [culture]n.|J'aime la cuisine et la culture.|museum music pizza
+B1|specific|précis, particulier|Do you have a [specific]a question?|Avez-vous une question précise ?|webb"?" sam
+B1|required|obligatoire, exigé|A deposit is [required]p.|Une caution est exigée.|webb.key sam.money
+B1|the population|la population|The [population]n of the town has fallen.|La population de la ville a baissé.|city sam ravi arrow-down
+B1|potential|le potentiel|This flat has real [potential]n.|Cet appartement a un vrai potentiel.|door ravi.hammer nora.grin
+B1|certainly|certainement|“May I sit here?” “[Certainly]r.”|« Puis-je m'asseoir ici ? » « Certainement. »|sam chair webb.wave
+B1|a credit card|une carte de crédit|I've lost my [credit card]n.|J'ai perdu ma carte de crédit.|sam.worry money
+B1|a husband|un mari|Her [husband]n cooks every evening.|Son mari cuisine tous les soirs.|ravi nora table
+B1|an individual|un individu|Each [individual]n is different.|Chaque individu est différent.|sam nora kid
+B1|a contact|un contact|Do you have a [contact]n at the town hall?|As-tu un contact à la mairie ?|sam.phone building
+B1|positive|positif|Try to stay [positive]a.|Essaie de rester positif.|nora.grin sun
+B1|negative|négatif|The test was [negative]a.|Le test était négatif.|doctor.paper sam.grin
+B1|absolutely|absolument|You're [absolutely]r right.|Tu as absolument raison.|nora ok sam.grin
+B1|beyond|au-delà de|The house is just [beyond]r the bridge.|La maison est juste après le pont.|house water car
+B1|nature|la nature|He feels calm in [nature]n.|Il se sent calme dans la nature.|sam.grin tree mountain
+B1|construction|la construction|The [construction]n of the new school begins today.|La construction de la nouvelle école commence aujourd'hui.|ravi.hammer wall(half) school
+B1|a favourite|un préféré|This café is my [favourite]n.|Ce café est mon préféré.|coffee sam.grin heart
+B1|a collection|une collection|He has a [collection]n of old gloves.|Il a une collection de vieux gants.|max.gloves box museum
+B1|material|une matière, du matériel|What [material]n is this coat made of?|En quelle matière est ce manteau ?|coat nora.think
+B1|regular|régulier|She is a [regular]a client.|C'est une cliente régulière.|nora gym cal(MON)
+B1|annual|annuel|The [annual]a meeting is in June.|La réunion annuelle est en juin.|webb table cal(JUNE)
+B1|the brain|le cerveau|The [brain]n needs water and sleep.|Le cerveau a besoin d'eau et de sommeil.|sam.think water bed
+B1|a feature|une caractéristique, une fonction|The app has a new [feature]n.|L'appli a une nouvelle fonction.|phone sun
+B1|physical|physique|Boxing is a very [physical]a sport.|La boxe est un sport très physique.|max.gloves bag
+B1|a defence|une défense|His [defence]n is better than his attack.|Sa défense est meilleure que son attaque.|max.gloves ravi.gloves
+B1|an impact|un effet, un impact|The strike had little [impact]n.|La grève a eu peu d'effet.|sign(NO) building
+B1|multiple|multiple, plusieurs|He has [multiple]a injuries.|Il a plusieurs blessures.|ravi.cast doctor
+B1|an organisation|une organisation|She works for an international [organisation]n.|Elle travaille pour une organisation internationale.|nora building map
+B1|senior|supérieur, plus ancien|She's a [senior]a judge.|C'est une juge expérimentée.|judge book
+B1|an activity|une activité|What's your favourite [activity]n?|Quelle est ton activité préférée ?|kid bike max.gloves
+B1|a competition|une compétition|She won the [competition]n easily.|Elle a gagné la compétition facilement.|nora.grin trophy
+B1|necessary|nécessaire|Is it really [necessary]a?|Est-ce vraiment nécessaire ?|sam"?" paper paper
+B1|a professor|un professeur (université)|The [professor]n lost his notes.|Le professeur a perdu ses notes.|webb.worry ~paper
+B1|a nation|une nation|The whole [nation]n watched the final.|Toute la nation a regardé la finale.|flag tv
+B1|primary|primaire, principal|She teaches in a [primary]a school.|Elle enseigne dans une école primaire.|nora kid school
+B1|the environment|l'environnement|We must protect the [environment]n.|Nous devons protéger l'environnement.|tree water sam
+B1|produce|produire|The farm [produces]s milk and cheese.|La ferme produit du lait et du fromage.|milk tree house
+B1|a library|une bibliothèque|The [library]n closes at seven.|La bibliothèque ferme à sept heures.|building book clock(7:00)
+B1|a location|un emplacement|The [location]n is perfect for a gym.|L'emplacement est parfait pour une salle.|map gym ok
+B1|a distance|une distance|What's the [distance]n between the two towns?|Quelle est la distance entre les deux villes ?|city arrow city
+B1|an exchange|un échange|It was a fair [exchange]n.|C'était un échange équitable.|sam.box nora.box
+B1|mobile|mobile, portable|Give me your [mobile]a number.|Donne-moi ton numéro de portable.|sam.phone nora
+B1|northern|du nord|They live in [northern]a Scotland.|Ils vivent dans le nord de l'Écosse.|house snow map
+B1|religious|religieux|It's a [religious]a festival.|C'est une fête religieuse.|building lamp
+B1|a type|un type, un genre|What [type]n of lease do you have?|Quel type de bail avez-vous ?|webb"?" paper
+B1|appear|apparaître, sembler|A boat [appeared]d on the horizon.|Un bateau est apparu à l'horizon.|boat water sam
+B1|a structure|une structure|The [structure]n of the building is solid.|La structure du bâtiment est solide.|building ok
+B1|traditional|traditionnel|They wore [traditional]a clothes.|Ils portaient des habits traditionnels.|webb ravi music
+B1|digital|numérique|Everything is [digital]a now.|Tout est numérique maintenant.|phone desk ~paper
+B1|separate|séparé|They sleep in [separate]a rooms.|Ils dorment dans des chambres séparées.|bed wall bed
+B1|a surface|une surface|Clean the [surface]n with hot water.|Nettoie la surface à l'eau chaude.|table water
+B1|fashion|la mode|She works in [fashion]n.|Elle travaille dans la mode.|nora mirror coat
+B1|a generation|une génération|Three [generations]N live in this house.|Trois générations vivent dans cette maison.|webb ravi kid house
+B1|a profile|un profil|Your [profile]n matches the job.|Votre profil correspond au poste.|webb.paper sam
+B1|silver|l'argent (métal)|She won a [silver]a medal.|Elle a gagné une médaille d'argent.|nora.grin trophy
+B1|a supply|une provision, un approvisionnement|Our water [supply]n was cut.|Notre alimentation en eau a été coupée.|~water house sam.mad
+B1|an adult|un adulte|Tickets are ten pounds for [adults]N.|Les billets coûtent dix livres pour les adultes.|sam nora money
+B1|birth|la naissance|What is your date of [birth]n?|Quelle est votre date de naissance ?|cal(1996) kid
+B1|a chance|une possibilité, une chance|Give him a second [chance]n.|Donne-lui une seconde chance.|judge sam.sad
+B1|an institute|un institut|The [institute]n was founded in 1920.|L'institut a été fondé en 1920.|building cal(1920)
+B1|a standard|une norme, un niveau|The flat is below the legal [standard]n.|L'appartement est en dessous de la norme légale.|door !ok gavel
+B1|the background|l'arrière-plan, le parcours|He has a legal [background]n.|Il a une formation juridique.|sam book gavel
+B1|indeed|en effet|It was [indeed]r a mistake.|C'était en effet une erreur.|sam.sad paper
+B1|spirit|l'esprit|She has a fighting [spirit]n.|Elle a l'esprit combatif.|nora.gloves
+B1|a concept|un concept|It's a new [concept]n: one coach, one client.|C'est un concept nouveau : un coach, un client.|ravi max.gloves
+B1|length|la longueur, la durée|What is the [length]n of the lease?|Quelle est la durée du bail ?|paper cal(+36)
+B1|possibly|peut-être, éventuellement|We could [possibly]r meet on Monday.|Nous pourrions éventuellement nous voir lundi.|sam nora cal(MON)
+B1|alive|vivant|The fish is still [alive]a.|Le poisson est encore vivant.|water kid.wow
+B1|magic|la magie|It works like [magic]n.|Ça marche comme par magie.|nora.wow lamp
+B1|volume|le volume|Turn up the [volume]n.|Monte le volume.|music arrow-up
+B1|beauty|la beauté|The [beauty]n of the coast is famous.|La beauté de la côte est célèbre.|water sun mountain
+B1|responsibility|la responsabilité|It's your [responsibility]n, not mine.|C'est ta responsabilité, pas la mienne.|nora.point sam
+B1|unique|unique|Each house is [unique]a.|Chaque maison est unique.|house building castle
+B1|a variety|une variété|They sell a wide [variety]n of teas.|Ils vendent une grande variété de thés.|tea shop
+B1|forever|pour toujours|Nothing lasts [forever]r.|Rien ne dure toujours.|sam.sad clock(NOW)
+B1|excited|enthousiaste, excité|The kids are too [excited]a to sleep.|Les enfants sont trop excités pour dormir.|kid.grin bed
+B1|a reaction|une réaction|His [reaction]n surprised me.|Sa réaction m'a surpris.|webb.mad sam.wow
+B1|an assistant|un assistant|My [assistant]n will call you.|Mon assistante vous appellera.|nora.phone desk
+B1|an emergency|une urgence|Use this door in an [emergency]n.|Utilisez cette porte en cas d'urgence.|door fire
+B1|massive|énorme|They have a [massive]a dog.|Ils ont un chien énorme.|dog sam.wow
+B1|a pair|une paire|I need a new [pair]n of shoes.|Il me faut une nouvelle paire de chaussures.|sam shop
+B1|transfer|virer, transférer|I'll [transfer]v the money tonight.|Je ferai le virement ce soir.|sam.phone money bank
+B1|a valley|une vallée|The river crosses the [valley]n.|La rivière traverse la vallée.|water mountain mountain
+B1|climate|le climat|The [climate]n here is mild and wet.|Le climat est doux et humide ici.|sun rain tree
+B1|fantastic|fantastique|We had a [fantastic]a evening.|Nous avons passé une soirée fantastique.|sam.grin nora.grin moon
+B1|industrial|industriel|The gym is in an [industrial]a area.|La salle est dans une zone industrielle.|building gym
+B1|purchase|acheter (soutenu)|You can [purchase]v tickets online.|Vous pouvez acheter les billets en ligne.|phone paper money
+B1|steel|l'acier|The door is made of [steel]n.|La porte est en acier.|door
+B1|a leader|un dirigeant, un chef|She's a natural [leader]n.|C'est une meneuse née.|nora.point sam ravi
+B1|a tradition|une tradition|It's a family [tradition]n.|C'est une tradition familiale.|webb kid cake
+B1|honour|l'honneur|It's an [honour]n to meet you.|C'est un honneur de vous rencontrer.|sam webb.wave
+B1|native|natal, natif|He is a [native]a speaker of Breton.|Il est de langue maternelle bretonne.|webb"…"
+B1|ancient|ancien, antique|We visited [ancient]a ruins.|Nous avons visité des ruines antiques.|castle sam.walk
+B1|communication|la communication|Good [communication]n avoids conflict.|Une bonne communication évite les conflits.|sam"…" nora"…"
+B1|express|exprimer|She finds it hard to [express]v her feelings.|Elle a du mal à exprimer ses sentiments.|nora.worry heart
+B1|a girlfriend|une petite amie|His [girlfriend]n lives in Dublin.|Sa petite amie vit à Dublin.|sam.phone heart nora
+B1|an official|un responsable, un fonctionnaire|An [official]n checked our papers.|Un fonctionnaire a vérifié nos papiers.|webb.paper sam
+B1|perform|jouer, se produire|The band [performs]s every Friday.|Le groupe se produit tous les vendredis.|music nora ravi cal(FRI)
+B1|a drama|un drame, une série dramatique|It's a [drama]n about a lost child.|C'est un drame sur un enfant perdu.|tv kid.sad
+B1|domestic|domestique, intérieur|It's a [domestic]a flight.|C'est un vol intérieur.|plane map
+B1|historical|historique|It's a [historical]a novel.|C'est un roman historique.|book castle
+B1|comfortable|confortable|This chair isn't very [comfortable]a.|Cette chaise n'est pas très confortable.|sam.sad chair
+B1|discuss|discuter de|We need to [discuss]v the rent.|Nous devons discuter du loyer.|sam webb money
+B1|a facility|une installation, un équipement|The town has good sports [facilities]N.|La ville a de bons équipements sportifs.|gym city
+B1|an apartment|un appartement (US)|They bought an [apartment]n in New York.|Ils ont acheté un appartement à New York.|building key
+B1|a chain|une chaîne|It's part of a [chain]n of hotels.|Ça fait partie d'une chaîne d'hôtels.|building building bed(hotel)
+B1|identity|l'identité|I need proof of [identity]n.|J'ai besoin d'une preuve d'identité.|judge sam.paper
+B1|numerous|nombreux|There are [numerous]a errors in this text.|Il y a de nombreuses erreurs dans ce texte.|paper !ok
+B1|approximately|approximativement|It takes [approximately]r an hour.|Ça prend environ une heure.|clock(1:00) car
+B1|considering|étant donné, vu|It's cheap, [considering]r the size.|C'est bon marché, vu la taille.|house money sam.grin
+B1|a debate|un débat|The [debate]n lasted three hours.|Le débat a duré trois heures.|webb"…" nora"…"
+B1|pure|pur|The air is [pure]a in the mountains.|L'air est pur à la montagne.|mountain sun tree
+B1|secure|sûr, sécurisé|Is this website [secure]a?|Ce site est-il sécurisé ?|phone key
+B1|the authorities|les autorités|The [authorities]N closed the building.|Les autorités ont fermé l'immeuble.|judge.stop building
+B1|collect|collecter, aller chercher|I must [collect]v my son at five.|Je dois aller chercher mon fils à cinq heures.|ravi kid clock(5:00)
+B1|determine|déterminer|The judge will [determine]v the amount.|Le juge déterminera le montant.|judge.think money
+B1|display|afficher, exposer|The prices are [displayed]p in the window.|Les prix sont affichés en vitrine.|shop money
+B1|incredible|incroyable|It's an [incredible]a story.|C'est une histoire incroyable.|book sam.wow
+B1|inspired|inspiré|I felt [inspired]a after the talk.|Je me sentais inspiré après la conférence.|sam.grin lamp
+B1|launch|lancer|They will [launch]v the site in May.|Ils lanceront le site en mai.|phone cal(MAY) nora.grin
+B1|a stadium|un stade|The [stadium]n was full.|Le stade était plein.|ring sam nora ravi
+B1|the vision|la vue, la vision|He has a clear [vision]n of the future.|Il a une vision claire de l'avenir.|sam.think^building
+B1|literature|la littérature|She studied English [literature]n.|Elle a étudié la littérature anglaise.|nora.book flag
+B1|a selection|une sélection|There's a good [selection]n of books here.|Il y a une bonne sélection de livres ici.|book book shop
+B1|capable|capable|You're [capable]a of much more.|Tu es capable de bien plus.|ravi.point max
+B1|a combination|une combinaison, un enchaînement|He practised the same [combination]n all morning.|Il a répété le même enchaînement toute la matinée.|max.gloves bag
+B1|a desire|un désir|She has a strong [desire]n to learn.|Elle a un fort désir d'apprendre.|nora.book heart
+B1|maximum|maximum|Six is the [maximum]a number of verbs per day.|Six est le nombre maximal de verbes par jour.|cal(6) book
+B1|unable|incapable de|He was [unable]a to pay.|Il était incapable de payer.|sam.sad ~money
+B1|creative|créatif|She has a [creative]a mind.|Elle a un esprit créatif.|nora.paint lamp
+B1|entertainment|le divertissement|There's no [entertainment]n in this town.|Il n'y a aucun divertissement dans cette ville.|sam.sad city
+B1|register|s'inscrire|You must [register]v before Friday.|Il faut s'inscrire avant vendredi.|sam.sign cal(FRI)
+B1|reasonable|raisonnable|The price is [reasonable]a.|Le prix est raisonnable.|money ok
+B1|rural|rural|He grew up in a [rural]a area.|Il a grandi dans une zone rurale.|house tree sun
+B1|the universe|l'univers|Is there life elsewhere in the [universe]n?|Y a-t-il de la vie ailleurs dans l'univers ?|moon sam.think q
+B1|a definition|une définition|What's the legal [definition]n of a home?|Quelle est la définition juridique d'un logement ?|book house gavel
+B1|frame|encadrer|I'd like to [frame]v this photo.|J'aimerais encadrer cette photo.|paint wall
+B1|a kiss|un baiser|He gave her a [kiss]n on the cheek.|Il lui a fait un baiser sur la joue.|sam nora heart
+B1|represent|représenter|She [represents]s forty tenants.|Elle représente quarante locataires.|nora sam ravi court
+B1|competitive|compétitif, concurrentiel|The market is very [competitive]a.|Le marché est très concurrentiel.|shop shop money
+B1|permanent|permanent, à durée indéterminée|He finally got a [permanent]a contract.|Il a enfin eu un CDI.|sam.grin paper(sign)
+B1|transport|le transport|Public [transport]n is free on Sundays.|Les transports publics sont gratuits le dimanche.|bus train cal(SUN)
+B1|anybody|n'importe qui, quelqu'un|Is [anybody]r there?|Il y a quelqu'un ?|sam door q
+B1|frequently|fréquemment|Trains run [frequently]r in the morning.|Les trains passent fréquemment le matin.|train clock(8:00)
+B1|identify|identifier|Can you [identify]v this man?|Pouvez-vous identifier cet homme ?|judge.point thief
+B1|importance|l'importance|Don't forget the [importance]n of rest.|N'oublie pas l'importance du repos.|max.sleep bed
+B1|a personality|une personnalité|She has a strong [personality]n.|Elle a une forte personnalité.|nora.grin
+B1|absolute|absolu|It was an [absolute]a disaster.|C'était un désastre absolu.|sam.wow fire
+B1|constant|constant|He is in [constant]a pain.|Il souffre constamment.|ravi.sad doctor
+B1|constantly|constamment|She's [constantly]r on the phone.|Elle est constamment au téléphone.|nora.phone
+B1|expert|un expert|Ask an [expert]n before you sign.|Demande à un expert avant de signer.|webb.glasses sam.sign
+B1|an incident|un incident|The [incident]n was reported at once.|L'incident a été signalé aussitôt.|nora.phone fire
+B1|significantly|nettement, de façon importante|Prices have dropped [significantly]r.|Les prix ont nettement baissé.|money arrow-down
+B1|widely|largement, partout|This method is [widely]r used.|Cette méthode est largement utilisée.|sam nora ravi ok
+B1|an anniversary|un anniversaire (de mariage, d'événement)|It's our tenth wedding [anniversary]n.|C'est notre dixième anniversaire de mariage.|ravi webb cake(10)
+B1|attractive|attirant, attrayant|It's an [attractive]a offer.|C'est une offre attrayante.|paper money sam.grin
+B1|death|la mort|He never spoke of his father's [death]n.|Il n'a jamais parlé de la mort de son père.|sam.sad ~webb
+B1|suffer|souffrir|She [suffers]s from back pain.|Elle souffre du dos.|nora.sad chair doctor
+B1|automatic|automatique|The doors are [automatic]a.|Les portes sont automatiques.|door sam.walk
+B1|brief|bref|Let me be [brief]a.|Laissez-moi être bref.|webb clock(NOW)
+B1|external|externe, extérieur|The [external]a walls need paint.|Les murs extérieurs ont besoin de peinture.|wall ravi.paint
+B1|an introduction|une introduction|The [introduction]n is too long.|L'introduction est trop longue.|book webb.flat
+B1|a comparison|une comparaison|By [comparison]n, our rent is low.|En comparaison, notre loyer est bas.|door(1) door(2) money
+B1|democracy|la démocratie|A free press protects [democracy]n.|Une presse libre protège la démocratie.|paper sign(VOTE)
+B1|organised|organisé|She's more [organised]a than me.|Elle est plus organisée que moi.|nora paper desk ok
+B1|wealth|la richesse|[Wealth]n doesn't guarantee health.|La richesse ne garantit pas la santé.|money heart q
+B1|equivalent|équivalent|One pint is [equivalent]a to half a litre.|Une pinte équivaut à environ un demi-litre.|milk tea
+B1|graduate|obtenir son diplôme|She [graduated]d in law last June.|Elle a obtenu son diplôme de droit en juin dernier.|nora.grin paper gavel
+B1|repeat|répéter|Could you [repeat]v that, please?|Pourriez-vous répéter, s'il vous plaît ?|sam"?" nora"…"
+B1|improvement|une amélioration|I can see a real [improvement]n.|Je vois une vraie amélioration.|ravi.grin max.gloves arrow-up
+B1|a monster|un monstre|There's a [monster]n under my bed!|Il y a un monstre sous mon lit !|kid.wow bed
+B1|meanwhile|pendant ce temps|She cooked; [meanwhile]r, I set the table.|Elle cuisinait ; pendant ce temps, je mettais la table.|nora fire sam table
+B1|rescue|secourir, sauver|They [rescued]d the dog from the river.|Ils ont sauvé le chien de la rivière.|dog water sam
+B1|confused|perdu, embrouillé|I'm [confused]a: which door is it?|Je suis perdu : c'est quelle porte ?|sam.think door(1) door(2)
+B1|defend|défendre|Nora [defends]s people who can't pay.|Nora défend les gens qui ne peuvent pas payer.|nora court sam.sad
+B1|establish|établir|We must [establish]v the facts.|Nous devons établir les faits.|judge.point paper
+B1|a proposal|une proposition|They rejected our [proposal]n.|Ils ont rejeté notre proposition.|webb.stop paper sam.sad
+B1|a reputation|une réputation|The builder has a bad [reputation]n.|Cet entrepreneur a mauvaise réputation.|ravi.hammer house(hole)
+B1|an adventure|une aventure|Moving abroad is an [adventure]n.|Partir à l'étranger est une aventure.|nora.case plane map
+B1|an atmosphere|une ambiance|I love the [atmosphere]n of the gym.|J'adore l'ambiance de la salle.|gym max music
+B1|contrast|un contraste|What a [contrast]n with last year!|Quel contraste avec l'année dernière !|sun rain cal(2025)
+B1|a package|un paquet, un forfait|The [package]n includes ten lessons.|Le forfait comprend dix cours.|box cal(10) max
+B1|a railway|un chemin de fer|The [railway]n crosses the valley.|Le chemin de fer traverse la vallée.|train mountain
+B1|ridiculous|ridicule|You look [ridiculous]a in that hat.|Tu as l'air ridicule avec ce chapeau.|sam mirror nora.grin
+B1|superior|supérieur|This model is far [superior]a.|Ce modèle est bien supérieur.|car(red) ok
+B1|alongside|à côté de, aux côtés de|I trained [alongside]r champions.|Je me suis entraîné aux côtés de champions.|max trophy gym
+B1|curious|curieux|The children were [curious]a about the boat.|Les enfants étaient curieux au sujet du bateau.|kid.think boat
+B1|a palace|un palais|The queen lives in a [palace]n.|La reine vit dans un palais.|castle crown
+B1|select|sélectionner, choisir|[Select]v a date on the calendar.|Choisis une date dans le calendrier.|cal(14) sam.point
+B1|successfully|avec succès|She [successfully]r appealed the fine.|Elle a contesté l'amende avec succès.|nora.grin court
+B1|horrible|horrible|That was a [horrible]a dream.|C'était un rêve horrible.|sam.worry bed moon
+B1|a guarantee|une garantie|There's a two-year [guarantee]n.|Il y a une garantie de deux ans.|paper cal(+2) ok
+B1|naked|nu|He ran into the street half [naked]a.|Il est sorti dans la rue à moitié nu.|sam.run nora.wow
+B1|plain|simple, uni|She wore a [plain]a black dress.|Elle portait une robe noire toute simple.|nora mirror
+B1|romantic|romantique|It was a [romantic]a dinner.|C'était un dîner romantique.|sam nora heart moon
+B1|afterwards|ensuite, après|We ate and [afterwards]r went for a walk.|Nous avons mangé, et ensuite nous nous sommes promenés.|table sam.walk nora.walk
+B1|architecture|l'architecture|The [architecture]n of the old town is unique.|L'architecture de la vieille ville est unique.|castle house city
+B1|a ceremony|une cérémonie|The [ceremony]n starts at three.|La cérémonie commence à trois heures.|sam nora clock(3:00)
+B1|a diamond|un diamant|The [diamond]n was hidden in a book.|Le diamant était caché dans un livre.|crown book thief
+B1|electrical|électrique|We have an [electrical]a problem.|Nous avons un problème électrique.|~lamp sam
+B1|a ghost|un fantôme|They say a [ghost]n lives in the castle.|On dit qu'un fantôme vit dans le château.|castle moon ~nora
+B1|a prayer|une prière|She said a [prayer]n for him.|Elle a dit une prière pour lui.|nora heart moon
+B1|a principle|un principe|It's a question of [principle]n.|C'est une question de principe.|nora.mad paper
+B1|a reference|une référence|He gave good [references]N from his last landlord.|Il a donné de bonnes références de son dernier propriétaire.|sam.paper webb ok
+B1|ugly|laid|It's an [ugly]a building, but it's cheap.|C'est un immeuble laid, mais il n'est pas cher.|building money
+B1|dramatic|spectaculaire, dramatique|There was a [dramatic]a change in the weather.|Il y a eu un changement spectaculaire de temps.|sun rain sam.wow
+B1|remote|isolé, à distance|I have a [remote]a job.|J'ai un emploi à distance.|sam desk house
+B1|annoying|agaçant|That noise is so [annoying]a!|Ce bruit est tellement agaçant !|sam.mad music
+B1|congratulations|félicitations|[Congratulations]e! You passed!|Félicitations ! Tu as réussi !|nora.grin trophy sam.grin
+B1|insane|fou, dingue|The prices here are [insane]a.|Les prix sont dingues ici.|sam.wow money
+B1|organic|bio, organique|They sell [organic]a vegetables.|Ils vendent des légumes bio.|shop tree
+B1|a participant|un participant|Each [participant]n gets a certificate.|Chaque participant reçoit un certificat.|sam nora paper
+B1|recall|se rappeler|I can't [recall]v his name.|Je ne me rappelle pas son nom.|sam.think ravi q
+B1|spiritual|spirituel|It's a very [spiritual]a place.|C'est un lieu très spirituel.|mountain sun sam
+B1|associate with|associer à|I [associate]v this song with my childhood.|J'associe cette chanson à mon enfance.|sam.think^kid music
+B1|consist of|se composer de|The flat [consists]s of two rooms.|L'appartement se compose de deux pièces.|door bed table
+B1|contribute|contribuer|Everyone [contributed]d to the gift.|Tout le monde a contribué au cadeau.|sam nora box money
+B1|a critic|un critique|The [critics]N hated the play.|Les critiques ont détesté la pièce.|webb.mad paper
+B1|an entrance|une entrée|I'll meet you at the [entrance]n.|Je te retrouve à l'entrée.|door sam.wave
+B1|fitness|la forme physique|Skipping rope improves your [fitness]n.|Sauter à la corde améliore la forme.|max.run gym
+B1|intense|intense|It was an [intense]a week.|Ce fut une semaine intense.|sam.sad cal(7)
+B1|a liquid|un liquide|You can't take [liquids]N on the plane.|On ne peut pas emporter de liquides dans l'avion.|!water plane
+B1|occasionally|de temps en temps|We [occasionally]r eat out.|Nous mangeons de temps en temps au restaurant.|sam nora pizza
+B1|physics|la physique|He failed his [physics]n exam.|Il a raté son examen de physique.|sam.sad paper
+B1|a science|une science|Is grammar a [science]n?|La grammaire est-elle une science ?|book doctor q
+B1|visible|visible|The scar is hardly [visible]a.|La cicatrice est à peine visible.|max mirror
+B1|a female|une femelle|The [female]n protects her young.|La femelle protège ses petits.|lion cat
