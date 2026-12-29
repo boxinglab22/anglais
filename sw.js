@@ -1,6 +1,6 @@
 // Garde l'appli hors ligne. Changer V à chaque mise à jour, sinon les téléphones gardent l'ancienne version.
 // Les voix ne passent pas par ici : l'appli les range elle-même dans IndexedDB, thème par thème.
-const V='gram-2',F=['./','index.html','fil.css','content.js','voix.js','dessins.js','fil.js','archivo.woff2','manifest.webmanifest','icon-192.png','icon-512.png'];
+const V='gram-3',F=['./','index.html','fil.css','content.js','voix.js','dessins.js','fil.js','archivo.woff2','manifest.webmanifest','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(F.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{
   const vieux=(await caches.keys()).filter(k=>k.startsWith('gram-')&&k!==V);

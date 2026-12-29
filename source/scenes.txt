@@ -43,7 +43,7 @@ mo5-6 max water
 ig2-10 sam^water
 ig3-5 sam.money cal(FRI)
 ig3-7 nora.key sam
-ig3-9 webb arrow-up money
+ig3-9 webb.stop arrow-up money
 ar1-4 judge.run clock(9:20)
 ar1-7 dog house moon
 no1-4 kid.sleep moon
@@ -208,7 +208,7 @@ ve7-6 thief car key
 ve7-11 thief.money webb.sad
 ve8-10 arrow-up water
 ve9-10 letter sam money
-ve10-0 nora"?" key sam
+ve10-0 sam"?" nora.key
 ve10-4 sam letter nora
 ve10-10 webb house sam
 li2-2 nora book moon
@@ -342,3 +342,1461 @@ pn9-0 nora.worry paper
 li7-7 sam.case paper.torn door
 mo2-4 house moon ~sam
 re5-6 nora.phone sam
+pp1-1 nora city cal(2019)
+pp1-4 nora chair ~sam cal(PAST)
+pp1-7 ~sam ~nora door moon
+pp4-4 nora sam table clock(0:10)
+pp4-7 judge cal(PAST)
+pp4-9 kid- hospital q
+pp4-0 sam.mad max.mad moon
+pp4-3 max.gloves"Tired?" sam
+pp4-6 webb sam plane
+pp4-11 sam.run clock(9:20)
+pp7-3 ~sam ~nora door
+pp7-6 house sign(SOLD)
+pp7-9 school house
+pp7-1 judge clock(5:00)
+pp7-4 sam letter
+pp7-7 nora.phone
+pp7-10 building map
+pp7-8 sam nora
+pp7-11 sam.stop fire
+pn2-3 ravi.worry house q
+pn2-4 nora paper q
+pn2-7 judge.stop
+pn2-10 max sam nora
+pn2-5 sam dog dog
+pn2-8 max.sad bed clock(3:00)
+pn2-11 gym clock(10:00)
+pn5-4 door q
+pn5-7 sam.sad ~milk
+pn5-10 nora.worry paper
+pn5-3 building ~sam ~nora
+pn5-6 sam"?" building
+pn5-9 sam nora max door
+pn8-4 sam.run clock(9:20)
+pn8-7 sam.sad nora.phone
+pn8-10 webb.stop fire sam
+pn8-8 sam nora car
+fu3-0 nora judge clock(10:00)
+fu3-3 max"?" sam moon
+fu3-6 nora sam pizza moon
+fu3-9 max.sign paper clock(2:00)
+fu3-4 nora sam heart
+fu3-7 ~sam ~nora cal(NEXT_WEEK)
+fu3-5 max"?" sam.gloves bag
+fu3-8 max"?" nora cal(MON)
+mo1-4 sam house q
+mo1-9 sam.sleep sun
+mo1-1 webb.stop sam"…"
+mo1-3 webb.stop sam key door
+mo1-10 max.gloves sam.gloves ring
+mo1-8 nora.phone thief
+mo1-11 nora.case door q
+ig2-1 sam nora paper
+ig2-2 sam.stop fire
+ig2-3 sam clock(5:00) chair
+ig2-4 sam cal(MON) arrow cal(FRI)
+ig2-7 sam"?" nora window
+ig2-9 ravi.point box house
+ar2-3 max desk money
+ar2-5 webb.stop paper
+ar2-6 max school
+ar2-9 nora book school
+ar2-1 nora.wow q
+ar2-2 nora money cal(MAY)
+ar2-8 bed(hotel) money
+ar2-10 max.gloves bag cal(MON)
+ar2-11 ravi nora"?"
+no3-3 nora.point paper sam
+no3-6 max.sad q
+no3-9 sam.box nora
+no3-4 webb cal(1990)
+no3-7 nora.point tree sam-
+no3-10 nora.point building building
+no3-5 sam max
+no3-8 nora.worry paper paper desk
+no3-11 nora.phone
+no6-4 nora webb desk
+no6-7 sam.phone letter nora
+no6-10 nora.point judge sam
+no6-2 kid- kid- clock(9:20)
+no6-5 sam dog heart
+no6-11 kid.sleep webb.worry
+co1-2 nora.grin tv
+co1-10 ravi.grin wall
+co1-8 car car car bus
+co1-11 nora book book
+ad3-3 house- house house+ money
+ad3-6 building city cal(1200)
+ad3-9 sam"?" map
+ad3-4 sam.sad rain
+ad3-7 max sam nora
+ad3-10 max.gloves sam.gloves ring
+ad3-5 webb.grin clock(5:00)
+ad3-8 nora^lamp
+ad3-11 city money money
+ad6-5 sam.worry paper paper
+ad6-8 sam"?" chair chair chair
+ad6-11 sam.sad cake(20)
+pr1-0 nora paper money
+pr1-2 kid.grin book
+pr1-6 webb.grin kid.grin
+pr1-9 nora.mad paper
+pr1-3 max judge heart
+pr1-5 nora"?" webb.smile
+pr1-1 max^house
+pr1-7 water sun boat
+pr1-10 max.gloves sam ring
+pr4-3 ravi wall q
+pr4-9 nora.point paper
+pr4-4 nora city
+pr4-8 sam house door(12)
+pr4-11 kid- kid- school
+qu4-6 tea coffee q
+qu4-9 max.sad.cast sam"?"
+qu4-5 max.gloves clock(9:00) q
+qu8-3 sun cloud rain q
+qu8-6 bed(hotel) q
+qu8-9 sam"?" nora map
+qu8-4 sam"?" webb max
+qu8-7 nora"?" sam.sad bed
+qu8-10 sam"?" max.gloves
+nb1-7 money arrow-up
+nb1-10 money money money
+nb1-2 nora book
+nb1-5 nora paper paper paper
+nb1-8 paper fire
+pp8-3 ~sam ~nora door max.sad
+pp8-6 nora sam heart
+pp8-1 nora.sad shop ~money
+pp8-4 nora.wow^paper
+pp8-7 sam.stop house arrow-up money
+fs2-5 kid^judge
+fs2-1 nora.sad bed
+fs2-11 kid.sad hospital
+fu4-4 nora.sad
+fu4-7 shop clock(5:00) sam.run
+fu4-10 sam"…" nora"…"
+fu4-5 max.sign paper q
+fu4-8 judge.stop max.gloves sam.gloves
+fu4-11 nora sam pizza
+ti2-0 nora.sign paper
+ti2-10 max.sad.cast doctor
+ti2-2 sam.money webb
+ti2-6 ravi.stop money nora
+ti2-9 max.gloves.sad ring
+ti2-4 sam.run train
+ti2-8 sam.phone letter nora
+mo7-9 door letter q
+mo7-1 nora.wow tv
+mo7-10 nora.point sam desk
+mo7-2 max.sad bag bed
+mo7-5 sam.grin nora.flat
+mo7-8 max pizza sam.wow
+mo7-11 sam.wow house money
+ig1-0 nora sam
+ig1-5 nora letter sam.grin
+ig1-10 nora.sad sam
+ig1-2 nora desk moon
+ig1-6 ~sam door nora.sad
+ig1-9 sam pizza money
+ig1-4 nora sam table
+ig1-8 max.gloves bag trophy
+ig1-11 max^chair
+ig6-3 ravi.hammer wall(half) paper
+ig6-6 nora sam paper table
+ig6-9 sam money^house
+ig6-1 webb"…" kid.sleep
+ig6-7 table pizza
+ig6-2 sam.case plane nora
+ig6-5 sam plane book
+ig6-11 nora.box sam
+ig9-6 max.sad ~trophy
+ig9-9 max water
+ig9-10 webb.worry house q
+ig9-5 nora.sad desk moon
+ig9-8 sam.flat ~phone
+ig9-11 nora judge.stop
+pa1-2 max.money
+pa1-5 nora.grin desk
+pa1-6 nora.sad key door
+pa1-9 judge"?" nora.worry
+pa1-1 sam max.grin
+pa1-7 webb.wow money house
+pa1-11 letter nora sam heart
+pa1-8 shop !dog
+pa1-10 !fire sign(NO_ENTRY)
+wa1-2 webb money sam nora
+wa1-6 webb.point ravi house(hole)
+wa1-10 nora max.stop sam.stop
+qu2-2 nora"?" sam paper
+qu2-4 nora sam.walk door
+qu2-10 ~nora house sam"?"
+qu2-5 sam"?" max.stop
+qu2-8 sam.sad water nora"?"
+re1-3 nora sam.grin
+re1-6 max.mad sam
+re1-9 webb- max.gloves
+re1-7 tea coffee
+re1-10 ~house fire
+re1-5 letter fire desk
+re1-8 paper nora.point
+re4-0 nora^sun
+re4-3 nora.think sam"…"
+re4-6 sam.wow fire
+re4-9 nora"?" sam.box
+re4-2 webb.grin house car
+re4-5 sam"…" nora.mad
+re4-8 sam.box sam.case door
+re4-11 nora.flat judge"?"
+dr2-5 ravi"?" house(hole)
+dr2-8 judge"?" paper.sign
+dr2-11 sam"?" money
+co4-4 sam.grin house house
+co4-10 tree car tree
+co4-6 tea coffee sam
+co8-4 nora tea sam
+co8-7 sam clock(0:10)
+co8-9 sam.worry nora paper
+co8-6 house car house
+co8-11 sam.run fire door
+no11-4 sam.smile tea
+no11-7 nora paper box
+no11-10 max.stop paper sam
+no11-5 webb.mad max.mad music
+no11-8 max.sad.cast hospital
+no11-11 max lamp
+ad10-3 nora cal(MON) arrow
+ad10-9 sam.run clock(9:00)
+ad10-7 sam.flat money car
+ad10-10 chair ~chair ~chair sam nora
+ad10-5 sam.worry bed clock(3:00)
+ad10-8 sam.flat moon clock(11:00)
+ad10-11 nora book book
+ad13-3 sam"?" nora city
+ad13-6 sam^q paper
+ad13-9 shop sign(OPEN)
+ad13-4 sam"?" nora"…"
+ad13-7 max.sad.gloves ring
+ad13-10 nora coffee coffee
+ad13-5 sam.stop fire
+ad13-8 nora.mad clock(9:30)
+ad13-11 sam ~nora paper
+ad16-3 judge nora
+ad16-6 sam.sad max.sad bed
+ad16-9 sam map city
+ad16-2 nora"Hello" flag
+ad16-5 sam"?" nora max door
+pr9-3 train money
+pr9-4 sam"?" map
+pr9-7 max tree
+pr9-10 sam bike max.walk
+pr9-5 car sam nora house
+pr9-11 boat sam nora max
+ve3-0 nora arrow-left sam.phone
+ve3-3 max paper sam nora
+ve3-6 sam house nora max
+ve3-9 nora chair sam.cup
+ve3-1 nora kid- school
+ve3-4 nora webb plane
+ve3-7 nora umbrella door
+ve3-10 max.sad.cast hospital
+ve3-5 sam mirror coat
+ve3-11 max.stop chair sam
+ve6-4 ~sam door nora
+ve6-2 book paper q
+ve6-5 chair ~chair ~chair
+ve9-1 nora sam^bank
+ve9-4 nora"…" sam^cal(MON)
+ve9-7 sam"?" nora clock(9:00)
+li3-0 nora door max.sleep
+li3-3 nora music kid.sleep
+li3-9 sam lamp door
+li3-1 nora"…" sam max paper
+li3-2 nora"…" sam max
+li3-5 max.box letter ~nora
+li3-8 max car sam car
+li3-11 nora.gloves bag trophy
+pp12-3 max"…" kid kid
+pp12-6 sam nora fire
+pp12-1 house water
+pp12-10 school tree
+fu7-0 sam plane map
+fu7-6 nora"?" sam q
+fu7-7 max nora station
+fu7-10 nora paper moon
+fu7-5 nora sam map sun
+fu7-8 nora coat
+fu7-11 max"?" judge
+if3-0 sam.sad ~phone
+if3-4 nora sam.sad
+if3-7 sam.sad ~cake()
+if3-10 nora.phone sam.wow
+if3-5 sam.sad paper.sign
+if6-0 nora.run train
+if6-3 max.gloves bag
+if6-6 house(hole) sun
+if6-9 sam.run shop
+if6-2 nora.phone sam moon
+if6-5 nora"?" sam judge
+if6-8 tv q sam.stop
+if6-11 cal(FRI) q cal(SAT)
+if6-4 sam.sign paper
+if6-10 paper q house
+mo11-3 nora ~sam ~max
+mo11-9 ~sam table chair
+mo11-1 nora.mad sam.worry
+mo11-7 car+ sam.wow
+mo11-10 max.gloves.worry sam.gloves
+mo11-2 nora.worry paper
+mo11-5 nora.sad q
+mo11-11 sam.think^q
+pa3-2 ravi.paint house
+pa3-3 sam paper flag
+pa3-10 nora.cup ravi car
+pa3-9 webb ravi.hammer house cal(MAY)
+pa3-5 sam.wow nora mirror
+pa3-11 sam.glasses doctor
+pa6-3 window ravi
+pa6-6 wall ravi.paint
+pa6-9 tree tree sun
+pa6-4 nora.case door
+pa6-10 coat q
+pa6-2 max.sleep
+pa6-8 doctor max.gloves
+wa4-3 webb house sign(FOR_SALE)
+wa4-6 nora coat rain
+wa4-9 max.stop sam"…"
+wa4-4 max.mad paper sam.sad
+wa4-7 judge money car
+wa4-10 nora.run.sad clock(9:20)
+wa4-5 nora sam door
+wa4-8 max sam car money
+wa4-11 max.money sam pizza
+re7-3 nora city sun
+re7-6 table pizza house
+re7-9 tree kid- kid- tree house
+re7-8 nora.mad paper money
+re7-11 nora.stop money sam
+dr3-3 window kid.sad judge
+dr3-9 sam.mad judge
+dr3-4 webb.phone.mad sam
+dr3-7 sam.stop judge
+dr3-10 max car sam nora
+co10-3 city money money money
+co10-9 clock(2:00) arrow clock(4:00)
+co10-4 paper paper-
+co10-7 building sam ~nora
+co10-10 clock(NOW) arrow clock(10:30)
+co10-5 chair chair ~chair ~chair
+co10-8 nora.grin money money money
+co10-11 sam nora max webb ravi
+ad17-0 nora desk moon
+ad17-6 plane sun
+ad17-9 nora.stop cloud
+ad17-4 sam"?" tv
+ad17-7 sam.sad bed clock(3:00)
+ad17-2 sam.sad bed clock(5:00)
+ad17-5 sam.wow arrow-down
+ad17-8 ravi wall
+pr13-3 house sign(FOR_SALE) judge
+pr13-6 judge"?" nora paper
+pr13-9 nora webb judge
+pr13-1 webb shop money
+pr13-4 sam letter building
+pr13-7 nora money building
+pr13-10 shop sam.mad nora.phone
+pr13-8 thief judge
+pr13-11 ravi.hammer house(hole) q
+qu10-4 sam.sad phone nora"?"
+qu10-7 nora.mad sam.worry
+qu10-10 nora"?" sam.grin door
+li6-0 house moon
+li6-3 sam.sad nora.box
+li6-6 max^money webb.mad
+li6-10 sam.run clock(9:20) box
+li6-2 max.sleep judge
+li6-8 house money money
+fa2-4 max desk
+fa2-6 nora judge
+fa2-9 building trophy
+fa2-3 sam desk judge
+fa2-7 nora book school
+fa2-10 ~max desk bed
+fa2-1 nora book judge
+mo13-4 sam.worry max.worry judge.mad
+mo13-10 nora.think sam
+ig14-3 max.sleep
+ig14-6 max.box door
+ig14-9 sam nora max nora clock(9:00)
+ig14-5 ravi.hammer sam.mad
+ig14-8 car moon
+ig14-4 nora.mad sam"…"
+ig14-10 nora pizza sam
+wa7-3 judge.point sam.money
+wa7-6 sam nora max clock(9:00)
+wa7-9 sam paper cal(14_DAYS)
+wa7-1 doctor nora.sad
+wa7-7 doctor.stop max.gloves
+wa7-10 crown flag
+wa7-5 nora.stop paper
+wa7-8 nora paper.torn judge
+wa7-11 nora.stop sam.think
+no15-3 nora phone desk
+no15-6 money clock(5:00) judge
+no15-9 nora.case desk
+no15-4 sam paper house
+no15-10 building paper paper
+no15-8 max.cast doctor
+no15-11 max kid- kid-
+pr15-3 webb.walk house sign(FOR_SALE)
+pr15-6 nora sam clock(11:00) table
+pr15-9 max.stop sam"…"
+pr15-7 webb.stop money sam
+pr15-10 building sam nora max
+pr15-5 nora.stop money
+pr15-8 nora^q money
+pr15-11 nora sam money
+em3-3 nora.wow^lamp
+em3-6 letter cal(MON)
+em3-9 shop money- sam
+em3-4 nora.stop paper sam
+em3-7 nora judge^crown
+em3-10 ~sam door nora"…"
+em3-11 nora.flat
+dl1-6 paper flag
+dl1-9 money clock(NOW) house cal(10_DAYS)
+dl1-7 webb"?" box car
+dl1-10 webb door sam
+dl1-5 sam.stop key door
+dl1-8 sam.stop money webb.stop
+dl1-11 !dog house
+dl4-3 judge sam.flat
+dl4-6 sam house q
+dl4-9 ravi wall(half) judge.stop
+dl4-4 webb house !sam
+dl4-7 sam.paint wall
+dl4-10 money paper
+dl4-5 sam.sad.case house
+dl4-8 webb house(hole)
+dl7-3 nora webb judge
+dl7-6 letter paper
+dl7-9 webb.mad judge
+dl7-4 letter phone sam
+dl7-7 letter cal(FRI)
+dl7-10 letter sam.sad
+dl7-5 letter cal(3_MAY) letter
+dl7-8 money cal(7_DAYS) court
+dl7-11 phone letter nora.grin
+pp2-2 house arrow-down money
+pp2-3 nora.grin paper
+pp2-11 door sam max nora
+pp2-4 nora tree house
+pp2-5 nora.grin money
+pp2-8 letter letter letter cal(MON)
+pp2-10 webb.stop sam.stop paper
+pp5-3 max water
+pp5-1 webb.money building sign(SOLD)
+pp5-4 ravi.hammer house money
+pp5-7 nora^q paper
+pp5-10 sam.sad ~money
+pp5-5 phone moon sam.sleep
+pp5-8 nora"…" sam
+pp5-11 sam plane
+fs1-1 sam.sad ~desk
+fs1-2 sam nora house arrow
+fs1-5 sam nora
+fs1-11 sam.sad^pizza clock(6:00)
+fs1-0 nora clock(9:00)
+fs1-3 sam ~nora snow
+fs1-4 sam dog house
+fs1-7 shop.stop cal(MON)
+fs1-10 max.gloves.grin trophy
+pn3-3 door clock(9:00) sam"?"
+pn3-6 sam"?" gym
+pn3-9 sam"?" money
+pn3-1 sam"?" house max
+pn3-7 sam"?" nora flag
+pn3-10 sam.stop judge
+pn3-5 sam phone q
+pn3-11 sam"?" webb house
+pn6-1 sam"?" nora.sign
+pn6-4 sam"?" clock(0:10)
+pn6-10 sam nora car(red)
+pn6-6 sam.sad nora.sad clock(8:55)
+pn6-9 sam letter q
+pn6-2 webb house house
+pn6-5 webb ~dog
+pn6-8 webb kid- q
+pn6-11 house ~tree
+fu1-10 sam nora heart
+fu1-0 nora.run phone
+fu1-2 sam coat snow
+fu1-8 house arrow-up money q
+if1-2 sam.stop money paper
+if1-5 nora.wow sam door
+if1-6 sam.run train car
+if1-9 max.gloves trophy
+if1-0 bank ~money sam
+if1-7 sam.box nora pizza
+if1-10 sam ~money lamp
+if1-8 nora"?" sam.stop
+if1-11 webb.stop money arrow-up
+mo4-0 sam"?" nora.phone
+mo4-3 sam"?" nora"…"
+mo4-6 sam"?" money shop
+mo4-9 webb.stop fire
+mo4-4 judge.point sam door
+mo4-7 nora"?" cal(TUE) q
+mo4-10 nora"?" paper
+mo4-2 sam"?" max box
+mo4-5 nora clock(10:00) door
+mo4-8 max.gloves cal(MAY) q
+ig3-1 sam.sad money
+ig3-2 webb arrow-down money
+ig3-3 nora sam paper.sign
+ig3-8 sam.wow plane
+ig3-11 sam.box house cal(MAY)
+ig3-4 webb house
+ig3-10 max.gloves
+no1-1 webb kid- kid- kid-
+no1-7 house- cat
+no1-10 kid table
+no1-2 max.sad.run
+no1-8 max+ kid
+no1-11 max.sad box+
+no4-0 nora max heart
+no4-6 webb car kid- school
+no4-9 nora mirror water
+no4-1 max webb house
+no4-7 max.sad.cast
+no4-10 max nora q
+no4-5 dog doctor
+no4-8 building sign(NEW)
+no7-3 sam pizza shop
+no7-9 sam.run ~pizza
+no7-1 nora paper q
+no7-4 nora.grin paper
+no7-10 judge.stop paper
+no7-2 max.gloves clock(5:00)
+no7-8 nora.grin letter sam
+no7-11 sam moon house
+ad1-3 car(red) car
+ad1-6 nora sam table
+ad1-9 max.gloves.sad
+ad1-4 house- sun
+ad4-5 house house
+ad7-3 sam house
+ad7-6 sam nora tree heart
+ad7-9 sam max house
+ad7-1 nora"Hello" flag
+ad7-10 sam"?" nora"…"
+ad7-5 sam max gym
+ad7-8 max.sad ~trophy
+pr2-3 sam judge
+pr2-8 nora max heart
+pr2-11 webb house-
+pr2-0 judge q
+pr2-2 sam letter q
+pr2-6 sam.worry ~key
+pr2-9 sam.walk door
+pr2-5 nora letter ~sam
+pr2-7 nora"…" sam
+pr5-0 sam nora map cal(MAY)
+pr5-3 sam nora city moon
+pr5-6 sam"?" map plane
+pr5-9 city flag
+pr5-4 sam"?" plane
+pr5-7 sam bed(hotel) moon
+pr5-10 plane clock(6:00) q
+pr5-5 max.box city
+pr5-8 sam judge
+pr5-11 nora desk sam
+qu5-6 building q
+qu5-9 nora^q house
+qu5-4 max.gloves q
+qu5-7 lamp q
+ve1-1 nora.worry paper paper
+ve1-4 nora judge
+ve1-7 sam.stop nora
+ve1-10 paper dog q
+nb2-3 clock(2:45) sam.run
+nb2-6 sam"?" clock(NOW)
+nb2-9 sam.wave clock(7:55)
+nb2-4 cal(21_JUNE)
+nb2-7 cal(2_MARCH) cake()
+nb2-10 kid- hospital cal(1990)
+nb2-2 sam nora pizza clock(12:00)
+nb2-5 bus clock(9:10)
+nb2-8 gym clock(7:00)
+nb2-11 max.gloves ring clock(2:00)
+pp9-0 ~sam bank
+pp9-6 desk ~nora ~sam pizza
+pp9-9 ~sam ~nora house q
+pp9-1 sam map
+pp9-4 sam.grin sun case
+pp9-7 sam milk shop
+pp9-10 ravi house ok
+pp9-2 nora"?" max ring
+pp9-5 sam ~plane map
+pp9-8 nora.grin map city
+pp9-11 nora"?" max court
+fs3-0 sam book flag
+fs3-3 nora"…" sam.sad
+fs3-6 ravi.paint wall(half)
+fs3-10 sam.mad max.mad
+fu5-9 train clock(12:00) moon
+fu5-1 shop clock(9:00) cal(MON)
+fu5-7 max.gloves cal(SAT) clock(8:00)
+fu5-10 shop q cal(DEMAIN)
+fu5-5 nora book cal(30_JUNE)
+fu5-8 judge cal(2_MAY) cal(4_MAY)
+fu5-11 school cal(SEPT)
+mo3-0 sam map city
+mo3-3 tv cal(PAST)
+mo3-9 sam music q
+mo3-2 nora.think paper
+mo3-4 sam nora judge
+mo3-8 webb.think money q
+mo3-1 sam.phone
+mo3-5 kid water
+mo3-10 sam.stop nora.sad
+mo8-3 ravi.hammer.grin box clock(1:00)
+mo8-6 max.run.grin trophy
+mo8-7 ravi"?" cal(FRI)
+mo8-8 kid^ring
+mo8-11 moon sam^q nora
+ig4-3 sam nora water shop
+ig4-6 nora sign(PARK)
+ig4-9 car sam"?" map
+ig4-1 sam.run webb
+ig4-5 sun sam.walk nora.walk
+ig4-8 sam.sad chair clock(0:05)
+ig4-11 sam.kneel
+ig7-3 sam^q
+ig7-6 nora sam.wave
+ig7-1 max.gloves.worry plane trophy
+ig7-4 max.sad.cast ring
+ig7-10 max.worry.gloves ring
+ig7-8 sam map building clock(1:00)
+ig7-11 sam.phone door
+ar3-4 sam.sad door(1) cal(2_YEARS)
+ar3-7 sam nora pizza clock(7:00)
+ar3-10 building nora court
+ar3-2 sam.case desk clock(8:00)
+ar3-5 nora desk clock(6:00)
+ar3-8 sam bank
+ar3-11 sam nora tv moon
+pa2-7 ~house water fire
+pa2-1 ravi.hammer house(hole)
+pa2-5 sam.sad.case nora.sad.case house
+pa2-9 thief car
+pa2-2 judge"…" cal(DEMAIN)
+pa2-4 letter nora.flat
+pa2-11 nora.sign paper
+wa2-1 nora.stop paper
+wa2-3 nora.stop sam.walk paper
+wa2-5 nora"?" sam
+wa2-7 max.run nora.run sun
+wa2-11 sam.think^nora music
+wa2-2 nora.sad tv
+wa2-6 kid.sad table
+wa2-10 webb.sad house max.point
+qu3-1 sam.stop max.stop fire
+qu3-7 sam.sad max.sad clock(9:00)
+qu3-3 nora sam house house
+qu3-8 nora max judge
+qu3-11 sam^house+ nora^house+
+re2-1 sam car
+re2-4 sam"?" paper
+re2-10 sam"…" nora
+re2-2 sam.sad house snow
+re2-8 sam.wow house money
+re5-10 sam nora table tree
+re5-3 fire cal(2020)
+re5-9 sam bed cal(SUN)
+re5-2 nora"?" sam.mad
+re5-11 ~sam desk q
+co6-3 nora.wow table chair box
+co6-6 sam nora max webb
+co6-9 sam.walk.sad rain
+co6-1 max.gloves.sad ring
+co6-10 max.run nora
+co6-5 sam nora heart
+co6-8 max.sad ~trophy
+co6-11 nora.worry paper paper paper
+no9-3 nora table sam.stop
+no9-6 max pizza book
+no9-9 nora house
+no9-7 nora.mad sam.mad
+no9-10 nora.grin sam.grin
+no12-5 webb nora
+no12-8 sam.sad money
+no12-11 ~webb tree
+ad11-3 sun clock(9:00)
+ad11-6 max.run max.run
+ad11-9 nora.grin flag book
+ad11-4 sam.worry
+ad11-7 sam house desk
+ad11-5 nora clock(8:55)
+ad11-11 judge paper q
+ad14-9 nora"…" sam
+ad14-4 shop money ok
+ad14-10 judge sam.sleep
+ad14-5 max.run
+ad14-8 sam.walk map
+ad14-11 kid.sad car
+pr7-3 nora city cal(MAY)
+pr7-6 max.flat clock(0:10)
+pr7-9 sam.sad^pizza cal(TUE)
+pr7-4 !phone judge
+pr7-7 house rain moon
+pr7-10 building sun clock(4:00)
+pr7-5 sam"?" table pizza nora
+pr7-8 phone ~sam
+pr7-11 !phone car
+pr10-3 sam^q book
+pr10-6 building max.stop desk
+pr10-9 case q nora sam
+pr10-2 sam coat sun
+pr10-5 sam mirror
+pr10-11 car sam clock(8:00)
+ve4-9 sam"?" max box
+ve4-1 sam"?" nora.sign
+ve4-7 max.gloves sam
+ve4-2 sam bank money
+ve4-5 nora.mad sam money
+ve4-11 sam.money bank
+ve7-0 thief bike
+ve7-3 thief money sam.sad
+ve7-9 nora.mad lamp thief
+ve7-2 thief sam.sad
+ve7-5 thief.phone nora.sad
+ve7-8 thief box museum
+ve10-3 nora house sam
+ve10-6 max car sam
+ve10-9 webb"…" kid kid
+ve10-1 nora"?" key sam
+ve10-7 nora max.gloves
+ve10-2 max"…" sam book
+ve10-5 max.gift nora
+ve10-8 judge"?" nora thief
+ve10-11 max pizza kid
+fa1-5 nora ok
+fa1-8 max.sad ~trophy
+fa1-6 nora sam table cal(HIER)
+fa1-9 webb box heart
+pp13-4 nora"…" webb cal(MON)
+pp13-7 letter cal(FRI)
+pp13-5 sam"?" nora paper
+pp13-8 sam"?" chair nora
+pp13-11 nora.mad clock(9:20) sam
+fu8-3 sam"…" nora"…"
+fu8-6 nora"?" sam
+fu8-9 nora"?" max.think
+fu8-4 sam.stop house
+fu8-7 nora.sign paper phone
+if4-3 sam.sad^q
+if4-6 sam.sad desk
+if4-9 sam.sad^money
+if4-1 nora^sun desk
+if4-4 sam.sad snow
+if4-7 nora.sad map house
+if4-10 nora.sad water
+if4-5 nora.worry clock(8:55)
+if4-8 max.sad nora.mad desk
+if4-11 max.sad.cast
+mo2-0 nora.mad sam.worry
+mo2-2 nora.mad ~sam ~max
+mo2-6 nora.mad sam box
+mo2-9 nora.sad^lamp
+mo2-1 sam.think ~max train
+mo2-3 sam.sad paper
+mo2-7 sam tree water
+mo2-10 sam.phone nora.sleep
+mo12-4 max"?" sam.stop
+ig12-3 nora desk clock(9:00)
+ig12-6 max"?" sam.sign
+ig12-9 sam nora city sun
+ig12-1 max.sad bed moon
+ig12-4 sam.worry map house
+ig12-7 car sign(PARK) sam.grin
+ig12-10 max.gloves.grin kid kid
+ig12-2 nora.stop sam.money
+ig12-5 sam nora coat money
+pa4-3 building ~money
+pa4-6 max.gloves.grin trophy
+pa4-9 max money
+pa4-4 ~thief ~thief door
+pa4-7 nora map city
+pa4-10 thief judge
+pa4-5 thief box museum
+pa4-8 castle
+pa4-11 paper court
+pa7-6 nora.grin sam house
+pa7-9 sam.money webb house
+pa7-1 judge.point nora"…"
+pa7-7 nora"…" ~desk
+pa7-10 nora"?" sam desk
+wa5-3 sam nora kid kid
+wa5-6 sam.walk nora door
+wa5-9 max nora.worry
+wa5-7 sam.mad bed house
+re8-3 sam nora max
+re8-6 dog bed
+re8-9 sam"?" nora door
+re8-4 train water
+re8-10 house fire
+re8-5 nora sam paper
+re8-8 paper.sign
+re8-11 house sam nora ~money
+co5-6 max.sad moon
+co5-4 nora house ~door
+co5-7 sam max.flat
+co5-5 sam.sad ~pizza table
+co5-8 ~chair ~chair chair sam
+co5-11 nora.flat paper
+no13-3 max.stop thief thief
+no13-6 max.stop phone q
+no13-9 sam nora max trophy
+no13-4 nora book heart
+no13-7 nora.worry book money
+no13-10 sam"?" nora tv
+no13-5 sam mirror shop
+no13-8 sam.sad mirror
+no13-11 sam^q table
+ad18-3 kid box-
+ad18-4 ~nora door sam.sad
+ad18-7 nora.sad^q
+ad18-5 max.sad.cast doctor
+ad18-8 sam nora max
+ad18-11 nora desk cal(MON)
+pr14-3 nora webb desk
+pr14-6 nora"?" sam paper
+pr14-9 nora paper sam max
+pr14-4 max.sad ring rain
+pr14-7 nora.mad sam.mad table
+pr14-10 sam.run clock(9:20)
+pr14-8 ravi desk letter letter
+pr14-11 nora.sad ~paper
+li4-4 thief sam.sleep nora.sleep
+li4-6 phone sam.sleep
+li4-5 nora.think sam"…"
+li4-8 house arrow-up money
+li4-11 money+ money-
+em1-3 nora chair sam
+em1-6 nora.mad
+em1-9 sam.grin mirror
+em1-4 nora money paper
+em1-7 max.stop sam
+em1-10 sam nora paper
+em1-5 nora.grin sam
+em1-8 nora.sad bed
+em1-11 sam.worry table kid
+if7-3 sam nora"…" max
+if7-6 nora.stop paper sam
+if7-9 sam.sad nora.sad ~train
+if7-4 sam ~money paper
+if7-7 nora desk door
+if7-10 phone sam.worry
+if7-2 nora sam.stop court
+if7-5 max trophy nora
+if7-11 house arrow-down money
+mo14-1 judge.point nora
+mo14-4 sam nora max paper
+mo14-7 house money snow
+mo14-10 sam.case desk
+pa9-5 thief ~money sam.sad
+pa9-8 nora sam"…"
+pa9-11 max.grin car+
+re10-7 cal(5) cal(10)
+re10-5 money- money- money+
+re10-8 house car house q
+re10-11 judge sam.flat max.flat
+ad19-3 max.gloves.grin bag
+ad19-9 max.gloves.grin trophy
+ad19-7 max.stop sam
+ad19-10 max"…" sam^q
+ad19-5 nora.grin
+ad19-8 nora.sign paper
+ad19-11 nora sam heart
+li7-3 nora.flat sam.flat paper.sign
+li7-6 sam.stop paper q
+li7-4 car barrier
+li7-10 ~key door
+li7-5 nora money sam
+li7-11 nora money building
+em4-3 nora money ok
+em4-6 paper ~nora ~sam
+em4-9 nora"…" sam
+em4-1 judge nora^q
+em4-4 nora.worry paper
+em4-7 judge sam"…" q
+em4-10 house arrow-down money
+em4-5 max nora"…"
+em4-8 max.sleep doctor
+em4-11 max.sad.gloves cal(MAY)
+dl2-0 nora.sign webb paper.torn
+dl2-3 nora.sign paper paper
+dl2-9 cal(MAY) paper money
+dl2-4 paper paper-
+dl2-7 sam.sad paper.torn ~money
+dl2-10 box sam.grin
+dl2-5 max paper house
+dl2-11 max.money ~key sam.flat
+dl5-3 webb.sign paper
+dl5-6 nora money house
+dl5-9 thief sam.sad judge
+dl5-7 paper money money
+dl5-10 paper.sign ok
+dl5-5 nora.sign letter cal(TODAY)
+dl5-8 letter sam nora max
+dl5-11 nora sam house
+fa3-0 paper cal(30_DAYS) court
+fa3-6 nora money judge
+fa3-9 judge cal(JUNE)
+fa3-1 paper cal(6_YEARS)
+fa3-4 nora.sign paper paper
+fa3-7 nora judge
+fa3-10 max cake()
+fa3-5 sam"…" judge
+fa3-8 nora ~paper judge
+fa3-11 judge book book
+pp3-11 nora.stop water
+pp3-1 nora^q sam^q
+pp3-2 nora"?" max court
+pp3-3 judge.wow paper
+pp3-4 sam.money house key
+pp3-5 nora"?" paper
+pp3-8 nora letter money
+pp3-10 sam nora house
+pp6-4 max.sad.cast bag
+pp6-8 max.run.wow arrow-down
+pp6-3 max"?" sam clock(9:00)
+pp6-6 car sam.wow fire
+pp6-9 sam nora city
+pp6-10 nora sam pizza door
+pn1-3 kid.sad moon
+pn1-6 nora.wow clock(11:00)
+pn1-9 sam nora sun
+pn1-4 nora"?" webb cake()
+pn1-5 max^water
+pn1-8 sam.sleep table
+pn1-11 sam.worry coat sun
+pn4-1 nora desk house
+pn4-3 fire water
+pn4-6 nora webb house cal(SUN)
+pn4-9 bank clock(9:00)
+pn4-4 nora"?" sam.run
+pn4-7 nora"Shh" kid.sleep
+pn4-10 sam car
+pn4-2 max.gloves.grin trophy
+pn4-5 max.gloves clock(6:00)
+pn4-8 max.mad nora.mad house
+pn4-11 sam"?" max.gloves kid
+pn7-9 nora.sad letter q
+pn7-4 train clock(9:15) sam.sad
+pn7-7 nora"?" sam.sleep
+pn7-10 nora.worry judge
+pn7-2 max.stop nora.cup
+pn7-5 max^ring
+pn7-8 max^q nora
+fu2-1 sam book map
+fu2-4 ~nora door
+fu2-7 sam.case plane q
+fu2-3 nora"?" sam
+fu2-9 sam.stop nora.stop paper
+ti1-2 sam chair door
+ti1-6 sam.case bed(hotel) phone
+ti1-9 window sam.case
+ti1-1 nora.sign paper
+ti1-3 letter ~nora
+ti1-4 bank money house
+ti1-8 sam chair nora desk
+ti1-10 sam^nora
+ti1-7 max.sad.cast ring
+ti1-11 max.sleep trophy
+mo5-9 nora"?" sam.sleep
+mo5-7 house(hole) sam"?"
+mo5-10 webb house(hole)
+mo5-2 max.sad bed
+mo5-8 kid tv moon
+mo5-11 sam car car clock(8:00)
+ar1-1 max judge
+ar1-8 webb.sad money
+ar1-11 doctor sam
+ar1-3 nora paper.sign cal(HIER)
+ar1-10 music sam.sad
+ar1-2 sam ~money
+ar1-5 max.run heart
+ar1-9 nora music heart
+no2-3 door nora desk
+no2-6 coat q sam
+no2-9 sam max.gloves
+no2-7 nora house
+no2-5 dog q
+no2-11 kid cake()
+no5-6 chair q max
+no5-10 nora house tree
+no5-7 nora sam q
+no5-5 max nora.point
+no5-8 max.gloves clock(9:00)
+no5-11 case sam.stop
+no8-0 max.flat judge"?"
+no8-3 nora.flat sam
+no8-6 shop sam box
+no8-9 max.grin mountain
+no8-4 sam nora max ok
+no8-7 ~phone nora desk
+no8-10 sam.sad city
+no8-2 box ~key
+no8-8 door sam^q
+no8-11 sam.flat door
+ad2-3 city money money
+ad2-6 building building+
+ad2-8 car car car car
+ad2-11 bus train money
+ad5-3 max.gloves sam.gloves
+ad5-6 max.gloves sam.gloves bag
+ad5-9 max.sad bed clock(3:00)
+ad5-1 nora"Hello" flag
+ad5-7 nora sam.grin
+ad5-10 nora ok
+ad5-2 car sam.wow
+ad5-5 car sign(NO_ENTRY)
+ad5-8 sam nora"…"
+ad5-11 sam.sad pizza
+ad8-6 sam castle book
+ad8-9 max.gloves ring sam.wow
+ad8-1 nora.wow tv
+ad8-4 sam.wow money house
+ad8-7 sam.worry paper
+ad8-10 nora.worry judge
+ad8-2 max.sad bag
+ad8-5 max.sad bag clock(6:00)
+ad8-8 max.sad ~trophy
+ad8-11 nora.mad music
+pr3-3 max.gloves sun
+pr3-6 sam.sad bed moon
+pr3-9 sam nora clock(12:00)
+pr3-4 nora cake() cal(12_JUNE)
+pr3-7 building cal(SUN)
+pr3-10 max.gloves cal(FRI)
+pr3-2 nora sam heart cal(MAY)
+pr3-5 house cal(1890)
+pr3-8 house snow
+pr3-11 sun plane map
+pr6-3 max"?" nora house
+pr6-6 max house moon
+pr6-9 sam nora bed(hotel)
+pr6-7 sam.case plane building
+pr6-10 sam"?" desk map
+pr6-5 nora.wave sam
+pr6-8 sam arrow-up arrow-left
+qu6-0 plane clock(2:00) q
+qu6-3 sam"?" money
+qu6-6 sam clock(0:10)
+qu6-9 sam"?" clock(8:55)
+qu6-1 sam"?" map station
+qu6-4 sam"?" building
+qu6-7 sam"?" tree tree house
+qu6-10 sam"?" max arrow-up
+qu6-2 sam"?" judge cal(MAY)
+qu6-5 sam"?" webb max
+qu6-8 max trophy trophy trophy
+qu6-11 bus clock(0:10) q
+ve2-3 nora.mad music
+ve2-6 nora sam q
+ve2-9 sam phone cal(MON)
+ve2-1 sam house box
+ve2-4 kid book
+ve2-7 nora building map
+ve2-10 sam"?" nora
+ve2-2 nora.point paper sam.sad
+ve2-5 max.run sun
+ve2-8 max.gloves.grin trophy
+li1-3 sam house snow
+li1-6 barrier ravi.hammer
+li1-9 shop.stop cal(SUN)
+li1-7 train ~chair sam
+li1-2 nora.sad bed
+li1-5 nora.sad judge
+li1-8 sam.sad bed music
+li1-11 nora.stop paper
+pp10-3 nora snow umbrella
+pp10-6 sam"?" car flag
+pp10-1 sam.sad music house
+pp10-4 nora"…" sam max webb
+pp10-7 sam.sad max"…"
+pp10-10 nora"?" sam desk moon
+pp10-2 max house
+pp10-5 max.gloves.sad ~trophy
+pp10-8 sam nora clock(9:30) judge
+pp10-11 sam nora pizza
+pn9-1 sam^car
+pn9-7 nora^house
+pn9-10 sam"?" money
+pn9-2 max.gloves^water
+pn9-5 max pizza heart
+pn9-8 nora sam judge
+pn9-11 max^q sam
+if2-1 nora^house money
+if2-2 sam"?" ~desk
+if2-4 sam house(hole) money
+if2-9 sam^map house
+if2-3 max.gloves clock(8:55) bag
+if2-11 sam^plane desk
+mo6-3 clock(9:20) ~sam ~max
+mo6-6 nora.think ~sam
+mo6-9 nora.worry paper
+mo6-1 cloud sam umbrella
+mo6-4 house arrow-down money
+mo6-10 sam.run clock(8:55)
+mo6-8 nora judge
+mo6-11 kid fire
+mo9-3 sam.think^q
+mo9-6 ~train clock(9:30) sam
+mo9-9 nora.worry paper
+mo9-7 sam"Shh" nora
+mo9-10 nora.wow^box
+mo9-5 webb.stop fire
+mo9-8 sam.sad ~box nora.gift
+mo9-11 max.cast gym
+ig5-9 nora sam^map plane
+ig5-1 nora^max
+ig5-4 nora^city
+ig5-7 nora^q paper.sign
+ig5-10 max"?" nora^tree
+ig5-2 max.sad milk clock(3:00)
+ig5-5 max.sad car
+ig5-8 nora paper box q
+ig5-11 nora.mad desk music
+ig8-0 sam.sleep moon
+ig8-6 nora.mad sam
+ig8-9 max.gloves chair
+ig8-5 webb book
+ig8-8 sam tea fire
+ig8-11 ravi chair+ door-
+ar4-0 map flag
+ar4-3 sam^map plane
+ar4-6 map sun lion
+ar4-9 plane clock(9:30)
+ar4-4 max desk map
+ar4-7 map flag flag
+ar4-10 map cal(2004)
+pa8-0 nora house+
+pa8-3 house(hole) rain
+pa8-6 max.sad sam.gloves.grin
+pa8-9 bank building money
+pa8-1 thief door gavel
+pa8-7 fire house
+pa8-10 box sam
+pa8-2 table sam
+pa8-5 sam.run
+pa8-8 dog sam.sad
+pa8-11 book nora
+qu1-0 nora"?" sam^judge
+qu1-2 nora"?" sam^money
+qu1-4 nora"?" sam.stop
+qu1-7 nora"?" sam^station
+qu1-1 nora^q sam
+qu1-3 nora^q judge cal(MON)
+qu1-10 sam"?" map clock(1:00)
+qu7-6 door(5) q nora
+qu7-9 sam nora max q
+qu7-4 nora box q
+qu7-7 nora building q
+qu7-10 sam"?" nora max music
+qu7-8 nora"?" sam.grin
+qu7-11 nora tea sam max
+re3-3 nora max plane
+re3-6 max.gloves.run
+re3-4 sam nora house- ~webb
+re3-10 nora.stop max
+re3-5 sam^desk
+re3-8 nora.grin ok
+re3-11 nora.paper sam
+dr1-3 max.sad"I can't" sam
+dr1-6 max house nora
+dr1-9 clock(11:00) judge sam.sad
+dr1-4 nora.case"Bye!" sam
+dr1-7 nora"I must go" clock(6:00)
+dr1-10 nora.run clock(9:20) sam
+dr1-5 sam.sad"Lost it" ~key
+dr1-11 webb house sign(FOR_SALE)
+co3-3 sam.phone cal(SUN)
+co3-6 bus clock(0:10)
+co3-9 sam.sad lamp nora.mad
+co3-4 nora book moon
+co3-7 sam nora house sun
+co3-10 house rain moon
+co7-6 sam.point paper paper
+co7-9 car car(red)
+co7-1 max.gloves.sad
+co7-7 sam.money max.stop
+co7-5 house house-
+co7-8 house- money
+co7-11 house tree tree
+no10-6 nora"…" clock(2:00)
+no10-9 max.gloves ring
+no10-1 sam^house bed bed bed
+no10-4 kid cake()
+no10-7 kid cake()
+no10-11 max shop
+ad9-3 house money money
+ad9-9 sam.wow money
+ad9-2 house house-
+ad9-8 sam"…" nora"?"
+ad9-5 shop arrow-up money
+ad12-6 nora box q
+ad12-9 building cloud
+ad12-4 sam nora pizza
+ad12-7 max car money
+ad12-10 table chair
+ad12-8 nora mirror heart
+ad12-11 shop pizza
+ad15-3 sam.hammer
+ad15-6 judge.grin music
+ad15-9 nora.stop sam paper
+pr8-1 sam sun case cal(MON)
+pr8-4 shop clock(10:00) moon
+pr8-7 sam nora water map
+pr8-10 cal(MAY) arrow cal(JAN)
+pr8-3 nora paper clock(5:00)
+pr8-6 letter plane city
+pr8-9 nora"?" sam cal(DEMAIN)
+pr8-5 nora.walk sam.sad chair
+pr8-8 nora house clock(12:00)
+pr8-11 sam.sad bed clock(3:00)
+pr11-0 sam.phone nora
+pr11-3 nora.mad sam
+pr11-9 sam^sun
+pr11-1 sam.worry table
+pr11-10 sam book phone
+pr11-2 nora kid- kid-
+pr11-8 max.gloves heart
+pr11-11 doctor max.sad.cast
+ve5-0 moon house
+ve5-3 sam.mad
+ve5-6 nora.run clock(8:55)
+ve5-9 webb.grin doctor
+ve5-1 nora phone sun
+ve5-4 nora.grin desk city
+ve5-7 max.run shop q
+ve5-2 sam"?" nora desk
+ve5-5 sam nora ~train
+ve5-8 sam"?" map plane
+ve5-11 sam house moon
+ve8-3 kid.wave school
+ve8-6 nora.flat sam
+ve8-9 sam nora money hospital
+ve8-4 sun arrow-up
+ve8-7 house building arrow-up money
+ve8-5 money arrow-up court
+ve8-8 sun clock(6:00)
+ve8-11 nora.point sam^money
+li2-0 sam.umbrella nora rain
+li2-3 sam.grin nora.grin rain
+li2-9 max water snow
+li2-4 max.grin trophy bed
+li2-7 max.grin ~trophy
+li2-10 nora.sad ~trophy
+li2-5 nora.sign paper q
+li2-8 nora"…" sam^q
+li2-11 nora.stop sam"…"
+pp11-3 sam"?" nora max house
+pp11-6 nora desk building
+pp11-9 sam.mad max.mad nora.walk
+pp11-1 max.sleep bag
+pp11-4 sam nora car fire
+pp11-7 sam.sad
+pp11-10 max.sad doctor
+pp11-5 sam nora heart
+pp11-8 sam^house
+pp11-11 house(hole) rain
+fu6-6 max desk sun
+fu6-9 sam.think^~letter
+fu6-1 nora.case door clock(8:00)
+fu6-4 nora"?" sam pizza clock(8:00)
+fu6-8 cal(NEXT_WEEK) sam.grin
+fu9-3 shop arrow-up money
+fu9-6 webb.stop money
+fu9-1 judge clock(10:00)
+fu9-4 nora hospital cal(MAY)
+fu9-8 nora"?" max"?" sam"?"
+if5-3 sam.sad nora
+if5-9 nora"?" judge
+if5-1 nora.mad max"Hey!"
+if5-4 webb.mad house music
+if5-7 nora.mad rain
+if5-10 nora.mad letter q
+if5-5 sam.sad nora.sad ~train
+if5-8 sam.sad nora"…"
+if5-11 sam.sad cake(20)
+mo10-3 max.grin nora
+mo10-6 nora.sign paper paper paper
+mo10-9 nora.mad clock(9:20) sam
+mo10-1 sam.sleep sun
+mo10-4 sam door ~key
+mo10-7 sam"?" nora map plane
+mo10-10 nora paper train
+ig10-1 max.sad clock(5:00)
+ig10-4 max.sad school
+ig10-7 max.gloves trophy
+ig10-10 max.grin house
+ig10-5 nora judge
+ig10-8 nora book sam
+ig10-11 judge"…" paper sam
+ar5-6 sam.wow house
+ar5-4 nora music heart
+ar5-7 kid.sad rain
+ar5-10 nora.grin sam.grin
+ar5-5 webb clock(5:00) chair
+ar5-8 sam book castle
+ar5-11 webb trophy
+pa5-3 nora"?" max.sad.cast
+pa5-6 thief.phone sam.sad train
+pa5-9 nora.sad ~money cal(MAY)
+pa5-4 nora kid coat
+pa5-7 nora.mad sam.mad ~heart
+pa5-10 window music
+pa5-2 sam.worry tree tree
+pa5-5 car snow
+pa5-8 thief judge
+pa5-11 thief plane
+wa3-0 webb.stop fire sam
+wa3-3 sam nora clock(9:00) door
+wa3-4 nora"…" sam
+wa3-7 nora sam cal(DEMAIN)
+wa3-10 max nora clock(12:00)
+wa3-6 nora.walk ~car
+wa3-9 sam.flat nora
+re6-1 nora house tree
+re6-4 box q
+re6-10 chair sam.sad
+re6-2 paper.torn nora
+re6-5 nora webb clock(9:20)
+re6-8 paper.sign cal(SUN)
+re6-11 judge heart
+re9-0 max.flat rain fire
+re9-3 max.gloves bag arrow-up
+re9-9 kid.grin cake() tv
+re9-4 nora key q
+re9-7 nora.mad sam"…"
+re9-2 sam.case nora.case map
+re9-5 nora.grin door
+re9-8 max.gloves webb map
+re9-11 nora^money house
+co9-0 !fire !fire webb max
+co9-3 !money !money nora
+co9-6 ~sam ~nora door
+co9-9 max.gloves.grin sam.gloves.grin
+co9-1 !house !house !house
+co9-7 sam^q nora^q max^q
+co9-10 ~box ~box q
+co9-2 nora.flat car(red) car
+co9-8 sam map arrow-left arrow
+co9-11 nora.sad ~umbrella ~umbrella
+no14-0 !table cal(TODAY)
+no14-3 nora"?" paper cal(HIER)
+no14-6 paper money ok
+no14-9 max.gloves cal(FRI)
+no14-4 house money money money
+no14-7 sam nora max desk
+no14-10 sam chair clock(0:05)
+no14-2 max plane sun
+no14-8 car house clock(1:00)
+no14-11 sam.flat clock(0:01) nora
+pr12-3 shop arrow-down
+pr12-6 court paper nora.wow
+pr12-9 sam ~lamp
+pr12-5 sam^q nora paper
+pr12-8 house(hole) rain
+pr12-11 nora"?" sam money
+qu9-0 nora"?" sam pizza
+qu9-3 nora.mad"?" sam paper
+qu9-9 nora.sad"?" sam
+qu9-1 nora"?" sam.grin heart
+qu9-7 nora"?" sam.sad bed
+qu9-10 nora"?" sam.grin.wave
+qu9-2 nora"?" sam ~max door
+qu9-11 nora"?" ~webb house
+li5-0 nora sam chair
+li5-3 judge ok
+li5-6 sam map car
+li5-9 nora"…" sam chair
+li5-4 sam.walk nora.stop
+li5-7 ring snow
+li5-10 sam.phone nora.phone moon
+li5-2 ~nora desk bed
+li5-5 sam ~webb desk
+li5-8 museum cal(MON)
+li5-11 sam car
+em2-3 nora.mad sam"…"
+em2-6 nora^house-
+em2-9 nora max heart
+em2-4 nora sam cal(2015)
+em2-7 nora.mad"?" kid.sad window
+em2-10 nora.wow^lamp
+em2-5 paper.sign nora
+em2-8 sam.stop money
+em2-11 ~sam door q
+if8-0 max.grin nora trophy
+if8-6 nora judge sam door(1)
+if8-9 max sam.sad water
+if8-2 webb.sign paper house(hole)
+if8-5 webb"Shh" sam bed
+if8-8 money clock(NOW) cal(TODAY)
+ig13-0 sam.box paper.sign house
+ig13-6 judge sam.stop money
+ig13-9 sam.sad house sign(SOLD)
+ig13-4 nora map
+ig13-10 max.stop sam
+ig13-11 sam nora pizza table
+wa6-3 nora.grin sam.box
+wa6-6 ~nora ok q
+wa6-9 nora.stop sam.wow max.wow
+wa6-4 judge.mad sam.run clock(9:20)
+wa6-7 sam nora"…"
+wa6-10 ~nora desk max.wow
+co11-1 nora clock(5:00) clock(9:00)
+co11-4 sam.sad ~money ~money
+co11-10 nora.grin arrow-up
+ad20-4 nora judge ok
+ad20-7 nora.stop sam.walk
+ad20-9 nora.worry paper judge
+ad20-5 kid.sleep moon
+ad20-8 nora sam heart
+ad20-11 nora sam"…"
+ad20-1 max.sad ring q
+ad20-6 max.sad.cast hospital
+ad20-10 max.gloves sam.gloves ring
+li8-3 max.gloves^crown
+li8-6 table chair chair ~sam
+li8-9 max.sign nora.sign paper
+li8-4 sam judge
+li8-10 money sam nora
+li8-5 webb.grin trophy
+li8-8 max.grin bed doctor
+li8-11 nora.walk paper judge
+em5-4 house building money
+em5-7 house tree building
+em5-10 house money house-
+dl3-6 money arrow-up q
+dl3-9 nora money paper
+dl3-4 webb paper judge
+dl3-7 paper sam.money
+dl3-2 nora paper judge
+dl3-5 letter cal(14_DAYS)
+dl3-8 paper money
+dl3-11 sam.mad max.mad flag
+dl6-3 nora.mad money judge
+dl6-6 max.point sam.sad court
+dl6-4 nora sam paper.sign cal(FRI)
+dl6-7 sam paper.torn judge
+dl6-10 building money judge
+dl6-2 judge clock(5:00) cal(MAY)
+dl6-5 judge"…" nora
+dl6-8 nora.stop judge paper
+dl6-11 judge max.stop
