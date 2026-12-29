@@ -100,7 +100,7 @@ sens: Ce mot change le sens de la phrase.
 0 She has [just] had a baby. / yet:sens / since:sens = Elle vient d'avoir un bébé. # Le mot qui veut dire « venir de » ~ had @ nora.grin kid heart
 0 He has lived alone [since] his divorce. / for:depart / ago:ago = Il vit seul depuis son divorce. # Une durée ou un point de départ ? ~ his divorce @ ravi.sad house
 0 We've waited [for] an hour. / since:duree / ago:ago = Nous attendons depuis une heure. # Une durée ou un point de départ ? ~ an hour @ sam.sad nora.sad clock(1:00)
-0 Haven't you finished [yet]? / already:yet / ever:sens = Tu n'as pas encore fini ? # « Pas encore », tout à la fin ~ Haven't @ webb.mad"Yet?" sam desk
+0 Haven't you finished [yet]? / since:yet / ever:sens = Tu n'as pas encore fini ? # « Pas encore », tout à la fin ~ Haven't @ webb.mad"Yet?" sam desk
 0 Prices have fallen [since] January. / for:depart / ago:ago = Les prix ont baissé depuis janvier. # Une durée ou un point de départ ? ~ January @ house arrow-down cal(JAN)
 0 I [have already told] you twice. / have told already yet:yet / already have told:place = Je te l'ai déjà dit deux fois. # Où se place « déjà » ? ~ told @ webb.mad sam.worry
 0 Has he [ever] been late? / never:sens / yet:yet = A-t-il déjà été en retard ? # « Déjà », au sens de « une seule fois » ~ Has he @ judge"Ever?" sam clock(9:00)
