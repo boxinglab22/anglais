@@ -1,0 +1,535 @@
+@ig8
+k: too tired to fight, old enough to drive
+F: too + adjectif + to=trop… pour ; adjectif + enough + to=assez… pour
+r: « Trop fatigué *pour* combattre » > En français : trop… pour. > max.sleep ring
+r: *Too* tired *to* fight. > En anglais : too… to, jamais for. > max.sleep ring |w *too|tired|*to|fight
+r: Old *enough to* drive. > Et enough passe derrière l'adjectif. > kid car |w old|*enough|*to|drive
+a: « Pour » + verbe, ici, se dit to : {a}.
+b: Enough se place après l'adjectif, mais avant le nom : {a}.
+c: Pour une personne précise : for + personne + to, {a}.
+d: Trop devant un adjectif : too, donc {a}.
+1: max.sleep ring
+2: kid car
+3: sam.worry box+
+1 I'm too tired [to go] | out. / for go:a / for going:a = Je suis trop fatigué pour sortir.
+2 He's [old enough to] | drive. / enough old to:b / old enough for:a = Il est assez grand pour conduire.
+3 This box is too heavy [for me to] lift. / that I:c / to me to:c = Cette caisse est trop lourde pour que je la soulève.
+1 Max is [too tired to] | fight. / so tired to:d / too tired for:a = Max est trop fatigué pour combattre.
+2 I haven't got [enough money to] buy it. / money enough for:a / enough money for:a = Je n'ai pas assez d'argent pour l'acheter.
+3 It's never too late [to learn]. / for learn:a / of learning:a = Il n'est jamais trop tard pour apprendre.
+1 She was [too angry to] speak. / too much angry to:d / too angry for:a = Elle était trop en colère pour parler.
+2 The flat is [big enough for] a family. / enough big for:b / big enough to:e = L'appartement est assez grand pour une famille.
+e: Un nom suit, pas un verbe : for.
+3 The tea is too hot [to drink]. / for drink:a / for drinking:a = Le thé est trop chaud pour être bu.
+1 You're too young [to retire]. / for retire:a / for retiring:a = Tu es trop jeune pour prendre ta retraite.
+2 Was he [fast enough to] win? / enough fast to:b / fast enough for:a = A-t-il été assez rapide pour gagner ?
+3 The door is too narrow [for the sofa to] pass. / that the sofa:c / to the sofa to:c = La porte est trop étroite pour que le canapé passe.
+i: 1 > kid- car > old enough : il a l'âge de conduire > not old enough : il est trop petit
+q: 0 nora Do you want to go dancing?
+q: 1 webb Is that your son's car?
+
+@ig9
+k: un verbe en position de sujet se met en -ing
+F: Smoking is bad=fumer, c'est mauvais ; Not sleeping=ne pas dormir
+r: « Fumer tue. Boxer demande du courage. » > Un infinitif sujet, en français. > sam fire
+r: *Smoking* kills. *Boxing* takes courage. > En anglais : -ing. > max.gloves |w xBox|*Box-ing|takes courage
+r: *Not sleeping* is bad. > La négation : not devant. Le verbe d'après est au singulier. > sam.sad clock(3:00) |w *Not|sleep-ing|*is|bad
+a: Le verbe est sujet de la phrase : -ing, {a}.
+b: Un sujet en -ing est un singulier : {a}.
+c: La négation du sujet : not + -ing, {a}.
+1: max.gloves bag
+2: sam desk paper
+3: nora.sleep clock(3:00)
+1 [Boxing] takes courage. / Box:a / The box:a = Boxer demande du courage.
+2 [Reading] contracts is boring. / Read:a / For read:a = Lire des contrats, c'est ennuyeux.
+3 [Not sleeping] is bad for you. / Not sleep:c / Don't sleep:c = Ne pas dormir est mauvais pour la santé.
+1 Training twice a day [is] | hard. / are:b / be:b = S'entraîner deux fois par jour est dur.
+2 [Buying] a flat takes months. / Buy:a / Bought:a = Acheter un appartement prend des mois.
+3 [Working] at night made her ill. / Work:a / Worked:a = Travailler la nuit l'a rendue malade.
+1 [Losing] | is | part of the game. / Lose:a / Lost:a = Perdre fait partie du jeu.
+2 [Parking] here costs a fortune. / Park:a / For parking:a = Se garer ici coûte une fortune.
+3 [Not answering] is also an answer. / Not answer:c / Don't answer:c = Ne pas répondre est aussi une réponse.
+1 [Swimming] | is | good | for your back. / Swim:a / The swim:a = Nager est bon pour le dos.
+2 Finding good tenants [isn't] easy. / aren't:b / don't be:b = Trouver de bons locataires n'est pas facile.
+3 [Knowing] the judge doesn't help. / Know:a / Known:a = Connaître le juge n'aide pas.
+i: 3 > max.sleep sun > training is hard : c'est l'entraînement > sleeping is easy : c'est le repos
+q: 1 nora Why are you yawning?
+q: 3 nora You look exhausted, Max.
+
+@ar3
+k: go to work, in hospital, at school : sans the, pour la fonction du lieu
+F: go to school=y aller comme élève ; go to the school=aller au bâtiment
+r: He's *in hospital*. > Il est soigné : le lieu joue son rôle, pas de the. > max.sad.cast hospital |w in|xthe|*hospital
+r: She's at *the hospital*. > Elle rend visite : c'est le bâtiment, the. > nora.gift hospital |w at|*the|hospital
+r: Go to *work*, go to *the office*. > Work, home, school, bed, prison : sans the. Office, bank, cinema : avec. > sam.case desk |w to|*work|to *the|office
+a: Le lieu est pris pour sa fonction : pas de the, {a}.
+b: Ce mot garde toujours son article : {a}.
+c: On parle du bâtiment, pas de sa fonction : the, donc {a}.
+d: Les repas se passent d'article : {a}.
+1: kid school
+2: max.sad.cast hospital
+3: sam.case desk clock(8:30)
+1 The kids go to [school] by bus. / the school:a / a school:a = Les enfants vont à l'école en bus.
+2 Max is in [hospital] | with a broken leg. / an hospital:a / hospitals:a = Max est à l'hôpital avec une jambe cassée.
+3 I go to [work] | at eight. / the work:a / a work:a = Je vais au travail à huit heures.
+1 The plumber is at [the school], fixing the pipes. / school:c / schools:c = Le plombier est à l'école, il répare les tuyaux.
+2 He spent two years in [prison]. / the prison:a / a prison:a = Il a passé deux ans en prison.
+3 She's at [the office] until six. / office:b / offices:b = Elle est au bureau jusqu'à six heures.
+1 Go to [bed], it's late. / the bed:a / a bed:a = Va te coucher, il est tard.
+2 We had [breakfast] | at seven. / the breakfast:d / breakfasts:d = Nous avons pris le petit-déjeuner à sept heures.
+3 I need to go to [the bank]. / bank:b / at bank:b = Il faut que j'aille à la banque.
+1 My daughter wants to go to [university]. / universities:a / an university:a = Ma fille veut aller à l'université.
+2 The company took us to [court]. / the court:a / a court:a = L'entreprise nous a poursuivis en justice.
+3 Let's go to [the cinema] | tonight. / cinema:b / cinemas:b = Allons au cinéma ce soir.
+i: 1 > nora.gift hospital > in hospital : il y est soigné > at the hospital : elle rend visite
+q: 1 nora Why isn't Max here?
+q: 11 sam I'm bored. Any ideas?
+
+@ar4
+k: les pays sans the, sauf pluriels et « royaume, États, république »
+F: France, Italy=sans the ; the UK, the USA=États, royaume, pluriel ; the Alps, the Thames=montagnes, fleuves
+r: *France*, *Japan*. > Un pays : pas d'article. > map flag |w xthe|*France
+r: *The* UK, *the* Netherlands. > Kingdom, States, ou un pluriel : the. > map crown |w *the|UK
+r: *The* Alps, *the* Thames, *the* Atlantic. > Chaînes, fleuves, mers : the. Mais un sommet ou un lac : rien. > mountain mountain |w *the|Alps
+a: Un pays, une ville, un continent : pas d'article, {a}.
+b: Pays au pluriel, royaume ou états : the, donc {a}.
+c: Fleuve, mer ou chaîne de montagnes : the, donc {a}.
+d: Un sommet ou un lac seul : pas d'article, {a}.
+1: sam.case map
+2: crown map flag
+3: mountain mountain sun
+1 [France] | is | bigger | than Italy. / The France:a / A France:a = La France est plus grande que l'Italie.
+2 She lives in [the UK]. / UK:b / an UK:b = Elle vit au Royaume-Uni.
+3 We went skiing in [the Alps]. / Alps:c / Alp:c = Nous sommes allés skier dans les Alpes.
+1 I'd love to visit [Japan]. / the Japan:a / a Japan:a = J'adorerais visiter le Japon.
+2 He works in [the Netherlands]. / Netherlands:b / a Netherlands:b = Il travaille aux Pays-Bas.
+3 [The Thames] flows through London. / Thames:c / A Thames:c = La Tamise traverse Londres.
+1 [Africa] is a huge continent. / The Africa:a / An Africa:a = L'Afrique est un immense continent.
+2 [The United States has] fifty states. / United States has:b / United States have:b = Les États-Unis comptent cinquante États.
+3 They climbed [Mont Blanc] | last summer. / the Mont Blanc:d / a Mont Blanc:d = Ils ont gravi le mont Blanc l'été dernier.
+1 The flight to [Spain] is late. / the Spain:a / a Spain:a = Le vol pour l'Espagne a du retard.
+2 [The Czech Republic] joined the EU in 2004. / Czech Republic:b / A Czech Republic:b = La République tchèque est entrée dans l'UE en 2004.
+3 We | crossed | [the Atlantic] | by boat. / Atlantic:c / an Atlantic:c = Nous avons traversé l'Atlantique en bateau.
+i: 2 > sam.case plane city > the Alps : une chaîne, the > London : une ville, sans the
+q: 3 nora Where would you like to go next year?
+q: 2 max What did you do in February?
+
+@pa1
+k: le « on » français devient un passif anglais : I was asked
+F: be + participe=on m'a… ; I was told=on m'a dit
+r: « On m'a demandé de signer. » > Qui a demandé ? Peu importe. > q paper nora
+r: I *was asked* to sign. > L'anglais met « moi » en sujet : be + participe. > nora.paper |w I|*was asked|to sign
+r: English *is spoken* here. > « On parle anglais ici. » > shop sign(ENGLISH) |w English|*is spoken
+actif: Le sujet subit l'action : be + participe passé, {a}.
+be: Le passif : be bien conjugué, puis le participe passé, {a}.
+1: nora.paper q
+2: webb.gift house
+3: shop sign(ENGLISH) sam
+o: 121131
+1 I [was given] | the wrong key. / gave:actif / was gave:be = On m'a donné la mauvaise clé.
+2 Mrs Webb [was offered] | a million pounds | for her house. / offered:actif / is offer:be = On a offré un million de livres à Mrs Webb pour sa maison.
+3 Dogs [are not allowed] in the shop. / do not allow:actif / are not allow:be = On n'accepte pas les chiens dans le magasin.
+1 She [was asked] a difficult question. / asked:actif / was ask:be = On lui a posé une question difficile.
+3 Smoking [is forbidden] here. / forbids:actif / is forbid:be = On n'a pas le droit de fumer ici.
+2 We [were invited] | to the wedding. / invited:actif / were invite:be = On nous a invités au mariage.
+i: 6 > nora.gift sam > was given : on m'a donné > gave : j'ai donné
+q: 6 webb Why can't you open the door?
+q: 9 max How did the interview go?
+
+@pa2
+k: seul be change de temps, le participe ne bouge pas
+F: is being built=en cours ; has been built=fini ; will be built=futur
+r: The house *is being* built. > En ce moment : is being + participe. > ravi.hammer wall(half) |tl -5-8,n.6
+r: The house *has been* built. > Bilan : has been + participe. > house sign(NEW) |tl .4,~4-7,n.7
+r: The house *will be* built. > Futur : will be + participe. > paper sign(SOON) |tl n.4,.7
+actif: Le sujet subit l'action : il faut be + participe, {a}.
+be: C'est be qui porte le temps, puis le participe passé : {a}.
+date: Le moment est daté et fini : was ou were + participe, {a}.
+1: house cal(1820) |tl .1,n.8
+2: ravi.hammer wall(half) |tl -5-8,n.6
+3: letter nora |tl n.4,.7
+o: 123332
+2 The kitchen [is being painted] this week. / is painting:actif / is being paint:be = On peint la cuisine cette semaine.
+1 The bridge [was destroyed] | in 1944. / destroyed:actif / has been destroyed:date = Le pont a été détruit en 1944.
+3 You [will be paid] | on Friday. / will pay:actif / will be pay:be = Vous serez payés vendredi.
+2 My car [has been stolen]! / has stolen:actif / has been stole:be = On m'a volé ma voiture !
+1 The contract [was signed] yesterday. / signed:actif / has been signed:date = Le contrat a été signé hier.
+3 This form must [be filled] in. / fill:actif / been filled:be = Ce formulaire doit être rempli.
+i: 6 > nora.grin table lamp > is being painted : les travaux sont en cours > has been painted : c'est fini
+q: 6 sam Why are you eating in the garden?
+q: 9 nora What's wrong? Call the police, quickly!
+
+@pa8
+k: by = qui agit ; with = avec quel outil
+F: by Ravi=l'auteur ; with a hammer=l'outil
+r: The door was opened *by* Ravi. > Qui agit ? By. > ravi door(5) |w opened|*by|Ravi
+r: The door was opened *with* a key. > Avec quel outil ? With. > key door(5) |w opened|*with|a key
+r: made *of* wood > La matière : of. > chair |w made|*of|wood
+a: C'est la personne ou la force qui agit : by.
+b: C'est l'outil ou ce qu'on utilise : with.
+c: C'est la matière visible : made of.
+1: ravi door(5)
+2: key door(5)
+3: chair table
+1 The house was designed [by] | my uncle. / with:a / from:a = La maison a été dessinée par mon oncle.
+2 The lock was broken [with] | a hammer. / by:b / of:b = La serrure a été cassée avec un marteau.
+3 This table is made [of] | glass. / by:c / in:c = Cette table est en verre.
+1 The roof was damaged [by] the storm. / with:a / of:a = Le toit a été abîmé par la tempête.
+2 The letter was signed [with] a red pen. / by:b / of:b = La lettre a été signée avec un stylo rouge.
+3 These shoes are made [of] leather. / by:c / to:c = Ces chaussures sont en cuir.
+1 He was knocked out [by] a younger boxer. / from:a / with:a = Il a été mis K.-O. par un boxeur plus jeune.
+2 The room was filled [with] | smoke. / of:b / from:b = La pièce était remplie de fumée.
+3 I was bitten [by] a dog. / from:a / of:a = J'ai été mordu par un chien.
+1 The building was bought [by] | a bank. / of:a / from:a = L'immeuble a été acheté par une banque.
+2 The parcel was opened [with] a knife. / by:b / of:b = Le colis a été ouvert avec un couteau.
+3 It was written [by] Jane Austen. / of:a / from:a = Il a été écrit par Jane Austen.
+i: 1 > ravi.hammer door(5) > with a hammer : l'outil > by Ravi : celui qui agit
+q: 0 webb What a beautiful house!
+q: 1 nora How did they get in?
+
+@wa1
+k: want, expect, ask, tell + personne + to
+F: I want him to come=je veux qu'il vienne ; I told her not to go=je lui ai dit de ne pas y aller
+r: « Je veux *qu'il vienne*. » > En français : que + subjonctif. > nora sam door(1)
+r: I want *him to come*. > En anglais : him + to. Jamais want that. > nora.point sam |w I want|*him|*to come|xthat he comes
+r: I told him *not to* wait. > La négation : not devant to. > nora.stop sam |w told him|*not to|wait
+that: Pas de that après ce verbe : personne + to + verbe, {a}.
+tomanq: Il manque to devant le verbe : {a}.
+1: nora.point sam
+2: webb.point ravi paper
+3: max.gloves kid
+o: 112211
+2 Mrs Webb wants [Ravi to fix] | the roof. / that Ravi fixes:that / Ravi fix:tomanq = Mrs Webb veut que Ravi répare le toit.
+1 I need [you to sign] | this. / that you sign:that / you sign:tomanq = J'ai besoin que tu signes ceci.
+3 My coach taught me [to breathe]. / that I breathe:that / breathe:tomanq = Mon entraîneur m'a appris à respirer.
+1 Ask [her to call] me back. / that she calls:that / her call:tomanq = Demande-lui de me rappeler.
+2 We don't expect [them to agree]. / that they agreed:that / them agree:tomanq = Nous ne nous attendons pas à ce qu'ils acceptent.
+3 I warned you [not to] fight him. / that you not:that / not:tomanq = Je t'avais prévenu de ne pas l'affronter.
+i: 6 > webb.hammer house > wants Ravi to fix it : c'est Ravi qui le fera > wants to fix it : elle le fera elle-même
+q: 7 sam What do you need from me?
+q: 9 sam Nora's asleep. Any message?
+
+@wa2
+k: make et let + personne + verbe nu ; allow + to
+F: make him wait=le faire attendre ; let him go=le laisser partir ; allow him to go=l'autoriser à partir
+r: She made him *wait*. > Faire attendre : make + him + verbe nu. > nora clock(5:00) sam.worry |w make|him|*wait|xto wait
+r: Let him *go*. > Laisser partir : let + him + verbe nu. > max.stop sam.walk |w let|him|*go
+r: Allow him *to go*. > Attention : allow, force, get demandent to. > judge sam |w allow|him|*to go
+totrop: Après make ou let, le verbe reste nu, sans to : {a}.
+that: Pas de that : make ou let + personne + verbe nu, {a}.
+tomanq: Allow, force et get demandent to : {a}.
+1: nora clock(5:00) sam.worry
+2: kid.sad tv
+3: judge sam
+o: 112131
+2 Onions make [me cry]. / me to cry:totrop / that I cry:that = Les oignons me font pleurer.
+1 My coach makes [us run] | every morning. / us to run:totrop / that we run:that = Mon entraîneur nous fait courir tous les matins.
+3 The judge let [him speak]. / him to speak:totrop / that he speaks:that = Le juge l'a laissé parler.
+2 Let [the baby sleep]. / the baby to sleep:totrop / that the baby sleeps:that = Laisse dormir le bébé.
+3 They forced [her to sell]. / her sell:tomanq / that she sells:that = Ils l'ont forcée à vendre.
+1 That song makes [me think] of you. / me to think:totrop / that I think:that = Cette chanson me fait penser à toi.
+i: 6 > kid.grin tv > make me cry : ça me fait pleurer > make me laugh : ça me fait rire
+q: 7 nora Why are you so fit?
+q: 9 sam Shall I wake him up?
+
+@qu1
+k: une question glissée dans une phrase reprend l'ordre normal
+F: Where does he live?=question directe ; Do you know where he lives?=question dans la question
+r: Where *does he live*? > Question directe : does passe devant. > nora"?" house |w where|*does he|live
+r: Do you know where *he lives*? > Dans une autre question : ordre normal, sans does. > nora"?" sam^house |w do you know|where|*he lives
+r: I don't know if he*'s* here. > Sans mot interrogatif : if. > nora.think door(1) |w I don't know|*if|he's here
+inv: La question est déjà dans une phrase : ordre normal, sans do ni inversion, {a}.
+aux: Une question directe a besoin de do ou does : {a}.
+ordre: Dans une question directe, do ou does passe devant le sujet : {a}.
+1: nora"?" sam^house
+2: sam"?" clock(7:00)
+3: max.think^q
+o: 121211
+2 Do you know what time [it is]? / is it:inv / does it be:inv = Sais-tu quelle heure il est ?
+1 Can you tell me where [the station is]? / is the station:inv / does the station be:inv = Pouvez-vous me dire où est la gare ?
+3 I can't remember | where | [I put] | my keys. / did I put:inv / put I:inv = Je ne me rappelle plus où j'ai mis mes clés.
+1 Do you know [if] she signed? / that:inv2 / did if:inv2 = Sais-tu si elle a signé ?
+inv2: « Si » dans une question rapportée : if tout seul.
+2 I'd like to know | how long | [it | takes]. / does it take:inv / takes it:inv = J'aimerais savoir combien de temps ça prend.
+3 Tell me what [happened]. / did happen:inv / happened it:inv = Dis-moi ce qui s'est passé.
+i: 7 > sam.point station > where the station is : il cherche la gare > there's the station : il l'a trouvée
+q: 6 max Hurry up, we're late!
+q: 8 nora Why are you still outside?
+
+@qu2
+k: la petite question reprend l'auxiliaire, à l'envers
+F: You signed, didn't you?=phrase positive, reprise négative ; She isn't here, is she?=phrase négative, reprise positive
+r: Nice day, *isn't it*? > « N'est-ce pas ? » change à chaque phrase. > nora sam sun
+r: You *signed*, *didn't you*? > Phrase positive : reprise négative, même temps. > nora paper sam |w signed +|*didn't you −
+r: She *isn't* here, *is she*? > Phrase négative : reprise positive. > ~nora desk |w isn't −|*is she +
+aux: On reprend l'auxiliaire et le sujet de la phrase, au signe opposé : {a}.
+1: nora sam sun
+2: nora paper sam
+3: ~nora desk sam
+o: 232123
+1 It's cold today, [isn't it]? / don't it:aux / doesn't it:aux = Il fait froid aujourd'hui, n'est-ce pas ?
+2 You'll call me, [won't you]? / isn't it:aux / don't you:aux = Tu m'appelleras, n'est-ce pas ?
+3 He | can't swim, | [can | he]? / can't he:aux / does he:aux = Il ne sait pas nager, hein ?
+1 They were late, [weren't they]? / didn't they:aux / isn't it:aux = Ils étaient en retard, non ?
+2 She | lives here, | [doesn't | she]? / isn't she:aux / isn't it:aux = Elle habite ici, n'est-ce pas ?
+3 You haven't paid, [have you]? / haven't you:aux / did you:aux = Tu n'as pas payé, si ?
+i: 6 > sam.grin sun max > it's cold, isn't it? : il fait froid > it's hot, isn't it? : il fait chaud
+q: 6 webb Put your coat on, dear.
+q: 7 nora I'll let you know tonight.
+
+@qu3
+k: so + auxiliaire + moi = moi aussi ; neither + auxiliaire + moi = moi non plus
+F: So do I=moi aussi ; Neither do I=moi non plus
+r: “I'm tired.” “*So am I*.” > « Moi aussi » : so + le même auxiliaire + I. > sam.sleep max.sleep |w *so|am|I
+r: “I can't swim.” “*Neither can I*.” > « Moi non plus » : neither. > sam.sad max.sad |w *neither|can|I
+r: “I live here.” “*So do I*.” > Pas d'auxiliaire ? On prend do. > sam nora house |w *so|do|I
+sens: Accord avec une phrase négative : neither. Avec une phrase positive : so. Donc {a}.
+aux: On reprend l'auxiliaire de la première phrase : {a}.
+1: sam max
+2: sam.sad max.sad water
+3: nora webb house
+o: 121321
+1 “I love this gym.” “[So do I].” / So am I:aux / Neither do I:sens = « J'adore cette salle. » « Moi aussi. »
+2 “I wasn't ready.” “[Neither was I].” / Neither did I:aux / So was I:sens = « Je n'étais pas prêt. » « Moi non plus. »
+3 My sister | is a lawyer, | and | [so | is | my brother]. / so does my brother:aux / neither is my brother:sens = Ma sœur est avocate, et mon frère aussi.
+1 “I trained yesterday.” “[So did I].” / So do I:aux / Neither did I:sens = « Je me suis entraîné hier. » « Moi aussi. »
+2 He | doesn't eat meat, | and | [neither | does | she]. / so does she:sens / neither is she:aux = Il ne mange pas de viande, et elle non plus.
+3 “I'd like a bigger house.” “[So would I].” / So do I:aux / So had I:aux = « J'aimerais une maison plus grande. » « Moi aussi. »
+i: 7 > sam.sad max.grin > neither was I : ils étaient deux à ne pas être prêts > I was : lui, il l'était
+q: 6 nora I love this gym.
+q: 7 nora I wasn't ready.
+
+@qu7
+k: who ou what sujet : pas de do, does, did
+F: Who called?=qui a appelé ? ; Who did you call?=qui as-tu appelé ?
+r: *Who called?* > Who fait l'action : ordre normal, pas de did. > q phone nora |w *who|called|you
+r: Who *did you* call? > Who subit l'action : did revient. > nora.phone q |w who|*did you|call
+r: What *happened*? > What sujet : pareil. > nora.wow letter |w *what|happened|xdid happen
+a: Who ou what est le sujet : pas d'auxiliaire, {a}.
+b: Who ou what est le complément : il faut do, does ou did, {a}.
+c: Who et what sujets se conjuguent au singulier : {a}.
+1: q phone nora
+2: nora.phone q
+3: nora.wow letter
+1 [Who called] | you | last night? / Who did call:a / Who did called:a = Qui t'a appelé hier soir ?
+2 [Who did you call] | last night? / Who you called:b / Who did you called:b = Qui as-tu appelé hier soir ?
+3 [What happened]? / What did happen:a / What did happened:a = Que s'est-il passé ?
+1 Who [lives] | next door? / does live:a / live:c = Qui habite à côté ?
+2 What [did she buy]? / she bought:b / bought she:b = Qu'a-t-elle acheté ?
+3 Which boxer [won]? / did win:a / did won:a = Quel boxeur a gagné ?
+1 Who [knows] the code? / does know:a / know:c = Qui connaît le code ?
+2 Who [does she work] for? / she works:b / works she:b = Pour qui travaille-t-elle ?
+3 What [makes] | you | laugh? / does make:a / make:c = Qu'est-ce qui te fait rire ?
+1 How many people [came]? / did come:a / did came:a = Combien de personnes sont venues ?
+2 Who [did you meet] at the party? / you met:b / met you:b2 = Qui as-tu rencontré à la fête ?
+b2: « Who met you » voudrait dire « qui t'a rencontré ». Ici : {a}.
+3 Who [wants] some tea? / does want:a / want:c = Qui veut du thé ?
+i: 0 > nora.phone max > who called you : quelqu'un t'a appelée > who did you call : c'est toi qui as appelé
+q: 0 nora My phone rang at three in the morning.
+q: 5 nora I missed the end of the fight.
+
+@re1
+k: who pour une personne, which pour une chose, that pour les deux
+F: the man who called=personne ; the key which opens=chose ; that=les deux
+r: The man *who* lives here. > Une personne : who. > max house |w the man|*who|lives here
+r: The key *which* opens the door. > Une chose : which. « Qui » n'est pas toujours who ! > key door(9) |w the key|*which|xwho|opens
+r: *That* marche pour les deux. > À l'oral, that remplace souvent who et which. > max key |w the man *that|the key *that
+a: C'est une chose ou un animal : which ou that, pas who.
+b: C'est une personne : who ou that, pas which.
+c: Le pronom est déjà sujet : pas de he, she ou it en plus.
+d: What ne relie jamais un nom à une phrase : {a}.
+1: max house nora
+2: key door(9)
+3: letter nora paper
+1 The man [who lives] | next door | is a judge. / which lives:b / who he lives:c = L'homme qui habite à côté est juge.
+2 Where's the key [which opens] this door? / who opens:a / which it opens:c = Où est la clé qui ouvre cette porte ?
+3 The letter [that] arrived today is for you. / who:a / what:d = La lettre qui est arrivée aujourd'hui est pour toi.
+1 She's the lawyer [who] | helped | me. / which:b / what:d = C'est l'avocate qui m'a aidé.
+2 I want a car [that doesn't] | break down. / who doesn't:a / that it doesn't:c = Je veux une voiture qui ne tombe pas en panne.
+3 The email [which] caused the problem was deleted. / who:a / what:d = Le mail qui a causé le problème a été supprimé.
+1 People [who] shout are rarely right. / which:b / what:d = Les gens qui crient ont rarement raison.
+2 It's a machine [that makes] coffee. / who makes:a / what makes:d = C'est une machine qui fait du café.
+3 The clause [which] protects you is here. / who:a / whose:e = La clause qui vous protège est ici.
+e: Whose veut dire « dont le ». Ici, « qui » : which.
+1 The coach [who trained] him is ninety. / which trained:b / who he trained:c = L'entraîneur qui l'a formé a quatre-vingt-dix ans.
+2 The house [that burned] down was empty. / who burned:a / that it burned:c = La maison qui a brûlé était vide.
+3 Everything [that] matters is in the contract. / who:a / what:d = Tout ce qui compte est dans le contrat.
+i: 0 > dog house > the man who : une personne > the dog which : un animal
+q: 0 nora Who's that man in a black robe?
+q: 4 ravi What are you looking for?
+
+@re2
+k: « que » complément peut disparaître : the man I met
+F: the man I met=l'homme que j'ai rencontré ; the man who called=« qui » reste toujours
+r: L'homme *que* j'ai rencontré. > En français, « que » est obligatoire. > nora max
+r: The man (*that*) I met. > En anglais, il disparaît souvent. > nora max |w the man|~that|*I met
+r: The man *who* met me. > Mais « qui », sujet, reste toujours. > max nora |w the man|*who|met me
+a: Pas de pronom de rappel : le complément est déjà dit, {a}.
+b: Le pronom est sujet du verbe : il ne peut pas disparaître, {a}.
+c: What ne suit pas un nom : that, ou rien. Donc {a}.
+1: nora max |tl .2,n.8
+2: sam paper car
+3: webb house
+1 The man [I met] yesterday was a boxer. / I met him:a / what I met:c = L'homme que j'ai rencontré hier était boxeur.
+2 The car [he bought] | is | too small. / he bought it:a / what he bought:c = La voiture qu'il a achetée est trop petite.
+3 The flat [we visited] | was | freezing. / we visited it:a / what we visited:c = L'appartement que nous avons visité était glacial.
+1 The woman [who called] you is my sister. / called:b / who she called:a2 = La femme qui t'a appelé est ma sœur.
+a2: Who est déjà le sujet : pas de she en plus.
+2 Is this the contract [you signed]? / you signed it:a / what you signed:c = Est-ce le contrat que tu as signé ?
+3 It's the best house [I've seen]. / I've seen it:a / what I've seen:c = C'est la meilleure maison que j'aie vue.
+1 The people [who live] here are kind. / live:b / which live:a5 = Les gens qui habitent ici sont gentils.
+a5: Des personnes : who, pas which.
+2 I lost the keys [you gave me]. / you gave them me:a / what you gave me:c = J'ai perdu les clés que tu m'avais données.
+3 The price [they're asking] is crazy. / they're asking it:a / what they're asking:c = Le prix qu'ils demandent est délirant.
+1 That's the boxer [who beat] Max. / beat:b / what beat:c = C'est le boxeur qui a battu Max.
+2 Everything [he said] | was | true. / he said it:a / what he said:c = Tout ce qu'il a dit était vrai.
+3 The house [that has] a red door is ours. / has:b / that it has:a4 = La maison qui a une porte rouge est la nôtre.
+a4: That est déjà le sujet : pas de it en plus.
+i: 0 > max nora.phone > the man I met : je l'ai rencontré > the man who called : c'est lui qui a appelé
+q: 3 nora Who was that on the phone?
+q: 7 webb Why are you standing in the garden?
+
+@re3
+k: whose + nom sans article = dont le
+F: whose roof leaks=dont le toit fuit ; the book I told you about=dont je t'ai parlé
+r: The man *whose* car was stolen. > Sa voiture : whose, collé au nom, sans the. > sam.sad ~car |w the man|*whose|car
+r: A house *whose* roof leaks. > Pour les choses aussi. > house rain |w a house|*whose|xthe|roof
+r: The book I told you *about*. > « Dont je t'ai parlé » : pas whose, mais la préposition à la fin. > nora book sam |w told you|*about
+a: « Dont le, dont la » : whose + nom, {a}.
+b: Pas d'article après whose : {a}.
+c: Who's veut dire who is. « Dont le » : whose.
+d: « Dont » lié à un verbe : la préposition va à la fin, {a}.
+1: sam.sad ~car
+2: house rain
+3: nora book sam
+1 The man [whose car] was stolen is here. / who his car:a / whose the car:b = L'homme dont la voiture a été volée est là.
+2 It's a house [whose roof] | leaks. / which the roof:a / whose the roof:b = C'est une maison dont le toit fuit.
+3 This is the book [I told you about]. / whose I told you:d / I told you:d = C'est le livre dont je t'ai parlé.
+1 I know a girl [whose father] | is | a pilot. / who the father:a / who's father:c = Je connais une fille dont le père est pilote.
+2 They bought a flat [whose owner] had died. / which the owner:a / whose the owner:b = Ils ont acheté un appartement dont le propriétaire était mort.
+3 That's the job [I dreamed of]. / whose I dreamed:d / I dreamed:d = C'est le travail dont je rêvais.
+1 Max is a boxer [whose hands] are fast. / who his hands:a / whose the hands:b = Max est un boxeur dont les mains sont rapides.
+2 A tenant [whose lease] ends must leave. / which lease:a / who's lease:c = Un locataire dont le bail se termine doit partir.
+3 It's a decision [I'm proud of]. / whose I'm proud:d / I'm proud:d = C'est une décision dont je suis fier.
+1 The woman [whose dog] bit me is a lawyer. / who the dog:a / whose the dog:b = La femme dont le chien m'a mordu est avocate.
+2 We have a client [whose name] I can't say. / who the name:a / whose the name:b = Nous avons un client dont je ne peux pas dire le nom.
+3 Here are the papers [you need]. / whose you need:e / you need of:e = Voici les papiers dont tu as besoin.
+e: Need prend un complément direct : the papers you need.
+i: 1 > house sun > whose roof leaks : son toit fuit > whose roof is fine : son toit va bien
+q: 0 nora Who's waiting in your office?
+q: 2 sam What are you reading?
+
+@re4
+k: what = ce que ; which = ce qui reprend toute la phrase
+F: what I want=ce que je veux ; …, which is a pity=ce qui est dommage
+r: *What* I want is time. > « Ce que je veux » : what. > nora^clock(1:00) |w *what|I want|xthat what
+r: He lost, *which* is sad. > « Ce qui est triste » reprend toute la phrase : virgule + which. > max.sad sam.sad |w he lost ,|*which|is sad
+r: *Everything* I want. > « Tout ce que » : everything, sans what. > nora^car |w *everything|xwhat|I want
+a: « Ce que, ce qui » annonce la suite : what tout seul, {a}.
+b: « Ce qui » reprend la phrase d'avant, après une virgule : which.
+c: « Tout ce que » : everything that, ou everything seul. Donc {a}.
+1: nora^clock(1:00)
+2: max.sad sam.sad
+3: nora^car
+1 [What] | I need | is | a holiday. / That:a / Which:a = Ce qu'il me faut, ce sont des vacances.
+2 He lost the fight, [which] surprised us. / what:b / that:b = Il a perdu le combat, ce qui nous a surpris.
+3 She has [everything she] wants. / all what she:c / everything what she:c = Elle a tout ce qu'elle veut.
+1 I don't understand [what] you mean. / that what:a / which:a = Je ne comprends pas ce que tu veux dire.
+2 They refused to pay, [which] is illegal. / what:b / that:b = Ils ont refusé de payer, ce qui est illégal.
+3 [All] | he said | was | a lie. / All what:c / What all:c = Tout ce qu'il a dit était un mensonge.
+1 [What] happened next was worse. / That:a / Which:a = Ce qui s'est passé ensuite était pire.
+2 She arrived late, [which] annoyed the judge. / what:b / that:b = Elle est arrivée en retard, ce qui a agacé le juge.
+3 Take [everything] you need. / all what:c / everything what:c = Prends tout ce dont tu as besoin.
+1 Show me [what] you bought. / which:a / that:a = Montre-moi ce que tu as acheté.
+2 He sold the flat, [which] was a mistake. / what:b / it:b = Il a vendu l'appartement, ce qui était une erreur.
+3 That's [all] I know. / all what:c / what all:c = C'est tout ce que je sais.
+i: 1 > max.grin trophy > which surprised us : sa défaite nous a surpris > ici, il a gagné
+q: 0 max You look tired, Nora.
+q: 11 nora Is there anything else you can tell the police?
+
+@re5
+k: the day when, the place where, the reason why
+F: the day when=le jour où ; the place where=l'endroit où ; the reason why=la raison pour laquelle
+r: The house *where* I grew up. > « Où » pour un lieu : where. > sam house |w the house|*where|I grew up
+r: The day *when* we met. > « Où » pour un moment : when, pas where. > nora sam cal(9_MAY) |w the day|*when|xwhere|we met
+r: The reason *why* he left. > La raison : why, ou rien. > q door(1) |w the reason|*why|he left
+a: C'est un moment, pas un lieu : when, that ou rien. Donc {a}.
+b: C'est un lieu : where.
+c: C'est une raison : why, that ou rien. Donc {a}.
+1: sam house tree
+2: nora sam cal(9_MAY)
+3: q door(1)
+2 I remember the day [when] we met. / where:a / which:a = Je me souviens du jour où nous nous sommes rencontrés.
+1 This is the house [where] | I grew up. / when:b / which:b = C'est la maison où j'ai grandi.
+3 Tell me the reason [why] | you're angry. / which:c / for what:c = Dis-moi la raison pour laquelle tu es en colère.
+2 2020 was the year [when] everything changed. / where:a / which:a = 2020 est l'année où tout a changé.
+1 Is there a shop [where] I can buy milk? / which:b / when:b = Y a-t-il un magasin où je peux acheter du lait ?
+3 There's no reason [why] we should pay. / which:c / because:c = Il n'y a aucune raison que nous payions.
+2 Call me the moment [he arrives]. / where he arrives:a / he will arrive:d = Appelle-moi au moment où il arrive.
+d: Mot de temps : pas de will derrière.
+1 The gym [where] he trains is closed. / when:b / which:b = La salle où il s'entraîne est fermée.
+3 That's [why] I called you. / the why:c / for what:c = C'est pour ça que je t'ai appelé.
+2 Sunday is the day [when] I rest. / where:a / which:a = Le dimanche est le jour où je me repose.
+1 I know a place [where] we can talk. / which:b / when:b = Je connais un endroit où nous pouvons parler.
+3 The reason [he resigned] is unclear. / because he resigned:c / for he resigned:c = La raison de sa démission n'est pas claire.
+i: 1 > nora sam cal(9_MAY) > where I grew up : un lieu > when we met : un moment
+q: 1 nora Why did you bring me here?
+q: 6 nora I'm waiting for the notary.
+
+@dr1
+k: au passé, les paroles rapportées reculent d'un temps
+F: “I'm tired”=paroles directes ; he said he was tired=paroles rapportées
+r: “I*'m* tired.” > Les mots exacts. > max.sleep"I'm tired"
+r: He said he *was* tired. > Rapportés plus tard : am devient was. > sam"…" nora |w am|= was|will|= would
+r: “I *lost*” : he said he *had lost*. > Prétérit et bilan deviennent had + participe. > sam"…" nora |w lost|= had lost
+a: He said est au passé : le verbe recule d'un temps, {a}.
+b: Les pronoms changent aussi : on ne garde pas « I » de l'autre. Donc {a}.
+c: Say ne prend pas la personne directement ; tell, si : {a}.
+1: max.sleep"I'm tired" nora
+2: nora"I'll call" sam
+3: webb"I paid" judge
+1 “I'm tired.” | He said | he | [was] | tired. / has been:a / will be:a = « Je suis fatigué. » Il a dit qu'il était fatigué.
+2 “I'll call.” | She said | she | [would | call]. / would called:a / has called:a = « J'appellerai. » Elle a dit qu'elle appellerait.
+3 “I paid.” She said she [had paid]. / has pay:a / would pay:a = « J'ai payé. » Elle a dit qu'elle avait payé.
+1 “I can't come.” He said he [couldn't come]. / can't came:a / wouldn't come:a = « Je ne peux pas venir. » Il a dit qu'il ne pouvait pas venir.
+2 “I'm leaving.” She told me [she was leaving]. / I was leaving:b / she has left:a = « Je pars. » Elle m'a dit qu'elle partait.
+3 “I've lost it.” He said he [had lost it]. / has lose it:a / would lose it:a = « Je l'ai perdu. » Il a dit qu'il l'avait perdu.
+1 “I live here.” He said he [lived there]. / has lived here:a / would live there:a = « J'habite ici. » Il a dit qu'il habitait là.
+2 “I must go.” She said she [had to go]. / must to go:a / musted go:a = « Je dois partir. » Elle a dit qu'elle devait partir.
+3 “My lawyer called.” He said [his lawyer] had called. / my lawyer:b / me lawyer:b = « Mon avocat a appelé. » Il a dit que son avocat avait appelé.
+1 “It's too late.” They [told me] it was too late. / said me:c / told to me:c = « C'est trop tard. » Ils m'ont dit que c'était trop tard.
+2 “I may be late.” She said she [might be] late. / may was:a / might been:a = « Je serai peut-être en retard. » Elle a dit qu'elle serait peut-être en retard.
+3 “We're selling.” They said they [were selling]. / have sold:a / we are selling:b = « Nous vendons. » Ils ont dit qu'ils vendaient.
+i: 0 > max.grin"I'm fine" nora > said he was tired : il était fatigué > said he was fine : il allait bien
+q: 1 max Any news from Nora?
+q: 9 nora Did you ask for more time?
+
+@dr2
+k: question rapportée : if ou le mot interrogatif, puis l'ordre normal
+F: He asked if I was ready=si j'étais prêt ; She asked where I lived=où j'habitais
+r: “*Are you* ready?” > Question directe : verbe devant. > max"Ready?" sam
+r: He asked *if I was* ready. > Rapportée : if, ordre normal, un temps en arrière. > sam"…" nora |w he asked|*if|I was|ready
+r: She asked *where I lived*. > Avec where, when, why : pareil, sans did. > webb"Where?" sam |w asked|*where|I lived
+a: Dans une question rapportée, le sujet repasse devant le verbe : {a}.
+b: « Si » se dit if, et pas that : {a}.
+c: Pas de do ni de did dans une question rapportée : {a}.
+d: Ask prend la personne directement, sans to : {a}.
+1: max"Ready?" sam
+2: webb"Where?" sam
+3: judge"Why?" nora
+1 He asked | if | [I | was] | ready. / was I:a / did I be:c = Il a demandé si j'étais prêt.
+2 She asked | me | where | [I | lived]. / did I live:c / lived I:a = Elle m'a demandé où j'habitais.
+3 The judge asked why [he had left]. / had he left:a / did he left:c = Le juge a demandé pourquoi il était parti.
+1 She asked [if] we had a pen. / that:b / do:b = Elle a demandé si nous avions un stylo.
+2 They asked me how old [I was]. / was I:a / did I be:c = Ils m'ont demandé mon âge.
+3 He asked what [the problem was]. / was the problem:a / did the problem be:c = Il a demandé quel était le problème.
+1 I asked her if [she wanted] tea. / did she want:c / wanted she:a = Je lui ai demandé si elle voulait du thé.
+2 He [asked me] when the train left. / asked to me:d / asked at me:d = Il m'a demandé quand partait le train.
+3 She asked who [had signed]. / did sign:c / had sign:e = Elle a demandé qui avait signé.
+e: Après had, le participe : signed.
+1 They wanted to know [if I could] come. / could I:a / that I could:b = Ils voulaient savoir si je pouvais venir.
+2 I asked where [the toilet was]. / was the toilet:a / did the toilet be:c = J'ai demandé où étaient les toilettes.
+3 He asked how much [it cost]. / did it cost:c / costed it:a = Il a demandé combien ça coûtait.
+i: 0 > max"Hungry?" sam > asked if I was ready : prêt ? > asked if I was hungry : faim ?
+q: 0 nora What did the referee say to you?
+q: 1 nora What did the police officer want to know?

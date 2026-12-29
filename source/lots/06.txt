@@ -1,0 +1,607 @@
+@co2
+k: few = peu, a few = quelques ; most tenants, sans the
+F: a few, a little=un peu, quelques ; few, little=presque pas ; most=la plupart des
+r: *A few* friends. > Quelques-uns, c'est déjà bien : a few. > sam.grin max nora |b 4=a few
+r: *Few* friends. > Presque pas, c'est dommage : few. > sam.sad max- |b 1=few
+r: *Most* tenants pay. > « La plupart des » : most, sans the ni of. > max nora sam |w xthe|*most|xof|tenants
+much: On compte les choses : few, many. On ne compte pas l'eau ou le temps : little, much. Donc {a}.
+afew: A few et a little sont positifs, « quelques, un peu ». Sans a : « presque pas ». Donc {a}.
+most: Most + pluriel, every + singulier, neither pour deux : {a}.
+1: sam.grin max nora |b 4
+2: sam.sad max- |b 1
+3: max nora sam webb |b 8
+o: 122323
+3 [Most people] agree with you. / The most people:most / Most of people:most = La plupart des gens sont d'accord avec toi.
+1 I speak [a little] Spanish. / a few:much / few:much = Je parle un peu espagnol.
+2 He has very [few] | friends | here. / little:much / a few:afew = Il a très peu d'amis ici.
+1 Stay [a few] | more days! / a little:much / few:afew = Reste encore quelques jours !
+2 There's [little] hope left. / few:much / a few:much = Il reste peu d'espoir.
+3 [Most of] my clients live in Leeds. / The most of:most / Most:most2 = La plupart de mes clients habitent à Leeds.
+most2: Devant my, the, these : most of.
+i: 8 > sam.grin max nora webb |b 8 > very few friends : presque personne > many friends : il est très entouré
+q: 7 max Can you speak Spanish?
+q: 8 webb Why does Sam look so lonely?
+
+@co3
+k: every day = tous les jours ; all day = toute la journée
+F: every + singulier=tous les ; all day, the whole day=toute la journée ; each=chacun, un par un
+r: *Every* day. > Tous les jours, un par un : every + singulier. > cal(MON) cal(TUE) cal(WED) |w *every|day|xdays
+r: *All* day, the *whole* day. > La journée entière. > sun clock(9:00) clock(9:00) |w *all|day|=|the *whole|day
+r: *All* the tenants. > Tout le groupe : all + pluriel. > max nora sam |w *all|the tenants
+a: Every et each sont suivis du singulier : {a}.
+b: Une période entière : all day ou the whole day.
+c: Chaque fois que ça se répète : every.
+d: Tout le groupe : all + pluriel, {a}.
+1: cal(MON) cal(TUE) cal(WED)
+2: sun clock(9:00) nora desk
+3: max nora sam
+1 I train [every day]. / every days:a / all the day:c = Je m'entraîne tous les jours.
+2 She worked [all day] | yesterday. / every day:b / all days:b = Elle a travaillé toute la journée hier.
+3 [All the tenants] | have | a key. / All tenant:d / Every tenants:a = Tous les locataires ont une clé.
+1 He calls me [every] | Sunday. / all the:c / the whole:c = Il m'appelle tous les dimanches.
+2 I read [the whole book] in one evening. / the all book:e / whole the book:e = J'ai lu tout le livre en une soirée.
+e: L'ordre : all the book, ou the whole book.
+3 [Every room] has a window. / Every rooms:a / All room:d = Chaque pièce a une fenêtre.
+1 The bus comes [every ten minutes]. / all the ten minutes:c / all ten minutes:c = Le bus passe toutes les dix minutes.
+2 We stayed there [the whole summer]. / whole the summer:e / the summer whole:e = Nous sommes restés là-bas tout l'été.
+3 [Each of us] has a job to do. / Each us:g / Every of us:g = Chacun de nous a une tâche à accomplir.
+g: Devant us, you, them : each of. Every of n'existe pas.
+1 [Every time] | he comes, | he breaks | something. / All the times:c / Every times:a = Chaque fois qu'il vient, il casse quelque chose.
+2 It rained [all night]. / every nights:b / all the nights:b = Il a plu toute la nuit.
+3 [Everyone is] ready. / Everyone are:h / All the world is:h = Tout le monde est prêt.
+h: « Tout le monde » : everyone, avec un verbe au singulier.
+i: 1 > nora.sleep sun > all day : la journée entière > ici, elle se repose toute la journée
+q: 0 webb You're in great shape!
+q: 1 sam Why is Nora so tired?
+
+@co4
+k: both = les deux ; either = l'un ou l'autre
+F: both + pluriel=tous les deux ; either + singulier=n'importe lequel des deux
+r: *Both* doors are open. > Les deux : both + pluriel, sans the devant. > door(1) door(2) ok ok |w xthe|*both|doors
+r: *Either* door is fine. > L'une ou l'autre, au choix : either + singulier. > door(1) q door(2) |w *either|door
+r: *Both* you *and* me; *either* now *or* never. > Et pour relier deux choses. > max nora |w *both … and|*either … or
+a: Les deux ensemble : both + pluriel, {a}.
+b: L'un ou l'autre, au choix : either, {a}.
+c: Pas de the devant both : {a}.
+d: Either est suivi d'un singulier : {a}.
+e: Both marche avec and, either marche avec or : {a}.
+1: door(1) door(2)
+2: max nora
+3: train bus q
+2 [Both my brothers] are lawyers. / The both my brothers:c / My both brothers:c = Mes deux frères sont avocats.
+1 You can use [either door], it doesn't matter. / either doors:d / both door:a = Tu peux prendre l'une ou l'autre porte, peu importe.
+2 They [both speak] | English. / speak both:f / either speak:a = Ils parlent tous les deux anglais.
+f: Both se place avant le verbe, comme les adverbes : {a}.
+3 We can go [either] by train or by bus. / both:e / neither:e = Nous pouvons y aller soit en train, soit en bus.
+1 I like [both flats]. / the both flats:c / both flat:a = J'aime les deux appartements.
+2 [Both of them] called me. / Both them:g / The both they:g = Ils m'ont appelé tous les deux.
+g: Devant them, us, you : both of.
+3 Tea or coffee? [Either] is fine. / Both:b / Every:b = Thé ou café ? L'un ou l'autre me va.
+1 He signed [both] copies. / the both:c / either:a = Il a signé les deux exemplaires.
+2 She's [both] a judge and a mother. / either:e / the both:c = Elle est à la fois juge et mère.
+3 You must [either] | pay | or | leave. / both:e / neither:e = Tu dois soit payer, soit partir.
+1 There are trees on [both sides] of the road. / both side:a / the both sides:c = Il y a des arbres des deux côtés de la route.
+2 They [are both] tired. / both of are:f2 / are the both:c = Ils sont tous les deux fatigués.
+f2: Avec be, both passe après : they are both.
+i: 1 > door(1) !door(2) > either door : tu as le choix > only one door : une seule est ouverte
+q: 1 sam Which way do I go in?
+q: 6 webb What can I get you?
+
+@co6
+k: so + adjectif ; such + (a) + adjectif + nom ; that pour la conséquence
+F: so good=si bon ; such a good idea=une si bonne idée ; so… that=tellement que
+r: It's *so* big! > Un adjectif seul : so. > sam.wow house+ |w *so|big
+r: *Such a* big house! > Un nom suit : such, puis a. > sam.wow house+ |w *such|a|big house
+r: *So* cheap *that* I bought it. > La conséquence : that. > sam.grin car |w *so|cheap|*that|I bought it
+a: Pas de nom derrière : so, {a}.
+b: Un nom suit : such, {a}.
+c: Such passe devant a ou an : {a}.
+d: Devant much, many, little, few : so, {a}.
+e: « Tellement que » : so… that ou such… that.
+1: sam.wow house+
+2: max.sleep bag
+3: sam.grin car
+1 The house | is | [so | big]! / such big:a / so much big:a = La maison est si grande !
+2 It was | [such | a | hard] | fight. / so a hard:b / a such hard:c = C'était un combat si dur.
+3 The car was [so cheap that] I bought it. / such cheap that:a / so cheap than:e = La voiture était si bon marché que je l'ai achetée.
+1 I've never seen [such a mess]. / so a mess:b / a such mess:c = Je n'ai jamais vu un tel désordre.
+2 I'm [so tired]! / such tired:a / so much tired:a = Je suis tellement fatigué !
+3 They are [such nice] | people. / so nice:b / such a nice:b2 = Ce sont des gens tellement gentils.
+b2: People est un pluriel : pas de a.
+1 There were [so many] people. / such many:d / so much:d2 = Il y avait tellement de monde.
+d2: People se compte : many.
+2 He trained [so hard that] he fell asleep. / such hard that:a / so hard than:e = Il s'est entraîné si dur qu'il s'est endormi.
+3 It's [such a pity]! / so a pity:b / a such pity:c = C'est tellement dommage !
+1 It was [such bad weather] that we left. / so bad weather:b / such a bad weather:b3 = Il faisait si mauvais que nous sommes partis.
+b3: Weather est indénombrable : pas de a.
+2 Don't walk [so fast]. / such fast:a / so much fast:a = Ne marche pas si vite.
+3 She has [so much] work. / such much:d / so many:d3 = Elle a tellement de travail.
+d3: Work est indénombrable : much.
+i: 0 > sam.flat house- > so big : immense > so small : minuscule
+q: 0 webb Do you like the house?
+q: 4 max One more round?
+
+@co7
+k: l'adjectif ne tient pas seul : the red one, the red ones
+F: the red one=le rouge ; the red ones=les rouges
+r: « Je prends *le rouge*. » > En français, l'adjectif tient tout seul. > car(red) car
+r: The red *one*. > En anglais, il lui faut one… > car(red) |w the red|xred|*one
+r: The new *ones*. > …ou ones au pluriel. > key key |w the new|*ones
+a: L'adjectif ne reste pas seul : one ou ones, {a}.
+b: Au pluriel : ones. Au singulier : one. Donc {a}.
+c: Pas de one après my, your… tout seuls : mine, yours.
+d: One remplace un nom qui se compte : {a}.
+1: car(red) car
+2: key key key
+3: house- house+
+1 Which car is yours? [The red one]. / The red:a / The one red:e = Quelle voiture est la tienne ? La rouge.
+e: L'adjectif passe devant one : {a}.
+2 These gloves are old, I need [new ones]. / news:a / new one:b = Ces gants sont vieux, il m'en faut des neufs.
+3 I prefer [the small one]. / the small:a / the one small:e = Je préfère le petit.
+1 This phone is broken. I want [a new one]. / a new:a / one new:a = Ce téléphone est cassé. J'en veux un neuf.
+2 Which keys? [The ones] | on the table. / Those of:a / The one:b = Quelles clés ? Celles qui sont sur la table.
+3 The blue house or [the white one]? / the white:a / the white ones:b = La maison bleue ou la blanche ?
+1 I'll take [this one], please. / one this:a2 / this ones:b = Je vais prendre celui-ci, s'il vous plaît.
+a2: L'ordre est this one, that one.
+2 Good tenants and [bad ones]. / bads:a / bad one:b = Les bons locataires et les mauvais.
+3 Is there [a cheaper one]? / a cheaper:a / one cheaper:a = Y en a-t-il un moins cher ?
+1 My car is old but [yours] is new. / your one:c / your:c = Ma voiture est vieille, mais la tienne est neuve.
+2 The last fight was easy; [the next one] won't be. / the next:a / the nexts:a = Le dernier combat était facile ; le prochain ne le sera pas.
+3 Which one? [The one] | with the garden. / That:d2 / The:d2 = Lequel ? Celui avec le jardin.
+d2: « Celui qui, celui avec » : the one.
+i: 2 > house+ > the small one : la petite > the big one : la grande
+q: 0 nora There are two cars outside.
+q: 4 sam Pass me the keys.
+
+@co8
+k: another = un autre ; other + nom = d'autres ; others = les autres, tout seuls
+F: another key=une autre clé ; other keys=d'autres clés ; others=d'autres, sans nom
+r: *Another* key. > Une de plus, ou une autre : another, en un mot, + singulier. > key key |w *another|key
+r: *Other* keys. > Devant un pluriel : other, sans -s. > key key key |w *other|xothers|keys
+r: *Others*, *the others*. > Sans nom derrière : others. > max nora sam |w some stayed,|*others|left
+a: Un seul de plus : another + singulier, {a}.
+b: Devant un nom, other ne prend jamais de -s : {a}.
+c: Sans nom derrière : others ou the others, {a}.
+d: Il en reste un seul sur deux : the other, {a}.
+1: key key
+2: max nora sam
+3: door(1) door(2)
+1 I need [another] | key. / other:a / an another:a = J'ai besoin d'une autre clé.
+2 Do you have [other] questions? / others:b / another:e = As-tu d'autres questions ?
+e: Le nom est au pluriel : other, pas another.
+3 One door is open, [the other] is locked. / other:d / the others:d = Une porte est ouverte, l'autre est fermée à clé.
+2 Some people agree, [others] don't. / other:c / the other:c = Certains sont d'accord, d'autres non.
+1 Would you like [another cup]? / other cup:a / another cups:a = Voulez-vous une autre tasse ?
+2 Where are [the others]? / the other:c / others:c2 = Où sont les autres ?
+c2: On sait de qui on parle : the others.
+3 On the [other] side of the street. / others:b / another:d = De l'autre côté de la rue.
+1 Give me [another ten] minutes. / other ten:a2 / ten others:b = Donne-moi encore dix minutes.
+a2: « Encore dix » : another ten, même avec un pluriel.
+2 I have two brothers: one is tall, [the other] is short. / another:d / other:d = J'ai deux frères : l'un est grand, l'autre est petit.
+1 That's [another] problem. / an other:a3 / other:a = C'est un autre problème.
+a3: Another s'écrit toujours en un seul mot.
+2 We'll see the [other] | flats | tomorrow. / others:b / another:e = Nous verrons les autres appartements demain.
+3 Is there [any other] way out? / any others:b / other any:b = Y a-t-il une autre sortie ?
+i: 0 > key > another key : une de plus > one key : une seule suffit
+q: 0 sam This one doesn't fit the lock.
+q: 7 nora Are you ready to go?
+
+@no9
+k: « se » : -self pour soi-même, each other pour l'un l'autre, souvent rien
+F: he hurt himself=il s'est blessé ; they love each other=ils s'aiment ; she got dressed=rien du tout
+r: He hurt *himself*. > Lui-même, sur lui : -self. > max.sad doctor |w he hurt|*himself
+r: They love *each other*. > L'un l'autre : each other. > nora sam heart |w they love|*each other|xthemselves
+r: I *wash*, I *relax*, I *feel* good. > Souvent, l'anglais ne met rien du tout. > sam.grin water |w I feel|xmyself|good
+a: L'action revient sur la même personne : {a}.
+b: L'un fait l'action sur l'autre : each other.
+c: Ce verbe se passe de pronom en anglais : {a}.
+d: Tout seul, sans aide : by + -self, {a}.
+1: max.sad doctor
+2: nora sam heart
+3: sam.grin bed
+1 Max [hurt himself] | in training. / hurt him:a / himself hurt:a = Max s'est blessé à l'entraînement.
+2 They love [each other]. / themselves:b / them:b = Ils s'aiment (l'un l'autre).
+3 I [feel] tired. / feel me:c / feel myself:c = Je me sens fatigué.
+1 Be careful, don't cut [yourself]! / you:a / your:a = Attention, ne te coupe pas !
+2 We've known [each other] | for years. / ourselves:b / us:b = Nous nous connaissons depuis des années.
+3 She [got up] | at six. / got herself up:c / got up her:c = Elle s'est levée à six heures.
+1 He taught [himself] to cook. / him:a / each other:a = Il a appris à cuisiner tout seul.
+2 The two lawyers hate [each other]. / themselves:b / them:b = Les deux avocats se détestent.
+3 Shall we [meet] after work? / meet us:c / meet ourselves:c = On se retrouve après le travail ?
+1 She lives [by herself]. / by her:d / herself:d = Elle vit toute seule.
+2 They looked at [each other] and laughed. / them:b / themselves:b = Ils se sont regardés et ont ri.
+3 [Relax]! Everything's fine. / Relax you:c / Relax you up:c = Détends-toi ! Tout va bien.
+i: 1 > sam.grin mirror > each other : l'un aime l'autre > himself : il s'aime lui-même
+q: 0 nora Why is Max at the hospital?
+q: 4 webb Have you just met?
+
+@no10
+k: devant un nom, « dix minutes » devient ten-minute, sans -s
+F: ten minutes=tout seul ; a ten-minute walk=devant un nom
+r: The walk takes ten *minutes*. > Tout seul : -s normal. > sam.walk clock(0:10)
+r: A ten-*minute* walk. > Devant un nom, c'est un adjectif : trait d'union, pas de -s. > sam.walk clock(0:10) |w a|*ten-minute|walk
+r: A three-*bedroom* flat, a car *park*. > Les noms s'empilent ; le dernier est le principal. > house car |w a *car|park|= parking
+a: Devant un nom, la mesure devient un adjectif : pas de -s, {a}.
+b: Le nom principal passe en dernier : {a}.
+c: Il n'y a pas de nom derrière : la mesure garde son -s, {a}.
+d: Il manque l'article : {a}.
+1: sam.walk clock(0:10)
+2: house bed bed
+3: car sign(PARK)
+1 It's | a | [ten-minute | walk]. / ten-minutes walk:a / walk ten-minute:b = C'est à dix minutes à pied.
+2 We're looking for a [three-bedroom flat]. / three-bedrooms flat:a / flat three-bedroom:b = Nous cherchons un appartement de trois chambres.
+3 The [car park] | is | full. / park car:b / parks car:b = Le parking est plein.
+1 The walk takes [ten minutes]. / ten-minute:c / ten minute:c = Le trajet prend dix minutes.
+2 He's a [six-year-old] boy. / six-years-old:a / six years old:a = C'est un garçon de six ans.
+3 I lost | my | [front | door | key]. / key front door:b / door front key:b = J'ai perdu la clé de ma porte d'entrée.
+1 She gave a [two-hour speech]. / two-hours speech:a / two hour's speech:a = Elle a fait un discours de deux heures.
+2 The boy is [six years old]. / six-year-old:c / six year old:c = Le garçon a six ans.
+3 Where's the [bus stop]? / stop bus:b / stop of bus:b = Où est l'arrêt de bus ?
+1 It was a [twelve-round fight]. / twelve-rounds fight:a / fight twelve-round:b = C'était un combat en douze reprises.
+2 I paid with a [twenty-pound note]. / twenty-pounds note:a / note twenty-pound:b = J'ai payé avec un billet de vingt livres.
+3 He bought a new [football shirt]. / shirt football:b / footballs shirt:a = Il s'est acheté un nouveau maillot de foot.
+i: 0 > sam.walk clock(1:00) > ten-minute walk : dix minutes > one-hour walk : une heure
+q: 0 nora Is the station far?
+q: 5 nora Why are you waiting in the rain?
+
+@no11
+k: « un ami à moi » = a friend of mine
+F: a friend of mine=un ami à moi ; a client of Nora's=un client de Nora
+r: *My* friend. > Un ami précis, dont on a déjà parlé. > sam max |w *my|friend
+r: A friend of *mine*. > « Un ami à moi, un de mes amis » : of mine, pas of me. > sam max nora |w a friend of|*mine|xme
+r: A client of *Nora's*. > Avec un nom : 's aussi. > nora sam |w a client of|*Nora's
+a: Après of, le pronom possessif : {a}.
+b: « À, de » se dit ici of + 's ou of + mine : {a}.
+d: Pas de my derrière a : {a}.
+1: sam max nora
+2: nora sam paper
+3: webb dog
+1 He's | a friend | [of | mine]. / of me:a / to me:b = C'est un ami à moi.
+2 Sam is a client [of Nora's]. / at Nora:b / to Nora:b = Sam est un client de Nora.
+3 That dog [of hers] | never | stops barking. / of her:a / to hers:b = Son chien n'arrête jamais d'aboyer.
+1 I met | [a cousin | of | yours] | yesterday. / a your cousin:d / a cousin of you:a = J'ai rencontré un de tes cousins hier.
+2 It's an old habit [of his]. / of him:a / to his:b = C'est une vieille habitude à lui.
+3 Some neighbours [of ours] complained. / of us:a / to us:b = Des voisins à nous se sont plaints.
+1 Is she a friend [of yours]? / of you:a / of your:a = C'est une amie à toi ?
+2 I found some papers [of my father's]. / to my father:b / at my father:b = J'ai trouvé des papiers de mon père.
+3 A colleague [of theirs] was hurt. / of them:a / to theirs:b = Un de leurs collègues a été blessé.
+1 [One of my friends] is a pilot. / One my friends:e / One of my friend:e = Un de mes amis est pilote.
+e: One of + pluriel : one of my friends.
+2 This is no business [of yours]. / of you:a / to yours:b = Cela ne te regarde pas.
+3 It was an idea [of Max's]. / to Max:b / at Max:b = C'était une idée de Max.
+i: 0 > max.mad sam.mad > a friend of mine : un ami à moi > ici, ce sont plutôt des adversaires
+q: 0 nora How do you know Max?
+q: 5 webb Why did you stop the music?
+
+@no12
+k: the rich = tous les riches ; un seul : a rich man
+F: the rich=les riches, en groupe ; an unemployed person=un chômeur, un seul
+r: *The* unemployed. > Tout un groupe : the + adjectif, sans -s. > max sam nora |w *the|unemployed|xunemployeds
+r: *An unemployed person.* > Un seul : il faut un nom derrière. > sam.sad |w an unemployed|*person
+r: The rich *are*… > Et le verbe est au pluriel. > webb.money max.money |w the rich|*are|xis
+a: Le groupe entier : the + adjectif, sans -s, {a}.
+b: Une seule personne : l'adjectif a besoin d'un nom, {a}.
+c: The + adjectif désigne plusieurs personnes : verbe au pluriel, {a}.
+1: sam.sad max.sad nora |w the unemployed
+2: sam.sad |w a … person
+3: webb.money crown
+1 The government must help [the unemployed]. / the unemployeds:a / unemployeds:a = Le gouvernement doit aider les chômeurs.
+2 He's [an unemployed man]. / an unemployed:b / unemployed:b = C'est un chômeur.
+3 The rich [get] | richer. / gets:c / is getting:c = Les riches s'enrichissent.
+1 These seats are for [the disabled]. / the disableds:a / disabled:a = Ces places sont réservées aux personnes handicapées.
+2 I helped [a blind woman] cross the street. / a blind:b / a blinds:b = J'ai aidé une aveugle à traverser la rue.
+3 The old [need] our respect. / needs:c / is needing:c = Les personnes âgées ont besoin de notre respect.
+1 The hotel gave food to [the homeless]. / the homelesses:a / the homeless's:a = L'hôtel a donné à manger aux sans-abri.
+2 A [young person] called for you. / young:b / youngs:b = Un jeune a appelé pour toi.
+3 The poor [pay] | the price. / pays:c / is paying:c = Les pauvres paient le prix.
+1 Nurses look after [the sick]. / the sicks:a / sicks:a = Les infirmiers s'occupent des malades.
+2 The [injured man] is in hospital. / injureds:b / injured:b = Le blessé est à l'hôpital.
+3 The dead [were] buried here. / was:c / is:c = Les morts ont été enterrés ici.
+i: 0 > sam.grin desk > the unemployed : ceux qui n'ont pas de travail > ici, Sam travaille
+q: 1 nora What does your neighbour do for a living?
+q: 7 nora Did anyone ring while I was out?
+
+@ad9
+k: much, far, a bit, even + comparatif ; jamais very
+F: much cheaper=beaucoup moins cher ; a bit cheaper=un peu ; even cheaper=encore
+r: *Much* cheaper. > « Beaucoup plus » : much ou far. > house- house+ |b 2=£,9=£
+r: *A bit* cheaper. > Un petit écart : a bit, slightly. > house house |b 6=£,7=£
+r: *Even* cheaper! > « Encore plus » : even, pas still ni again. > house- house house+ |w xvery|*much|*a bit|*even|cheaper
+a: Devant un comparatif, very est interdit : much, far ou a lot. Donc {a}.
+b: « Encore plus » : even + comparatif.
+c: Un petit écart : a bit ou slightly, {a}.
+d: Much renforce, mais ne remplace pas -er ou more : {a}.
+1: house- house+ |b 2,9
+2: max sam |b 9,3
+3: house house |b 6,7
+1 This flat is [much cheaper]. / very cheaper:a / much cheap:d = Cet appartement est beaucoup moins cher.
+2 Max | is | [far | stronger] | than Sam. / very stronger:a / far strong:d = Max est bien plus fort que Sam.
+3 It's [a bit bigger] than mine. / a few bigger:c / a bit big:d = C'est un peu plus grand que le mien.
+1 The new one is [even more expensive]. / still expensiver:d / again more expensive:b = Le nouveau est encore plus cher.
+2 I feel [a lot better] today. / very better:a / a lot good:d = Je me sens beaucoup mieux aujourd'hui.
+3 Prices are [slightly higher] this year. / few higher:c / slightly high:d = Les prix sont un peu plus élevés cette année.
+1 The train is [much more comfortable]. / very more comfortable:a / much comfortable:d = Le train est beaucoup plus confortable.
+2 The second fight was [even harder]. / again harder:b / even hard:d = Le deuxième combat a été encore plus dur.
+3 Can you | speak | [a little | louder]? / a few louder:c / a little loud:d = Peux-tu parler un peu plus fort ?
+1 It's [much too expensive]. / very too expensive:a2 / much too expensiver:a2 = C'est beaucoup trop cher.
+a2: « Beaucoup trop » : much too ou far too + adjectif simple.
+2 She's [no taller] than you. / not more taller:d / no tall:d = Elle n'est pas plus grande que toi.
+3 The rent is [far lower] here. / very lower:a / far low:d = Le loyer est bien plus bas ici.
+i: 0 > house house |b 8,9 > much cheaper : un grand écart > a bit cheaper : presque le même prix
+q: 0 sam Why do you prefer this one?
+q: 4 nora How's your cold?
+
+@ad10
+k: the more…, the more… : the deux fois
+F: the more, the better=plus il y en a, mieux c'est
+r: « *Plus* je m'entraîne, *plus* je gagne. » > max.gloves arrow-up trophy
+r: *The more* I train, *the more* I win. > The devant chaque comparatif. > max.gloves trophy |w *the more|I train|*the more|I win
+r: *The older*, *the better*. > Adjectif court : the + -er. Jamais the plus. > webb crown |w *the older|*the better
+a: « Plus… plus » : the + comparatif des deux côtés, {a}.
+b: Adjectif court : the + -er, pas the more. Donc {a}.
+c: « Moins » : the less + indénombrable, the fewer + pluriel. Donc {a}.
+d: Le sujet reste devant le verbe, juste après le comparatif : {a}.
+1: max.gloves arrow-up trophy
+2: webb^money house
+3: sam.sleep clock(11:00)
+1 The more | I train, | [the more] | I win. / more:a / the most:a = Plus je m'entraîne, plus je gagne.
+2 The older the house, [the higher] the repairs. / higher:a / the more high:b = Plus la maison est vieille, plus les réparations coûtent cher.
+3 [The less] I sleep, the worse I feel. / Less:a / The fewer:c = Moins je dors, plus je me sens mal.
+1 The sooner, [the better]. / better:a / the best:a = Le plus tôt sera le mieux.
+2 [The bigger] the flat, the higher the rent. / Bigger:a / The more big:b = Plus l'appartement est grand, plus le loyer est élevé.
+3 The more you worry, [the less you sleep]. / less you sleep:a / the less sleep you:d = Plus tu t'inquiètes, moins tu dors.
+1 The harder the fight, [the sweeter] the victory. / sweeter:a / the more sweet:b = Plus le combat est dur, plus la victoire est belle.
+2 [The more expensive] it is, the less I want it. / More expensive:a / The expensiver:b2 = Plus c'est cher, moins j'en ai envie.
+b2: Adjectif long : the more expensive.
+3 The later it gets, [the more tired I am]. / more tired I am:a / the more I am tired:d2 = Plus il est tard, plus je suis fatigué.
+d2: L'adjectif reste collé à more : the more tired I am.
+1 [The faster] you run, the sooner you'll arrive. / Faster:a / The more fast:b = Plus tu cours vite, plus tôt tu arriveras.
+2 The more people come, [the fewer] seats are left. / fewer:a / the less seat:c = Plus il vient de monde, moins il reste de places.
+3 The more | I read, | [the more | I understand]. / more I understand:a / the more understand I:d = Plus je lis, plus je comprends.
+i: 0 > max.sleep bed > the more I train, the more I win : l'effort paie > the more I sleep, the less I win
+q: 0 nora What's your secret, Max?
+q: 3 sam When should I call the notary?
+
+@ad11
+k: « de plus en plus » : cheaper and cheaper, more and more expensive
+F: colder and colder=adjectif court, répété ; more and more expensive=adjectif long
+r: Cold*er and* cold*er*. > Adjectif court : on le répète en -er. > sam.worry snow |b 8,5,2
+r: *More and more* expensive. > Adjectif long : more and more devant. > house money |b 2,5,8
+r: *Fewer and fewer* shops. > « De moins en moins » : fewer + pluriel, less + singulier. > shop ~shop ~shop |b 8,5,2
+a: Adjectif court : on répète la forme en -er, {a}.
+b: Adjectif long : more and more + adjectif, {a}.
+c: « De moins en moins » : fewer and fewer + pluriel, less and less + singulier. Donc {a}.
+d: On répète le comparatif avec and : {a}.
+1: sam.worry snow |b 8,5,2
+2: house money |b 2,5,8
+3: shop ~shop ~shop |b 8,5,2
+1 It's getting [colder and colder]. / more and more cold:a / colder and cold:d = Il fait de plus en plus froid.
+2 Flats | are | [more and more | expensive]. / expensiver and expensiver:b / more expensive and more:d = Les appartements sont de plus en plus chers.
+3 There are [fewer and fewer] shops here. / less and less:c / few and few:d = Il y a de moins en moins de magasins ici.
+1 The days | are getting | [longer | and longer]. / more and more long:a / long and longer:d = Les jours sont de plus en plus longs.
+2 I'm [more and more worried]. / worrieder and worrieder:b / more and more worry:e = Je suis de plus en plus inquiet.
+e: Il faut l'adjectif : worried.
+3 I have [less and less] time. / fewer and fewer:c / little and little:d = J'ai de moins en moins de temps.
+1 He's running [faster and faster]. / more and more fast:a / fast and fast:d = Il court de plus en plus vite.
+2 [More and more people] work from home. / More and more of people:g / Most and most people:d = De plus en plus de gens travaillent chez eux.
+g: Pas de of devant le nom : more and more people.
+3 It's [harder and harder] to find a home. / more and more hard:a / hard and harder:d = C'est de plus en plus dur de trouver un logement.
+1 My English is getting [better and better]. / more and more good:h / gooder and gooder:h = Mon anglais s'améliore de plus en plus.
+h: Good devient better : better and better.
+2 She trains [more and more often]. / oftener and oftener:b / more and often:d = Elle s'entraîne de plus en plus souvent.
+3 This case is [less and less clear]. / fewer and fewer clear:c / less clear and less:d = Cette affaire est de moins en moins claire.
+i: 0 > sam.grin sun |b 2,5,8 > colder and colder : le froid gagne > hotter and hotter : la chaleur gagne
+q: 0 webb Close the window, please.
+q: 9 nora You speak very well now!
+
+@ad12
+k: opinion, taille, âge, couleur, origine, matière, puis le nom
+F: a beautiful old stone house=avis, âge, matière, nom
+r: Une belle vieille maison en pierre. > Le français répartit les adjectifs autour du nom. > house tree
+r: A *beautiful old stone* house. > L'anglais les aligne tous devant, dans un ordre fixe. > house tree |w *beautiful|*old|*stone|house
+r: Avis, taille, âge, couleur, origine, matière. > D'abord ce qu'on pense, à la fin ce qui ne change pas. > car(red) |w nice|big|old|red|Italian|steel
+a: L'avis passe en premier : {a}.
+b: La taille vient avant l'âge et la couleur : {a}.
+c: L'origine et la matière se collent au nom : {a}.
+d: L'âge vient avant la couleur : {a}.
+1: house tree
+2: car(red) sam.grin
+3: max.gloves bag
+1 They live | in a | [beautiful | old | house]. / old beautiful house:a / beautiful house old:c = Ils habitent une belle vieille maison.
+2 She bought | a | [small | red | car]. / red small car:b / small car red:c = Elle a acheté une petite voiture rouge.
+3 He wears [new leather gloves]. / leather new gloves:c / gloves new leather:c = Il porte des gants en cuir neufs.
+1 There's a [big wooden door]. / wooden big door:c / big door wooden:c = Il y a une grande porte en bois.
+2 It's a [nice little restaurant]. / little nice restaurant:a / nice restaurant little:a = C'est un gentil petit restaurant.
+3 A [tall young man] opened the door. / young tall man:b / tall man young:b = Un grand jeune homme a ouvert la porte.
+1 We found some [old black boots]. / black old boots:d / boots old black:d = Nous avons trouvé de vieilles bottes noires.
+2 He drives an [expensive German car]. / German expensive car:c / expensive car German:c = Il conduit une voiture allemande coûteuse.
+3 She has [beautiful long hair]. / long beautiful hair:a / beautiful hair long:a = Elle a de beaux cheveux longs.
+1 It's a [horrible grey building]. / grey horrible building:a / horrible building grey:a = C'est un affreux immeuble gris.
+2 I love this [round wooden table]. / wooden round table:c / round table wooden:c = J'adore cette table ronde en bois.
+3 They sell [lovely fresh Italian bread]. / Italian fresh lovely bread:a / fresh lovely Italian bread:a = Ils vendent un délicieux pain italien frais.
+i: 1 > car(red)+ house > small red car : petite > big red car : grande
+q: 1 nora What did your sister buy?
+q: 4 sam Where shall we have dinner?
+
+@ad13
+k: still = toujours en cours ; again = une nouvelle fois ; not anymore = ne plus
+F: still=encore, ça continue ; again=encore, ça recommence ; not… anymore=ne… plus
+r: He's *still* here. > « Encore » = ça continue : still. > sam.sleep clock(11:00) |tl -2-7,n.7
+r: He's late *again*. > « Encore » = une fois de plus : again. > sam.run clock(9:20) |tl .2,.4,.6,n.7
+r: He does*n't* work here *anymore*. > « Ne… plus » : not… anymore. > ~sam desk |tl -0-4,x5,n.7
+a: L'action continue : still, avant le verbe ou après be, {a}.
+b: L'action se répète : again, à la fin.
+c: « Ne… plus » : not… anymore, à la fin, {a}.
+d: « Pas encore » : not yet ou still not. Donc {a}.
+e: « Encore un » : another, ou one more. Donc {a}.
+1: sam.sleep clock(11:00) |tl -2-7,n.7
+2: sam.run clock(9:20) |tl .2,.4,.6,n.7
+3: ~sam desk |tl -0-4,x5,n.7
+1 It's noon and he's [still] asleep. / again:a / yet:a = Il est midi et il dort encore.
+2 You're late [again]! / still:b / yet:b = Tu es encore en retard !
+3 He | [doesn't | work | here | anymore]. / doesn't work more here:c / doesn't work here still:c = Il ne travaille plus ici.
+1 Do you [still live] | in Leeds? / live again:a / live yet:a = Habites-tu toujours à Leeds ?
+2 Can you say that [again], please? / still:b / anymore:b = Peux-tu répéter, s'il te plaît ?
+3 I [don't smoke anymore]. / don't smoke still:c / don't smoke no more:c2 = Je ne fume plus.
+c2: Une seule négation : don't… anymore.
+1 I | [still | don't] | understand. / don't still:g / don't again:a = Je ne comprends toujours pas.
+g: « Toujours pas » : still passe avant la négation.
+2 He lost, but he'll try [again]. / still:b / yet:b = Il a perdu, mais il réessaiera.
+3 We [can't wait any longer]. / can wait anymore:c / can't wait still:c = Nous ne pouvons plus attendre.
+1 The shop is [still open]. / again open:a / yet open:a = Le magasin est encore ouvert.
+2 Would you like [another] coffee? / still a:e / again a:e = Tu veux encore un café ?
+3 She [isn't my lawyer anymore]. / is not more my lawyer:c / isn't still my lawyer anymore:c3 = Elle n'est plus mon avocate.
+c3: Still et anymore se contredisent : un seul suffit.
+i: 0 > sam.grin clock(7:00) sun > still asleep : il dort toujours > already up : il est déjà levé
+q: 0 nora Where's Sam?
+q: 3 max I haven't seen you for ages.
+
+@ad14
+k: quite, rather, pretty = plutôt ; enough = suffisamment
+F: quite good=plutôt bon ; good enough=suffisamment bon ; quite a good film=quite avant a
+r: It's *quite* cold. > « Assez froid » = plutôt froid : quite. > sam.flat snow |b 6=quite
+r: Is it cold *enough*? > « Assez » = suffisamment : enough, après l'adjectif. > sam snow |w cold|*enough
+r: *Quite a* good film. > Avec un nom : quite passe avant a. > tv sam |w *quite|a|good film
+a: « Assez » veut dire « plutôt » : quite, rather ou pretty, devant l'adjectif. Donc {a}.
+b: « Assez » veut dire « suffisamment » : enough, derrière l'adjectif. Donc {a}.
+c: Quite se place avant a ou an : {a}.
+d: Quiet veut dire calme. « Plutôt » : quite.
+1: sam.flat snow |b 6
+2: tv sam
+3: max.gloves bag |b 6
+1 It's [quite cold] today. / enough cold:a / quiet cold:d = Il fait assez froid aujourd'hui.
+2 It was | [quite | a | good | film]. / enough a good film:a / a quiet good film:d = C'était un assez bon film.
+3 Is he [strong enough to] win? / quite strong to:b / enough strong to:b = Est-il assez fort pour gagner ?
+1 The flat is [rather small]. / small rather:a / enough small:a = L'appartement est assez petit.
+2 That's [a pretty] good price. / enough:a / pretty a:c2 = C'est un assez bon prix.
+c2: Pretty se place après a : a pretty good price.
+3 He runs [pretty fast]. / fast pretty:a / enough fast:a = Il court assez vite.
+1 I'm [quite tired], let's go home. / tired quite:a / quiet tired:d = Je suis assez fatigué, rentrons.
+2 The water isn't [warm enough]. / warm quite:b / enough warm:b = L'eau n'est pas assez chaude.
+3 It's [quite a long] way. / enough long:a / enough a long:a = C'est assez loin.
+1 She speaks [quite well]. / well quite:a / quiet well:d = Elle parle assez bien.
+2 The hearing was [rather boring]. / boring rather:a / enough boring:a = L'audience était assez ennuyeuse.
+3 You're | not | [old | enough]. / old quite:b / enough old:b = Tu n'es pas assez âgé.
+i: 0 > sam.grin sun > quite cold : plutôt froid > quite hot : plutôt chaud
+q: 0 webb Do I need a coat?
+q: 1 nora How was the cinema?
+
+@ad15
+k: as = en tant que, ou devant une phrase ; like = semblable à, devant un nom
+F: work as a lawyer=en tant que ; fight like a lion=à la manière de ; as you know=devant une phrase
+r: She works *as* a lawyer. > Elle l'est vraiment : as. > nora court |w works|*as|a lawyer
+r: He fights *like* a lion. > Il n'en est pas un, il ressemble : like. > max.gloves^lion |w fights|*like|a lion
+r: *As* I said… > Devant un sujet et un verbe : as. > nora"…" |w *as|I said
+a: C'est son vrai métier ou son vrai rôle : as.
+b: C'est une ressemblance : like + nom.
+c: Un sujet et un verbe suivent : as.
+d: Pour donner des exemples : like ou such as.
+e: Look, sound, feel + nom : like. Donc {a}.
+1: nora court
+2: max.gloves^lion
+3: sam nora"…"
+1 She works [as] | a lawyer. / like:a / how:a = Elle travaille comme avocate.
+2 He fights [like] | a lion. / as:b / how:b = Il se bat comme un lion.
+3 [As] | you | know, | I'm moving. / How:c / So:c = Comme tu le sais, je déménage.
+1 I used my shoe [as] a hammer. / like:a2 / how:a = Je me suis servi de ma chaussure en guise de marteau.
+a2: La chaussure sert vraiment de marteau : as.
+2 You look [like] your brother. / as:e / how:e = Tu ressembles à ton frère.
+3 Cities [such as] | Leeds | are cheaper. / as:d / how:d = Des villes comme Leeds sont moins chères.
+1 He was dressed [as] a judge for the play. / how:a / so:a = Il était déguisé en juge pour la pièce.
+2 It sounds [like] a good idea. / as:e / how:e = Ça a l'air d'être une bonne idée.
+3 Do [as] I tell you. / how:c / so:c = Fais comme je te dis.
+1 [As] your lawyer, I advise you to wait. / Like:a / How:a = En tant qu'avocate, je vous conseille d'attendre.
+2 My house is [like] | yours. / as:b / how:b = Ma maison est comme la tienne.
+3 What's he [like]? / as:g / how:g = Comment est-il ?
+g: Pour demander une description : what… like.
+i: 0 > nora^judge book > as a lawyer : c'est son métier > like a lawyer : elle en a seulement l'air
+q: 0 max What does your sister do?
+q: 7 nora Shall we ask for a second opinion?
+
+@ad16
+k: too et as well à la fin ; also au milieu ; either après une négation
+F: I like it too=aussi, à la fin ; I also like it=aussi, au milieu ; I don't like it either=non plus
+r: I like it *too*. > « Aussi » : too ou as well, à la fin. > sam max heart |w I like it|*too
+r: I *also* like it. > Also se glisse devant le verbe, ou après be. > sam max heart |w I|*also|like it
+r: I don't like it *either*. > « Non plus » : either, à la fin. > sam.flat max.flat |w don't like it|*either|xtoo
+a: La phrase est négative : either, à la fin.
+b: La phrase est positive : too, as well ou also. Donc {a}.
+c: Also se place avant le verbe ou après be : {a}.
+d: Too et as well se placent à la fin : {a}.
+1: sam max heart
+2: sam.flat max.flat
+3: nora book flag
+1 I like boxing, and Sam likes it [too]. / neither:b / either:b = J'aime la boxe, et Sam aime ça aussi.
+2 I don't smoke, and Max doesn't smoke [either]. / too:a / also:a = Je ne fume pas, et Max ne fume pas non plus.
+3 She speaks French, and she [also speaks] | German. / speaks also:c / too speaks:d = Elle parle français, et elle parle aussi allemand.
+1 He's a lawyer and he's [also] | a judge. / as well:d / either:b = Il est avocat et il est aussi juge.
+2 I haven't seen it [either]. / too:a / neither:e = Je ne l'ai pas vu non plus.
+e: La phrase a déjà sa négation : either, pas neither.
+3 Can I come [as well]? / neither:b / either:b = Je peux venir aussi ?
+1 I'm tired [too]. / either:b / neither:b = Je suis fatigué aussi.
+2 She can't cook, and I can't [either]. / too:a / neither:e = Elle ne sait pas cuisiner, et moi non plus.
+3 The flat [is also] | very quiet. / also is:c / is as well:d = L'appartement est aussi très calme.
+1 We visited Rome and Naples [as well]. / neither:b / either:b = Nous avons visité Rome, et Naples aussi.
+2 It isn't cheap, and it isn't big [either]. / too:a / neither:e = Il n'est pas bon marché, et il n'est pas grand non plus.
+3 I [can also] | drive | a van. / also can to:c / can too:d = Je sais aussi conduire une camionnette.
+i: 0 > max.grin sam.mad > Sam likes it too : il aime aussi > Sam doesn't like it : lui, non
+q: 6 nora I need a holiday.
+q: 5 max We're going to the match tonight.
+
+@pr7
+k: for + durée ; during + évènement ; while + phrase
+F: for two hours=combien de temps ; during the fight=à quel moment ; while I slept=pendant que
+r: *For* two hours. > Combien de temps : for + durée. > sam clock(2:00) |w *for|two hours|xduring
+r: *During* the fight. > À quel moment : during + nom. > max.gloves ring |w *during|the fight
+r: *While* I was sleeping. > Un sujet et un verbe : while. > sam.sleep phone |w *while|I was sleeping
+a: Une durée chiffrée : for.
+b: Un nom d'évènement ou de période : during.
+c: Un sujet et un verbe suivent : while.
+1: sam clock(2:00)
+2: max.gloves ring
+3: sam.sleep phone
+1 We waited [for] | two hours. / during:a / while:a = Nous avons attendu pendant deux heures.
+2 He was hurt [during] | the fight. / while:b / for:b = Il a été blessé pendant le combat.
+3 The phone rang [while] | I | was sleeping. / during:c / for:c = Le téléphone a sonné pendant que je dormais.
+1 She lived in Rome [for] six months. / during:a / while:a = Elle a vécu à Rome pendant six mois.
+2 Phones are forbidden [during] the hearing. / while:b / for:b = Les téléphones sont interdits pendant l'audience.
+3 Can you cook [while] I lay the table? / during:c / for:c = Peux-tu cuisiner pendant que je mets la table ?
+1 Hold your breath [for] | ten seconds. / during:a / while:a = Retiens ta respiration pendant dix secondes.
+2 It rained [during] the night. / while:b / since:b = Il a plu pendant la nuit.
+3 Someone called [while] you were out. / during:c / for:c = Quelqu'un a appelé pendant ton absence.
+1 I haven't eaten [for] | two days. / during:a / while:a = Je n'ai pas mangé depuis deux jours.
+2 [During] the summer, the office closes early. / While:b / Since:b = Pendant l'été, le bureau ferme tôt.
+3 Don't use your phone [while] driving. / during:c2 / for:c2 = N'utilise pas ton téléphone en conduisant.
+c2: Devant un verbe en -ing : while.
+i: 1 > max.sad doctor clock(2:00) > during the fight : au moment du combat > for two hours : la durée des soins
+q: 0 nora Did the doctor see you quickly?
+q: 1 nora How did he break his hand?
+
+@pr8
+k: by Friday = vendredi au plus tard ; until Friday = jusqu'à vendredi
+F: by=avant la limite, une fois ; until=ça dure jusqu'au bout
+r: I'm here *until* Friday. > Ça dure jusqu'au bout : until. > sam desk cal(FRI) |tl n.3,-3-8=until Friday
+r: Pay *by* Friday. > Une action, avant la limite : by. > nora.money cal(FRI) |tl n.3,.5=pay,x8
+r: *By the time* you arrive… > « D'ici à ce que » : by the time, + présent. > nora clock(8:00) |w *by the time|you arrive
+a: L'action se fait une fois, avant la limite : by.
+b: L'action ou l'état dure jusqu'à la limite : until ou till.
+c: Until parle du temps. Pour un lieu : to ou as far as, {a}.
+d: Devant une phrase entière : by the time, {a}.
+1: sam desk cal(FRI) |tl n.3,-3-8
+2: nora.money cal(FRI) |tl n.3,.5,x8
+3: max.sleep clock(12:00) |tl -2-7
+2 You must pay [by] | Friday. / until:a / to:a = Tu dois payer d'ici vendredi.
+1 I'm on holiday [until] | Monday. / by:b / since:b = Je suis en vacances jusqu'à lundi.
+3 He slept [until] | noon. / by:b / since:b = Il a dormi jusqu'à midi.
+2 The report must be ready [by] five o'clock. / until:a / from:a = Le rapport doit être prêt pour cinq heures.
+1 The shop is open [until] ten. / by:b / since:b = Le magasin est ouvert jusqu'à dix heures.
+3 Wait here [until] I come back. / by:b / by the time:b = Attends ici jusqu'à ce que je revienne.
+2 [By the time] | you get this, | I'll be in Rome. / Until:d / By:d = Quand tu recevras ceci, je serai à Rome.
+1 We walked [as far as] the bridge. / until:c / by the time:c = Nous avons marché jusqu'au pont.
+3 She'll be back [by] midnight. / until:a / to:a = Elle sera rentrée avant minuit.
+2 Can you finish it [by] tomorrow? / until:a / to:a = Peux-tu le finir pour demain ?
+1 Nothing will change [until] | next year. / by:b / from:b = Rien ne changera jusqu'à l'an prochain.
+3 I didn't sleep [until] three. / by:b / to:b = Je ne me suis pas endormi avant trois heures.
+i: 0 > nora.money cal(EVERY_DAY) |tl -3-8 > by Friday : un seul paiement, avant la limite > until Friday : on paierait sans arrêt jusque-là
+q: 0 sam When is the rent due?
+q: 5 nora Shall I come with you?

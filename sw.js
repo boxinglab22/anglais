@@ -1,7 +1,14 @@
-// Garde toute l'appli hors ligne. Changer V à chaque mise à jour.
-const V='gram-1',F=['./','index.html','content.js','manifest.webmanifest','icon-192.png','icon-512.png','audio/ar.mp3','audio/co.mp3','audio/fs.mp3','audio/if.mp3','audio/ig.mp3','audio/mo.mp3','audio/pa.mp3','audio/pp.mp3','audio/pr.mp3','audio/qu.mp3','audio/ti.mp3','audio/wa.mp3'];
-self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('gram-')&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;e.respondWith(caches.match(e.request,{ignoreSearch:true}).then(r=>r||fetch(e.request).then(n=>{if(n.ok||n.type==='opaque'){const c=n.clone();caches.open(V).then(k=>k.put(e.request,c))}return n})))});
+// Garde l'appli hors ligne. Changer V à chaque mise à jour, sinon les téléphones gardent l'ancienne version.
+// Les voix ne passent pas par ici : l'appli les range elle-même dans IndexedDB, thème par thème.
+const V='gram-2',F=['./','index.html','fil.css','content.js','voix.js','dessins.js','fil.js','archivo.woff2','manifest.webmanifest','icon-192.png','icon-512.png'];
+self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(F.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil((async()=>{
+  const vieux=(await caches.keys()).filter(k=>k.startsWith('gram-')&&k!==V);
+  await Promise.all(vieux.map(k=>caches.delete(k)));await self.clients.claim();
+  // mise à jour depuis une ancienne version : on recharge la page ouverte pour montrer la nouvelle
+  if(vieux.length)for(const c of await self.clients.matchAll({type:'window'}))if(c.url.startsWith(self.registration.scope))c.navigate(c.url).catch(()=>{});
+})()));
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin||u.pathname.includes('/audio/'))return;
+  e.respondWith(caches.open(V).then(async c=>{const r=await c.match(e.request,{ignoreSearch:true});if(r)return r;const n=await fetch(e.request);if(n.ok)c.put(e.request,n.clone());return n}))});
 // L'appli de prépa, sur la même adresse, vide les autres réserves quand elle se met à jour : on recomplète à chaque ouverture.
 self.addEventListener('message',e=>{if(e.data==='fill')e.waitUntil(caches.open(V).then(async c=>{for(const f of F)if(!await c.match(f))await c.add(f).catch(()=>{})}))});

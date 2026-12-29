@@ -1,0 +1,567 @@
+@li4
+k: while et whereas pour le contraste ; while aussi pour le temps
+F: whereas=alors que, contraste ; while=pendant que, ou contraste ; when=quand, moment
+r: « Alors que » a deux sens. > sam nora |w alors que|= temps ?|= contraste ?
+r: *While* I was cooking, he slept. > Le temps : while. > nora sam.sleep |tl -2-6=while,n.8
+r: Max is strong, *whereas* Sam is quick. > Le contraste : whereas, ou while. > max.gloves sam.run |w strong|*whereas|quick
+a: Contraste entre deux faits : whereas ou while, {a}.
+b: Deux actions en même temps : while.
+c: Despite et during sont suivis d'un nom, pas d'une phrase : {a}.
+d: Pas de that après while ou whereas.
+1: nora sam.sleep |tl -2-6,n.8
+2: max.gloves sam.run
+3: house- house+
+2 Max is strong, [whereas] Sam is quick. / despite:c / during:c = Max est fort, alors que Sam est rapide.
+1 He fell asleep [while] I was talking. / during:c / whereas that:d = Il s'est endormi alors que je parlais.
+3 My flat is tiny, [while] hers is huge. / during:c / despite:c = Mon appartement est minuscule, alors que le sien est immense.
+2 She loves boxing, [whereas] | her brother | hates it. / whereas that:d / instead:e = Elle adore la boxe, alors que son frère la déteste.
+e: Instead est un adverbe, « à la place ». Pour opposer deux phrases : whereas.
+1 The thieves came in [while] we were sleeping. / during:c / whereas:b = Les voleurs sont entrés alors que nous dormions.
+3 [While] I understand your point, I don't agree. / During:c / Despite:c = Je comprends ton argument, mais je ne suis pas d'accord.
+1 Someone rang [while] | you | were asleep. / during:c / whereas:b = Quelqu'un a sonné pendant que tu dormais.
+2 English uses “do”, [whereas] French doesn't. / despite:c / during:c = L'anglais utilise « do », alors que le français non.
+3 Rents are rising here, [while] they're falling there. / despite:c / while that:d = Les loyers montent ici, alors qu'ils baissent là-bas.
+1 [While] crossing the road, he dropped his keys. / Whereas:b / During:c = En traversant la rue, il a fait tomber ses clés.
+2 The old lease was clear, [whereas] this one is a mess. / during:c / despite:c = L'ancien bail était clair, alors que celui-ci est un fouillis.
+3 [Whereas] the first offer was fair, this one isn't. / Despite:c / Instead:e = Alors que la première offre était correcte, celle-ci ne l'est pas.
+i: 0 > max.gloves max.gloves > Sam is quick : ils sont différents > ici, ils sont pareils
+q: 1 max Why are you cross with Sam?
+q: 2 webb Do you and Nora have the same kind of place?
+
+@li5
+k: puisque : since ou as ; since seul peut aussi vouloir dire depuis
+F: since, as=puisque ; because=parce que ; since 2010=depuis
+r: *Since* you're here, sit down. > « Puisque » : since, en tête de phrase. > nora sam chair |w *since|= puisque
+r: *Since* Monday. > Avec une date, since veut dire « depuis ». > cal(MON) |w *since|= depuis
+r: *As* it was late, we left. > As marche aussi pour la cause. > clock(11:00) sam.walk |w *as|= comme, puisque
+a: « Puisque » + phrase : since ou as, {a}.
+b: Un nom suit : because of ou due to. Donc {a}.
+c: Pas de that après since ou as.
+d: So annonce la conséquence, pas la cause : {a}.
+1: nora sam chair
+2: clock(11:00) sam.walk
+3: cal(MON) desk
+1 [Since] | you're here, | sit down. / Since that:c / So:d = Puisque tu es là, assieds-toi.
+2 [As] | it was late, | we went home. / Because of:b2 / So:d = Comme il était tard, nous sommes rentrés.
+b2: Because of est suivi d'un nom. Devant une phrase : as.
+3 The office is closed [due to] illness. / since:b / as:b = Le bureau est fermé pour cause de maladie.
+1 [Since] nobody objects, the motion is passed. / Because of:b2 / Since that:c = Puisque personne ne s'y oppose, la motion est adoptée.
+2 I'll go alone, [since] you don't want to come. / so:d / due to:b2 = J'irai seul, puisque tu ne veux pas venir.
+3 I [haven't seen] him since he retired. / don't see:e / didn't see:e = Je ne l'ai pas vu depuis qu'il a pris sa retraite.
+e: Ici, since veut dire « depuis » : have + participe, {a}.
+1 [As] you know the way, you can drive. / As that:c / Due to:b2 = Puisque tu connais le chemin, tu peux conduire.
+2 The match was cancelled [because of] the snow. / since:b / as:b = Le match a été annulé à cause de la neige.
+3 [Since] it's Monday, the museum is closed. / Due to:b2 / Since that:c = Comme c'est lundi, le musée est fermé.
+1 [Seeing that] you insist, I'll stay. / See that:g / Because of:b2 = Puisque tu insistes, je reste.
+g: L'expression est seeing that, « vu que ».
+2 It was dark, [so] we used our phones. / as:h / since:h = Il faisait noir, alors nous avons utilisé nos téléphones.
+h: C'est la conséquence : so.
+3 [Now that] I have a car, I can come. / Since that:c / Due to:b2 = Maintenant que j'ai une voiture, je peux venir.
+i: 0 > nora ~sam chair > since you're here : il est là > il n'est pas venu
+q: 0 sam Hello, am I too early?
+q: 8 sam I came to see the paintings.
+
+@li6
+k: however et therefore ouvrent une nouvelle phrase, suivis d'une virgule
+F: However,=cependant ; Therefore,=par conséquent ; Moreover,=de plus
+r: It's cheap. *However*, it's far. > Cependant : point avant, virgule après. > house- map |w . *However|,
+r: He didn't pay. *Therefore*, he must leave. > Par conséquent. > sam.sad door(1) |w . *Therefore|,
+r: …, *but* it's far. > But relie dans la même phrase, sans virgule après. > house- map |w , *but
+a: Opposition, avec une virgule après : however.
+b: Conséquence : therefore ou so. Donc {a}.
+c: Although et despite ne s'emploient pas seuls devant une virgule : {a}.
+d: On ajoute un argument : moreover ou furthermore. Donc {a}.
+a3: C'est une opposition, pas une conséquence : however.
+e2: C'est une opposition, pas une conséquence : but.
+e: Dans une même phrase, sans virgule après : but.
+1: house- map
+2: sam.sad door(1)
+3: nora"…" judge
+1 The flat is cheap. [However], it's very dark. / Although:c / Therefore:a3 = L'appartement n'est pas cher. Cependant, il est très sombre.
+2 He didn't pay. [Therefore], he must leave. / However:b / Although:c = Il n'a pas payé. Par conséquent, il doit partir.
+3 The witness was drunk. [Moreover], she lied. / However:d / Although:c = Le témoin était ivre. De plus, elle a menti.
+1 I'd like | to help, | [but] | I can't. / however:e / therefore:e2 = J'aimerais aider, mais je ne peux pas.
+2 It rained all night, [so] the match was cancelled. / however:b / moreover:b = Il a plu toute la nuit, donc le match a été annulé.
+3 The rent is high; [on the other hand], it's central. / therefore:g / at the contrary:g = Le loyer est élevé ; en revanche, c'est central.
+g: « En revanche » : on the other hand.
+1 He's rich. | [Nevertheless], | he never | pays. / Therefore:a2 / Although:c = Il est riche. Néanmoins, il ne paie jamais.
+a2: Il y a une opposition, pas une conséquence : nevertheless.
+2 The contract is void. [As a result], nobody owes anything. / However:b / In the contrary:b = Le contrat est nul. Par conséquent, personne ne doit rien.
+3 It isn't cheap. [On the contrary], it costs a fortune. / Therefore:h / At the contrary:h = Ce n'est pas bon marché. Au contraire, ça coûte une fortune.
+h: « Au contraire » : on the contrary.
+1 She was ill. She [still] won. / although:i2 / therefore:i2 = Elle était malade. Elle a quand même gagné.
+i2: « Quand même » : still, avant le verbe.
+2 He was late, and [therefore] missed the vote. / however:b / although:c = Il était en retard et a donc manqué le vote.
+3 [In addition], the tenant must insure the flat. / In more:j / Despite:j = En outre, le locataire doit assurer l'appartement.
+j: « En outre » : in addition, ou moreover.
+i: 0 > house- sun > however, it's dark : un défaut > moreover, it's sunny : encore un avantage
+q: 0 sam So, what do you think of the flat?
+q: 3 webb Could you carry this piano upstairs?
+
+@em1
+k: do, does, did + verbe nu pour insister
+F: I do like it=si, j'aime vraiment ça ; he did call=mais si, il a appelé
+r: “You don't like it.” > « Si, j'aime ça ! » > nora sam.mad pizza
+r: I *do* like it! > On ajoute do devant le verbe, et on appuie dessus. > sam.grin pizza |w I|*DO|like it
+r: She *did* call. > Au passé : did + verbe nu. > nora.phone |w she|*DID|call|xcalled
+a: Pour insister : do ou does + verbe nu, {a}.
+b: Au passé : did + verbe nu, {a}.
+c: Avec be ou un auxiliaire, on appuie sur l'auxiliaire, sans do : {a}.
+1: sam.grin pizza nora
+2: nora.phone max
+3: max.gloves bag
+1 You're wrong, I [do like] it! / am liking:a / do liking:a = Tu te trompes, si, j'aime ça !
+2 I [did call] you, check your phone. / did called:b / did calling:b = Mais si, je t'ai appelé, regarde ton téléphone.
+3 He [does train] hard, you know. / do train:a / does trains:a = Il s'entraîne vraiment dur, tu sais.
+1 [Do sit] down, please. / Does sit:a / Do sitting:a = Mais asseyez-vous donc, je vous en prie.
+2 She [did pay], here's the receipt. / did paid:b / was pay:b = Elle a bel et bien payé, voici le reçu.
+3 I [do hope] you'll come. / do hoping:a / does hope:a = J'espère vraiment que tu viendras.
+1 It [does matter]. / do matter:a / does matters:a = Si, c'est important.
+2 He [did warn] you. / did warned:b / did warning:b = Il t'avait pourtant prévenu.
+3 She [is] tired, I can see it. / does be:c / do is:c = Elle est vraiment fatiguée, je le vois.
+1 That | [does | look] | good! / does looks:a / do look:a = Ça a vraiment l'air bon !
+2 We [did read] the lease. / did readed:b / were read:b = Nous avons bien lu le bail.
+3 [Do | be] | careful | with that knife. / Do are:a / Does be:a = Fais bien attention avec ce couteau.
+i: 0 > sam.sad pizza > I do like it : si, il aime > I don't like it : non, il n'aime pas
+q: 0 nora You never eat my pizza.
+q: 1 max Why didn't you ring me yesterday?
+
+@em2
+k: what I need is… ; it was Nora who… : on met un mot en lumière
+F: What I need is=ce qu'il me faut, c'est ; It was Nora who=c'est Nora qui
+r: I need sleep. > Phrase neutre. > nora.sleep
+r: *What I need is* sleep. > « Ce qu'il me faut, c'est… » : what + sujet + verbe + is. > nora.sleep^bed |w *what I need|is|sleep
+r: *It was Nora who* called. > « C'est Nora qui » : au passé, it was. > nora.phone |w *it was|Nora|*who
+a: « Ce que… c'est » : what, sans that ni it. Donc {a}.
+b: « C'est… qui » : it is ou it was + who pour une personne. Donc {a}.
+c: Le récit est au passé : it was, pas it is.
+d: Une chose ou un moment : that, pas what. Donc {a}.
+1: nora.sleep^bed
+2: nora.phone sam
+3: max.point paper
+1 [What I need] | is | a good bed. / That I need:a / Which I need:a = Ce qu'il me faut, c'est un bon lit.
+2 It was Nora [who] | called, | not me. / which:b / what:b = C'est Nora qui a appelé, pas moi.
+3 It's this clause [that] worries me. / what:d / who:d2 = C'est cette clause qui m'inquiète.
+d2: Une clause n'est pas une personne : that.
+1 What he said [was] a lie. / it was:a / that was:a = Ce qu'il a dit était un mensonge.
+2 [It was] in 2015 that they met. / That was:b2 / There was:b2 = C'est en 2015 qu'ils se sont rencontrés.
+b2: « C'est… que » : it was, pas {w}.
+3 [What matters] is the signature. / That matters:a / It matters:a = Ce qui compte, c'est la signature.
+1 [All I want] is a quiet flat. / All what I want:a2 / All that want:a2 = Tout ce que je veux, c'est un appartement calme.
+a2: « Tout ce que » : all I want, sans what.
+2 Was it you [who] | broke | the window? / which:b / what:b = C'est toi qui as cassé la fenêtre ?
+3 It wasn't the price [that] stopped us. / what:d / who:d3 = Ce n'est pas le prix qui nous a arrêtés.
+d3: Le prix n'est pas une personne : that.
+1 What I like about him [is] his honesty. / it's:a / that is:a = Ce que j'aime chez lui, c'est son honnêteté.
+2 It was only later [that] I understood. / what:d / which:d = Ce n'est que plus tard que j'ai compris.
+3 [The reason why] he left is simple. / The why:e / Because why:e = La raison de son départ est simple.
+e: « La raison pour laquelle » : the reason why.
+i: 1 > sam.phone nora.sleep > it was Nora who called : c'est elle > it was Sam who called : c'est lui
+q: 1 max Thanks for ringing me last night, Sam.
+q: 0 max You look worn out, Nora.
+
+@fa2
+k: attend = assister à ; training = formation ; ask for = demander
+F: attend=assister à ; training=formation ; ask for=demander ; demand=exiger
+r: *Attend* a meeting. > Assister à. « Attendre », c'est wait. > nora sam table |w attend|= assister à
+r: *Training*, pas formation. > Et un stage : an internship. > max nora book |w training|= formation
+r: *Ask for*, pas demand. > Demand veut dire « exiger » : c'est agressif ! > sam"…" webb.mad |w demand|= exiger
+a: Faux ami : assister à = attend. Assist veut dire « aider ».
+b: Faux ami : formation = training ou course. Donc {a}.
+c: Faux ami : demander = ask for. Demand veut dire « exiger ».
+d: Faux ami : {w} a un autre sens. Ici, il faut {a}.
+1: nora sam table
+2: max nora book
+3: sam"…" webb
+1 I [attended] the meeting. / assisted at:a / waited:a2 = J'ai assisté à la réunion.
+a2: Wait veut dire « attendre ». Assister à : attend.
+2 She did a [training course] in law. / formation:b / form:b = Elle a suivi une formation en droit.
+3 He politely [asked for] a day off. / demanded:c / asked:c2 = Il a poliment demandé un jour de congé.
+c2: Il manque for : ask for + nom.
+2 I did an [internship] at a law firm. / stage:d1 / trainer:d1 = J'ai fait un stage dans un cabinet d'avocats.
+d1: Stage, c'est une scène, et trainer un formateur. Un stage : an internship.
+1 He is the [current] manager. / actual:d2 / actually:d2 = C'est le directeur actuel.
+d2: Actual veut dire « réel ». « Actuel » : current.
+3 What's your [salary]? / salad:d3 / gain:d3 = Quel est ton salaire ?
+d3: Gain, c'est un gain, et salad une salade ! Le salaire : salary.
+1 She's | a very | [experienced] | lawyer. / experimented:d4 / experimental:d4 = C'est une avocate très expérimentée.
+d4: Experimented veut dire « a fait des expériences ». Expérimenté : experienced.
+2 I have a [degree] in history. / licence:d5 / grade:d5 = J'ai une licence d'histoire.
+d5: Licence, c'est un permis. Un diplôme universitaire : a degree.
+3 We must [respond to] his letter. / answer to:d6 / respond:d6 = Nous devons répondre à sa lettre.
+d6: Respond demande to ; answer n'en veut pas.
+1 The company [achieved] its goals. / arrived:d7 / assumed:d7 = L'entreprise a atteint ses objectifs.
+d7: Arrive ne prend pas de complément direct, et assume veut dire « supposer ». Atteindre un but : achieve.
+2 My [colleague] | is | off sick. / college:d8 / collegian:d8 = Mon collègue est en arrêt maladie.
+d8: College, c'est un établissement. Un collègue : a colleague.
+3 [Eventually], they agreed. / Eventual:d9 / Possibly:d9 = Finalement, ils ont accepté.
+d9: « Finalement » : eventually. Possibly veut dire « peut-être ».
+i: 0 > sam.worry clock(9:00) chair > attended : il a assisté à la réunion > waited : il attend
+q: 2 webb What did Sam say to his boss?
+q: 1 nora How did she become so good at contracts?
+
+@if7
+k: had I known, should you need, were he to : le verbe passe devant, if disparaît
+F: Had I known=si j'avais su ; Should you need=si jamais vous avez besoin ; Were he to refuse=s'il devait refuser
+r: *If I had* known… > La forme courante. > nora^letter |w if|I|had|known
+r: *Had I* known… > Plus soutenu : if disparaît, had passe devant. > nora^letter |w xif|*Had|*I|known
+r: *Should you* need help… > Très fréquent dans les lettres : « si jamais vous… ». > letter nora |w *Should|*you|need
+a: Sans if, had passe devant le sujet : {a}.
+b: Sans if, should passe devant, puis le verbe nu : {a}.
+c: Sans if, were passe devant, puis to + verbe : {a}.
+d: If et l'inversion ne vont pas ensemble : {a}.
+e: Avec had en tête, l'autre moitié est would have + participe : {a}.
+1: nora^letter
+2: letter paper
+3: judge max
+1 [Had I known], | I would have called. / Have I known:a / If had I known:d = Si j'avais su, j'aurais appelé.
+2 [Should you need] any help, please call us. / Should you needed:b / If should you need:d = Si vous avez besoin d'aide, appelez-nous.
+3 [Were he to refuse], | we'd go to court. / Was he to refuse:c / Were he refuse:c = S'il devait refuser, nous irions au tribunal.
+1 Had they asked, we [would have helped]. / will have helped:e / had helped:e = S'ils avaient demandé, nous aurions aidé.
+2 [Should the tenant fail] to pay, the lease will end. / Should the tenant fails:b / Should fail the tenant:b = Si le locataire venait à ne pas payer, le bail prendrait fin.
+3 [Had it not been] for you, I'd have lost. / Hadn't it be:a / Had not it been:a2 = Sans toi, j'aurais perdu.
+a2: Not se place après le sujet : had it not been.
+1 [Were I you], I wouldn't sign. / Was I you:c2 / Would I be you:c2 = À ta place, je ne signerais pas.
+c2: « Si j'étais toi », sans if : were I you.
+2 I'll be in my office, [should you want] to talk. / would you want:b / should you wanted:b = Je serai dans mon bureau, si vous voulez parler.
+3 [Had he listened], he would still be champion. / Did he listened:a / Had listened he:a = S'il avait écouté, il serait encore champion.
+1 Had we left earlier, we [wouldn't have missed] it. / hadn't missed:e / won't have missed:e = Si nous étions partis plus tôt, nous ne l'aurions pas raté.
+2 [Should there be] a problem, let me know. / Should there is:b / If should be there:d = S'il y avait un problème, prévenez-moi.
+3 [Were the price to fall], we'd buy. / Was the price fall:c / Were the price falls:c = Si le prix venait à baisser, nous achèterions.
+i: 0 > nora.phone letter > had I known : elle ne savait pas > I knew, so I called : elle savait
+q: 0 max You missed Sam's birthday!
+q: 7 sam Thank you. When can I ask my questions?
+
+@if8
+k: but for = sans ; supposing = à supposer que ; provided = à condition que
+F: but for you=sans toi ; supposing he refuses=à supposer qu'il refuse ; assuming=en supposant
+r: *But for* you, I would have lost. > « Sans toi » : but for + nom. > max.grin nora trophy |w *but for|you
+r: *Supposing* he refuses? > « À supposer que » : supposing + phrase. > nora.think^q |w *supposing|he refuses
+r: …sans subjonctif. > Le verbe reste à l'indicatif, sans will. > nora.think |w supposing|xhe will refuse
+a: « Sans », au sens de « si tu n'avais pas été là » : but for ou without + nom. Donc {a}.
+b: « À supposer que » + phrase : supposing ou assuming, {a}.
+c: Pas de will après supposing ou provided : {a}.
+d: L'autre moitié est au conditionnel : {a}.
+e: « À condition que » : provided ou as long as. Donc {a}.
+e3: If only exprime un regret, « si seulement ». Ici : only if.
+1: max.grin nora trophy
+2: nora.think^q
+3: paper sam nora
+1 [But for] your help, I would have lost. / But that:a / Unless:a = Sans ton aide, j'aurais perdu.
+2 [Supposing] he refuses, what do we do? / Supposed:b / To suppose:b = À supposer qu'il refuse, que faisons-nous ?
+3 I'll sign, [provided that] you repair the roof. / at condition that:e / provided for:e = Je signerai, à condition que vous répariez le toit.
+1 But for the rain, we [would have finished]. / will have finished:d / had finished:d = Sans la pluie, nous aurions fini.
+2 Supposing they [offer] more, would you sell? / will offer:c / offering:c = À supposer qu'ils offrent plus, vendrais-tu ?
+3 You can stay [as long as] you're quiet. / as long than:e / so long that:e = Tu peux rester à condition d'être silencieux.
+1 [Without] my lawyer, I'd be in prison. / Unless:a / But:a2 = Sans mon avocat, je serais en prison.
+a2: But tout seul ne suffit pas : but for ou without.
+2 [Assuming] | the train | is on time, | we'll be there | at six. / Assume:b / Assumed:b = En supposant que le train soit à l'heure, nous serons là à six heures.
+3 The offer stands [on condition that] you reply today. / at the condition:e / in condition that:e = L'offre tient à condition que vous répondiez aujourd'hui.
+1 Had it not been for him, I [would have drowned]. / will drown:d / had drowned:d = Sans lui, je me serais noyé.
+2 [What if] | nobody | comes? / And if that:b2 / What whether:b2 = Et si personne ne vient ?
+b2: « Et si… ? » : what if.
+3 He'll fight [only if] the doctor agrees. / only unless:e / if only:e3 = Il ne combattra que si le médecin est d'accord.
+i: 0 > max.sad ~nora ~trophy > but for your help : tu as aidé, j'ai gagné > ici, personne n'a aidé : il a perdu
+q: 1 sam I'm sure the owner will say yes.
+q: 10 webb Everything is ready for the party!
+
+@mo13
+k: dare et need peuvent jouer les modaux : how dare you, you needn't
+F: How dare you!=comment oses-tu ! ; I daren't ask=je n'ose pas demander ; you needn't worry=inutile de t'inquiéter
+r: How *dare* you! > Dare sans do : comme un modal. > webb.mad sam.wow |w *how dare|you
+r: I *daren't* ask. > Négation : daren't + verbe nu. > sam.worry judge |w I|*daren't|ask|xto
+r: I *don't dare* (to) ask. > Ou comme un verbe ordinaire, avec do. > sam.worry judge |w I|*don't dare|to ask
+a: How dare you : dare passe devant, sans do, {a}.
+b: Daren't et needn't sont suivis du verbe nu : {a}.
+c: Avec do, dare est un verbe ordinaire : {a}.
+c3: Le récit est au passé : dared.
+d: Need modal : needn't, ou need I. Donc {a}.
+1: webb.mad sam.wow
+2: sam.worry judge
+3: nora.smile sam
+1 [How dare you] speak to me like that! / How you dare:a / How daring you:a = Comment osez-vous me parler ainsi !
+2 I [daren't ask] him. / daren't to ask:b / don't dare asking:c = Je n'ose pas lui demander.
+3 You [needn't apologise]. / needn't to apologise:b / don't need apologise:d2 = Inutile de t'excuser.
+d2: Avec don't need, il faut to : don't need to apologise.
+1 [Don't you dare] touch my car! / You don't dare:a2 / Dare you not:a2 = Je t'interdis de toucher à ma voiture !
+a2: La menace figée : don't you dare + verbe nu.
+2 Nobody | [dared] | speak. / dares to:c3 / daring:c3 = Personne n'osait parler.
+3 [Need I remind] you of the rules? / Need I to remind:b / Do I need remind:d3 = Dois-je vous rappeler les règles ?
+d3: Avec do, il faut to : do I need to remind.
+1 How | dare | he | [refuse]! / to refuse:b / refuses:b = Comment ose-t-il refuser !
+2 I [didn't dare to] open the letter. / didn't dared to:c / wasn't dare to:c = Je n'ai pas osé ouvrir la lettre.
+3 You [needn't bring] anything. / needn't bringing:b / needn't to bring:b = Tu n'as pas besoin d'apporter quoi que ce soit.
+1 She was too scared to [dare] | move. / daring:c / dared:c = Elle avait trop peur pour oser bouger.
+2 I [dare say] you're right. / dare to say:e / dares say:e = Tu as sans doute raison.
+e: L'expression est figée : I dare say.
+3 [Need we wait] any longer? / Need we to wait:b / Needs we wait:d = Faut-il que nous attendions encore ?
+i: 1 > sam.grin"…" judge > daren't ask : il n'ose pas > asks : il demande sans crainte
+q: 0 max Your cake was awful, Mrs Webb.
+q: 2 sam I'm so sorry about last night.
+
+@mo14
+k: should traduit le subjonctif français après odd, sorry, insist, important
+F: it's odd that he should ask=c'est bizarre qu'il demande ; I insist that she should come=j'insiste pour qu'elle vienne
+r: « C'est bizarre qu'il *demande* » > En français, un subjonctif. > nora.think sam"?"
+r: It's odd that he *should* ask. > En anglais soutenu : should + verbe nu. > nora.think sam"?" |w it's odd that|he|*should|ask
+r: It's important that he *be* told. > Ou le verbe nu tout seul. > judge paper |w important that|he|*be|told
+a: Après ces expressions : should + verbe nu, {a}.
+c: Should have + participe pour un fait passé : {a}.
+1: nora.think sam"?"
+2: judge paper
+3: webb.sad sam
+1 It's odd that he [should ask]. / should asking:a / should asks:a = C'est bizarre qu'il demande ça.
+2 The judge insisted that she [should attend]. / should attends:a / should attended:a = Le juge a insisté pour qu'elle soit présente.
+3 I'm sorry | you | [should | feel] | that way. / should feeling:a / should feels:a = Je suis désolé que tu le prennes ainsi.
+1 It's strange that she [should have said] that. / should said:c / should has said:c = C'est étrange qu'elle ait dit cela.
+2 It is essential that everyone [should know]. / should knows:a / should knowing:a = Il est essentiel que tout le monde le sache.
+3 Why | [should | I | pay] | for you? / I should pay:d / should I paying:a = Pourquoi devrais-je payer pour toi ?
+d: Dans la question, should passe devant le sujet : {a}.
+1 It's a pity that he [should be] ill now. / should is:a / should being:a = C'est dommage qu'il soit malade maintenant.
+2 They proposed that the rent [should be frozen]. / should be freeze:a / should frozen:a = Ils ont proposé que le loyer soit gelé.
+3 I'm surprised that you [should think] so. / should thinks:a / should thinking:a = Je suis surpris que tu penses cela.
+1 Take some cash, in case you [should need] it. / should needed:a / should needing:a = Prends du liquide, au cas où tu en aurais besoin.
+2 It was right that he [should resign]. / should resigned:a / should to resign:a = Il était juste qu'il démissionne.
+3 She was anxious that nothing [should go] wrong. / should goes:a / should went:a = Elle tenait à ce que rien n'aille de travers.
+i: 0 > nora.think sam.sleep > odd that he should ask : sa question surprend > ici, il ne demande rien
+q: 0 max Sam asked me if I was a boxer.
+q: 5 sam I forgot my wallet again. Can you get this?
+
+@ig13
+k: having + participe : une fois l'action finie
+F: Having signed=après avoir signé ; Not having signed=n'ayant pas signé
+r: « *Ayant signé*, il partit. » > Une action est finie avant l'autre. > sam.sign paper |tl .2,.5,n.8
+r: *Having signed*, he left. > Having + participe passé. > sam.walk paper |w *having|*signed|, he left
+r: *Not having* read it… > La négation passe devant having. > sam.flat paper |w *not|having|read
+a: Action terminée avant l'autre : having + participe, {a}.
+b: Après having, le participe passé : {a}.
+c: La négation : not + having, {a}.
+d: Au passif : having been + participe, {a}.
+1: sam.sign paper |tl .2,.5,n.8
+2: nora judge |tl .2,.5,n.8
+3: max.sad.cast doctor |tl .2,.5,n.8
+1 [Having signed] | the lease, | he moved in. / Have signed:a / Having sign:b = Ayant signé le bail, il a emménagé.
+2 [Having heard] both sides, the judge left. / Having hear:b / Had hearing:a = Après avoir entendu les deux parties, le juge est sorti.
+3 [Having broken] | his hand, | he couldn't fight. / Having broke:b / Has broken:a = S'étant cassé la main, il ne pouvait pas combattre.
+1 [Not having read] it, I can't comment. / Not having reading:b / Not have read:c = Ne l'ayant pas lu, je ne peux rien dire.
+2 [Having lived] in Rome, she speaks Italian. / Having live:b / Have lived:a = Ayant vécu à Rome, elle parle italien.
+3 [Having been told] to rest, he went home. / Having told:d / Having be told:d = Comme on lui avait dit de se reposer, il est rentré.
+1 He denied [having taken] the money. / having took:b / have taken:a = Il a nié avoir pris l'argent.
+2 [Having won] the case, she celebrated. / Having win:b / Have won:a = Après avoir gagné le procès, elle a fait la fête.
+3 [Not having slept], he lost. / Not having sleep:b / Not have slept:c = N'ayant pas dormi, il a perdu.
+1 I regret [having sold] it. / having sell:b / have sold:a = Je regrette de l'avoir vendu.
+2 [Having been warned] twice, he stopped. / Having warned:d / Having been warn:d = Ayant été averti deux fois, il s'est arrêté.
+3 After [having eaten], we talked. / having ate:b / have eaten:a = Après avoir mangé, nous avons discuté.
+i: 0 > sam paper box |tl n.4,.8=sign > having signed : c'est déjà signé > before signing : il n'a pas encore signé
+q: 3 nora What did you think of my report?
+q: 4 max How does your sister know so many Italian words?
+
+@ig14
+k: with + nom + participe ou -ing : une scène en arrière-plan
+F: with the door locked=la porte fermée à clé ; with his eyes closed=les yeux fermés ; with the engine running=le moteur allumé
+r: « Il dort, *la fenêtre ouverte* » > En français, rien devant. > max.sleep window
+r: He sleeps *with the window open*. > En anglais : with + nom + état. > max.sleep window |w *with|the window|open
+r: with his arms *crossed*, with the engine *running* > Participe si c'est subi, -ing si ça agit. > sam car |w *with|the engine|*runn-ing
+a: Il faut with devant le nom : {a}.
+b: Le nom subit l'action : participe passé, {a}.
+c: Le nom fait l'action : -ing, {a}.
+d: Avec une partie du corps, un possessif : {a}.
+e: Un adjectif suit le nom, sans verbe : {a}.
+1: max.sleep window
+2: sam car
+3: nora.flat door(1)
+1 He sleeps | [with | the window | open]. / the window open:a / with the window opening:e = Il dort la fenêtre ouverte.
+3 She worked with the door [locked]. / locking:b / lock:b = Elle travaillait, la porte fermée à clé.
+2 He left the car with the engine [running]. / run:c / ran:c = Il a laissé la voiture, moteur allumé.
+1 He was lying there [with his eyes closed]. / the eyes closed:a / with the eyes closing:d = Il était allongé là, les yeux fermés.
+3 She listened with [her arms crossed]. / the arms crossed:d / her arms crossing:b = Elle écoutait, les bras croisés.
+2 I can't work with you [watching] me. / watched:c / watch:c = Je ne peux pas travailler quand tu me regardes.
+1 He came in [with his hands full]. / the hands full:a / with his hands filling:e = Il est entré, les mains pleines.
+3 With the rent [paid], we had nothing left. / paying:b / pay:b = Une fois le loyer payé, il ne nous restait rien.
+2 Don't drive with the lights [off]. / closed:g / closing:g = Ne conduis pas les phares éteints.
+g: Pour une lumière : on ou off, pas closed.
+1 With so many people [waiting], we hurried. / waited:c / wait:c = Avec autant de gens qui attendaient, nous nous sommes dépêchés.
+3 She | spoke | [with | her mouth | full]. / the mouth full:a / with her mouth filling:e = Elle parlait la bouche pleine.
+2 The house stood empty, with its windows [broken]. / breaking:b / broke:b = La maison était vide, les fenêtres cassées.
+i: 0 > max.sleep window(closed) snow > with the window open : elle est ouverte > with the window closed : elle est fermée
+q: 0 webb Doesn't Max get cold at night?
+q: 5 ravi I'm just checking what you're doing.
+
+@pa9
+k: being told, to be told, to have been told : le passif se glisse partout
+F: hate being told=détester qu'on me dise ; want to be told=vouloir qu'on me dise ; seem to have been told=semble avoir été prévenu
+r: I hate *being told* what to do. > « Qu'on me dise » : being + participe. > max.point sam.mad |w hate|*being|*told
+r: I want *to be told*. > Après want, hope, need : to be + participe. > sam nora"…" |w want|*to be|*told
+r: He seems *to have been told*. > Avant : to have been + participe. > sam.wow |tl .3,n.8 |w *to have been|told
+a: -ing passif : being + participe, {a}.
+b: To passif : to be + participe, {a}.
+c: Passif au passé : to have been, ou having been, + participe. Donc {a}.
+1: max.point sam.mad
+2: sam nora"…"
+3: letter sam |tl .3,n.8
+1 I hate | [being | told] | what | to do. / be told:a / being tell:a = Je déteste qu'on me dise quoi faire.
+2 She wants [to be paid] | today. / being paid:b / to be pay:b = Elle veut être payée aujourd'hui.
+3 The letter seems [to have been opened]. / to has been opened:c / to have be opened:c = La lettre semble avoir été ouverte.
+1 He's afraid of [being recognised]. / be recognised:a / being recognise:a = Il a peur d'être reconnu.
+2 Nobody likes [to be kept] waiting. / to being kept:b / to be keep:b = Personne n'aime qu'on le fasse attendre.
+3 They claim [to have been robbed]. / to have robbed:c / to have being robbed:c = Ils prétendent avoir été volés.
+1 [Being asked] to leave was a shock. / Be asked:a / Being ask:a = Être prié de partir a été un choc.
+2 The work needs [to be done] by May. / to be do:b / being do:b = Le travail doit être fait d'ici mai.
+3 She must [have been warned]. / has been warned:c / have been warn:c = On a dû la prévenir.
+1 He left | without | [being | seen]. / be seen:a / being saw:a = Il est parti sans être vu.
+2 I expect [to be invited]. / be invited:b / to be invite:b = Je m'attends à être invité.
+3 He's lucky not [to have been hurt]. / to has been hurt:c / to have be hurt:c = Il a de la chance de ne pas avoir été blessé.
+i: 0 > sam.point max.mad > hate being told : Sam subit les ordres > hate telling : c'est lui qui en donne
+q: 0 max Hands up! Faster! Again!
+q: 9 nora Didn't anyone notice the thief?
+
+@wa6
+k: object to his leaving : possessif + -ing, en style soigné
+F: his leaving=qu'il parte ; I object to him leaving=plus courant à l'oral ; do you mind my asking?=cela vous gêne que je demande ?
+r: « Je m'oppose à ce *qu'il parte* » > Une phrase entière, en français. > nora.stop sam.case
+r: I object to *his leaving*. > En anglais soigné : possessif + -ing. > nora.stop sam.case |w object to|*his|*leav-ing
+r: I object to *him leaving*. > À l'oral, him passe aussi. Jamais that he leaves. > nora.stop sam.case |w object to|*him|*leav-ing|xthat he leaves
+a: Après une préposition ou mind : -ing, avec un possessif, {a}.
+b: Pas de that après object to, insist on, count on : {a}.
+c: Il faut l'adjectif possessif, pas le pronom sujet : {a}.
+1: nora.stop sam.case
+2: webb.point sam
+3: sam"?" judge
+1 I | object | to | [his | leaving]. / that he leaves:b / he leaving:c = Je m'oppose à ce qu'il parte.
+3 Do you mind [my asking]? / that I ask:b / I asking:c = Cela vous dérange que je pose la question ?
+2 She insisted on [our staying]. / that we stay:b / we staying:c = Elle a insisté pour que nous restions.
+1 I appreciate [your helping] us. / that you helping:b / you to help:a = J'apprécie que vous nous aidiez.
+3 The judge was annoyed at [their being] late. / that they are:b / they being:c = Le juge était agacé qu'ils soient en retard.
+2 We're counting on [your coming]. / that you come:b / you come:a = Nous comptons sur ta venue.
+1 There's no chance of [her agreeing]. / that she agrees:b / she agreeing:c = Il n'y a aucune chance qu'elle accepte.
+3 Forgive [my interrupting] you. / that I interrupt:b / I interrupting:c = Pardonnez-moi de vous interrompre.
+2 I'm | tired | of | [his | complaining]. / that he complains:b / he complaining:c = J'en ai assez qu'il se plaigne.
+1 They were surprised at [my refusing]. / that I refuse:b / I refusing:c = Ils ont été surpris de mon refus.
+3 [Nora's leaving] | surprised | everyone. / That Nora leaves:b2 / Nora to leave:a = Le départ de Nora a surpris tout le monde.
+b2: Un fait passé en sujet : Nora's leaving.
+2 I don't like the idea of [their living] alone. / that they live:b / they living:c = Je n'aime pas l'idée qu'ils vivent seuls.
+i: 0 > nora.grin sam.sleep bed > object to his leaving : elle refuse qu'il parte > ici, il reste
+q: 8 max Is Sam still talking about the noise?
+q: 2 nora Why did you all sleep at Mrs Webb's?
+
+@wa7
+k: demand, insist, recommend that he be : verbe nu, sans -s ni to
+F: demand that he be heard=exiger qu'il soit entendu ; it is vital that she see=il est vital qu'elle voie ; that he not be=la négation : not + verbe nu
+r: Ils exigent qu'il *soit* entendu. > Le subjonctif français a un cousin anglais. > nora judge sam
+r: They demand that he *be* heard. > Verbe nu à toutes les personnes : he be, she go. > nora judge sam |w demand that|he|*be|xis|heard
+r: …that he *not* be told. > La négation : not devant le verbe, sans do. > nora.stop sam |w that he|*not|be told
+a: Après demand, insist, recommend ou vital that : le verbe nu, {a}.
+b: La négation : not + verbe nu, sans do, {a}.
+c: Pas de to après that : {a}.
+1: nora judge sam
+2: doctor max.sad
+3: nora.stop sam paper
+1 They demand that he [be heard]. / being heard:a / to be heard:c = Ils exigent qu'il soit entendu.
+2 It is vital that she [see] a doctor. / to see:c / seeing:a = Il est vital qu'elle voie un médecin.
+3 I insist that he [not be told]. / not to be told:c / be told not:b = J'insiste pour qu'on ne le lui dise pas.
+1 The court ordered that he [pay] | the costs. / to pay:c / paying:a = Le tribunal a ordonné qu'il paie les frais.
+2 The doctor recommended that Max [rest]. / to rest:c / resting:a = Le médecin a recommandé que Max se repose.
+3 She requested that nothing [be signed]. / be sign:a / to be signed:c = Elle a demandé que rien ne soit signé.
+1 It's essential that everyone [be] on time. / being:a / to be:c = Il est essentiel que tout le monde soit à l'heure.
+2 I suggest that you [not fight] | this month. / not to fight:c / not fighting:b = Je suggère que tu ne combattes pas ce mois-ci.
+3 The lawyer asked that the case [be dropped]. / be drop:a / to be dropped:c = L'avocat a demandé que l'affaire soit abandonnée.
+1 The contract requires that the tenant [give] notice. / giving:a / to give:c = Le contrat exige que le locataire donne un préavis.
+2 [God save] the King! / God to save:d / God is saving:d = Que Dieu protège le roi !
+d: Le subjonctif survit dans des formules figées : God save.
+3 It's important that he [not know] yet. / not knowing:b / not to know:c = Il est important qu'il ne le sache pas encore.
+i: 1 > max.grin.gloves doctor > vital that she see : son état est grave > ici, tout va bien
+q: 4 nora What did the hospital say?
+q: 2 max Shall we tell Sam about the party?
+
+@re10
+k: some of which, all of whom : quantité + of + which ou whom
+F: all of whom=qui tous ; some of which=dont certains ; most of which=dont la plupart
+r: « Dix clés, *dont trois* sont cassées » > « Dont » + quantité. > key key ~key
+r: Ten keys, three *of which* are broken. > Choses : quantité + of which. > key key ~key |w three|*of which
+r: Six tenants, *all of whom* pay. > Personnes : of whom, jamais of who. > max nora sam |w all|*of whom|xof them
+a: Des personnes : of whom, donc {a}.
+b: Des choses : of which, donc {a}.
+c: Pas de of them après une virgule qui relie : {a}.
+d: Whose veut dire « dont le ». Avec une quantité : of which ou of whom. Donc {a}.
+1: max nora sam
+2: key key ~key
+3: house house house
+1 He has | three sisters, | [all | of whom] | are lawyers. / all of them:c / all of who:a = Il a trois sœurs, qui sont toutes avocates.
+2 She gave me ten keys, [three of which] were broken. / three of them:c / whose three:d = Elle m'a donné dix clés, dont trois étaient cassées.
+3 They own six flats, [most of which] | are | empty. / most of them:c / the most of which:e = Ils possèdent six appartements, dont la plupart sont vides.
+e: « La plupart » : most, sans the.
+1 I met the tenants, [some of whom] were angry. / some of which:a / some of them:c = J'ai rencontré les locataires, dont certains étaient en colère.
+2 He wrote two books, [neither of which] sold well. / neither of them:c / neither of whom:b = Il a écrit deux livres, dont aucun ne s'est bien vendu.
+3 There are five offers, [the best of which] is ours. / whose the best:d / the best of them:c = Il y a cinq offres, dont la meilleure est la nôtre.
+1 The boxers, [two of whom] were hurt, went home. / two of who:a / whose two:d = Les boxeurs, dont deux étaient blessés, sont rentrés.
+2 We have ten days, [half of which] are gone. / half of them:c / half of whom:b = Nous avons dix jours, dont la moitié sont passés.
+3 It's a street [the name of which] I forget. / whose the name:d / of which name:b2 = C'est une rue dont j'oublie le nom.
+b2: L'ordre est the name of which, ou whose name.
+1 She has | two sons, | [both | of whom] | box. / both of them:c / both of which:a = Elle a deux fils, qui font tous les deux de la boxe.
+2 I read the clauses, [many of which] are void. / many of them:c / many of whom:b = J'ai lu les clauses, dont beaucoup sont nulles.
+3 The witnesses, [none of whom] spoke, looked away. / none of which:a / none of them:c = Les témoins, dont aucun n'a parlé, ont détourné le regard.
+i: 1 > key key key > three of which were broken : trois ne marchent pas > all of which work : elles marchent toutes
+q: 1 sam Did Mrs Webb give you the keys?
+q: 2 max Are the owners rich?
+
+@co11
+k: quite a few = pas mal de ; a good many = un bon nombre de
+F: quite a few=pas mal, beaucoup ; only a few=seulement quelques ; a great deal of=énormément de, indénombrable
+r: *A few* friends. > Quelques-uns. > sam max nora |b 3=a few
+r: *Quite a few* friends! > « Pas mal ! » : quite renforce. > sam.grin max nora webb ravi |b 7=quite a few
+r: *Only a few*. *Precious few*. > Et là, presque personne. > sam.sad max |b 1=only a few
+a: « Pas mal de » + pluriel : quite a few, {a}.
+b: « Énormément de » + indénombrable : a great deal of, {a}.
+c: Avec un pluriel : a good many ou a large number of. Donc {a}.
+d: « Très peu » : only a few, very few. Donc {a}.
+1: sam.grin max nora webb |b 7
+2: money money clock(5:00) |b 9
+3: sam.sad max |b 1
+1 I know [quite a few] | people | here. / quite few:a / a quite few:a = Je connais pas mal de gens ici.
+2 It took [a great deal of] time. / a great many:b / a great number of:b = Ça a pris énormément de temps.
+3 [Only a few] tenants came. / Quite a few:d / Plenty of:d = Seuls quelques locataires sont venus.
+1 There are [a good many] problems. / a good much:c / a good deal of:c = Il y a un bon nombre de problèmes.
+2 We've lost [a great deal of] money. / a great many:b / a large number of:b = Nous avons perdu énormément d'argent.
+3 [Very few] | boxers | become rich. / Quite a few:d / Very little:e = Très peu de boxeurs deviennent riches.
+e: Boxers est un pluriel : few, pas little.
+1 She's been here [quite a while]. / quite while:g / a quite while:g = Elle est ici depuis un bon moment.
+g: « Un bon moment » : quite a while.
+2 There's been [a fair amount of] rain. / a fair number of:b / a fair many:b = Il est tombé pas mal de pluie.
+3 [Hardly any] | clients | complain. / Quite a few:d / Hardly no:h = Presque aucun client ne se plaint.
+h: Hardly est déjà négatif : hardly any.
+1 [A number of] tenants have complained. / A deal of:c / An amount of:c = Un certain nombre de locataires se sont plaints.
+2 That makes [a great deal of] difference. / a great many:b / a great number of:b = Ça fait une énorme différence.
+3 There was [very little] hope. / very few:j / very fewer:j = Il y avait très peu d'espoir.
+j: Hope est indénombrable ici : little.
+i: 0 > sam.sad > quite a few people : il est bien entouré > nobody : il est tout seul
+q: 0 nora Do you want me to introduce you?
+q: 2 nora How was the residents' meeting?
+
+@no15
+k: une chaîne de noms se lit de droite à gauche ; seul le dernier prend un -s
+F: a tenant protection scheme=un dispositif de protection des locataires ; tenant protection schemes=seul le dernier mot varie
+r: Un dispositif *de* protection *des* locataires. > Le français empile les « de ». > paper sam nora
+r: A *tenant protection* scheme. > L'anglais inverse tout, et supprime les « de ». > paper sam nora |w *tenant|*protection|scheme
+r: Le mot principal est le dernier. > Les autres restent au singulier. > paper paper |w xtenants|*tenant|protection|scheme*s
+a: Le mot principal passe en dernier : {a}.
+b: Les premiers noms restent au singulier : {a}.
+c: Pas de of ni de 's dans la chaîne : {a}.
+1: paper sam nora
+2: house sign(FOR_SALE)
+3: max.gloves ring
+1 It's a | [tenant | protection | scheme]. / tenants protection scheme:b / scheme protection tenant:a = C'est un dispositif de protection des locataires.
+2 We need a [house price survey]. / price house survey:a / houses price survey:b = Il nous faut une étude du prix des maisons.
+3 He won | the | [world | title | fight]. / fight world title:a / worlds title fight:b = Il a gagné le combat pour le titre mondial.
+1 She runs a [customer service department]. / customers service department:b / department service customer:a = Elle dirige un service clients.
+2 Read the [flat rental agreement]. / rental flat agreement:a / flats rental agreement:b = Lis le contrat de location de l'appartement.
+3 They changed the [boxing safety rules]. / safety rules boxing:a / boxing safeties rules:b = Ils ont changé les règles de sécurité de la boxe.
+1 The [debt recovery process] is slow. / recovery debt process:a / debts recovery process:b = La procédure de recouvrement de dettes est lente.
+2 I called the [car insurance company]. / insurance car company:a / company car insurance:a = J'ai appelé la compagnie d'assurance auto.
+3 It's a [hand injury prevention] programme. / prevention injury hand:a / hands injury prevention:b = C'est un programme de prévention des blessures aux mains.
+1 The [data protection officer] resigned. / officer data protection:a / data's protection officer:c = Le délégué à la protection des données a démissionné.
+2 There are two [building safety reports]. / buildings safety report:b2 / reports building safety:a = Il y a deux rapports sur la sécurité du bâtiment.
+b2: Seul le dernier nom prend le -s : building safety reports.
+3 He's the [youth team coach]. / coach youth team:a / team youth coach:a = C'est l'entraîneur de l'équipe des jeunes.
+i: 1 > car > house price survey : l'étude porte sur les maisons > car price survey : elle porterait sur les voitures
+q: 8 max What are you working on at the hospital?
+q: 4 webb I don't know how much notice to give.

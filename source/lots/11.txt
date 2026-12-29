@@ -1,0 +1,510 @@
+@ad19
+k: all the more = d'autant plus ; none the = pas plus pour autant
+F: all the more surprised because=d'autant plus surpris que ; none the wiser=pas plus avancé ; so much the better=tant mieux
+r: Il a gagné la main cassée ! > max.cast.grin trophy
+r: It's *all the more* impressive. > « D'autant plus impressionnant » : all the more. > max.cast.grin trophy |w *all the more|impressive
+r: I read it, but I'm *none the wiser*. > « Pas plus avancé pour autant » : none the + comparatif. > sam.worry paper |w *none the|wiser
+a: « D'autant plus » : all the + comparatif, {a}.
+b: « Pas plus… pour autant » : none the + comparatif, {a}.
+c: L'expression est figée : {a}.
+d: « Que », la cause : because ou as, pas that.
+1: max.cast.grin trophy
+2: sam.worry paper
+3: nora.wow letter
+1 It's | [all | the more] | impressive. / all more:a / the all more:a = C'est d'autant plus impressionnant.
+2 I read it twice, but I'm [none the wiser]. / not the wiser:b / none wiser:b = Je l'ai lu deux fois, mais je ne suis pas plus avancé.
+3 I was [all the more surprised] because he had warned me. / all more surprised:a / all the surprised:a = J'étais d'autant plus surpris qu'il m'avait prévenu.
+1 He was all the happier [because] he had trained alone. / that:d / than:d = Il était d'autant plus heureux qu'il s'était entraîné seul.
+2 We won? [So much the better]! / All much better:c / So the better:c = On a gagné ? Tant mieux !
+3 She's [none the worse] for her fall. / none worse:b / not the worse:b = Elle ne se porte pas plus mal après sa chute.
+1 Trains are cheap, which makes them [all the better]. / all better:a / all the good:a = Les trains sont bon marché, ce qui les rend d'autant plus intéressants.
+2 If he refuses, [so much the worse] for him. / all much worse:c / so the worse:c = S'il refuse, tant pis pour lui.
+3 That's | [all the more | reason] | to sign | now. / all more reason:a / all the reason more:a = Raison de plus pour signer maintenant.
+1 The win felt [all the sweeter] after two defeats. / all sweeter:a / all the sweet:a = La victoire a été d'autant plus belle après deux défaites.
+2 He explained the rule, and I was [none the clearer]. / none clearer:b / not the clear:b = Il a expliqué la règle, et je n'y voyais pas plus clair.
+3 I love him [all the more] for his faults. / all more:a / all the most:a = Je l'aime d'autant plus pour ses défauts.
+i: 0 > max.grin.gloves trophy > all the more impressive : avec une main cassée ! > impressive : une victoire normale
+q: 0 nora He won with a broken hand!
+q: 1 max Did you understand the letter from the bank?
+
+@ad20
+k: highly unlikely, deeply sorry : chaque adjectif a son renfort
+F: highly unlikely, highly recommended=hautement ; deeply sorry, deeply concerned=profondément ; bitterly cold=un froid mordant
+r: « *Très* désolé, *très* improbable » > Very marche presque toujours, mais reste plat. > nora"…" |w very|very|very
+r: *Deeply* sorry. *Highly* unlikely. > L'anglais soigné marie chaque adjectif à son adverbe. > nora.sad |w *deeply|sorry|*highly|unlikely
+r: *Wide* awake, *fast* asleep. > Et quelques couples inattendus. > sam.wow clock(3:00) max.sleep |w *wide|awake|*fast|asleep
+a: Regret, émotion, inquiétude : deeply.
+b: Probabilité, recommandation, qualification : highly.
+c: Ce couple est figé : {a}.
+1: nora.sad letter
+2: sam.wow clock(3:00)
+3: max.worry snow
+1 We are [deeply] sorry for the delay. / highly:a / strongly:a = Nous sommes profondément désolés du retard.
+3 It's [highly] unlikely that he'll fight. / deeply:b / strongly:b = Il est très improbable qu'il combatte.
+2 At three, I was still [wide] awake. / full:c / highly:c = À trois heures, j'étais encore parfaitement réveillé.
+3 It was [bitterly] cold outside. / deeply:c / highly:c = Il faisait un froid mordant dehors.
+1 This lawyer is [highly] recommended. / deeply:b / heavily:b = Cette avocate est vivement recommandée.
+2 The baby | is | [fast] | asleep. / quickly:c / highly:c = Le bébé dort à poings fermés.
+3 He was [seriously] injured. / strongly:c / highly:c = Il a été grièvement blessé.
+1 I [strongly] advise you to wait. / highly:c / deeply:c = Je vous conseille vivement d'attendre.
+2 She's [happily] married. / highly:c / strongly:c = Elle est heureuse en ménage.
+1 We are [deeply] concerned about this case. / highly:a / heavily:a = Nous sommes très préoccupés par cette affaire.
+3 The two fighters are [evenly] matched. / highly:c / similarly:c = Les deux combattants sont de force égale.
+2 I | [fully] | understand | your | position. / strongly:c / highly:c = Je comprends parfaitement votre position.
+i: 2 > sam.sleep bed clock(3:00) > wide awake : bien réveillé > fast asleep : profondément endormi
+q: 1 nora Will Max be ready by Saturday?
+q: 5 webb Why are we whispering?
+
+@pr15
+k: write off, buy out, fall through : la négociation en deux mots
+F: write off=passer en perte ; buy out=racheter les parts ; fall through=tomber à l'eau ; back out=se retirer
+r: The deal *fell through*. > Tomber à l'eau. > nora.sad paper.torn |w *fell through|= tombé à l'eau
+r: They *bought* him *out*. > Racheter ses parts. > webb.money sam |w *buy … out|= racheter
+r: They *wrote off* the debt. > Effacer, passer en perte. > money ~money |w *write off|= effacer
+a: {w} a un autre sens. Ici, il faut {a}.
+1: nora.sad paper
+2: webb.money sam
+3: money ~money nora
+1 The deal [fell through] | last week. / fell out:a / fell over:a = L'affaire est tombée à l'eau la semaine dernière.
+2 She [bought out] her partner. / bought in:a / bought off:a2 = Elle a racheté les parts de son associé.
+a2: Buy off veut dire « corrompre ». Racheter les parts : buy out.
+3 The bank [wrote off] | the debt. / wrote in:a / wrote up:a = La banque a effacé la dette.
+1 The buyer [backed out] at the last minute. / backed up:a / backed away:a = L'acheteur s'est retiré à la dernière minute.
+2 They want to [draw up] a new contract. / draw out:a / draw down:a = Ils veulent rédiger un nouveau contrat.
+3 We must [cut back on] costs. / cut off:a / cut up:a = Il faut réduire les coûts.
+1 Negotiations [dragged on] for months. / dragged off:a / dragged in:a = Les négociations ont traîné pendant des mois.
+2 He [held out for] a better price. / held up:a / held in:a = Il a tenu bon pour obtenir un meilleur prix.
+3 Let's [weigh up] the risks first. / weigh down:a / weigh out:a = Pesons d'abord les risques.
+1 Don't [give in] to their demands. / give out:a / give off:a = Ne cède pas à leurs exigences.
+2 The firm [took on] ten people. / took after:a / took off:a = L'entreprise a embauché dix personnes.
+3 We finally [settled on] a price. / settled down:a / settled in:a = Nous avons fini par nous entendre sur un prix.
+i: 0 > nora max paper.sign > fell through : l'accord a échoué > went through : l'accord est signé
+q: 0 max So, have you sold the building?
+q: 9 sam They're asking for another discount!
+
+@li7
+k: albeit = quoique, hence = d'où, nonetheless = néanmoins
+F: albeit + adjectif=quoique ; hence + nom=d'où ; nonetheless=néanmoins
+r: A small, *albeit* pretty, flat. > « Quoique » : albeit, sans verbe derrière. > house- sun |w small|*albeit|pretty
+r: He was ill, *hence* his absence. > « D'où » : hence + nom. > ~max chair |w ill ,|*hence|his absence
+r: It was hard; *nonetheless*, she won. > « Néanmoins » : nonetheless. > nora trophy |w hard ;|*nonetheless|, she won
+a: Albeit est suivi d'un adjectif ou d'un groupe de mots, sans verbe : ici, {a}.
+b: « D'où » + nom : hence.
+c: Opposition avec une virgule : nonetheless ou nevertheless. Donc {a}.
+d: Une phrase avec un verbe suit : although ou so, donc {a}.
+1: house- sun
+2: ~max chair
+3: nora trophy
+1 It's a pretty, [albeit] small, flat. / despite:a / hence:a = C'est un joli appartement, quoique petit.
+2 He was ill, [hence] his absence. / so:b / therefore:b = Il était malade, d'où son absence.
+3 It was risky; [nonetheless], she signed. / albeit:c / hence:c = C'était risqué ; néanmoins, elle a signé.
+1 They agreed, [albeit] reluctantly. / despite:a / however:a = Ils ont accepté, quoique à contrecœur.
+2 The road was closed, [hence] | the delay. / so:b / albeit:b = La route était fermée, d'où le retard.
+3 The offer is low. [Nevertheless], we accept it. / Albeit:c / Hence:c = L'offre est basse. Néanmoins, nous l'acceptons.
+1 It's true, [although] I can't prove it. / in spite of:d / despite:d = C'est vrai, bien que je ne puisse pas le prouver.
+2 The lease has expired, [so] you must leave. / because:d / albeit:d = Le bail a expiré, vous devez donc partir.
+3 The clause is unclear and [thus] void. / albeit:e / nonetheless:e = La clause est peu claire, et donc nulle.
+e: C'est une conséquence, en style soigné : thus.
+1 She won, [albeit] by one point. / hence:a / despite:a = Elle a gagné, quoique d'un seul point.
+2 The keys were lost, [hence] | the new lock. / because:b / although:b = Les clés ont été perdues, d'où la nouvelle serrure.
+3 [Notwithstanding] the risks, they invested. / Nonetheless:g / Albeit:g = Malgré les risques, ils ont investi.
+g: « Malgré » + nom, en style juridique : notwithstanding.
+i: 1 > max.grin chair > hence his absence : sa maladie explique la chaise vide > hence his smile : il est là
+q: 0 max So, what's the new place like?
+q: 1 nora Why wasn't Max at the meeting?
+
+@li8
+k: in that = en ce sens que ; insofar as = dans la mesure où ; given that = étant donné que
+F: in that=en ce sens que ; insofar as=dans la mesure où ; given that=étant donné que
+r: This case is unusual *in that* nobody was hurt. > « En ce sens que » : in that. > nora paper |w unusual|*in that|nobody was hurt
+r: I'll help *insofar as* I can. > « Dans la mesure où » : insofar as. > max.box nora |w help|*insofar as|I can
+r: *Given that* it's late… > « Étant donné que » : given that. > clock(11:00) moon |w *given that|it's late
+a: « En ce sens que » : in that.
+b: « Dans la mesure où » : insofar as ou to the extent that. Donc {a}.
+c: « Étant donné que » : given that ou seeing that. Donc {a}.
+d: Un nom suit : given tout seul, sans that.
+e: « Tant que, pour autant que je sache » : as far as I know. Donc {a}.
+1: nora paper
+2: max.box nora
+3: clock(11:00) moon sam.walk
+1 The clause is unfair [in that] it protects only one party. / in this that:a / for that:a = La clause est injuste en ce sens qu'elle ne protège qu'une partie.
+2 I'll help you [insofar as] I can. / in the measure where:b / insofar than:b = Je t'aiderai dans la mesure de mes moyens.
+3 [Given that] | it's late, | let's | stop. / Given of:c / Being given that:c = Étant donné qu'il est tard, arrêtons-nous.
+1 Boxing is like chess [in that] you must think ahead. / in what:a / by that:a = La boxe ressemble aux échecs en ce sens qu'il faut anticiper.
+2 [As far as | I know], | he's | innocent. / So much as I know:e / As far I know:e = Pour autant que je sache, il est innocent.
+3 [Given] his age, he did very well. / Given that:d / Being given:d = Vu son âge, il s'en est très bien sorti.
+1 The plan failed, [in the sense that] nobody came. / in sense that:a2 / in the sense where:a2 = Le projet a échoué, en ce sens que personne n'est venu.
+a2: L'expression est in the sense that.
+2 It's true [to the extent that] both signed. / at the extent that:b / to the extent where:b = C'est vrai dans la mesure où les deux ont signé.
+3 [Considering that] he's ill, he looks well. / Considered that:c / Considering of:c = Étant donné qu'il est malade, il a bonne mine.
+1 Provided [that] both parties agree, we can settle. / if:g / whether:g = À condition que les deux parties soient d'accord, nous pouvons transiger.
+g: Provided est suivi de that, ou de rien.
+2 [As for] the costs, we'll share them. / As far:h / As of:h = Quant aux frais, nous les partagerons.
+h: « Quant à » : as for.
+3 [In view of] the facts, we withdraw. / In sight of:j / At view of:j = Au vu des faits, nous nous retirons.
+j: « Au vu de » : in view of.
+i: 2 > clock(8:00) sun sam > given that it's late : onze heures du soir > ici, il est tôt : pas de raison d'arrêter
+q: 0 max What's wrong with this contract?
+q: 4 sam Do you think he took the money?
+
+@em3
+k: never, not only, rarely en tête : l'auxiliaire passe devant le sujet
+F: Never have I seen=jamais je n'ai vu ; Not only did he lie=non seulement il a menti ; Only then did I see=c'est alors seulement que
+r: I have never seen this. > L'ordre normal. > nora.wow house+ |w I|have|never|seen
+r: *Never have I* seen this! > Never en tête : l'auxiliaire passe devant, comme dans une question. > nora.wow house+ |w *Never|*have|*I|seen
+r: *Not only did he* lie… > Sans auxiliaire : did, et le verbe redevient nu. > judge sam.sad |w *Not only|*did|he|lie
+a: Un mot négatif ouvre la phrase : auxiliaire devant le sujet, {a}.
+b: Do, does ou did porte la marque : le verbe reste nu, {a}.
+c: Pas d'inversion dans la deuxième moitié : {a}.
+d: Sans mot négatif en tête, l'ordre reste normal : {a}.
+1: nora.wow house+
+2: judge sam.sad
+3: max.wow trophy
+1 Never | [have | I | seen] | such a mess. / I have seen:a / have I saw:b2 = Jamais je n'ai vu un tel désordre.
+b2: Après have, le participe passé : seen.
+2 Not only [did he lie], he also stole. / he lied:a / did he lied:b = Non seulement il a menti, mais il a aussi volé.
+3 Rarely [do we win] | so easily. / we win:a / do we wins:b = Nous gagnons rarement aussi facilement.
+1 Only then [did I understand]. / I understood:a / did I understood:b = C'est alors seulement que j'ai compris.
+2 Under no circumstances [should you sign]. / you should sign:a / should you signed:b = Vous ne devez signer en aucun cas.
+3 Hardly [had he sat] down when the bell rang. / he had sat:a / had he sit:b3 = À peine s'était-il assis que la cloche a sonné.
+b3: Après had, le participe passé : sat.
+1 Not until Monday [did they reply]. / they replied:a / did they replied:b = Ils n'ont répondu que lundi.
+2 Little [did she know] that he was a judge. / she knew:a / did she knew:b = Elle était loin de se douter qu'il était juge.
+3 No sooner [had we left] than it rained. / we had left:a / had we leave:b4 = À peine étions-nous partis qu'il a plu.
+b4: Après had, le participe passé : left.
+1 Nowhere [will you find] a better price. / you will find:a / will you finding:b = Vous ne trouverez nulle part un meilleur prix.
+2 Only when he left [did we speak]. / we spoke:a / did we spoke:b = Ce n'est qu'à son départ que nous avons parlé.
+3 Not once | [did | she | complain]. / she complained:a / did she complained:b = Pas une seule fois elle ne s'est plainte.
+i: 0 > nora.flat house > never have I seen such a mess : le choc > I see this every day : rien d'étonnant
+q: 0 webb What do you think of Sam's kitchen?
+q: 1 max What did the judge say about Sam?
+
+@em4
+k: it would appear, tends to, is likely to : affirmer sans s'exposer
+F: it would appear that=il semblerait que ; tend to=avoir tendance à ; arguably=on peut dire que
+r: The clause *is* void. > Direct, sans filet. > nora.point paper
+r: *It would appear that* the clause is void. > Prudent : « il semblerait que ». > nora"…" paper |w *it would appear that|the clause is void
+r: This *tends to*… *Arguably*… > Deux autres façons d'adoucir. > nora"…" judge |w *tends to|*arguably|*may well
+a: L'expression est it would appear that ou it would seem that : {a}.
+b: Tend to + verbe nu : {a}.
+c: L'adverbe adoucit la phrase : {a}.
+d: Seem to + verbe nu, ou to have + participe pour le passé : {a}.
+d6: Sujet au singulier : seems.
+1: nora"…" paper
+2: judge nora
+3: max doctor
+1 [It would appear that] the lease is void. / It would appears that:a / He would appear that:a = Il semblerait que le bail soit nul.
+2 Witnesses | [tend | to | forget] | details. / tend forgetting:b / tend forget:b = Les témoins ont tendance à oublier les détails.
+3 The injury [seems to be] | minor. / seems being:d / seem to be:d6 = La blessure semble légère.
+1 This is [arguably] the best offer. / argued:c / arguable:c = On peut dire que c'est la meilleure offre.
+2 There [seems to have been] a mistake. / seems to been:d / seem have been:d = Il semble y avoir eu une erreur.
+3 It [may well be] that he's right. / may well to be:e / may well is:e = Il se pourrait bien qu'il ait raison.
+e: May well + verbe nu : may well be.
+1 [It would seem that] nobody read the clause. / It would seems that:a / It would seem as:a = Il semblerait que personne n'ait lu la clause.
+2 His version | is | [somewhat] | unclear. / some:c / something:c = Sa version est quelque peu confuse.
+3 Rest [is thought to help]. / thinks to help:g / is thought helping:g = On pense que le repos aide.
+g: Prudence impersonnelle : is thought to + verbe.
+1 To [some] extent, you're right. / a few:h / somewhat:h = Dans une certaine mesure, tu as raison.
+h: L'expression est to some extent.
+2 The figures [suggest that] rents will fall. / suggest to:j / are suggesting to:j = Les chiffres laissent penser que les loyers vont baisser.
+j: Suggest that + phrase.
+3 He is [unlikely to] fight before May. / unlikely that:k2 / not likely that:k2 = Il est peu probable qu'il combatte avant mai.
+k2: He is (un)likely to + verbe.
+i: 0 > nora.point paper judge > it would appear : prudent > it is void! : sans aucune prudence
+q: 0 max Can the landlord throw him out?
+q: 2 nora How is his hand?
+
+@em5
+k: the former = le premier cité, the latter = le second
+F: the former=celui-là, le premier ; the latter=celui-ci, le dernier ; respectively=respectivement
+r: Max et Sam : *celui-ci* est grand, *celui-là* petit. > max sam
+r: *The former* is strong, *the latter* is quick. > Former : le premier nommé. Latter : le second. > max.gloves sam.run |w *the former|= Max|*the latter|= Sam
+r: Seulement pour deux. > À partir de trois : the first, the last. > max sam nora |w the first|xthe former|the last
+a: Le premier des deux cités : the former.
+b: Le second des deux cités : the latter.
+c: Il y a plus de deux éléments : the last ou the first, {a}.
+d: Later veut dire « plus tard ». Le second des deux : the latter.
+1: max.gloves sam.run
+2: house- building
+3: tea coffee
+1 Max and Sam both box, but only [the former] is a champion: Max. / the latter:a / the later:a = Max et Sam boxent tous les deux, mais seul le premier est champion : Max.
+2 We can rent or buy; I prefer [the latter]: buying. / the former:b / the later:d = On peut louer ou acheter ; je préfère la seconde option : acheter.
+3 Tea or coffee? [The latter] keeps me awake: no coffee for me. / The former:b / The later:d = Thé ou café ? Celui-ci m'empêche de dormir : pas de café pour moi.
+1 Of the three boxers, | [the last] | is | the best. / the latter:c / the later:c = Des trois boxeurs, le dernier est le meilleur.
+2 The flat and the office cost £900 and £700 [respectively]. / respectfully:e / respectably:e = L'appartement et le bureau coûtent respectivement 900 et 700 livres.
+e: Respectfully veut dire « avec respect ». Respectivement : respectively.
+3 I offered milk or lemon, and she chose [neither]. / none:g / no one:g = J'ai proposé du lait ou du citron, et elle n'a choisi ni l'un ni l'autre.
+g: Pour deux choses : neither.
+1 Leeds and Bath are lovely, but [the latter], in the south, is warmer. / the former:b / the latest:d2 = Leeds et Bath sont charmantes, mais la seconde, dans le sud, est plus chaude.
+d2: Latest veut dire « le plus récent ». Le second des deux : the latter.
+2 Of the house and the flat, [the former] has a garden, the flat doesn't. / the latter:a / the later:a = De la maison et de l'appartement, la première a un jardin, l'appartement non.
+3 He sells cars and vans, [the latter] being vans for builders. / the former:b / the later:d = Il vend des voitures et des camionnettes, ces dernières étant destinées aux artisans.
+1 The costs | and [those] | of the appeal | are | high. / these:h / them:h = Les frais et ceux de l'appel sont élevés.
+h: « Ceux de » : those of.
+2 The rent here is higher than [that] of my old flat. / this:h2 / it:h2 = Le loyer ici est plus élevé que celui de mon ancien appartement.
+h2: « Celui de » : that of.
+3 [The aforementioned] parties agree. / The aforementioning:j / The beforehand:j = Les parties susmentionnées sont d'accord.
+j: « Susmentionné » : aforementioned.
+i: 0 > max.sleep sam.grin trophy > the former : Max, cité en premier > the latter : Sam, cité en second
+q: 1 sam Have you decided about the office?
+q: 2 webb What will you have, dear?
+
+@dl1
+k: dans un contrat : shall oblige, may autorise, shall not interdit
+F: shall=doit, obligation ; may=peut, droit ; shall not=ne doit pas
+r: The tenant *shall* pay. > Ce n'est pas un futur : c'est une obligation. > sam.money paper |w *shall|= doit
+r: The tenant *may* keep a dog. > May : un droit, pas « peut-être ». > sam dog |w *may|= a le droit de
+r: The tenant *shall not* sublet. > Shall not : une interdiction. > sam.stop door(3) |w *shall not|= interdit
+a: C'est une obligation du contrat : shall, donc {a}.
+b: C'est un droit, une autorisation : may, donc {a}.
+c: C'est une interdiction : shall not, ou may not. Donc {a}.
+d: Après shall, may et must : verbe nu, {a}.
+1: sam.money paper
+2: sam dog
+3: sam.stop door(3)
+1 The tenant [shall pay] the rent on the first of each month. / shall pays:d / may to pay:d = Le locataire paie (obligatoirement) le loyer le premier de chaque mois.
+2 The tenant [may keep] | one small pet. / may keeps:d / shall to keep:d = Le locataire a le droit d'avoir un petit animal.
+3 The tenant [shall not sublet] the property. / shall not to sublet:d / shall don't sublet:c = Il est interdit au locataire de sous-louer le bien.
+1 It's compulsory: the landlord [shall] insure the building. / may:a / might:a = C'est obligatoire : le propriétaire doit assurer l'immeuble.
+2 It's a right, not a duty: either party [may] end the lease. / shall:b / must:b = C'est un droit, pas un devoir : chaque partie peut mettre fin au bail.
+3 It's forbidden: the tenant [shall not] change the locks. / may:c / need not:c2 = C'est interdit : le locataire ne doit pas changer les serrures.
+c2: Need not dispense, mais n'interdit pas : shall not.
+1 This agreement [shall be governed] by English law. / shall governed:e / shall be govern:e = Le présent contrat est régi par le droit anglais.
+e: Passif avec shall : shall be + participe.
+2 The buyer [may inspect] the goods at any time. / may inspects:d / may to inspect:d = L'acheteur a le droit d'examiner la marchandise à tout moment.
+3 Neither party [shall disclose] the price. / shall not disclose:g / doesn't shall disclose:g = Aucune partie ne doit divulguer le prix.
+g: Neither porte déjà la négation : shall + verbe nu.
+1 The deposit [must be returned] | within ten days. / must returned:e2 / must be return:e2 = Le dépôt doit être rendu sous dix jours.
+e2: Passif avec must : must be + participe.
+2 The lessor [may enter] with 24 hours' notice. / may enters:d / may entering:d = Le bailleur peut entrer avec un préavis de 24 heures.
+3 No animals [shall be kept] in the flat. / shall not be kept:g2 / shall be keep:e = Aucun animal ne doit être gardé dans l'appartement.
+g2: No porte déjà la négation : shall be kept.
+i: 1 > sam.stop !dog > may keep a pet : c'est permis > shall not keep a pet : c'est interdit
+q: 1 sam Does the lease say anything about animals?
+q: 2 sam Can I rent my room to a friend?
+
+@dl2
+k: hereby = par la présente, thereof = de celui-ci, herein = dans les présentes
+F: here-=ce document-ci ; there-=l'autre chose, déjà citée ; -by, -of, -in, -to=par, de, dans, à
+r: *Here* + *by* > Here- : le document que tu tiens. > paper |w *here|by|= par la présente
+r: *There* + *of* > There- : la chose dont on vient de parler. > paper house |w *there|of|= de celle-ci
+r: Here*in*, there*to*, here*after* > La préposition s'ajoute à la fin. > paper paper |w here|*in|there|*to|here|*after
+a: « Par la présente » : hereby.
+b: Renvoie à la chose déjà citée : there- + préposition, {a}.
+c: Renvoie à ce document-ci : here- + préposition, {a}.
+d: « Ci-après » : hereinafter ou hereafter. Donc {a}.
+1: nora.sign paper
+2: paper house
+3: paper paper judge
+1 The parties [hereby] agree to end the lease. / thereof:a / herein:a = Par la présente, les parties conviennent de mettre fin au bail.
+2 The house and the contents [thereof] are sold. / hereof:b / therefor:b = La maison et son contenu (de celle-ci) sont vendus.
+3 The terms contained [herein] are confidential. / hereto:c / hereby:c = Les conditions contenues dans les présentes sont confidentielles.
+1 I | [hereby] | certify | that | this copy | is true. / herein:a / thereof:a = Je certifie par la présente que cette copie est conforme.
+2 See the lease and the schedule attached [thereto]. / therein:b / thereby:b = Voir le bail et l'annexe qui y est jointe.
+3 John Clark, [hereinafter] “the Seller”. / hereinbefore:d2 / thereafter:d3 = John Clark, ci-après « le Vendeur ».
+d2: Hereinbefore renvoie à ce qui précède. « Ci-après » : hereinafter.
+d3: Thereafter veut dire « par la suite ». « Ci-après » : hereinafter.
+1 The parties [hereto] have signed below. / thereof:c / hereby:c = Les parties aux présentes ont signé ci-dessous.
+2 He broke the lease and [thereby] lost his deposit. / thereof:b2 / hereby:b2 = Il a rompu le bail et a, de ce fait, perdu son dépôt.
+b2: « De ce fait » : thereby.
+3 The meaning given [hereunder] applies. / thereafter:c / hereby:c = Le sens donné ci-dessous s'applique.
+1 The lease ends in May; [thereafter], rent is due monthly. / thereof:e / hereby:e = Le bail se termine en mai ; par la suite, le loyer est dû chaque mois.
+e: « Par la suite » : thereafter.
+2 The box and everything [therein] are yours. / hereby:b / thereto:b = La boîte et tout ce qu'elle contient sont à vous.
+3 The seller, [whereas] | the buyer | paid, | did nothing. / whereby:g / wherein:g = Le vendeur, alors que l'acheteur avait payé, n'a rien fait.
+g: « Alors que, attendu que » : whereas.
+i: 1 > paper > the contents thereof : le contenu de la maison > the contents hereof : le contenu de ce document
+q: 1 max What exactly did you buy?
+q: 6 webb Where do I look for the names?
+
+@dl3
+k: subject to = sous réserve de ; notwithstanding = nonobstant
+F: subject to + nom=sous réserve de ; notwithstanding + nom=nonobstant, malgré ; without prejudice to=sans préjudice de
+r: *Subject to* approval. > « Sous réserve de » : l'accord dépend d'une condition. > paper judge q |w *subject to|approval
+r: *Notwithstanding* clause 4. > « Nonobstant » : cette règle l'emporte. > paper paper |w *notwithstanding|clause 4
+r: *Without prejudice to*… > « Sans préjudice de » : les autres droits restent intacts. > nora paper |w *without prejudice|to
+a: « Sous réserve de » : subject to + nom, {a}.
+b: « Nonobstant, malgré » : notwithstanding, sans of. Donc {a}.
+c: « Sans préjudice de » : without prejudice to.
+d: « Conformément à » : in accordance with, ou pursuant to. Donc {a}.
+1: paper judge q
+2: paper paper
+3: nora paper
+1 The sale is [subject to] | a survey. / subject of:a / under reserve of:a = La vente est conclue sous réserve d'une expertise.
+2 [Notwithstanding] clause 4, the tenant may leave. / Notwithstanding of:b / Subject to:b = Nonobstant la clause 4, le locataire peut partir.
+3 This is [without prejudice to] our rights. / without prejudice of:c / without prejudice at:c = Ceci est sans préjudice de nos droits.
+1 [Subject to] payment, the keys will be handed over. / Subject of:a / Notwithstanding:a = Sous réserve du paiement, les clés seront remises.
+2 The rule applies, his age [notwithstanding]. / subject to:b2 / notwithstood:b2 = La règle s'applique, nonobstant son âge.
+b2: Notwithstanding peut suivre le nom : his age notwithstanding.
+3 Notice was given [in accordance with] clause 9. / in accordance to:d / accordingly with:d = Le préavis a été donné conformément à la clause 9.
+1 The price | is | [subject | to | change]. / subject for change:a / subject of change:a = Le prix est susceptible de changer.
+2 [Notwithstanding the above], he must pay. / Notwithstanding of the above:b / Despite of the above:b = Nonobstant ce qui précède, il doit payer.
+3 [Pursuant to] the contract, you owe £500. / Pursuant of:d / Pursued to:d = En application du contrat, vous devez 500 livres.
+1 The offer is made [subject to] the following conditions. / subject with:a / notwithstanding:a = L'offre est faite sous réserve des conditions suivantes.
+2 They won, [notwithstanding] his absence. / subject to:b / nonetheless:b3 = Ils ont gagné, nonobstant son absence.
+b3: Nonetheless s'emploie seul. Devant un nom : notwithstanding.
+3 [In the event of] a dispute, English law applies. / In event of:e / At the event of:e = En cas de litige, le droit anglais s'applique.
+e: « En cas de » : in the event of.
+i: 0 > house nora.grin sign(SOLD) > subject to a survey : pas encore définitif > sold : la vente est définitive
+q: 0 webb Is the house sold, then?
+q: 1 sam Am I allowed to leave early?
+
+@dl4
+k: deemed to = réputé ; save as = sauf ; provided that = à condition que
+F: is deemed to have received=est réputé avoir reçu ; save as provided=sauf stipulation ; fail to=ne pas faire, manquer à
+r: The letter is *deemed* received. > « Réputé reçu » : le droit fait comme si. > letter door(3) |w *deemed|= réputé
+r: *Save as* provided in clause 3… > Save : rien à voir avec sauver. « Sauf ». > paper |w *save as|= sauf
+r: If he *fails to* pay… > « S'il ne paie pas » : fail to, sans idée d'échec. > sam.flat money |w *fails to|pay
+a: « Est réputé » : be deemed to, {a}.
+b: « Sauf » : save as, save for ou except as. Donc {a}.
+c: « Ne pas faire » : fail to + verbe, {a}.
+d: « À condition que » : provided that. Donc {a}.
+1: letter door(3)
+2: paper judge
+3: sam.flat money
+1 The notice [is deemed to have been] received. / deems to have been:a / is deemed have been:a = Le préavis est réputé avoir été reçu.
+2 [Save as] provided below, the lease continues. / Safe as:b / Saved that:b = Sauf stipulation contraire ci-dessous, le bail se poursuit.
+3 If the tenant [fails to pay], the lease ends. / misses to pay:c / fails paying:c = Si le locataire ne paie pas, le bail prend fin.
+1 Silence [shall be deemed] acceptance. / shall deem:a / shall be deem:a = Le silence vaut acceptation.
+2 No one may enter, [save for] the owner. / safe for:b / save of:b = Nul ne peut entrer, sauf le propriétaire.
+3 His [failure to pay] cost him the flat. / fail to pay:c2 / failure of pay:c2 = Son défaut de paiement lui a coûté l'appartement.
+c2: Le nom : failure to + verbe.
+1 He [is deemed to be] | the owner. / is deemed being:a / deems to be:a = Il est réputé être le propriétaire.
+2 The tenant may paint, [provided that] he informs us. / provided to:d / provided whether:d = Le locataire peut peindre, à condition de nous prévenir.
+3 She [failed to mention] the leak. / missed to mention:c / failed mention:c = Elle a omis de mentionner la fuite.
+1 The work [was deemed] | unsafe. / deemed:a / was deem:a = Les travaux ont été jugés dangereux.
+2 [Unless otherwise stated], prices exclude VAT. / Unless other stated:e / Without otherwise stated:e = Sauf mention contraire, les prix sont hors TVA.
+e: « Sauf mention contraire » : unless otherwise stated.
+3 They [failed to appear] in court. / failed appear:c / missed to appear:c = Ils ne se sont pas présentés au tribunal.
+i: 2 > sam.money.grin webb > fails to pay : il ne paie pas > pays : il paie
+q: 2 webb What happens if I don't get my rent?
+q: 4 max Can I go inside and look around?
+
+@dl5
+k: null and void, terms and conditions : les doublets figés, dans cet ordre
+F: null and void=nul et non avenu ; terms and conditions=conditions générales ; cease and desist=cesser immédiatement
+r: *Null* and *void* > Deux mots pour une seule idée : une vieille habitude des juristes anglais. > judge paper.torn |w *null|and|*void
+r: L'ordre ne change jamais. > On ne dit pas void and null. > judge paper |w xvoid and null|*null and void
+r: *Terms and conditions*, *cease and desist*, *aid and abet* > Apprends-les comme un seul mot. > paper paper |w *terms and|*conditions
+a: Le doublet est figé, dans cet ordre : {a}.
+b: Le mot existe, mais pas dans ce doublet : {a}.
+1: judge paper.torn
+2: paper paper sam
+3: letter nora
+1 The contract | is | [null | and | void]. / void and null:a / nil and void:b = Le contrat est nul et non avenu.
+2 Read | the | [terms | and | conditions]. / conditions and terms:a / terms and clauses:b = Lis les conditions générales.
+3 They sent him a [cease and desist] letter. / desist and cease:a / stop and desist:b = Ils lui ont envoyé une mise en demeure de cesser.
+1 This is her [last will] and testament. / final will:b / last wish:b = Voici son testament.
+2 The building must be kept in good repair, fair [wear and tear] excepted. / tear and wear:a / use and tear:b = L'immeuble doit être bien entretenu, hors usure normale.
+3 You must sign and [date] the letter. / data:c / day:c = Il faut signer et dater la lettre.
+c: Dater : to date.
+1 She has the right to buy it, [free and clear] of any debt. / clear and free:a / free and clean:b = Elle peut l'acheter, libre de toute dette.
+2 The fee covers any and [all] costs. / every:b / each:b = Les honoraires couvrent tous les frais, quels qu'ils soient.
+3 Each and [every] tenant must reply. / all:b / any:b = Chaque locataire sans exception doit répondre.
+1 He was charged with [aiding and abetting] the thief. / abetting and aiding:a / helping and abetting:b = Il a été inculpé de complicité avec le voleur.
+2 The agreement is in full force and [effect]. / affect:d / power:b = L'accord est pleinement en vigueur.
+d: Affect est un verbe. Le nom : effect.
+3 The parties shall [have and hold] the property jointly. / hold and have:a / have and keep:b = Les parties détiendront le bien conjointement.
+i: 0 > nora max paper.sign > null and void : il ne vaut plus rien > signed and valid : il est en vigueur
+q: 0 sam Do I still have to respect this contract?
+q: 2 max What did the neighbours' lawyer do about the noise?
+
+@dl6
+k: bring a claim, settle a case, file for : le verbe juste au tribunal
+F: bring a claim=intenter une action ; settle=transiger ; sue=poursuivre en justice ; appeal=faire appel
+r: « *Faire* un procès » > Jamais make a process. > sam.mad judge |w xmake a process
+r: *Take* someone *to court*, *sue* > Poursuivre quelqu'un. > sam.mad judge |w *sue|= poursuivre
+r: *Settle* out of court > Transiger, à l'amiable. > nora sam table |w *settle|= transiger
+a: Le verbe juste, au tribunal : {a}.
+b: Process veut dire « processus ». Un procès : a trial, a lawsuit. Donc {a}.
+c: Sue prend un complément direct : {a}.
+d: {w} a un autre sens. Ici, il faut {a}.
+1: sam.mad judge
+2: nora sam table
+3: judge gavel nora
+1 He wants to [sue] | his landlord. / sue against:c / process:b = Il veut poursuivre son propriétaire en justice.
+2 They [settled] out of court. / settled on:d / settled down:d = Ils ont trouvé un accord à l'amiable.
+3 The [trial] | lasted | three weeks. / process:b / try:b2 = Le procès a duré trois semaines.
+b2: Try est le verbe. Le procès : the trial.
+1 She [brought] | a claim | for damages. / made up:d / did:a = Elle a intenté une action en dommages-intérêts.
+2 We [reached] | a settlement | on Friday. / arrived:a / touched:a = Nous sommes parvenus à un accord vendredi.
+3 The judge [delivered] her judgment. / gave back:d / brought:d = La juge a rendu son jugement.
+1 They [took him to] court. / took him at:a / made him to:a = Ils l'ont traîné en justice.
+2 He [dropped] | the charges. / fell:a / let down:d = Il a retiré sa plainte.
+3 They [appealed against] the decision. / appealed of:a / appealed to:d2 = Ils ont fait appel de la décision.
+d2: Appeal to dit à qui l'on s'adresse. Contre une décision : appeal against.
+1 She [won] | the case. / gained:d3 / earned:d3 = Elle a gagné le procès.
+d3: Gagner un procès ou un combat : win.
+2 The company was [ordered] to pay costs. / judged:a / condemned:d4 = L'entreprise a été condamnée aux dépens.
+d4: Condemn est bien plus fort, comme une peine de mort. Payer : be ordered to.
+3 He [pleaded] | not guilty. / played:a / defended:a = Il a plaidé non coupable.
+i: 0 > sam.grin webb table > sue his landlord : le tribunal > talk to his landlord : l'accord amiable
+q: 0 nora Why does Sam need a lawyer?
+q: 1 max Was there a trial in the end?
+
+@dl7
+k: without prejudice, yours faithfully : les formules d'une lettre juridique
+F: Dear Sir or Madam → Yours faithfully=nom inconnu ; Dear Ms Clark → Yours sincerely=nom connu ; Without prejudice=non opposable
+r: Dear Sir or Madam… *Yours faithfully* > Tu ne connais pas le nom. > letter q |w Dear Sir|*Yours faithfully
+r: Dear Ms Clark… *Yours sincerely* > Tu connais le nom. > letter nora |w Dear Ms Clark|*Yours sincerely
+r: *Without prejudice* > En tête d'une offre : elle ne pourra pas servir contre toi. > letter judge |w *Without prejudice|= non opposable
+a: Dear Sir or Madam appelle Yours faithfully.
+b: Un nom propre appelle Yours sincerely.
+c: C'est la formule attendue dans une lettre formelle : {a}.
+d: Le ton est trop familier pour une partie adverse : {a}.
+e: Après look forward to, -ing ou un nom : {a}.
+1: letter q
+2: letter nora
+3: letter judge
+1 Dear Sir or Madam, … [Yours faithfully], / Yours sincerely:a / Best kisses:d = Madame, Monsieur, … Veuillez agréer mes salutations distinguées. (nom inconnu)
+2 Dear Ms Clark, … [Yours sincerely], / Yours faithfully:b / Love:d = Chère Madame Clark, … Veuillez agréer mes salutations distinguées. (nom connu)
+3 This offer is made [without prejudice]. / without damage:c / without judgement:c = Cette offre est faite sans reconnaissance de responsabilité.
+1 We [act for] Mrs Webb in this matter. / act of:c / play for:c = Nous représentons Mrs Webb dans cette affaire.
+2 I [look forward to hearing] from you. / look forward to hear:e / am looking forward hearing:e = Dans l'attente de votre réponse.
+3 [Further to] your letter of 3 May, we reply as follows. / Farther to:c / Next to:c = Suite à votre lettre du 3 mai, nous répondons comme suit.
+1 Please | [find | enclosed] | a copy | of the lease. / find joined:c / see joint:c = Veuillez trouver ci-joint une copie du bail.
+2 We [would be grateful] if you could reply by Friday. / would be recognising:c / will grateful:c = Nous vous serions reconnaissants de répondre d'ici vendredi.
+3 [Failing payment] within seven days, we shall go to court. / Missing payment:c / Fault of payment:c = À défaut de paiement sous sept jours, nous saisirons le tribunal.
+1 Our client [reserves the right] to claim damages. / keeps the right:c / reserves the law:c = Notre cliente se réserve le droit de demander des dommages-intérêts.
+2 We [regret to inform you] that the offer is refused. / regret inform you:c2 / regret informing you:c2 = Nous avons le regret de vous informer que l'offre est refusée.
+c2: Pour annoncer une mauvaise nouvelle : regret to + verbe.
+3 Please | do not | [hesitate | to contact] | us. / hesitate contacting:c / hesitate for contact:c = N'hésitez pas à nous contacter.
+i: 0 > letter nora > Yours faithfully : on ignore à qui l'on écrit > Yours sincerely : on connaît son nom
+q: 3 sam Who are you working for?
+q: 6 max You wanted to see the contract?
+
+@fa3
+k: jurisdiction = compétence ; delay = retard ; prescription = ordonnance
+F: jurisdiction=compétence ; delay=retard ; time limit=délai ; limitation period=prescription ; court=juridiction
+r: *Delay* > Ce n'est pas un délai : c'est un retard. > train clock(9:30) |w delay|= retard|xdélai
+r: *Prescription* > C'est une ordonnance de médecin ! La prescription : limitation period. > doctor paper |w prescription|= ordonnance
+r: *Jurisdiction* > La compétence. La juridiction, le tribunal : the court. > judge court |w jurisdiction|= compétence
+a: Faux ami : {w} a un autre sens. Ici, il faut {a}.
+b: Delay veut dire « retard ». Un délai à respecter : time limit ou deadline. Donc {a}.
+c: Prescription veut dire « ordonnance ». La prescription : limitation period.
+d: Jurisdiction veut dire « compétence ». Le tribunal : the court.
+1: train clock(9:30) sam
+2: doctor paper
+3: judge court
+1 The [time limit] | for appeals | is | one month. / delay:b / late:b = Le délai d'appel est d'un mois.
+2 The [limitation period] is six years. / prescription:c / proscription:a = La prescription est de six ans.
+3 This court has no [jurisdiction]. / competition:a / jury:a = Ce tribunal n'est pas compétent.
+1 We apologise for the [delay]. / deadline:b2 / time limit:b2 = Nous vous prions d'excuser le retard.
+b2: Le retard : delay. Deadline et time limit, c'est la date à ne pas dépasser.
+2 The [notary] | certified | the copy. / notarial:a / notorious:a = Le notaire a certifié la copie.
+3 He was a [witness] at the trial. / testimony:d2 / assistant:a = Il était témoin au procès.
+d2: Testimony, c'est le témoignage. La personne : a witness.
+1 They were awarded [damages]. / damage:d3 / interests:d3 = Ils ont obtenu des dommages-intérêts.
+d3: Damage, c'est le dégât. Les dommages-intérêts : damages, avec un -s.
+2 She's my [solicitor]. / solicit:a / avocado:d4 = C'est mon avocate.
+d4: Avocado, c'est le fruit ! Une avocate : a solicitor ou a lawyer.
+3 The [evidence] is weak. / proofs:d5 / evidences:d5 = Les preuves sont minces.
+d5: Les preuves : evidence, indénombrable, sans -s.
+1 The hearing was [adjourned] to June. / advanced:a / journeyed:a = L'audience a été renvoyée à juin.
+2 He is of full [age]. / majority:d6 / major:d6 = Il est majeur.
+d6: « Majeur » : of full age.
+3 The [case law] is clear on this point. / cases law:d7 / law case:d7 = La jurisprudence est claire sur ce point.
+d7: La jurisprudence : case law, au singulier. (Jurisprudence, en anglais, c'est surtout la théorie du droit.)
+i: 3 > train clock(9:00) sun > sorry for the delay : le train est en retard > on time : il est à l'heure
+q: 0 sam When do I have to decide about the appeal?
+q: 3 sam This train should have left at nine!

@@ -1,0 +1,564 @@
+@pp1
+k: une date passée ferme la porte : prétérit, sans have
+F: signed=prétérit ; yesterday=moment fini
+r: Hier, Nora a signé. > nora.sign paper cal(HIER) |tl .2=hier,n.8
+r: I *signed* it *yesterday*. > Le moment est fini : prétérit. > nora.sign paper cal(HIER) |tl .2=signed,n.8,x5
+r: When *did* you *sign*? > When demande une date : did, puis le verbe nu. > sam"When?" nora |w *did|you|sign
+date: Le moment est daté et terminé : prétérit, donc {a}. Have garderait un lien avec maintenant.
+forme: Did porte déjà le passé. Au prétérit, une seule marque : {a}.
+1: nora.sign paper cal(PAST) |tl .2=fini,x5,n.8
+2: max.gloves trophy cal(2019) |tl .2=2019,x5,n.8
+3: sam.case plane cal(MAY) |tl .3=fini,x6,n.8
+o: 133112
+2 Max [won] | his first | fight | in 2015. / has won:date / did won:forme = Max a gagné son premier combat en 2015.
+3 [Did they leave] last night? / Have they left:date / Did they left:forme = Sont-ils partis hier soir ?
+1 The buyer [called] me an hour ago. / has called:date / did called:forme = L'acheteur m'a appelé il y a une heure.
+3 We [flew] | to Rome | last summer. / have flown:date / did flew:forme = Nous avons pris l'avion pour Rome l'été dernier.
+1 She [didn't sign] on Monday. / hasn't signed:date / didn't signed:forme = Elle n'a pas signé lundi.
+2 Where [did you train] when you were a kid? / have you trained:date / did you trained:forme = Où t'entraînais-tu quand tu étais petit ?
+i: 6 > max.gloves.grin q cal(TODAY) > won in 2015 : c'est daté, c'est fini > pas encore de date passée : ici, pas de in 2015
+q: 10 sam Did Nora sign on Monday?
+q: 8 sam How do you know the buyer is serious?
+
+@pp2
+k: have + participe = le résultat est encore là
+F: have + participe=résultat maintenant ; prétérit=moment terminé
+r: Avant : Sam perd ses clés. > sam.wow key |tl .2=avant,n.7
+r: Maintenant : il est coincé dehors. > sam.worry^~key door(12) |tl .2=avant,n.7
+r: I *have lost* my keys. > Have relie le passé à maintenant. > sam.worry^~key door(12) |tl .2=lost,~2-7,n.7
+r: I *lost* my keys *yesterday*. > Tu dis quand ? Le lien casse : plus de have. > sam.worry cal(HIER) |tl .2=hier,x4,n.7
+bilan: On fait le point sur la situation d'aujourd'hui : il faut have + participe, {a}.
+forme: Après have, il faut le participe passé : {a}, pas {w}.
+1: sam.worry^~key door(12) |tl .2,~2-7,n.7
+2: nora.grin block sign(SOLD) |tl .1,.3,.5,~1-7,n.7
+3: max.sad.cast cal(TODAY) |tl .2,~2-7,n.7
+o: 211122
+3 Max can't fight: he [has broken] his hand. / breaks:bilan / has broke:forme = Max ne peut pas combattre : il s'est cassé la main.
+1 I can't get in: I [have lost] my keys. / lose:bilan / have lose:forme = Je ne peux pas entrer : j'ai perdu mes clés.
+2 We [have received] | ten offers | this week. / receive:bilan / have receive:forme = Nous avons reçu dix offres cette semaine.
+3 The doctor [has seen] | him | twice | so far. / sees:bilan / has saw:forme = Le médecin l'a vu deux fois jusqu'ici.
+2 The buyers [have changed] their minds, so we must start again. / change:bilan / have change:forme = Les acheteurs ont changé d'avis, il faut donc recommencer.
+1 Your guests [have arrived]: they're at the door. / arrive:bilan / have arrive:forme = Tes invités sont arrivés : ils sont à la porte.
+i: 6 > max.gloves.grin cal(2019) > has broken : cassée, encore maintenant > He broke his hand in 2019 : guérie, il reboxe
+q: 7 nora Why are you waiting outside?
+q: 6 nora Why isn't Max training?
+
+@pp3
+k: just = venir de ; already, never et ever se placent avant le participe ; yet à la fin
+F: have + just + participe=venir de ; yet=en fin de phrase
+r: The train *has just left*. > « Vient de partir » : has just left. > sam.run.wow train |tl .6,~6-7,n.7
+r: He has *already* paid. > « Déjà » : entre have et le participe. > sam.grin money |w has|*already|paid
+r: She hasn't signed *yet*. > « Pas encore » : yet, tout à la fin. > nora.flat paper q |w hasn't|signed|*yet
+bilan: Just, already, yet, ever et never font le point jusqu'à maintenant : have + participe, {a}.
+forme: Have, puis le petit mot, puis le participe passé : {a}.
+1: sam.run.wow train |tl .6,~6-7,n.7
+2: nora.paper clock(5:00) |tl .3,~3-7,n.7
+3: max.gloves plane map |tl -0-7,n.7
+o: 122222
+1 You're too late: the train [has just left]. / just leaves:bilan / has just leave:forme = Trop tard : le train vient de partir.
+3 [Have you ever flown] | to | Japan? / Do you ever fly:bilan / Have you ever flew:forme = Es-tu déjà allé au Japon en avion ?
+2 I [have already sent] the invoice, check your inbox. / already send:bilan / have already send:forme = J'ai déjà envoyé la facture, regarde tes mails.
+3 Max [has never lost] | a fight | at home. / never loses:bilan / has never lose:forme = Max n'a jamais perdu un combat à domicile.
+2 The tenants haven't left [yet]. / already:mot / never:mot = Les locataires ne sont pas encore partis.
+1 Don't mop the floor: I [have just cleaned] it. / just clean:bilan / have just clean:forme = Ne lave pas le sol : je viens de le nettoyer.
+mot: Avec une négation, « pas encore » se dit yet, en fin de phrase.
+i: 6 > sam.smile train cal(LATER) > has just left : il vient de partir > le train est encore là : it hasn't left yet
+q: 8 webb I'm still waiting for your invoice.
+q: 10 webb Is the flat empty now?
+
+@pp4
+k: I, he, she, it : was. We, you, they : were
+F: was=I, he, she, it ; were=you, we, they
+r: Nora *was* here. > Une seule personne : was. > nora chair cal(HIER)
+r: Nora and Sam *were* here. > Deux ou plus : were. > nora sam cal(HIER)
+r: There *was* a bar, there *were* shops. > « Il y avait » s'accorde avec ce qui suit. > shop shop shop |w there|*were|shops
+a: Le sujet est au pluriel, ou c'est you : were.
+b: Un seul, ou une seule chose : was.
+c: La situation est passée : {a}. {w} est au présent.
+d: « Il y avait » se dit there was ou there were, pas avec have.
+1: nora chair cal(HIER) |tl .2=was,n.8
+2: nora sam cal(HIER) |tl .2=were,n.8
+3: shop shop tree cal(1990) |tl .1,n.8
+2 The tenants [were] angry last night. / was:a / are:c = Les locataires étaient en colère hier soir.
+1 I [was] | at the office | yesterday. / were:b / am:c = J'étais au bureau hier.
+3 There [was] a cinema here in 1990. / had:d / were:b = Il y avait un cinéma ici en 1990.
+2 [Were you] tired after the fight? / Was you:a / Did you were:e = Étais-tu fatigué après le combat ?
+e: Was et were se passent de did : question avec were you, négation avec wasn't.
+1 The meeting [wasn't] very long. / weren't:b / didn't be:e = La réunion n'a pas été très longue.
+3 There [were] two shops on this street. / was:a / had:d = Il y avait deux boutiques dans cette rue.
+2 My parents [were] | in Spain | last week. / was:a / are:c = Mes parents étaient en Espagne la semaine dernière.
+1 She [was] a judge before she retired. / were:b / is:c = Elle était juge avant de prendre sa retraite.
+2 We [weren't] ready, so we waited. / wasn't:a / didn't were:e = Nous n'étions pas prêts, alors nous avons attendu.
+1 Where [was he] | born? / were he:b / did he be:e = Où est-il né ?
+3 There [weren't] any lifts in the old building. / wasn't:a / hadn't:d = Il n'y avait pas d'ascenseurs dans l'ancien immeuble.
+2 You [were] late again this morning. / was:a / are:c = Tu étais encore en retard ce matin.
+i: 1 > nora cal(TODAY) desk > I was : c'était hier > I am : c'est maintenant
+q: 1 max Where did I leave you yesterday?
+q: 8 max Why did you all wait?
+
+@pp5
+k: les verbes irréguliers vont par familles : sing, sang, sung ; send, sent, sent
+F: sing, sang, sung=i, a, u ; send, sent, sent=d devient t
+r: *Sing, sang, sung.* > La famille en i, a, u : begin, swim, drink, ring. > sam"La la" |w sing|*sang|*sung
+r: *Send, sent, sent.* > D devient t : build, lend, spend. > nora letter |w send|*sent|*sent
+r: *Buy, bought, bought.* > En -ought : bring, think, fight. > webb house |w buy|*bought|*bought
+r: *Cut, cut, cut.* > Et ceux qui ne bougent pas : put, cost, let. > ravi.hammer box |w cut|*cut|*cut
+a: Ce verbe est irrégulier : pas de -ed. On dit {a}.
+b: C'est la forme du participe. Au prétérit, sans have : {a}.
+c: C'est la forme du prétérit. Après have ou be : {a}.
+1: max.gloves sam ring |tl .2,n.8
+2: webb.money house sign(SOLD) |tl .2,n.8
+3: nora.phone letter cal(HIER) |tl .2,n.8
+1 The fight [began] at nine. / beginned:a / begun:b = Le combat a commencé à neuf heures.
+2 She [bought] | the building | in March. / buyed:a / brought:d = Elle a acheté l'immeuble en mars.
+d: Brought vient de bring, apporter. Buy donne bought.
+3 I [sent] | the letter | yesterday. / sended:a / send:e = J'ai envoyé la lettre hier.
+e: C'est la base verbale. Au prétérit : {a}.
+1 He has [drunk] all the water. / drank:c / drinked:a = Il a bu toute l'eau.
+2 The repairs [cost] a fortune last year. / costed:a / costs:z = Les réparations ont coûté une fortune l'an dernier.
+z: Le présent ne va pas avec une date passée. Cost ne change pas au prétérit : cost.
+3 The phone [rang] twice last night. / rung:b / ringed:a = Le téléphone a sonné deux fois hier soir.
+1 They [fought] | for ten rounds. / fighted:a / fight:e = Ils ont combattu pendant dix reprises.
+2 Who has [written] this contract? / wrote:c / writed:a = Qui a rédigé ce contrat ?
+3 She [told] me everything. / telled:a / tell:e = Elle m'a tout raconté.
+1 Someone has [stolen] my gloves. / stole:c / stealed:a = Quelqu'un a volé mes gants.
+2 We [spent] | the deposit | too fast. / spended:a / spend:e = Nous avons dépensé l'acompte trop vite.
+3 I have never [flown] alone. / flew:c / flied:a = Je n'ai jamais pris l'avion seul.
+i: 1 > webb.box house > bought : elle a acheté > brought : elle a apporté
+q: 1 max Is the building still for sale?
+q: 8 max Did Nora tell you about it?
+
+@pp6
+k: was + -ing plante le décor, le prétérit fait tomber l'évènement
+F: was + -ing=décor en cours ; prétérit=ce qui survient
+r: Max *was training*… > Le décor : l'action est en cours. > max.gloves bag |tl -1-6=training,n.8
+r: …when the phone *rang*. > L'évènement coupe le décor. > max.gloves.wow bag phone |tl -1-6=training,.4=rang,n.8
+r: « Je dormais, il a appelé » : imparfait = was -ing, passé composé = prétérit. > sam.sleep phone |tl -1-6,.4,n.8
+a: C'est le décor, déjà en cours : was ou were + -ing, {a}.
+b: C'est l'évènement qui survient d'un coup : prétérit, {a}.
+c: Il faut was ou were devant -ing : {a}.
+1: max.gloves.wow bag phone |tl -1-6,.4,n.8
+2: sam.umbrella rain house |tl -1-6,.4,n.8
+3: nora.wow desk phone |tl -1-6,.4,n.8
+1 I [was training] | when | you called. / trained:a / training:c = Je m'entraînais quand tu as appelé.
+2 It was raining when | the accident | [happened]. / was happening:b / happens:d = Il pleuvait quand l'accident est arrivé.
+d: Le récit est au passé : prétérit, {a}.
+3 She was writing an email when the lights [went out]. / were going out:b / go out:d = Elle écrivait un mail quand la lumière s'est éteinte.
+2 What [were you doing] at nine last night? / did you do:a / you were doing:e = Que faisais-tu à neuf heures hier soir ?
+e: Dans une question, were passe devant le sujet : {a}.
+1 He [broke] his hand while he was boxing. / was breaking:b / breaks:d = Il s'est cassé la main pendant qu'il boxait.
+3 The judge [was still speaking] | when | I came in. / still spoke:a / still speaking:c = Le juge parlait encore quand je suis entré.
+2 They [were driving] home when they saw the accident. / drove:a / driving:c = Ils rentraient en voiture quand ils ont vu l'accident.
+3 While I [was reading] | the lease, | I found | a mistake. / am reading:d / reading:c = Pendant que je lisais le bail, j'ai trouvé une erreur.
+1 Max slipped while he [was running]. / runs:d / running:c = Max a glissé pendant qu'il courait.
+2 I [met] her when I was living in Leeds. / was meeting:b / meet:d = Je l'ai rencontrée quand j'habitais à Leeds.
+3 We were having lunch when the client [arrived]. / was arriving:b / arrives:d = Nous déjeunions quand le client est arrivé.
+1 The kids [were still sleeping] when we got home. / still slept:a / still sleeping:c = Les enfants dormaient encore quand nous sommes rentrés.
+i: 0 > max phone bag |tl .3=phone,.5=training,n.8 > il s'entraînait déjà : was training > d'abord le téléphone, puis l'entraînement : I trained when you called
+q: 3 nora You didn't answer your phone.
+q: 0 nora Why were you out of breath?
+
+@pp7
+k: « il y a deux ans » = two years ago, avec le prétérit
+F: two years ago=il y a deux ans ; there are=il y a, il existe
+r: *There is* a house. > « Il y a » : la maison existe. > house tree sam
+r: I moved *two years ago*. > « Il y a deux ans » : ago, après la durée. > sam.box house cal(-2_ANS) |tl .3=two years ago,n.8
+r: On compte à partir de maintenant, vers l'arrière. Avec ago, toujours le prétérit. > sam house |tl .3,x5,n.8 
+a: « Il y a » + durée se dit durée + ago, en dernier.
+b: For donne une durée. Ici, on date un moment : ago.
+c: Since demande le point de départ. Ici, on date un moment : ago.
+d: Ago date un moment fini : prétérit, {a}.
+1: sam.box house |tl .3=ago,n.8
+2: nora.paper desk |tl .4=ago,n.8
+3: max.gloves trophy |tl .2=ago,n.8
+1 I moved here [two years ago]. / there are two years:a / since two years:c = J'ai emménagé ici il y a deux ans.
+2 The hearing [ended] | an hour | ago. / has ended:d / ends:d = L'audience s'est terminée il y a une heure.
+3 He won the title [ten years ago]. / it has ten years:a / for ten years ago:b = Il a gagné le titre il y a dix ans.
+1 They [left] ten minutes ago. / have left:d / leave:d = Ils sont partis il y a dix minutes.
+2 I sent it [a week ago]. / ago a week:a / there is a week:a = Je l'ai envoyé il y a une semaine.
+3 How long [ago] did you start boxing? / since:c / there is:a = Il y a combien de temps as-tu commencé la boxe ?
+1 The house was sold [three months ago]. / since three months:c / before three months:e = La maison a été vendue il y a trois mois.
+e: Before compte à partir d'un autre évènement. À partir de maintenant : ago.
+2 She [called] | five minutes | ago. / has called:d / calls:d = Elle a appelé il y a cinq minutes.
+3 We met [a long time ago]. / for a long time:b / there is a long time:a = Nous nous sommes rencontrés il y a longtemps.
+1 [There is] a school near the house. / Ago:z / It has:z = Il y a une école près de la maison.
+z: Ici, « il y a » dit que la chose existe : there is.
+2 The company [was] | in Paris | five years | ago. / has been:d / is:d = L'entreprise était à Paris il y a cinq ans.
+3 I stopped smoking [six years ago]. / since six years:c / it makes six years:a = J'ai arrêté de fumer il y a six ans.
+i: 0 > sam.box house house |w there are|two|houses > two years ago : on date > there are two : on compte ce qui existe
+q: 0 nora When did you move here?
+q: 3 nora Are the visitors still here?
+
+@fs1
+k: for + durée, since + point de départ
+F: for=combien de temps ; since=à partir de quand
+r: Sam attend. Le français dit « depuis » dans les deux cas. > sam.worry clock(11:00) |tl -2-7,n.7
+r: *for* two hours > For mesure la durée. > sam.worry clock(11:00) |tl -2-7=for two hours,n.7
+r: *since* nine o'clock > Since plante le point de départ. > sam.worry clock(11:00) |tl .2=since nine,~2-7,n.7
+fsince: {a} : for avec une durée, since avec un point de départ.
+1: sam.worry clock(11:00) |tl -2-7=combien de temps ?,n.7
+2: nora desk cal(MAY) |tl .2=à partir de quand ?,~2-7,n.7
+3: max.gloves ring |tl -1-7,n.7
+o: 211221
+3 Max has trained here [for] five years. / since:fsince / during:pend = Max s'entraîne ici depuis cinq ans.
+pend: During répond à « quand ? », jamais à « combien de temps ? ». Une durée : for.
+2 The office has been closed [since] Monday. / for:fsince / from:from = Le bureau est fermé depuis lundi.
+from: From marque un départ, mais pas « depuis » jusqu'à maintenant : since.
+1 I have been waiting | [for] | an hour. / since:fsince / during:pend = J'attends depuis une heure.
+2 She has worked with us | [since] | 2018. / for:fsince / from:from = Elle travaille avec nous depuis 2018.
+3 He hasn't lost [since] his first fight. / for:fsince / from:from = Il n'a pas perdu depuis son premier combat.
+1 We haven't eaten [for] six hours. / since:fsince / from:from = Nous n'avons pas mangé depuis six heures (de temps).
+i: 6 > max.gloves cal(2021) |tl .2=2021,~2-7,n.7 > for : la durée, cinq ans > since : le départ, 2021
+q: 8 nora You look angry.
+q: 6 nora Does Max know this gym well?
+
+@pn1
+k: froid, faim, soif, peur, raison, âge : be, pas have
+F: I am cold=j'ai froid ; I am thirty=j'ai trente ans
+r: *I'm* cold. > « J'ai froid » : l'anglais est froid, il ne l'a pas. > sam.worry snow |w *I am|cold
+r: She *is* seventy. > L'âge aussi : she is, sans have. > webb cake(70) |w she|*is|seventy
+r: Hungry, thirsty, right, wrong, afraid, sleepy, lucky : toujours be. > max.sad^pizza
+a: En anglais, on est froid, affamé ou trentenaire : be, pas have.
+b: Il faut un verbe : am, is ou are. Donc {a}.
+c: Après be, l'adjectif : {a}, pas le nom.
+1: sam.worry snow house
+2: webb cake(70)
+3: max.sad^pizza clock(2:00)
+1 [I'm] cold, close the window. / I have:a / I:b = J'ai froid, ferme la fenêtre.
+2 My mother [is] | seventy | years old. / has:a / have:a = Ma mère a soixante-dix ans.
+3 [Are you hungry]? / Have you hungry:a / Do you hungry:b = As-tu faim ?
+1 The baby [is afraid] | of the dark. / has afraid:a / is fear:c = Le bébé a peur du noir.
+2 How old [are you]? / have you:a / do you have:a = Quel âge as-tu ?
+3 He [was thirsty] after the fight. / had thirsty:a / was thirst:c = Il avait soif après le combat.
+1 You [are right], it's too late. / have right:a / are reason:c = Tu as raison, il est trop tard.
+2 The building [is] a hundred years old. / has:a / makes:a = L'immeuble a cent ans.
+3 I [am sleepy] | after lunch. / have sleepy:a / am sleep:c = J'ai sommeil après le déjeuner.
+1 We [were lucky] | with the weather. / had lucky:a / were luck:c = Nous avons eu de la chance avec le temps.
+2 He's wrong: she [isn't] sixty. / hasn't:a / doesn't have:a = Il a tort : elle n'a pas soixante ans.
+3 [Aren't you] hot in that coat? / Haven't you:a / Don't you:b = Tu n'as pas chaud avec ce manteau ?
+i: 0 > sam.grin sun > I'm cold : j'ai froid > I'm hot : j'ai chaud
+q: 0 nora Is everything all right?
+q: 8 nora Why are you yawning?
+
+@pn2
+k: he, she, it : le verbe prend un -s
+F: he works=il travaille ; they work=ils travaillent
+r: I *work*, you *work*. > Rien ne change… > sam nora |w I|work
+r: He *works*. > …sauf avec he, she, it : un -s. > ravi.hammer |w he|work*s
+r: He *goes*, she *has*, he *tries*. > Go : goes. Have : has. Try : tries. > nora.run |w go*es|ha*s|tr*ies
+a: He, she, it ou un nom au singulier : le verbe prend un -s, {a}.
+b: Le sujet est au pluriel : pas de -s, {a}.
+c: Bonne idée, mauvaise orthographe : {a}.
+d: Can et must ne prennent jamais de -s.
+1: ravi.hammer house
+2: nora.case court
+3: max sam ring
+1 Ravi [works] | for himself. / work:a / workes:c = Ravi travaille à son compte.
+2 She [goes] to court on Tuesdays. / go:a / gos:c = Elle va au tribunal le mardi.
+3 They [train] | together. / trains:b / traines:c = Ils s'entraînent ensemble.
+1 The boiler [makes] a strange noise. / make:a / makees:c = La chaudière fait un bruit bizarre.
+2 The contract [says] nothing about it. / say:a / saies:c = Le contrat n'en dit rien.
+3 My brother [has] two dogs. / have:a / haves:c = Mon frère a deux chiens.
+1 This key [opens] | both doors. / open:a / openes:c = Cette clé ouvre les deux portes.
+2 The judge [can] refuse. / cans:d / can to:e = Le juge peut refuser.
+e: Can est suivi du verbe nu, sans to.
+3 Max [tries] | to sleep | early. / try:a / trys:c = Max essaie de dormir tôt.
+1 My tenants [pay] on time. / pays:b / paies:c = Mes locataires paient à l'heure.
+2 Everybody [knows] this lawyer. / know:z / knowes:c = Tout le monde connaît cette avocate.
+z: Everybody se conjugue au singulier : knows.
+3 The gym [closes] at ten. / close:a / closs:c = La salle ferme à dix heures.
+i: 0 > ravi.hammer ravi.hammer house > works : il est seul > work : ils sont plusieurs
+q: 0 webb Does Ravi have a boss?
+q: 11 max Can we train until midnight?
+
+@pn3
+k: question et négation : do ou does, puis le verbe nu
+F: do you work?=question ; he doesn't work=négation
+r: You work here. > Une affirmation. Et la question ? > sam nora |w you|work|here
+r: *Do* you *work* here? > Il faut do devant le sujet. > sam"?" nora |w *do|you|work|here
+r: *Does* he *work* here? > Avec he : does prend le -s, le verbe le perd. > sam"?" ravi |w *does|he|work
+a: Au présent simple, la question a besoin de do ou does devant le sujet.
+b: Do ou does porte déjà la marque : le verbe reste nu, {a}.
+c: Avec he, she, it : does ou doesn't.
+d: La négation passe par don't ou doesn't, avant le verbe.
+1: sam"?" nora desk
+2: sam"?" ravi.hammer
+3: webb^~money door(3)
+1 [Do you work] | on Saturdays? / Work you:a / Are you work:e = Travailles-tu le samedi ?
+e: Avec un verbe d'action au présent simple, c'est do, pas be.
+2 [Does he live] here? / Does he lives:b / Do he live:c = Habite-t-il ici ?
+3 They [don't pay] the rent. / pay not:d / aren't pay:e = Ils ne paient pas le loyer.
+1 What time [does the office open]? / opens the office:a / does the office opens:b = À quelle heure ouvre le bureau ?
+2 It [doesn't work]. / doesn't works:b / don't work:c = Ça ne marche pas.
+3 I [don't have] | your number. / am not have:e / not have:d = Je n'ai pas ton numéro.
+1 Where [do they train]? / train they:a / they train:a = Où s'entraînent-ils ?
+2 [Does] | your sister | speak | English? / Do:c / Is:e = Est-ce que ta sœur parle anglais ?
+3 She [doesn't eat] meat. / doesn't eats:b / eats not:d = Elle ne mange pas de viande.
+1 How much [does it cost]? / costs it:a / does it costs:b = Combien ça coûte ?
+2 We [don't need] | a lawyer. / need no a:d / doesn't need:c = Nous n'avons pas besoin d'un avocat.
+3 Why [do you want] to sell? / you want:a / are you want:e = Pourquoi veux-tu vendre ?
+i: 1 > sam ravi.hammer house |w he|lives|here > Does he live… : une question > He lives here : une affirmation
+q: 4 ravi What's wrong with the boiler?
+q: 2 max Why is Mrs Webb so angry?
+
+@pn4
+k: présent simple pour l'habitude, be + -ing pour maintenant
+F: I work=en général ; I'm working=en ce moment
+r: « Je travaille » : tous les jours, ou là, maintenant ? > nora desk q
+r: I *work* on Mondays. > Une habitude : présent simple. > nora desk cal(MON) |tl .1,.3,.5,.7,.9
+r: I*'m working* now. > En ce moment : be + -ing. > nora.phone desk clock(NOW) |tl -5-8,n.6
+a: Une habitude ou une vérité générale : présent simple, {a}.
+b: Ça se passe en ce moment : be + -ing, {a}.
+c: Il faut be devant -ing : {a}.
+1: nora desk cal(MON) |tl .1,.3,.5,.7,.9
+2: nora.phone desk clock(NOW) |tl -5-8,n.6
+3: max.gloves bag clock(NOW) |tl -5-8,n.6
+2 Don't disturb her, she [is working]. / works:b / working:c = Ne la dérange pas, elle travaille.
+1 I [work] | from home | on Fridays. / am working:a / working:c = Je travaille chez moi le vendredi.
+3 Look! He [is winning]. / wins:b / winning:c = Regarde ! Il est en train de gagner.
+1 Water [boils] at a hundred degrees. / is boiling:a / boil:d = L'eau bout à cent degrés.
+d: Sujet au singulier : le verbe prend un -s, {a}.
+2 What [are you doing] | right now? / do you do:b / you are doing:e = Que fais-tu en ce moment ?
+e: Dans la question, be passe devant le sujet : {a}.
+3 He usually [trains] at six. / is training:a / train:d = D'habitude, il s'entraîne à six heures.
+1 She [visits] | her parents | every Sunday. / is visiting:a / visit:d = Elle rend visite à ses parents tous les dimanches.
+2 Shh, the baby [is sleeping]. / sleeps:b / sleeping:c = Chut, le bébé dort.
+3 Listen, the neighbours [are arguing] again. / argue:b / arguing:c = Écoute, les voisins se disputent encore.
+1 The bank [opens] at nine every morning. / is opening:a / open:d = La banque ouvre à neuf heures tous les matins.
+2 I can't talk, I [am driving]. / drive:b / driving:c = Je ne peux pas parler, je conduis.
+3 What do you do? I [teach] boxing. / am teaching:a / teaching:c = Que fais-tu dans la vie ? J'enseigne la boxe.
+i: 0 > nora.sleep cal(MON) |tl .1,.3,.5,.7 > is working : elle travaille là, maintenant > works on Mondays : c'est son habitude
+q: 0 sam Can I ask Nora a question?
+q: 10 sam Can you call me back?
+
+@pn5
+k: there is + une chose, there are + plusieurs
+F: there is a lift=un seul ; there are two lifts=plusieurs
+r: *There is* a table. > « Il y a » : there is devant une seule chose. > sam table
+r: *There are* three chairs. > Plusieurs choses : there are. > sam chair chair chair
+r: *Is there* a lift? > La question retourne les mots : is there. > sam"?" block |w *is|there|a lift
+a: Plusieurs choses suivent : there are.
+b: Une seule chose suit : there is.
+c: « Il y a » se dit there is ou there are, pas avec have ni it.
+d: Dans la question, be passe devant there : {a}.
+1: sam table lamp
+2: webb chair chair chair
+3: sam"?" block car
+2 [There are] | six chairs | in the kitchen. / There is:a / They are:c = Il y a six chaises dans la cuisine.
+1 [There is] a lamp on the table. / There are:b / It has:c = Il y a une lampe sur la table.
+3 [Is there] | a lift | in the building? / There is:d / Has it:c = Y a-t-il un ascenseur dans l'immeuble ?
+2 [There aren't] any tenants on the top floor. / There isn't:a / They haven't:c = Il n'y a pas de locataires au dernier étage.
+1 [There's] someone at the door. / It has:c / There are:b = Il y a quelqu'un à la porte.
+3 [Are there] | any shops | near here? / Is there:a / There are:d = Y a-t-il des magasins près d'ici ?
+2 How many bedrooms [are there]? / there are:d / is there:a = Combien de chambres y a-t-il ?
+1 [There isn't] any milk left. / There aren't:b / It hasn't:c = Il n'y a plus de lait.
+3 [There are] two cars in the garage. / There is:a / It has:c = Il y a deux voitures dans le garage.
+2 [There are] a lot of people waiting. / There is:a / They are:c = Il y a beaucoup de gens qui attendent.
+1 [There is] | a problem | with the contract. / It is:c / There are:b = Il y a un problème avec le contrat.
+3 [Is there] a doctor in the room? / Are there:b / There is:d = Y a-t-il un médecin dans la salle ?
+i: 0 > webb chair > there are : plusieurs chaises > there is : une seule chaise
+q: 4 max What's that noise?
+q: 6 max It's a big flat.
+
+@pn6
+k: posséder : I have ou I've got ; la négation, I don't have ou I haven't got
+F: I have a car=j'ai une voiture ; I don't have a car=je n'en ai pas
+r: I *have* a car. > Posséder : have, tout simplement. > sam.key car
+r: I *don't have* a car. > La négation passe par don't. > sam.sad ~car |w I|*don't|have|a car
+r: I*'ve got* a car. > À l'oral, les Britanniques ajoutent got : haven't got, have you got. > sam.grin car |w I|*have got|a car
+a: La négation de have passe par don't ou doesn't : {a}.
+b: Avec got, pas de do : haven't got, have you got.
+c: Has et doesn't vont avec he, she, it ; have et don't avec les autres : {a}.
+e: Posséder ne se met pas en -ing : {a}.
+1: sam.key car
+2: sam.sad ~car bus
+3: webb dog house
+2 I [don't have] | a car. / don't has:c / don't got:b = Je n'ai pas de voiture.
+1 [Do you have] a pen? / Are you having:e / Do you got:b = As-tu un stylo ?
+3 She [has] | two flats | in Leeds. / have:c / is having:e = Elle a deux appartements à Leeds.
+2 He [hasn't got] any money. / doesn't got:b / haven't got:c = Il n'a pas d'argent.
+1 [Have you got] a minute? / Do you have got:b / Have you get:z = Tu as une minute ?
+z: L'expression figée est have got.
+3 Mrs Webb [doesn't have] a dog any more. / doesn't has:g / don't have:c = Mrs Webb n'a plus de chien.
+2 We [don't have] | enough time. / don't got:b / not have:a = Nous n'avons pas assez de temps.
+1 The flat [has] a balcony. / is having:e / have:c = L'appartement a un balcon.
+3 [Does she have] | any children? / Is she having:e / Does she has:g = A-t-elle des enfants ?
+g: Does porte déjà le -s : le verbe reste nu, have.
+2 I [haven't got] your address. / don't got:b / haven't get:z = Je n'ai pas ton adresse.
+1 They [have got] a new car. / are having:e / has got:h = Ils ont une nouvelle voiture.
+h: They est un pluriel : have.
+3 The house [doesn't have] | a garden. / doesn't has:g / don't have:c = La maison n'a pas de jardin.
+i: 0 > sam.key.grin car > I don't have : pas de voiture > I have a car : la voici
+q: 0 nora Can you drive me to the station?
+q: 4 nora Hello, Sam! You look worried.
+
+@pn7
+k: always, often, never : avant le verbe, mais après be
+F: I always go=avant le verbe ; I am always late=après be
+r: I *always* walk. > « Je marche toujours » : always passe devant le verbe. > sam.walk |w I|*always|walk
+r: He is *always* late. > Seule exception : après be. > sam.run.worry clock(9:15) |w he is|*always|late
+r: I have *never* lost. > Avec un auxiliaire : juste après lui. > max.gloves trophy |w have|*never|lost
+a: L'adverbe de fréquence se place avant le verbe : {a}.
+b: Avec be, l'adverbe passe après : {a}.
+c: L'adverbe se glisse après l'auxiliaire : {a}.
+d: Never est déjà négatif : pas de don't.
+1: sam.walk house |tl .1,.3,.5,.7,.9
+2: sam.run.worry clock(9:15) |tl .1,.3,.5,.7,.9
+3: max.gloves trophy |tl .1,.3,.5,.7,.9
+1 I [always walk] | to work. / walk always:a / am always walk:e = Je vais toujours au travail à pied.
+e: Pas de be devant un verbe au présent simple.
+2 He [is often] late. / often is:b / is late often time:b = Il est souvent en retard.
+3 Max [never drinks] | alcohol. / drinks never:a / doesn't never drink:d = Max ne boit jamais d'alcool.
+1 She [usually takes] | the bus. / takes usually:a / is usually take:e = Elle prend d'habitude le bus.
+2 The trains [are never] on time. / never are:b / aren't never:d = Les trains ne sont jamais à l'heure.
+3 I [have always wanted] to box. / always have wanted:c / have wanted always:c = J'ai toujours voulu boxer.
+1 We [sometimes eat] outside. / eat sometimes:a / are sometimes eat:e = Nous mangeons parfois dehors.
+2 [Are you always] this tired? / Always are you:b / Do you always:z = Es-tu toujours aussi fatigué ?
+z: Tired est un adjectif : il faut be, are you.
+3 He [can never] remember my name. / never can:c / can't never:d = Il n'arrive jamais à se souvenir de mon nom.
+1 They [rarely answer] my emails. / answer rarely:a / don't rarely answer:d = Ils répondent rarement à mes mails.
+2 I [am always] nervous before a hearing. / always am:b / always:g = Je suis toujours nerveux avant une audience.
+g: Il manque le verbe be : I am always.
+3 Do you [often train] | at night? / train often times:a / often trains:h = T'entraînes-tu souvent le soir ?
+h: Après do, le verbe reste nu : train.
+i: 1 > sam.grin clock(8:55) > often late : souvent en retard > never late : jamais en retard
+q: 0 nora How do you get to work?
+q: 10 nora You look pale. Is it the hearing?
+
+@pn8
+k: un ordre : le verbe nu ; une défense : don't ; une proposition : let's
+F: Wait!=ordre ; Don't move!=défense ; Let's go=proposition
+r: *Wait!* > Un ordre : le verbe tout seul. > max.stop sam.walk |w *wait
+r: *Don't move!* > Une défense : don't devant. > max.stop sam.wow |w *don't|move
+r: *Let's go.* > « Allons-y » : let's, puis le verbe nu. > nora sam.walk |w *let's|go
+a: Un ordre se donne avec le verbe nu, sans sujet ni to : {a}.
+b: Une défense : don't + verbe nu.
+c: Une proposition : let's + verbe nu.
+d: La proposition négative : let's not.
+1: max.stop sam.walk
+2: ravi.stop paint(WET) sam
+3: nora sam.walk door
+1 [Close] the door, please. / To close:a / You closing:a = Ferme la porte, s'il te plaît.
+2 [Don't touch] | the wall, | it's wet. / Not touch:b / Don't to touch:b = Ne touche pas le mur, il est encore humide.
+3 [Let's wait] | outside. / Let's to wait:c / Let we wait:c = Attendons dehors.
+1 [Keep] your hands up! / Keeping:a / Keeps:a = Garde les mains en l'air !
+2 [Don't be] late tomorrow. / Be not:b / Don't are:b = Ne sois pas en retard demain.
+3 [Let's not sign] | today. / Let's don't sign:d / Not let's sign:d = Ne signons pas aujourd'hui.
+1 [Turn] left at the lights. / Turning:a / To turn:a = Tourne à gauche au feu.
+2 [Don't worry], I'll call them. / Don't to worry:b / No worry you:b = Ne t'inquiète pas, je vais les appeler.
+3 [Let's take] | a taxi. / Let's taking:c / Let us to take:c = Prenons un taxi.
+1 [Listen] to me, please. / You to listen:a / Listening:a = Écoute-moi, s'il te plaît.
+2 Please [don't smoke] in the hall. / not smoke:b / don't to smoke:b = Merci de ne pas fumer dans le hall.
+3 [Let's start] with the lease. / Let's to start:c / Let start we:c = Commençons par le bail.
+i: 1 > ravi.smile wall sam.point > don't touch : interdit > touch it : vas-y
+q: 5 max Shall we sign now?
+q: 8 max It's raining, and the bus is late.
+
+@fu1
+k: will : je décide à l'instant, je promets, je prédis
+F: I'll help=décision immédiate ; it will rain=prédiction
+r: Le téléphone sonne. « J'y vais ! » > nora desk phone |tl n.5
+r: I*'ll* get it. > Décidé à la seconde : will. > nora.run phone |tl n.5,.6=I'll
+r: I *won't* tell anyone. > La promesse aussi. Négation : won't. > sam nora"Shh" |tl n.5,-5-9
+a: Décision prise à l'instant : will. Le présent français « je t'aide » trompe.
+b: Will est suivi du verbe nu, sans to ni -s : {a}.
+c: Négation de will : won't.
+d: Une promesse ou une prédiction sur l'avenir : will.
+1: nora.run phone desk |tl n.4,.6
+2: sam nora.think cal(LATER) |tl n.3,-4-9
+3: max.point cloud rain |tl n.3,.7
+1 The phone's ringing. [I'll get] it. / I get:a / I'll to get:b = Le téléphone sonne. J'y vais.
+2 I promise I [won't tell] | anyone. / don't tell:d / willn't tell:c = Je promets de ne le dire à personne.
+3 Take a coat, it [will be] cold when you leave. / is:d / will is:b = Prends un manteau, il fera froid quand tu partiras.
+1 That bag looks heavy. [I'll help] you. / I help:a / I'll helping:b = Ce sac a l'air lourd. Je t'aide.
+2 I [will call] | you back | tomorrow, | I promise. / call:d / will to call:b = Je te rappelle demain, promis.
+3 I think Max [will win]. / wins:d / will wins:b = Je pense que Max va gagner.
+1 No problem, [I'll pay]. / I pay:a / I'll paying:b = Pas de problème, je paie.
+2 Don't worry, she [won't forget]. / doesn't forget:d / won't forgets:b = Ne t'inquiète pas, elle n'oubliera pas.
+3 [Will the price go] | up | next year? / Goes the price:d / Will the price goes:b = Le prix va-t-il augmenter l'an prochain ?
+1 Wait, [I'll open] the door for you. / I open:a / I'll to open:b = Attends, je t'ouvre la porte.
+2 We [will always be] friends. / are always:d / will always are:b = Nous serons toujours amis.
+3 In ten years, this flat [will be worth] a fortune. / is worth:d / will is worth:b = Dans dix ans, cet appartement vaudra une fortune.
+i: 0 > nora.sleep desk ~phone |tl .1,.3,.5,.7 > I'll get it : décidé à la seconde > I get it every day : une habitude
+q: 3 webb Oh dear, this is so heavy.
+q: 6 webb I forgot my purse!
+
+@fu2
+k: be going to : c'est déjà prévu, ou ça se voit venir
+F: I'm going to sell=intention déjà prise ; it's going to rain=ça se voit
+r: Sam a tout préparé. > sam.case^plane map |tl n.4
+r: He*'s going to* travel. > L'intention existe déjà : going to. > sam.case^plane map |tl n.4,.7
+r: It*'s going to* rain. > Et quand on le voit venir. > sam.wow cloud cloud |tl n.4,.5
+a: C'est déjà prévu ou visible : be going to, {a}.
+b: Il faut be : am, is ou are going to.
+c: Going to est suivi du verbe nu : {a}.
+d: Dans la question, be passe devant le sujet : {a}.
+1: sam.case^plane map |tl n.4,.7
+2: webb sign(FOR_SALE) house |tl n.4,.7
+3: max.wow cloud cloud |tl n.4,.5
+2 They [are going to sell] | the house | this year. / going to sell:b / are going to selling:c = Ils vont vendre la maison cette année.
+1 I [am going to learn] Spanish, I've bought a book. / going to learn:b / am going to learning:c = Je vais apprendre l'espagnol, j'ai acheté un livre.
+3 Look at those clouds: it [is going to rain]. / rains:a / goes to rain:b = Regarde ces nuages : il va pleuvoir.
+2 What [are you going to do]? / you are going to do:d / do you going to do:b = Que vas-tu faire ?
+1 She [isn't going to come], | she told me. / doesn't going to come:b / isn't going to comes:c = Elle ne va pas venir, elle me l'a dit.
+3 Watch out, you [are going to fall]! / fall:a / going to fall:b = Attention, tu vas tomber !
+2 We [are going to paint] | the front door. / are going to painting:c / going to paint:b = Nous allons peindre la porte d'entrée.
+1 [Is he going to travel] alone? / He is going to travel:d / Does he going to travel:b = Va-t-il voyager seul ?
+3 He's exhausted: he [is going to lose]. / loses:a / is going to loses:c = Il est épuisé : il va perdre.
+2 They [aren't going to renew] the lease. / don't going to renew:b / aren't going to renewing:c = Ils ne vont pas renouveler le bail.
+1 I [am going to buy] | a flat | in Spain. / go to buy:b / am going to buying:c = Je vais acheter un appartement en Espagne.
+3 The judge [is going to speak], be quiet. / speaks:a / going to speak:b = Le juge va parler, taisez-vous.
+i: 2 > max.umbrella rain |tl n.5,-4-7 > is going to rain : ça arrive > is raining : il pleut déjà
+q: 0 sam Why is Mrs Webb meeting an agent?
+q: 1 sam Why are you carrying that book?
+
+@fu3
+k: rendez-vous fixé : présent en be + -ing
+F: I'm seeing him tomorrow=c'est dans l'agenda
+r: C'est noté dans l'agenda. > nora.phone cal(FRI) |tl n.3,.7
+r: I*'m meeting* her on Friday. > Rendez-vous fixé : be + -ing. > nora sam cal(FRI) |tl n.3,.7=Friday
+r: Le mot de temps dit que c'est du futur : tomorrow, tonight, on Friday. > nora clock(8:00) cal(FRI) |w I'm meeting|her|*on Friday
+a: Un rendez-vous déjà fixé : be + -ing, {a}.
+b: Il faut be devant -ing : {a}.
+c: Dans la question, be passe devant le sujet : {a}.
+e: Après be, le verbe prend -ing : {a}.
+1: nora sam cal(FRI) |tl n.3,.7
+2: sam.case plane cal(9_MAY) |tl n.3,.7
+3: max.gloves ring cal(SAT) |tl n.3,.7
+1 I [am seeing] | the notary | tomorrow | at ten. / am see:e / seeing:b = Je vois le notaire demain à dix heures.
+2 We [are flying] to Dublin on Friday, here are the tickets. / fly to go:a / flying:b = Nous prenons l'avion pour Dublin vendredi, voici les billets.
+3 Max [is fighting] | on Saturday. / fight:a / fighting:b = Max combat samedi.
+1 What [are you doing] tonight? / you are doing:c / do you do:a = Que fais-tu ce soir ?
+2 My sister [is getting] | married | in June. / getting:b / get:a = Ma sœur se marie en juin.
+3 [Is he training] with us tonight? / He is training:c / Does he training:b = S'entraîne-t-il avec nous ce soir ?
+1 I can't, I [am having] dinner with a client. / have to dinner:a / having:b = Je ne peux pas, je dîne avec un client.
+2 They [aren't coming] | next week. / don't coming:b / not come:a = Ils ne viennent pas la semaine prochaine.
+3 Who [are you meeting] | on Monday? / you are meeting:c / do you meeting:b = Qui rencontres-tu lundi ?
+1 The buyers [are signing] on Thursday at two. / signing:b / signs:a = Les acheteurs signent jeudi à quatorze heures.
+2 [Are you leaving] tomorrow? / You leaving:b / Do you leaving:b = Tu pars demain ?
+3 We [are playing] | their team | on Sunday. / playing:b / plays:a = Nous jouons contre leur équipe dimanche.
+i: 2 > max.gloves ring clock(NOW) |tl n.5,-4-6 > on Saturday : le combat est fixé > right now : il combat en ce moment
+q: 6 sam Are you free tonight?
+q: 0 sam Any news about the sale?
+
+@if1
+k: if + présent, puis will
+F: if + présent=la condition ; will=la conséquence
+r: S'il pleut demain… > max^rain cal(DEMAIN) |tl n.3,.6
+r: *If* it *rains*… > Après if : le présent, jamais will. > max^rain |w *if|it|rains
+r: …we*'ll* cancel. > Will va de l'autre côté. > max.sad sign(CANCELLED) |w if it rains|we *will|cancel
+willif: Juste après if, pas de will ni de would : le présent, {a}.
+cran: L'avenir est encore possible : présent d'un côté, will de l'autre. Donc {a}.
+1: max^rain cal(DEMAIN) |w if + présent|*will
+2: nora^money sam |w if + présent|*will
+3: webb.sign paper clock(5:00) |w if + présent|*will
+o: 211321
+1 If we [miss] | the train, | we'll take | a taxi. / will miss:willif / would miss:willif = Si nous ratons le train, nous prendrons un taxi.
+2 If you help me, I [will buy] you dinner. / would buy:cran / bought:cran = Si tu m'aides, je t'inviterai à dîner.
+3 What will you do if they [refuse]? / will refuse:willif / refused:cran = Que feras-tu s'ils refusent ?
+1 Max [will win] if he stays calm. / would win:cran / won:cran = Max gagnera s'il reste calme.
+2 If you [don't pay], they'll cut the power. / won't pay:willif / wouldn't pay:willif = Si tu ne paies pas, ils couperont le courant.
+3 She [won't sign] if the price goes up. / wouldn't sign:cran / didn't sign:cran = Elle ne signera pas si le prix augmente.
+i: 1 > max.gloves.grin sun > if it rains : la pluie est possible > if it's sunny : un autre cas
+q: 7 nora Can you carry these boxes for me?
+q: 8 nora I'm making them an offer tomorrow.

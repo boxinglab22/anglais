@@ -1,0 +1,627 @@
+@pr9
+k: by + moyen de transport, sans article ; on foot
+F: by car=en voiture ; on foot=à pied ; in my car=dans la mienne, précise
+r: *By* car, *by* train, *by* bus. > Le moyen de transport : by, sans article. > car train bus |w *by|xthe|car
+r: *On* foot. > L'exception : on foot. > sam.walk |w *on|foot
+r: *In my* car, *on the* train. > Avec un article ou my, by disparaît : in ou on. > sam car |w xby|*in|my car
+a: Le moyen de transport : by, sans article, {a}.
+b: « À pied » : on foot.
+c: Avec my, the, a : in pour une voiture ou un taxi, on pour le reste. Donc {a}.
+1: car train bus
+2: sam.walk tree
+3: sam car
+1 I go to work [by car]. / with car:a / by the car:a = Je vais au travail en voiture.
+2 We went there [on foot]. / by foot:b / at foot:b = Nous y sommes allés à pied.
+3 She came [in my car]. / by my car:c / with my car:c = Elle est venue dans ma voiture.
+1 It's cheaper [by] | train. / in:a / with:a = C'est moins cher en train.
+2 Is it too far to go [on] | foot? / by:b / in:b = Est-ce trop loin pour y aller à pied ?
+3 We arrived [in a taxi]. / by a taxi:c / with a taxi:c = Nous sommes arrivés dans un taxi.
+1 They sent it [by] | plane. / in:a / with:a = Ils l'ont envoyé par avion.
+2 The police officers were [on] horses. / by:c / at:c = Les policiers étaient à cheval.
+3 I met him [on the bus]. / by the bus:c / in bus:c = Je l'ai rencontré dans le bus.
+1 Travelling [by sea] takes days. / by the sea:a / in sea:a = Voyager par la mer prend des jours.
+2 I'll go [by bike] and you can walk. / with bike:a / in bike:a = J'irai à vélo, et toi tu peux marcher.
+3 There were ten of us [on the boat]. / by the boat:c / on boat:c = Nous étions dix sur le bateau.
+i: 1 > sam bike > on foot : il marche > by bike : il pédale
+q: 0 nora How do you get to work?
+q: 1 webb Did you take the bus to the castle?
+
+@pr10
+k: pick it up : le pronom se met au milieu, toujours
+F: pick up the key=ou pick the key up ; pick it up=jamais pick up it
+r: *Pick up* the key. > Verbe + particule : une seule idée, ramasser. > sam.kneel key |w *pick|*up|the key
+r: Pick the key *up*. > Le nom peut se glisser au milieu. > sam.kneel key |w *pick|the key|*up
+r: Pick *it* up. > Le pronom, lui, doit se mettre au milieu. > sam.key |w *pick|it|*up|xpick up it
+a: Le pronom se place entre le verbe et la particule : {a}.
+b: Ce n'est pas la bonne particule : {a}.
+c: Il manque la particule, qui change le sens : {a}.
+1: sam.kneel key
+2: nora lamp
+3: max coat door(1)
+1 You dropped | your key. | [Pick | it | up]. / Pick up it:a / Pick it:c = Tu as fait tomber ta clé. Ramasse-la.
+2 The light is on. [Turn it off]. / Turn off it:a / Turn it up:b = La lumière est allumée. Éteins-la.
+3 It's hot, | [take | your coat | off]. / take your coat on:b / take your coat:c = Il fait chaud, enlève ton manteau.
+1 I don't know this word. I'll [look it up]. / look up it:a / look it:c = Je ne connais pas ce mot. Je vais le chercher dans le dictionnaire.
+2 The music is great, [turn it up]! / turn up it:a / turn it:c = La musique est super, monte le son !
+3 These shoes look nice. [Try them on]. / Try on them:a / Try them:c2 = Ces chaussures sont jolies. Essaie-les.
+c2: Pour un vêtement : try on. Donc try them on.
+1 They offered him a job, but he [turned it down]. / turned down it:a / turned it off:b = On lui a proposé un poste, mais il l'a refusé.
+2 The rubbish smells. Can you [take it out]? / take out it:a / take it up:b = La poubelle sent mauvais. Tu peux la sortir ?
+3 Here's the form. Please [fill it in]. / fill in it:a / fill it on:b = Voici le formulaire. Veuillez le remplir.
+1 Someone left this bag. We should [give it back]. / give back it:a / give it up:b = Quelqu'un a oublié ce sac. Il faut le rendre.
+2 It's cold. [Put your hat on]. / Put your hat:c / Put your hat in:b = Il fait froid. Mets ton chapeau.
+3 I'll [pick you up] | at eight. / pick up you:a / pick you:c = Je passe te prendre à huit heures.
+i: 0 > sam.key.grin > pick it up : la clé est par terre > il l'a déjà ramassée
+q: 11 nora What time shall we leave?
+q: 0 max What's that on the floor?
+
+@pr11
+k: look at = regarder, look for = chercher, look after = s'occuper de
+F: look at=regarder ; look for=chercher ; look after=s'occuper de
+r: Look *at* the dog. > Regarder : at. > sam dog |w look|*at
+r: Look *for* the dog. > Chercher : for. > sam.worry ~dog |w look|*for
+r: Look *after* the dog. > S'occuper de : after. > sam.kneel dog heart |w look|*after
+a: Regarder : look at.
+b: Chercher : look for.
+c: S'occuper de : look after.
+d: Attendre avec impatience : look forward to.
+1: sam dog
+2: sam.worry ~dog
+3: sam.kneel dog heart
+1 Look [at] | this photo! / for:a / after:a = Regarde cette photo !
+2 I'm looking [for] | my glasses. / at:b / after:b = Je cherche mes lunettes.
+3 Who looks [after] | the kids | on Mondays? / at:c / for:c = Qui s'occupe des enfants le lundi ?
+1 Why are you looking [at] me like that? / for:a / after:a = Pourquoi me regardes-tu comme ça ?
+2 They're looking [for] a bigger flat. / at:b / after:b = Ils cherchent un appartement plus grand.
+3 My neighbour looks [after] my cat when I travel. / at:c / for:c = Mon voisin s'occupe de mon chat quand je voyage.
+1 The judge looked [at] the evidence. / for:a / to:a = Le juge a examiné les preuves.
+2 What are you looking [for]? I've lost my keys. / at:b / to:b = Qu'est-ce que tu cherches ? J'ai perdu mes clés.
+3 You must look [after] your hands. / for:c / at:c = Tu dois prendre soin de tes mains.
+1 I'm looking forward [to] the holidays. / for:d / at:d = J'attends les vacances avec impatience.
+2 Look [up] the number online. / at up:e / for up:e = Cherche le numéro en ligne.
+e: Chercher une information dans une source : look up.
+3 Nurses look [after] patients. / for:c / at:c = Les infirmiers s'occupent des patients.
+i: 1 > sam.glasses mirror > looking for : il les cherche > looking at : il les regarde
+q: 1 nora What are you doing under the table?
+q: 5 nora Who feeds the cat when you're away?
+
+@ve3
+k: bring vers ici, take vers là-bas
+F: bring=apporter, vers moi ; take=emporter, emmener, vers ailleurs
+r: *Bring* me the file. > Vers ici, vers moi : bring. > nora arrow-left sam.box |w *bring|= vers ici
+r: *Take* it to the bank. > Vers là-bas : take. > nora sam.box arrow |w *take|= vers là-bas
+r: *Fetch* : aller chercher et rapporter. > Aller puis revenir : fetch, ou go and get. > sam arrow box |w *fetch|= aller-retour
+a: Le mouvement vient vers celui qui parle : bring.
+b: Le mouvement s'éloigne d'ici : take, donc {a}.
+c: Porter un vêtement : wear.
+d: Porter un poids : carry.
+e: Bring et take sont irréguliers : {a}.
+1: nora arrow-left sam.box
+2: nora sam.box arrow
+3: max.box house
+1 Come here and [bring] your phone. / take:a / wear:c2 = Viens ici et apporte ton téléphone.
+c2: Wear, c'est porter un vêtement. Ici : bring.
+2 [Take] | the kids | to school, | please. / Bring:b / Wear:c2b = Emmène les enfants à l'école, s'il te plaît.
+c2b: Wear, c'est porter un vêtement. Ici : take.
+3 Can you [carry] this box? It's heavy. / wear:d / bring:d = Tu peux porter cette caisse ? Elle est lourde.
+1 The waiter [brought] us the menu. / bringed:e / took:a = Le serveur nous a apporté le menu.
+2 She [took] | her mother | to the airport. / taked:e / brought:b = Elle a emmené sa mère à l'aéroport.
+3 He's [wearing] a black suit. / carrying:c / bringing:c = Il porte un costume noir.
+1 Come over, and [bring] a friend with you. / take:a / wear:a = Viens chez moi, et amène un ami.
+2 If you go out, [take] an umbrella. / bring:b / wear:b = Si tu sors, prends un parapluie.
+3 [Take] this letter to the post office. / Bring:b / Wear:b = Porte cette lettre à la poste.
+1 I'll [bring] you a coffee, stay there. / take:a / wear:a = Je t'apporte un café, ne bouge pas.
+2 They [took] him to hospital by helicopter. / wore:b / taked:e = Ils l'ont emmené à l'hôpital en hélicoptère.
+3 Don't [take] my chair away! / bring:b / wear:b = N'emporte pas ma chaise !
+i: 0 > nora sam.box arrow > bring : vers celui qui parle > take : loin de celui qui parle
+q: 4 max Why wasn't your sister at work this morning?
+q: 6 max I don't have any plans for tonight.
+
+@ve4
+k: lend = prêter, borrow = emprunter
+F: lend me=me prêter ; borrow from=emprunter à ; owe=devoir de l'argent
+r: Nora *lends* her car. > Elle donne pour un temps : lend, prêter. > nora arrow car |w *lend|= prêter
+r: Sam *borrows* her car. > Il prend pour un temps : borrow, emprunter. > sam.grin car nora |w *borrow|= emprunter
+r: Lend *to*, borrow *from*. > On prête à, on emprunte à : to et from. > nora arrow sam |w lend *to|borrow *from
+a: Celui qui donne prête : lend, donc {a}.
+b: Celui qui prend emprunte : borrow, donc {a}.
+c: Emprunter à quelqu'un : borrow from.
+d: Lend est irrégulier : lent.
+1: nora arrow car sam
+2: sam.grin car
+3: sam.sad money
+1 Can you [lend] me your car? / borrow:a / lent:a = Tu peux me prêter ta voiture ?
+2 Can I [borrow] | your pen? / lend:b / lent:b = Je peux t'emprunter ton stylo ?
+3 He borrowed money [from] | the bank. / to:c / at:c = Il a emprunté de l'argent à la banque.
+1 I [lent] | him | fifty pounds. / borrowed:a / lended:d = Je lui ai prêté cinquante livres.
+2 She [borrowed] my umbrella and lost it. / lent:b / lended:b = Elle a emprunté mon parapluie et l'a perdu.
+3 You still [owe] me ten pounds. / borrow:e / lend:e = Tu me dois encore dix livres.
+e: Devoir de l'argent : owe.
+1 The bank won't [lend] them any money. / borrow:a / owe:a = La banque ne veut pas leur prêter d'argent.
+2 These gloves aren't mine, I [borrowed] them. / lent:b / owed:b = Ces gants ne sont pas à moi, je les ai empruntés.
+3 I never lend books [to] anyone. / at:g / from:g = Je ne prête jamais de livres à personne.
+g: Prêter à quelqu'un : lend to.
+1 Could you [lend me] a hand? / borrow me:a / lend to me:h = Tu pourrais me donner un coup de main ?
+h: Quand la personne suit directement, pas de to : lend me.
+2 You can [borrow] up to ten books. / lend:b / owe:b = Vous pouvez emprunter jusqu'à dix livres.
+3 He pays back everything he [borrows]. / lends:b / owes:b = Il rembourse tout ce qu'il emprunte.
+i: 0 > sam.key car > lend me : prête-la-moi > borrow : c'est lui qui emprunte
+q: 1 nora Do you need something to write with?
+q: 4 webb Why is Nora so wet?
+
+@ve5
+k: get + adjectif = devenir ; get + nom = obtenir ; get to = arriver
+F: get angry=devenir ; get a job=obtenir ; get to work=arriver à
+r: He's *getting* old. > Devenir : get + adjectif. > webb cake(80) |w *get|old|= devenir
+r: I *got* a letter. > Recevoir, obtenir : get + nom. > nora letter |w *get|a letter|= recevoir
+r: How do I *get to* the station? > Arriver à : get to. > sam map station |w *get to|= arriver
+a: Devenir + adjectif : get, donc {a}.
+b: Recevoir ou obtenir : get, donc {a}.
+c: Arriver quelque part : get to, donc {a}.
+d: Home, here et there refusent to : {a}.
+1: webb cake(80)
+2: nora.wow letter
+3: sam map station
+1 It's [getting] | dark. / making:a / doing:a = Il commence à faire nuit.
+2 I [got] | your message | this morning. / get:e2 / became:b = J'ai reçu ton message ce matin.
+3 What time did you [get to] the office? / get:c / arrive to:c = À quelle heure es-tu arrivé au bureau ?
+1 He [gets angry] very easily. / gets anger:a2 / comes angry:a = Il se met en colère très facilement.
+a2: Get est suivi de l'adjectif : angry.
+a2b: L'expression est get ready.
+e2: La phrase est au passé : got.
+b2: Work est indénombrable : get a job.
+2 She [got a job] in Dublin. / became a job:b / got a work:b2 = Elle a trouvé un emploi à Dublin.
+3 We [got there] | too late. / got to there:d / arrived to there:d = Nous sommes arrivés trop tard.
+1 Hurry up and [get ready]! / get prepare:a2b / get readily:a2b = Dépêche-toi de te préparer !
+2 Where did you [get] | those shoes? / become:b / got:e = Où as-tu trouvé ces chaussures ?
+e: Après did, le verbe reste nu : get.
+3 How do I [get to] the airport from here? / get at:c / get:c = Comment va-t-on à l'aéroport d'ici ?
+1 My mother is [getting better]. / becoming good:a / getting good:a3 = Ma mère va mieux.
+a3: « Aller mieux » : get better.
+2 Could you [get] me a glass of water? / become:b / make:b = Tu pourrais m'apporter un verre d'eau ?
+3 I [got home] at midnight. / got to home:d / arrived to home:d = Je suis rentré à minuit.
+i: 0 > sun sam.grin tree > getting dark : la nuit tombe > getting light : le jour se lève
+q: 5 max Did you see the first round?
+q: 7 nora Nice! They're very elegant.
+
+@ve6
+k: tu me manques = I miss you : celui à qui ça manque passe en sujet
+F: I miss you=tu me manques ; I missed the bus=j'ai raté le bus ; there's one missing=il en manque un
+r: « *Tu* me manques. » > En français, le sujet, c'est l'absent. > sam^nora
+r: *I* miss *you*. > En anglais, le sujet, c'est celui qui souffre. > sam.sad^nora |w *I|miss|*you
+r: Two keys are *missing*. > « Il manque deux clés » : be missing. > key ~key ~key |w two keys|*are missing
+a: On retourne la phrase : celui qui souffre est sujet, {a}.
+b: Pas de to après miss : {a}.
+c: Rater : miss + complément direct, {a}.
+d: « Il manque » : be missing, {a}.
+1: sam.sad^nora
+2: sam.run.sad ~bus
+3: key ~key ~key
+1 I [miss you]. / miss to you:b / you miss me:a = Tu me manques.
+2 She [missed] | the bus. / lost:c2 / missed to:c = Elle a raté le bus.
+c2: Rater un transport : miss, pas lose.
+3 There's a page [missing]. / that misses:d / miss:d = Il manque une page.
+1 [Do you miss] | your old house? / Does you miss:a / Do you miss to:b = Est-ce que ton ancienne maison te manque ?
+2 You just [missed] him, he left a minute ago. / lost:c / missed to:c = Tu viens de le rater, il est parti il y a une minute.
+3 Two chairs [are missing]. / miss:d / are missed:d2 = Il manque deux chaises.
+d2: Are missed voudrait dire qu'on les regrette. Ici : are missing.
+1 He [misses his kids] when he travels. / misses to his kids:b / is missed his kids:a = Ses enfants lui manquent quand il voyage.
+2 Don't [miss] this film, it's great. / lose:c3 / miss to:c = Ne rate pas ce film, il est génial.
+c3: Rater un film ou une occasion : miss, pas lose.
+3 What's [missing] in this contract? / missed:d / that misses:d = Que manque-t-il dans ce contrat ?
+1 [We miss her] a lot. / She misses us:a / We miss to her:b = Elle nous manque beaucoup.
+2 I'm sorry I [missed] your call. / lost:c / missed to:c = Désolé d'avoir raté ton appel.
+3 One of the keys [is missing]. / misses:d / is missed:d = Il manque une des clés.
+i: 0 > nora.sad^sam > I miss you : c'est Sam qui souffre > you miss me : c'est Nora qui souffre
+q: 1 max Why was Nora late?
+q: 9 max How is the office without Nora?
+
+@ve7
+k: rob une personne ou un lieu, steal un objet
+F: rob a bank=voler, dévaliser la victime ; steal money=voler la chose
+r: They *stole* the money. > L'objet volé : steal. > thief.money |w *steal|the money
+r: They *robbed* the bank. > La victime ou le lieu : rob. > thief bank |w *rob|the bank
+r: He *was robbed*. His phone *was stolen*. > Au passif : lui, robbed ; le téléphone, stolen. > sam.wow ~phone |w he was|*robbed|it was|*stolen
+a: C'est l'objet qui est pris : steal, donc {a}.
+b: C'est la victime ou le lieu : rob, donc {a}.
+c: Voler dans les airs : fly. Rien à voir : {a}.
+d: Steal est irrégulier, stole puis stolen : {a}.
+1: thief.money
+2: thief bank
+3: sam.wow ~phone
+1 Someone [stole] | my bike. / robbed:a / flew:c = Quelqu'un a volé mon vélo.
+2 Two men [robbed] | the bank | yesterday. / stole:b / flew:c = Deux hommes ont dévalisé la banque hier.
+3 I [was robbed] | in the street. / was stolen:b / was flown:c = On m'a volé dans la rue.
+1 My wallet [has been stolen]. / has been robbed:a / has been stole:d = On m'a volé mon portefeuille.
+2 He went to prison for [robbing] a shop. / stealing:b / flying:c = Il est allé en prison pour avoir braqué un magasin.
+3 They [stole] her phone. / robbed:a / stealed:d = Ils lui ont volé son téléphone.
+1 Never leave your keys: someone could [steal] | the car. / rob:a / fly:c = Ne laisse jamais tes clés : on pourrait voler la voiture.
+2 That's too expensive! You're [robbing] me! / stealing:b / stolen:b = C'est trop cher ! Vous me volez !
+3 The paintings [were stolen] | in 1990. / were robbed:a / were stole:d = Les tableaux ont été volés en 1990.
+1 Who [stole] my idea? / robbed:a / stolen:d = Qui a volé mon idée ?
+2 The old lady [was robbed] by her neighbour. / was stolen:b / was stole:b = La vieille dame a été volée par son voisin.
+3 He [had stolen] the money from his boss. / had robbed:a / had stole:d = Il avait volé l'argent à son patron.
+i: 1 > thief bike > robbed the bank : la banque est la victime > stole a bike : le vélo est l'objet
+q: 0 nora Why are you walking today?
+q: 2 webb You look shocked. What happened?
+
+@ve8
+k: raise quelque chose ; rise tout seul
+F: raise the rent=quelqu'un l'augmente ; the rent rises=il augmente tout seul
+r: She *raises* the rent. > Quelqu'un le fait : raise + complément. > webb arrow-up money |w *raise|the rent
+r: The rent *rises*. > Ça monte tout seul : rise, sans complément. > arrow-up money |w the rent|*rises
+r: raise, *raised* ; rise, *rose*, *risen*. > Raise est régulier, rise non. > sun |w rise|*rose|*risen
+a: Il y a un complément : quelqu'un augmente quelque chose, raise. Donc {a}.
+b: Pas de complément : ça monte tout seul, rise. Donc {a}.
+c: Rise est irrégulier, rose puis risen : {a}.
+d: Augmenter en français peut aussi se dire increase, avec ou sans complément : {a}.
+1: webb arrow-up money
+2: arrow-up money
+3: sun tree
+1 The landlady [raised] | the rent. / rose:a / rised:a = La propriétaire a augmenté le loyer.
+2 Prices [rose] | by two per cent. / raised:b / rised:c = Les prix ont augmenté de deux pour cent.
+3 The sun [rises] in the east. / raises:b / rise:e = Le soleil se lève à l'est.
+e: Sujet au singulier : rises.
+1 [Raise] | your hand | if you agree. / Rise:a / Rose:a = Lève la main si tu es d'accord.
+2 The temperature has [risen] a lot. / raised:b / rose:c = La température a beaucoup augmenté.
+3 They want to [raise] taxes. / rise:a / risen:a = Ils veulent augmenter les impôts.
+1 She never [raises] | her voice. / rises:a / rose:a = Elle n'élève jamais la voix.
+2 Rents [are rising] | everywhere. / are raising:b / are risen:c = Les loyers augmentent partout.
+3 The sun [rose] at six. / raised:b / rised:c = Le soleil s'est levé à six heures.
+1 They [raised] | a lot of money | for the hospital. / rose:a / risen:a = Ils ont récolté beaucoup d'argent pour l'hôpital.
+2 The water level is [rising] fast. / raising:b / rose:c = Le niveau de l'eau monte vite.
+3 My boss promised to [raise] my salary. / rise:a / rose:a = Mon patron a promis d'augmenter mon salaire.
+i: 0 > arrow-down money webb.grin > raised the rent : elle l'augmente > lowered the rent : elle le baisse
+q: 0 sam Why is everyone so angry?
+q: 1 webb Why is my shopping so expensive?
+
+@ve9
+k: remember = se rappeler tout seul ; remind = rappeler à quelqu'un
+F: I remember=je me souviens ; remind me to=rappelle-moi de ; remind me of=me fait penser à
+r: I *remember* her. > Dans ma tête, tout seul : remember, sans of. > sam^nora |w I|*remember|xof|her
+r: *Remind* me to call. > Quelqu'un d'autre aide ma mémoire : remind + personne. > nora sam^phone |w *remind|me|to call
+r: She *reminds* me *of* my aunt. > Ressembler, faire penser à : remind… of. > webb sam |w *reminds|me|*of|my aunt
+a: Quelqu'un aide la mémoire d'un autre : remind + personne, {a}.
+b: On se souvient soi-même : remember, donc {a}.
+c: Remember prend un complément direct, sans of : {a}.
+d: « Me fait penser à » : reminds me of.
+e: Remind demande toujours une personne derrière : {a}.
+1: sam^nora
+2: nora sam^phone
+3: webb sam^kid
+1 I don't [remember] his surname. / remind:b / remember of:c = Je ne me souviens pas de son nom de famille.
+2 [Remind me] | to call | the bank. / Remember me:a / Remind to me:e = Rappelle-moi d'appeler la banque.
+3 You [remind] | me | of | my brother. / remember:a / resemble:d2 = Tu me fais penser à mon frère.
+d2: Resemble n'a ni me ni of. Ici : remind me of.
+1 Do you [remember] | our first fight? / remind:b / remember of:c = Te souviens-tu de notre premier combat ?
+2 She [reminded him] about the meeting. / remembered him:a / reminded to him:e = Elle lui a rappelé la réunion.
+3 This song reminds me [of] Italy. / to:d / at:d = Cette chanson me rappelle l'Italie.
+1 I'll always [remember] | this day. / remind:b / remember me:b2 = Je me souviendrai toujours de ce jour.
+b2: Pas de pronom : I remember, et non je « me » rappelle.
+2 Can you [remind me] when it starts? / remember me:a / remind to me:e = Peux-tu me rappeler quand ça commence ?
+3 That smell reminds [me of] school. / of me:g / me:d3 = Cette odeur me rappelle l'école.
+g: L'ordre : remind + personne + of.
+d3: Il manque of : reminds me of.
+1 [Remember] | to lock | the door! / Remind:b / Remember you:b2 = N'oublie pas de fermer la porte à clé !
+2 The letter [reminds tenants] to pay on time. / remembers tenants:a / reminds to tenants:e = La lettre rappelle aux locataires de payer à l'heure.
+3 [Doesn't he remind you of] an actor? / Doesn't he remember you:a / Doesn't he remind you to:d = Il ne te fait pas penser à un acteur ?
+i: 1 > sam.phone > remind me : quelqu'un m'aide > I remembered : j'y ai pensé tout seul
+q: 0 nora Who was that man we met last night?
+q: 2 max Why are you smiling at me like that?
+
+@ve10
+k: give me the key, give the key to me, give it to me
+F: give me the key=personne, puis chose ; give the key to me=chose + to + personne ; give it to me=avec deux pronoms
+r: Give *me* the key. > La personne d'abord : pas de to. > nora arrow sam |w give|*me|the key
+r: Give the key *to me*. > La chose d'abord : to devant la personne. > nora arrow sam.key |w give|the key|*to me
+r: Give *it to me*. > Avec it ou them : toujours cet ordre. > nora arrow sam.key |w give|*it|*to me|xgive me it
+a: La personne suit le verbe : pas de to, {a}.
+b: La chose vient d'abord : to devant la personne, {a}.
+c: Avec it ou them, le pronom passe en premier, puis to : {a}.
+d: Explain, describe et say demandent to devant la personne : {a}.
+e: Buy et make prennent for, pas to : {a}.
+1: nora arrow sam
+2: nora arrow sam.key
+3: max paper kid
+1 Give | [me | the key]. / to me the key:a / the key me:b = Donne-moi la clé.
+2 I need the key. Give [it to me]. / me to it:c / to me it:c = Il me faut la clé. Donne-la-moi.
+3 He explained [the rule to me]. / me the rule:d / to me the rule:d2 = Il m'a expliqué la règle.
+d2: La chose suit directement le verbe : explained the rule to me.
+1 She showed [us the house]. / to us the house:a / the house us:b = Elle nous a montré la maison.
+2 Send | [the letter | to | Nora]. / to Nora the letter:b / the letter Nora:b = Envoie la lettre à Nora.
+3 I bought [a gift for her]. / a gift to her:e / for her a gift:e = Je lui ai acheté un cadeau.
+1 Can you lend [him your car]? / to him your car:a / your car him:b = Tu peux lui prêter ta voiture ?
+2 These are Max's gloves. Give [them to him]. / to him them:c / them him:c = Ce sont les gants de Max. Donne-les-lui.
+3 Can you describe [the man to me]? / me the man:d / to me the man:d3 = Pouvez-vous me décrire l'homme ?
+d3: La chose suit directement le verbe : describe the man to me.
+1 My grandmother told [us a story]. / to us a story:a / a story us:b = Ma grand-mère nous a raconté une histoire.
+2 He | sold | [the flat | to | a friend]. / to a friend the flat:b / the flat a friend:b = Il a vendu l'appartement à un ami.
+3 I'll make [you a sandwich]. / to you a sandwich:e / a sandwich to you:e = Je te fais un sandwich.
+i: 0 > nora.key sam arrow-left > give me the key : Sam la demande > il la tend à Nora : here's the key
+q: 1 nora What do you want?
+q: 11 sam I'm so hungry!
+
+@li2
+k: although + phrase ; despite + nom ou -ing
+F: although + phrase=bien que ; despite + nom=malgré ; despite being=bien qu'il soit
+r: *Although* it was raining, we went out. > « Bien que » + phrase : although, sans subjonctif. > sam.umbrella rain |w *although|it was raining
+r: *Despite* the rain, we went out. > « Malgré » + nom : despite, sans of. > sam.umbrella rain |w *despite|xof|the rain
+r: *In spite of* the rain; *despite* being ill. > In spite of, avec of. Et -ing pour un verbe. > max.sad ring |w *despite|be-ing|ill
+a: Un sujet et un verbe suivent : although.
+b: Un nom ou un -ing suit : despite, sans of, ou in spite of. Donc {a}.
+c: Although suffit : pas de but dans l'autre moitié.
+1: sam.umbrella rain
+2: max.sad.cast ring
+3: nora paper clock(9:00)
+1 [Although] | it was raining, | we | went out. / Despite:a / In spite of:a = Bien qu'il pleuve, nous sommes sortis.
+2 He fought [despite] | his injury. / although:b / despite of:b = Il a combattu malgré sa blessure.
+3 [In spite of] the late hour, she kept reading. / In spite:b / Although:b = Malgré l'heure tardive, elle a continué à lire.
+1 We had a great time [despite] the weather. / although:b / despite of:b = Nous nous sommes bien amusés malgré le temps.
+2 [Although] he was tired, he won. / Despite:a / Because of:a = Bien qu'il ait été fatigué, il a gagné.
+3 Despite [knowing] the risks, she signed. / she knew:b / know:b = Bien que connaissant les risques, elle a signé.
+1 The flat is lovely, [although] it's small. / despite:a / in spite of:a = L'appartement est charmant, même s'il est petit.
+2 [Despite] losing, he was happy. / Despite of:b / In spite:b = Bien qu'il ait perdu, il était heureux.
+3 Although I explained twice, [he didn't] understand. / but he didn't:c / however he didn't:c = Bien que j'aie expliqué deux fois, il n'a pas compris.
+1 He went swimming [even though] it was freezing. / despite:a / even:a2 = Il est allé nager alors qu'il gelait.
+a2: « Même si, alors que » devant une phrase : even though.
+2 In spite of [being] | the favourite, | she | lost. / she was:b / be:b = Bien qu'elle ait été la favorite, elle a perdu.
+3 [Despite] what he says, I don't agree. / Although:b / Despite of:b = Malgré ce qu'il dit, je ne suis pas d'accord.
+i: 0 > sam.grin sun > although it was raining : malgré la pluie > because it was sunny : grâce au soleil
+q: 3 webb How was your holiday in Scotland?
+q: 6 nora So, what's the new place like?
+
+@li3
+k: so that + sujet + can, will, could : pas de subjonctif
+F: so that he can=pour qu'il puisse ; so that he could=au passé ; so that he doesn't=pour qu'il ne… pas
+r: « Pour qu'il *puisse* dormir » > En français : pour que + subjonctif. > nora.walk max.sleep
+r: *So that* he *can* sleep. > En anglais : so that + can ou will. > nora.walk max.sleep |w *so that|he|*can|sleep
+r: …so that he *could* sleep. > Au passé : could ou would. > nora.walk max.sleep |tl .3=could,n.8
+a: « Pour que » : so that, et pas for that ni for. Donc {a}.
+b: Après so that : can ou will au présent, {a}.
+c: Le récit est au passé : could ou would, {a}.
+d: Même sujet des deux côtés : to + verbe suffit, {a}.
+1: nora.walk max.sleep
+2: nora.point sam paper
+3: webb.phone sam
+1 Close the door [so that he can] | sleep. / for that he can:a / for he can:a = Ferme la porte pour qu'il puisse dormir.
+2 I'll explain it again [so that] everyone understands. / for that:a / for:a = Je réexplique pour que tout le monde comprenne.
+3 She spoke slowly [so that we could] follow. / for that we could:a / for we could:a = Elle a parlé lentement pour que nous puissions suivre.
+1 Turn the music down [so that the baby doesn't] | wake up. / for the baby doesn't:a / so that the baby not:b2 = Baisse la musique pour que le bébé ne se réveille pas.
+b2: La négation reste normale : so that he doesn't.
+2 Give me your number [so that I can] call you. / for that I can:a / for I can:a = Donne-moi ton numéro pour que je puisse t'appeler.
+3 They hid the letter [so that she wouldn't] see it. / for that she wouldn't:a / for she wouldn't:a = Ils ont caché la lettre pour qu'elle ne la voie pas.
+1 I left early [to catch] | the train. / for that I catch:d / for catch:d = Je suis parti tôt pour attraper le train.
+2 Write it down [so that you won't] forget. / for you won't:a / so that you not:b2 = Note-le pour ne pas l'oublier.
+3 He moved his car [so that I could] get out. / for that I could:a / for I could:a = Il a déplacé sa voiture pour que je puisse sortir.
+1 Leave the light on [so that I can] see. / for I can:a / for that I can:a = Laisse la lumière allumée pour que je puisse voir.
+2 We need two keys [so that] we can both get in. / for that:a / for:a = Il nous faut deux clés pour que nous puissions entrer tous les deux.
+3 She trained hard [so that nobody could] beat her. / for that nobody could:a / for nobody could:a = Elle s'est entraînée dur pour que personne ne puisse la battre.
+i: 0 > max.gloves.grin gym > so that he can sleep : il a besoin de calme > ici, il est bien réveillé
+q: 4 nora Shall we talk about it later?
+q: 0 max Is the baby still awake?
+
+@fa1
+k: actually = en fait ; eventually = finalement ; sensible = raisonnable
+F: actually=en fait ; currently=actuellement ; eventually=finalement ; sensitive=sensible
+r: *Actually* > Ça ne veut pas dire « actuellement », mais « en fait ». > nora"Actually…" |w actually|= en fait|xactuellement
+r: *Eventually* > Pas « éventuellement », mais « finalement ». > max trophy |w eventually|= finalement
+r: *Library*, *sensible* > Library : bibliothèque. Sensible : raisonnable. > nora book book |w library|= bibliothèque
+a: Faux ami : « en fait » se dit actually. Currently veut dire « actuellement ».
+b: Faux ami : « actuellement » se dit currently ou at the moment. Donc {a}.
+c: Faux ami : eventually veut dire « finalement ». Possibly, « éventuellement ». Donc {a}.
+d: Faux ami : {w} a un autre sens. Ici, il faut {a}.
+1: nora"…" sam
+2: max trophy
+3: nora book book
+1 You look young! [Actually], I'm fifty. / Currently:a / Eventually:c2 = Vous faites jeune ! En fait, j'ai cinquante ans.
+c2: Eventually veut dire « finalement ». « En fait » : actually.
+1 She's [currently] | working | in Rome. / actually:b / eventually:b = Elle travaille actuellement à Rome.
+2 After twelve rounds, he [eventually] won. / possibly:c / currently:c = Après douze reprises, il a fini par gagner.
+3 I borrowed this book from the [library]. / bookshop:d2 / librarian:d2b = J'ai emprunté ce livre à la bibliothèque.
+d2b: Librarian, c'est le bibliothécaire. Le lieu : library.
+d2: Bookshop, c'est la librairie. On emprunte à la library.
+1 She's a very [sensitive] | child, | she cries | easily. / sensible:d3 / sensitively:d3b = C'est une enfant très sensible, elle pleure facilement.
+d3: Sensible veut dire « raisonnable ». « Sensible » : sensitive.
+2 That's a [sensible] | decision. / sensitive:d4 / sensibly:d4b = C'est une décision raisonnable.
+d3b: Devant un nom, il faut l'adjectif : sensitive.
+d4b: Devant un nom, il faut l'adjectif : sensible.
+d4: Raisonnable : sensible. Sensitive veut dire « sensible ».
+3 I [attended] the meeting yesterday. / assisted:d5 / waited:d5 = J'ai assisté à la réunion hier.
+d5: Assister à : attend. Assist veut dire « aider ».
+1 Have you had your [exam results]? / exam notes:d6 / exam note:d6 = As-tu eu tes résultats d'examen ?
+d6: Les notes et résultats : marks ou results. Notes, ce sont celles qu'on prend.
+2 I'm [disappointed] with the result. / deceived:d7 / decepted:d7 = Je suis déçu du résultat.
+d7: Deceived veut dire « trompé ». Déçu : disappointed.
+3 What a [lovely] | present! / sympathetic:d8 / gentle:d8 = Quel cadeau adorable !
+d8: Sympathetic veut dire « compatissant », gentle « doux ». Ici : lovely.
+1 He spent the [whole day] on the phone. / whole journey:d9 / all journey:d9 = Il a passé toute la journée au téléphone.
+d9: Journey veut dire « trajet ». La journée : the day.
+2 [In the end], we stayed at home. / At the final:g / In the final:g = Finalement, nous sommes restés à la maison.
+g: « Finalement », après hésitation : in the end.
+i: 3 > sam.money book shop > from the library : on emprunte > from the bookshop : on achète
+q: 0 webb You must be about thirty.
+q: 3 max Where did you find that old book?
+
+@pp11
+k: had been + -ing : « j'attendais depuis », vu depuis le passé
+F: had been + -ing=durée avant un moment passé ; had known=verbes d'état, sans -ing
+r: I *have been waiting* for an hour. > Vu de maintenant : have been. > sam.worry clock(5:00) |tl -3-7,n.7
+r: I *had been waiting* for an hour when she arrived. > On recule d'un cran : had been. > sam.worry nora clock(5:00) |tl -1-4=had been waiting,.4,n.8
+r: Le « j'attendais depuis » du français. > La durée va jusqu'au moment passé. > sam nora |w was waiting|xsince an hour
+a: La durée va jusqu'à un moment du passé : had been + -ing, {a}.
+b: Il faut been entre had et -ing : {a}.
+c: Avec un verbe d'état (know, own, be) : had + participe, {a}.
+1: sam.worry nora clock(5:00) |tl -1-4,.4,n.8
+2: max.sleep bag |tl -1-4,.4,n.8
+3: rain house |tl -1-4,.4,n.8
+1 I [had been waiting] for an hour when she arrived. / was waiting:a / had waiting:b = J'attendais depuis une heure quand elle est arrivée.
+2 He was exhausted because he [had been training] all day. / has been training:a / had training:b = Il était épuisé parce qu'il s'entraînait depuis le matin.
+3 The streets | were wet: | it | [had been | raining]. / has been raining:a / had raining:b = Les rues étaient mouillées : il avait plu.
+1 How long [had you been living] there when you met? / were you living:a / had you living:b = Depuis combien de temps habitais-tu là quand vous vous êtes rencontrés ?
+2 We [had been driving] for hours when the car broke down. / were driving:a / have been driving:a = Nous roulions depuis des heures quand la voiture est tombée en panne.
+3 They [had known] each other for years before they married. / had been knowing:c / knew:c = Ils se connaissaient depuis des années avant de se marier.
+1 She [had been working] there for ten years when they sold the company. / was working:a / has been working:a = Elle travaillait là depuis dix ans quand ils ont vendu l'entreprise.
+2 His eyes | were red: | he | [had been | crying]. / has been crying:a / had crying:b = Ses yeux étaient rouges : il avait pleuré.
+3 I [had been looking] for a flat for months when I found this one. / was looking:a / have been looking:a = Je cherchais un appartement depuis des mois quand j'ai trouvé celui-ci.
+1 They [had been arguing] since breakfast, so I left. / were arguing:a / have been arguing:a = Ils se disputaient depuis le petit-déjeuner, alors je suis parti.
+2 He [had been] ill for a week when he saw the doctor. / was:c / had been being:c = Il était malade depuis une semaine quand il a vu le médecin.
+3 The roof [had been leaking] for years when we moved in. / was leaking:a / had leaking:b = Le toit fuyait depuis des années quand nous avons emménagé.
+i: 2 > rain house umbrella > had been raining : la pluie venait de tomber > is raining : il pleut
+q: 1 nora Why did Max go to bed so early last night?
+q: 9 nora Why did you leave before lunch?
+
+@pp12
+k: would + verbe : une habitude du passé, pas un conditionnel
+F: he would call=il appelait, chaque fois ; he used to live=état passé : used to seulement
+r: Every Sunday, he *would* call. > Une action répétée dans le passé : would. > webb phone |tl .1,.2,.3,x5,n.8
+r: Pas un conditionnel. > Ici, would ne veut pas dire « appellerait », mais « appelait ». > webb phone |w would call|= appelait
+r: He *used to* be shy. > Pour un état, would ne marche pas : used to. > max.sad |w xwould be|*used to be
+a: Un état passé (be, have, live, know) : used to, pas would. Donc {a}.
+b: Une habitude passée : would + verbe nu, {a}.
+c: Use to sans -d ne s'écrit qu'après did : {a}.
+1: webb phone |tl .1,.2,.3,x5,n.8
+2: kid tree house |tl -0-4,x5,n.8
+3: max.gloves sam |tl .1,.2,.3,x5,n.8
+1 Every Sunday, she [would call] her sister. / would calling:b / would called:b = Chaque dimanche, elle appelait sa sœur.
+2 We [used to have] | a house | by the sea. / would have:a / use to have:c = Nous avions une maison au bord de la mer.
+3 Before each fight, he [would pray]. / would praying:b / would prayed:b = Avant chaque combat, il priait.
+1 My grandfather [would tell] | us | stories. / would tells:b / would told:b = Mon grand-père nous racontait des histoires.
+2 I [used to be] | afraid of dogs. / would be:a / use to be:c = J'avais peur des chiens, avant.
+3 They [would train] until midnight. / would to train:b / would trained:b = Ils s'entraînaient jusqu'à minuit.
+1 In winter, we [would sit] by the fire. / would sat:b / would sitting:b = En hiver, nous nous asseyions près du feu.
+2 He [used to live] | next door. / would live:a / used to living:d = Il habitait à côté, avant.
+d: Used to est suivi du verbe nu : live.
+3 She [would never complain]. / would never complained:b / would never to complain:b = Elle ne se plaignait jamais.
+1 Whenever it rained, the roof [would leak]. / would leaked:b / would leaking:b = Chaque fois qu'il pleuvait, le toit fuyait.
+2 There [used to be] a school here. / would be:a / use to be:c = Il y avait une école ici, avant.
+3 As kids, we [would play] | outside | all day. / would played:b / would to play:b = Enfants, nous jouions dehors toute la journée.
+i: 0 > webb.sad ~phone |tl x5,n.8 > would call : elle appelait chaque dimanche > never called : elle n'appelait jamais
+q: 1 max Where did you spend your holidays as a kid?
+q: 4 nora You love dogs, don't you?
+
+@pp13
+k: was wondering, wanted, could, would : le passé rend la demande polie
+F: I was wondering if=je me demandais si ; I wanted to ask=je voulais demander
+r: “I *want* a room.” > Correct, mais sec. > sam"I want" webb.mad
+r: “I *was wondering if* you had a room.” > Le passé met de la distance : c'est poli. > sam"…" webb.grin |w *was wondering|if|you *had
+r: *Would you mind* + -ing > Très poli aussi : would you mind waiting. > nora sam |w *would you mind|wait-ing
+a: Wonder appelle if, pas that : {a}.
+b: Pour rester poli, le verbe suit au passé : {a}.
+c: Would you mind est suivi de -ing : {a}.
+d: Il faut was devant wondering : {a}.
+e: La forme polie demande would ou could : {a}.
+1: sam"…" webb
+2: nora"…" judge
+3: sam nora chair
+1 I was wondering [if] you had a room. / that:a / do:a = Je me demandais si vous aviez une chambre.
+2 I [was wondering] | if | you could help me. / wondering:d / am wonder:d = Je me demandais si vous pourriez m'aider.
+3 Would | you | mind | [waiting] | here? / to wait:c / wait:c = Cela vous dérangerait d'attendre ici ?
+1 I | [wanted | to ask] | you | something. / wanted ask:g / wanted asking:g = Je voulais vous demander quelque chose.
+g: Want est suivi de to + verbe : wanted to ask.
+2 [Would it be] possible to change the date? / Is it be:e / Would it being:e = Serait-il possible de changer la date ?
+3 I was hoping you [could] explain this. / can to:b / could to:b = J'espérais que vous pourriez m'expliquer ceci.
+1 [Could I possibly] borrow your phone? / Possibly I could:h / Do I could:h = Pourrais-je éventuellement emprunter votre téléphone ?
+h: Question polie : could I + verbe, avec possibly après le sujet.
+2 I [would be grateful] if you could reply by Friday. / would grateful:j / would be thank:j = Je vous serais reconnaissant de répondre avant vendredi.
+j: La formule est would be grateful if.
+3 Would you mind [if I sat] here? / if I sitting:b / that I sit:a2 = Ça vous dérange si je m'assois ici ?
+a2: Would you mind est suivi de if, pas de that.
+1 I [was thinking] we could meet on Monday. / was think:d2 / thinking:d2 = Je pensais que nous pourrions nous voir lundi.
+d2: La forme polie est was thinking : was + -ing.
+2 [Did you want] to speak to the judge? / Did you wanted:m / Wanted you:m = Vous vouliez parler au juge ?
+m: Après did, le verbe reste nu : did you want.
+3 I'd appreciate it [if you] were on time. / that you:a / you:a = J'apprécierais que vous soyez à l'heure.
+i: 0 > sam.mad"A room!" webb.mad > was wondering if : poli > un ordre sec : malpoli
+q: 0 webb Good evening. Can I help you?
+q: 3 webb Yes, dear? What is it?
+
+@fu6
+k: will have + participe : ce sera fini avant une date future
+F: will have finished=j'aurai fini ; by Friday=d'ici vendredi
+r: Aujourd'hui, c'est lundi. Le travail est en cours. > ravi.paint wall(half) cal(MON) |tl n.3,-3-6
+r: By Friday, I *will have finished*. > Vu de vendredi, ce sera fini : will have + participe. > ravi.grin cal(FRI) |tl n.3,-3-6=finished,.7=Friday
+r: By + date, by the time + présent. > Ces mots appellent souvent cette forme. > ravi clock(6:00) |w *by Friday|I *will have|finished
+a: L'action sera terminée avant ce moment : will have + participe, {a}.
+b: Après will have, le participe passé : {a}.
+c: Après by the time, pas de will : présent, {a}.
+1: ravi.paint wall(half) cal(FRI) |tl n.3,-3-6,.7
+2: nora.case clock(8:00) house |tl n.3,.5,.7
+3: max.gloves trophy cal(MAY) |tl n.3,.5,.7
+1 By Friday, | I | [will have | finished]. / will finished:b / have finished:a = D'ici vendredi, j'aurai fini.
+2 By the time you arrive, she [will have left]. / will has left:b / has left:a = Quand tu arriveras, elle sera partie.
+3 In May, he [will have been] champion for ten years. / will been:b / has been:a = En mai, cela fera dix ans qu'il est champion.
+1 They [won't have painted] | the kitchen | by Monday. / won't painted:b / haven't painted:a = Ils n'auront pas peint la cuisine d'ici lundi.
+2 [Will you have eaten] by eight? / Will you eaten:b / Have you eaten:a = Auras-tu mangé d'ici huit heures ?
+3 By the end of the year, we [will have sold] fifty flats. / will have sell:b / have sold:a = D'ici la fin de l'année, nous aurons vendu cinquante appartements.
+1 By the time he [retires], he'll have worked for forty years. / will retire:c / will have retired:c = Quand il prendra sa retraite, il aura travaillé quarante ans.
+2 The film [will have started] before we get there. / will has started:b / has started:a = Le film aura commencé avant que nous arrivions.
+3 This time next week, it [will have ended]. / will ended:b / has ended:a = Dans une semaine, ce sera terminé.
+1 Don't worry, I [will have forgotten] by tomorrow. / will have forget:b / have forgotten:a = Ne t'inquiète pas, j'aurai oublié d'ici demain.
+2 By noon, | the judge | [will have | decided]. / will have decide:b / has decided:a = D'ici midi, le juge aura décidé.
+3 How many fights [will he have won] by then? / he will have won:d / will he won:b = Combien de combats aura-t-il gagnés d'ici là ?
+d: Dans la question, will passe devant le sujet : {a}.
+i: 0 > ravi.grin wall sun |tl .1=done,n.4 > will have finished : ce sera fini vendredi > has finished : c'est déjà fini
+q: 0 webb When will my kitchen be ready?
+q: 4 max Shall I book a table for eight?
+
+@fu7
+k: will be + -ing : l'action sera en cours à ce moment-là
+F: I'll be working=je serai en train de ; at this time tomorrow=demain à la même heure
+r: Demain à dix heures, que fais-je ? > sam.case plane clock(10:00) |tl n.3,.7
+r: At ten, I*'ll be flying* to Rome. > L'action sera en cours : will be + -ing. > plane sam clock(10:00) |tl n.3,-5-9=flying,.7
+r: *Will you be using* the car? > Très poli pour demander un plan, sans pression. > nora car |w *will you be|us-ing|the car
+a: L'action sera en cours à ce moment : will be + -ing, {a}.
+b: Il faut be entre will et -ing : {a}.
+c: Dans la question, will passe devant le sujet : {a}.
+d0: Après will be, le verbe prend -ing : {a}.
+1: plane sam clock(10:00) |tl n.3,-5-9,.7
+2: nora desk clock(8:00) |tl n.3,-5-9,.7
+3: max.gloves ring |tl n.3,-5-9,.7
+1 At ten tomorrow, I [will be flying] to Rome. / will flying:b / will be fly:d0 = Demain à dix heures, je serai en train de voler vers Rome.
+2 Don't call at eight, I [will be working]. / will working:b / worked:a = N'appelle pas à huit heures, je serai en train de travailler.
+3 This time on Saturday, he [will be fighting]. / will fighting:b / fought:a = Samedi à cette heure-ci, il sera en train de combattre.
+1 [Will you be using] | the car | tonight? / You will be using:c / Will you using:b = Utiliseras-tu la voiture ce soir ?
+2 I [won't be sleeping] when you come back. / won't sleeping:b / won't be sleep:d0 = Je ne serai pas en train de dormir quand tu rentreras.
+3 In a year, we [will be living] | in Spain. / will living:b / will be live:d0 = Dans un an, nous habiterons en Espagne.
+1 What [will you be doing] at noon? / you will be doing:c / will you doing:b = Que feras-tu à midi ?
+2 They [will be waiting] | for you | at the station. / will waiting:b / were waiting:a = Ils t'attendront à la gare.
+3 She [will be wearing] a red coat. / will wearing:b / will be wear:d = Elle portera un manteau rouge.
+d: Après will be, le verbe prend -ing : wearing.
+1 The kids [will be sleeping] when we get home. / will sleeping:b / slept:a = Les enfants dormiront quand nous rentrerons.
+2 At midnight, I [will still be reading] this contract. / will still reading:b / will still be read:d2 = À minuit, je serai encore en train de lire ce contrat.
+d2: Still se glisse après will, et le verbe prend -ing : will still be reading.
+3 [Will he be speaking] | at the hearing? / He will be speaking:c / Will he speaking:b = Prendra-t-il la parole à l'audience ?
+i: 1 > nora.sleep bed clock(8:00) > will be working : elle sera en plein travail > will be sleeping : elle dormira
+q: 1 sam Can I ring you tonight?
+q: 6 max Let's have lunch tomorrow.
+
+@fu8
+k: was going to : j'allais le faire, et puis non
+F: I was going to call=j'allais appeler ; it was going to rain=il allait pleuvoir
+r: Sam allait appeler… > Une intention, dans le passé. > sam.phone |tl .3,n.8
+r: I *was going to* call you, *but*… > …et elle ne s'est pas réalisée. > sam.wow ~phone |tl .3=was going to,x5,n.8
+r: He said it *would* be easy. > Dans un récit, will devient would. > max"Easy!" sam.sad |w will|= would
+a: Une intention du passé : was ou were going to, {a}.
+b: Going to est suivi du verbe nu : {a}.
+c: Il faut was ou were devant going to : {a}.
+a3: Avec you : were.
+d: Vu depuis le passé, will devient would : {a}.
+1: sam.phone nora |tl .3,x5,n.8
+2: webb house sign(FOR_SALE) |tl .3,x5,n.8
+3: max"Easy!" sam.sad |tl .3,n.8
+1 I [was going to call] you, but I forgot. / am going to call:a / was going to calling:b = J'allais t'appeler, mais j'ai oublié.
+2 They [were going to sell], but they changed their minds. / are going to sell:a / were going sell:b = Ils allaient vendre, mais ils ont changé d'avis.
+3 He said it [would be] easy. / will be:d / would is:d = Il a dit que ce serait facile.
+1 I | [was going to | say] | the same | thing. / going to say:c / was going to said:b = J'allais dire la même chose.
+2 We [weren't going to buy] | it | anyway. / aren't going to buy:a / weren't going buy:b = De toute façon, nous n'allions pas l'acheter.
+3 I knew you [would win]. / will win:d / would won:d = Je savais que tu gagnerais.
+1 What | [were | you | going to | do]? / you were going to do:e / were you going do:b = Qu'est-ce que tu allais faire ?
+e: Dans la question, were passe devant le sujet : {a}.
+2 She [was going to sign] when he called. / is going to sign:a / going to sign:c = Elle allait signer quand il a appelé.
+3 They promised they [would pay]. / will pay:d / would paid:d = Ils avaient promis qu'ils paieraient.
+1 You [were going to tell] me something. / was going to tell:a3 / were going telling:b = Tu allais me dire quelque chose.
+2 It [was going to rain], so we took an umbrella. / is going to rain:a / was going to raining:b = Il allait pleuvoir, alors nous avons pris un parapluie.
+3 Nobody thought he [would survive]. / will survive:d / would survived:d = Personne ne pensait qu'il survivrait.
+i: 0 > sam.phone nora.phone > was going to call : il ne l'a pas fait > called : il l'a fait
+q: 0 nora Why didn't you ring me last night?
+q: 1 nora Is the house still for sale?

@@ -1,0 +1,553 @@
+@ti1
+k: when, as soon as, until + présent ; will reste dans l'autre moitié
+F: when I arrive=quand j'arriverai ; I'll call=j'appellerai
+r: « Quand j'arriverai, j'appellerai » : deux futurs en français. > sam.case^house |tl n.3,.6,.8
+r: *When* I *arrive*… > Après when : le présent. > sam.case house |w *when|I|arrive
+r: …I*'ll* call you. > Will ne va que dans l'autre moitié. > sam.phone house |w when I arrive|I|*will|call
+will: Après when, as soon as, until ou once, l'anglais refuse will et would : présent, {a}.
+1: sam.case house |tl n.3,.6=when,.8=will
+2: nora.phone clock(6:00) |tl n.3,.6=when,.8=will
+3: max.gloves cal(LATER) |tl n.3,.6=when,.8=will
+o: 121223
+1 When you [get] | to the hotel, | text me. / will get:will / would get:will = Quand tu arriveras à l'hôtel, écris-moi.
+3 He'll fight again as soon as his hand [is] better. / will be:will / would be:will = Il combattra de nouveau dès que sa main ira mieux.
+2 I'll stay here until you [finish]. / will finish:will / would finish:will = Je resterai ici jusqu'à ce que tu finisses.
+1 Before you [leave], check the windows. / will leave:will / would leave:will = Avant de partir, vérifie les fenêtres.
+2 I'll tell her when I [see] her. / will see:will / would see:will = Je le lui dirai quand je la verrai.
+3 Once he [has rested], he'll feel stronger. / will have rested:will / would rest:will = Une fois qu'il se sera reposé, il se sentira plus fort.
+i: 6 > sam.sleep bed(hotel) phone |tl .3,n.6 > when you get there : l'arrivée est à venir > il y est déjà : he got there
+q: 2 sam I'm nearly ready, but it may take a while.
+q: 10 sam Does Nora know about the flat?
+
+@mo1
+k: mustn't interdit, don't have to laisse le choix
+F: mustn't=interdit ; don't have to=pas obligé
+r: Must et have to : « devoir », tous les deux. Mais avec une négation… > max^q museum
+r: You *mustn't* go in. > Interdit. La barrière est baissée. > max.flat barrier !museum
+r: You *don't have to* go in. > Pas obligé. Entre ou repars, tu choisis. > max museum arrow
+r: L'un ferme la porte, l'autre la laisse ouverte. > max barrier museum |w mustn't = interdit|*don't have to = libre
+oblig: Interdit ou simplement pas obligé ? Ici, c'est {a}.
+passe: Must n'a pas de passé. « Il a fallu », « devais-tu » : have to, donc {a}.
+forme: Must est suivi du verbe nu et refuse don't. Have to se nie avec don't : {a}.
+1: sam.money sign(PAY_LATER)
+2: webb.stop sign(NO_ENTRY) barrier
+3: nora.case clock(6:00) |tl .3,n.8
+o: 123213
+1 It's up to you: you [don't have to] pay. / mustn't:oblig / haven't to:forme = C'est comme tu veux : tu n'es pas obligé de payer.
+2 You [mustn't] park here: it's a fire exit. / don't have to:oblig / don't must:forme = Tu ne dois pas te garer ici : c'est une issue de secours.
+3 I [had to] | call | the police | last night. / must:passe / musted:forme = J'ai dû appeler la police hier soir.
+1 It's Sunday: we [don't have to] get up early. / mustn't:oblig / don't must:forme = C'est dimanche : on n'a pas besoin de se lever tôt.
+2 Boxers [mustn't] hit below the belt. / don't have to:oblig / mustn't to:forme = Les boxeurs n'ont pas le droit de frapper sous la ceinture.
+3 Why did she [have to] leave? / must:passe / had to:forme = Pourquoi a-t-elle dû partir ?
+i: 6 > webb.stop sign(NO_ENTRY) barrier > don't have to : c'est toi qui vois > mustn't : c'est interdit
+q: 6 sam How much is the visit?
+q: 7 sam I'll just leave the car here, OK?
+
+@mo4
+k: can, could, may : du direct au très poli
+F: Can I…?=entre amis ; Could I…?=poli ; May I…?=formel
+r: *Can* I sit here? > Entre amis : can. > sam"Can I?" chair
+r: *Could* I sit here? > Avec un inconnu : could. > sam"Could I?" webb chair
+r: *May* I sit here? > Dans un tribunal : may. > nora"May I?" court |w can|could|*may
+a: Can, could et may sont suivis du verbe nu, sans to : {a}.
+b: Pas de do avec can, could ou may : on inverse, {a}.
+c: Would demande la volonté de l'autre. Pour ta propre permission : {a}.
+d: Can et could ne prennent jamais de -s.
+1: sam"?" webb chair
+2: nora"?" court
+3: max"?" ravi.hammer
+1 Could I [use] | your phone, | please? / to use:a / using:a = Pourrais-je utiliser votre téléphone, s'il vous plaît ?
+2 [May I ask] a question, Your Honour? / Do I may ask:b / Would I ask:c = Puis-je poser une question, Monsieur le juge ?
+3 [Can you help] | me | with this box? / Do you can help:b / Can you to help:a = Peux-tu m'aider avec cette caisse ?
+1 [Could you repeat] that, please? / Did you could repeat:b / Could you repeating:a = Pourriez-vous répéter, s'il vous plaît ?
+2 You [may] leave the room now. / may to:a / do may:b = Vous pouvez quitter la salle maintenant.
+3 She [can't] stay after ten. / doesn't can:b / cans not:d = Elle ne peut pas rester après dix heures.
+1 [Can I pay] | by card? / Can I to pay:a / Do I can pay:b = Je peux payer par carte ?
+2 [Could we meet] on Thursday instead? / Could we to meet:a / Do we could meet:b = Pourrions-nous nous voir plutôt jeudi ?
+3 [Can] he fight again in March? / Cans:d / Does:e = Peut-il combattre de nouveau en mars ?
+e: Does interroge sur un fait. « Peut-il » : can he.
+1 Sorry, you [can't] smoke here. / don't can:b / can't to:a = Désolé, on ne peut pas fumer ici.
+2 [May I see] | the original | document? / May I to see:a / Would I see:c = Puis-je voir le document original ?
+3 [Could you hold] the ladder? / Could you to hold:a / Do you could hold:b = Tu pourrais tenir l'échelle ?
+i: 1 > sam"Hey!" webb.mad > May I : la salle d'audience l'exige > un ton pareil au tribunal ? Mieux vaut may I
+q: 9 sam Do you mind if I light a cigarette?
+q: 6 webb That'll be twenty pounds.
+
+@mo5
+k: should + verbe nu = tu devrais
+F: should + verbe nu=conseil ; shouldn't=conseil de ne pas faire
+r: Sam tousse. « Tu devrais voir un médecin. » > sam.sad nora
+r: You *should see* a doctor. > Should, puis le verbe nu. > sam.sad doctor |w you|*should|see
+r: She *should* rest. > Pas de -s, pas de to, à toutes les personnes. > nora.sleep |w she|*should|rest
+a: Should est suivi du verbe nu : {a}.
+b: Should ne prend ni -s ni do : {a}.
+c: C'est un conseil, pas une obligation ni une interdiction : {a}.
+1: sam.sad doctor
+2: nora.point paper sam
+3: max.sleep clock(11:00)
+1 You [should see] | a doctor. / should to see:a / should seeing:a = Tu devrais voir un médecin.
+2 She [should read] the contract first. / shoulds read:b / should reads:a = Elle devrait d'abord lire le contrat.
+3 You [shouldn't train] | when | you're ill. / don't should train:b / shouldn't to train:a = Tu ne devrais pas t'entraîner quand tu es malade.
+1 [Should I call] an ambulance? / Do I should call:b / Should I to call:a = Est-ce que je devrais appeler une ambulance ?
+2 You [should ask] | for a receipt. / should to ask:a / should asking:a = Tu devrais demander un reçu.
+3 He [should sleep] more. / shoulds sleep:b / should sleeps:a = Il devrait dormir davantage.
+1 It's only advice: you [should] drink more water. / must to:a / should to:a = C'est juste un conseil : tu devrais boire plus d'eau.
+2 What [should we do] about the leak? / should we to do:a / do we should:b = Que devrions-nous faire pour la fuite ?
+3 Kids [shouldn't watch] TV before bed. / shouldn't watching:a / doesn't should watch:b = Les enfants ne devraient pas regarder la télé avant de dormir.
+1 [Shouldn't you be] at work? / Shouldn't you are:a / Don't you should be:b = Tu ne devrais pas être au travail ?
+2 The landlord [should repair] | the roof. / should repairs:a / shoulds repair:b = Le propriétaire devrait réparer le toit.
+3 We [should leave] early to avoid the traffic. / should to leave:a / should leaving:a = Nous devrions partir tôt pour éviter les bouchons.
+i: 0 > sam.grin gym > you should see a doctor : il a l'air malade > il est en pleine forme : pas besoin de conseil
+q: 0 sam I've been coughing for two weeks.
+q: 5 sam Max is always tired.
+
+@ig2
+k: avoid, enjoy, mind, keep, finish + -ing
+F: avoid, enjoy, mind=+ -ing ; keep, finish, suggest=+ -ing
+r: She *avoided answering*. > Certains verbes appellent -ing. > nora.stop phone |w avoid|*answer-ing
+r: I *enjoy boxing*. > Enjoy, mind, avoid, keep, finish, give up, it's worth. > max.gloves.grin bag |w enjoy|*box-ing
+r: Le français dit « éviter de, finir de ». Ce « de » ne devient pas to. > sam^q |w avoid|xto|*-ing
+toing: Ce verbe est suivi de -ing, pas de to : {a}.
+nu: Il manque -ing après ce verbe : {a}.
+1: nora.stop phone desk
+2: max.gloves.grin bag
+3: ravi.hammer house
+o: 111112
+3 Ravi has finished [painting] | the kitchen. / to paint:toing / paint:nu = Ravi a fini de peindre la cuisine.
+1 Would you mind [closing] the window? / to close:toing / close:nu = Cela vous dérangerait de fermer la fenêtre ?
+2 He gave up [drinking] before the fight. / to drink:toing / drink:nu = Il a arrêté de boire avant le combat.
+3 They suggested [replacing] | the boiler. / to replace:toing / replace:nu = Ils ont suggéré de remplacer la chaudière.
+1 Imagine [living] by the sea! / to live:toing / live:nu = Imagine vivre au bord de la mer !
+2 I miss [training] with you. / to train:toing / train:nu = M'entraîner avec toi me manque.
+i: 6 > ravi.paint wall(half) > finished painting : c'est terminé > is still painting : il peint encore
+q: 6 webb Is my kitchen ready?
+q: 7 sam It's getting cold in here.
+
+@ig3
+k: decide, agree, refuse, manage, hope, promise + to
+F: decide, agree, hope=+ to ; refuse to sign=refuser de signer
+r: He *refused to sign*. > « Refuser de » : refuse to, jamais of. > sam.stop paper |w refuse|*to sign
+r: She *decided not to sell*. > La négation : not se met devant to. > webb.flat house |w decided|*not to|sell
+r: Agree, decide, hope, manage, promise, offer, want, afford : + to. > nora max |w agree|*to
+toing: Ce verbe est suivi de to + verbe, pas de -ing : {a}.
+nu: Il manque to devant le verbe : {a}.
+1: sam.stop paper
+2: webb.flat house sign(FOR_SALE)
+3: max.gloves^trophy
+o: 111122
+3 He hopes [to win] | the title | in March. / winning:toing / win:nu = Il espère gagner le titre en mars.
+2 She offered [to lend] me the keys. / lending:toing / lend:nu = Elle a proposé de me prêter les clés.
+1 I forgot [to bring] my passport. / bringing:toing / bring:nu = J'ai oublié d'apporter mon passeport.
+2 They promised [not to raise] | the rent. / to not raising:toing / not raise:nu = Ils ont promis de ne pas augmenter le loyer.
+3 Max is learning [to breathe] properly. / breathing:toing / breathe:nu = Max apprend à respirer correctement.
+1 We plan [to move] | in | next month. / moving:toing / move:nu = Nous prévoyons d'emménager le mois prochain.
+i: 9 > webb.grin arrow-up money > promised not to raise : loyer stable > refused not to raise : le loyer monte
+q: 8 nora You can't board the plane. Why?
+q: 6 nora Why is Max training so hard?
+
+@ar1
+k: une généralité : pas d'article ; quelque chose de précis : the
+F: Life is short=la vie, en général ; the life of Ali=une vie précise
+r: *Life* is expensive. > « La vie » en général : aucun article. > sam.sad money |w xthe|*life|is expensive
+r: *The contract* we signed… > Un contrat précis : the revient. > nora.paper sam |w *the|contract|we signed
+r: Sport, justice, love, dogs, Judge Brown : rien devant. > max judge dog |w xthe|*sport
+the: C'est une généralité, ou un titre suivi d'un nom : pas d'article, {a}.
+a: Le mot est pris en général : ni a ni an devant.
+precis: On sait exactement duquel on parle : the, donc {a}.
+1: sam.money city
+2: nora.paper house
+3: max.gloves dog heart
+o: 113223
+3 [Dogs] need exercise every day. / The dogs:the / A dogs:a = Les chiens ont besoin d'exercice tous les jours.
+2 [The dog] next door barks all night. / Dog:precis / A dog the:precis = Le chien d'à côté aboie toute la nuit.
+1 [Money] doesn't buy happiness. / The money:the / A money:a = L'argent ne fait pas le bonheur.
+3 She loves [music]. / the music:the / a music:a = Elle aime la musique.
+2 [The music] | they played | was awful. / Music:precis / A music:a = La musique qu'ils ont jouée était affreuse.
+1 [Doctor Lee] will see you now. / The Doctor Lee:the / A Doctor Lee:a = Le docteur Lee va vous recevoir.
+i: 6 > dog house > dogs : tous les chiens > the dog next door : un chien précis
+q: 9 sam What does your sister like?
+q: 7 sam You look tired. Bad night?
+
+@ar2
+k: un métier, une exclamation, un prix par mois : a ou an
+F: a lawyer=devant un son consonne ; an hour=devant un son voyelle
+r: Elle est avocate. > En français, pas d'article. > nora paper court
+r: She's *a* lawyer. > En anglais, l'article est obligatoire. > nora paper court |w she's|*a|lawyer
+r: *An* hour, *a* university. > C'est le son qui compte, pas la lettre. > clock(1:00) school |w *an|hour|*a|university
+a: Un métier ou une chose au singulier ne reste pas sans article : {a}.
+the: On ne parle pas d'un élément déjà connu : a ou an, pas the.
+precis: Il manque l'article : {a}.
+b: C'est le son qui décide : an devant une voyelle entendue, a devant une consonne.
+1: nora paper court
+2: sam.money clock(1:00)
+3: ravi.hammer house
+o: 122121
+1 My father was [a teacher]. / teacher:a / the teacher:the = Mon père était professeur.
+3 Ravi is [an electrician]. / a electrician:b / electrician:a = Ravi est électricien.
+2 It costs eighty pounds [a night]. / the night:the / night:a = Ça coûte quatre-vingts livres la nuit.
+1 She studied at [a university] in Wales. / an university:b / university:a = Elle a étudié dans une université au pays de Galles.
+2 I train | three times | [a week]. / the week:the / by the week:the = Je m'entraîne trois fois par semaine.
+3 He gave me | [an honest] | answer. / a honest:b / honest:a = Il m'a donné une réponse honnête.
+i: 7 > ravi.paint wall > an electrician : il répare la lumière > a painter : il peint
+q: 7 webb What does Ravi do for a living?
+q: 8 nora Is the hotel expensive?
+
+@no1
+k: people, children, men, feet : déjà pluriels, sans -s
+F: people are=les gens sont ; a child, two children=enfant, enfants
+r: One *person*, two *people*. > « Les gens » : people, avec are. > sam nora webb |w people|*are
+r: *Child, children. Man, men.* > Le pluriel change le mot, sans -s. > kid kid max |w child|*children
+r: *Foot, feet. Tooth, teeth.* > La voyelle change. > max.sad |w foot|*feet
+a: People est un pluriel : {a}.
+b: Le pluriel est irrégulier et ne prend pas de -s : {a}.
+c: Il n'y en a qu'un seul : singulier, {a}.
+d: Il y en a plusieurs : pluriel, {a}.
+1: sam nora webb
+2: kid kid house
+3: max.sad doctor
+1 People [are] waiting outside. / is:a / be:a = Les gens attendent dehors.
+2 She has three [children]. / childs:b / childrens:b = Elle a trois enfants.
+3 My [feet] | hurt | after the run. / foots:b / foot:d = J'ai mal aux pieds après la course.
+1 Two [men] | were arguing | in the street. / mans:b / man:d = Deux hommes se disputaient dans la rue.
+2 Every [child] needs sleep. / children:c / childs:b = Chaque enfant a besoin de sommeil.
+3 He lost two [teeth] in that fight. / tooths:b / tooth:d = Il a perdu deux dents dans ce combat.
+1 Several [women] | applied | for the job. / womans:b / woman:d = Plusieurs femmes ont postulé.
+2 There are [mice] | in the attic. / mouses:b / mouse:d = Il y a des souris dans le grenier.
+3 He's six [feet] tall. / foots:b / feets:b = Il mesure six pieds (1,83 m).
+1 Some people [don't] like lawyers. / doesn't:a / isn't:e = Certaines personnes n'aiment pas les avocats.
+e: Like est un verbe : la négation passe par don't.
+2 These [knives] are dangerous for kids. / knifes:b / knife:d = Ces couteaux sont dangereux pour les enfants.
+3 One [person] can't carry this bag alone. / people:c / persons:c = Une seule personne ne peut pas porter ce sac.
+i: 1 > kid house > three children : ils sont trois > one child : il n'y en a qu'un
+q: 0 nora Why are the doors still closed?
+q: 7 ravi What's that noise upstairs?
+
+@no2
+k: le possesseur d'abord, puis 's, puis la chose
+F: Nora's car=la voiture de Nora ; my parents' house=pluriel en -s : apostrophe seule
+r: La voiture de Nora. > En français : la chose, puis la personne. > car nora
+r: *Nora's* car. > En anglais, on retourne : la personne + 's. > nora car |w *Nora's|car
+r: My *parents'* house. > Pluriel déjà en -s : juste l'apostrophe. > sam nora house |w my *parents'|house
+a: Possesseur + 's, puis la chose, sans the : {a}.
+b: Le pluriel en -s prend seulement une apostrophe : {a}.
+c: Le possesseur passe avant la chose : {a}.
+d: Il manque la marque 's sur le possesseur.
+1: nora car
+2: sam nora house
+3: kid dog
+1 This is [Nora's car]. / the Nora's car:a / the car Nora's:c = C'est la voiture de Nora.
+2 We're staying at my [parents'] house. / parent's:e / parents:d = Nous logeons chez mes parents.
+e: Ils sont deux : l'apostrophe passe après le -s, parents'.
+3 The [children's] room is upstairs. / childrens':g / children:d = La chambre des enfants est à l'étage.
+g: Children est un pluriel sans -s : on ajoute 's.
+1 [My boss's] office | is | on the left. / The my boss's:a / My boss:d = Le bureau de mon patron est à gauche.
+2 The [Smiths'] lawyer called. / Smith':b / Smiths:d = L'avocat des Smith a appelé.
+3 What's your [dog's name]? / name's dog:c / dog name's:c = Comment s'appelle ton chien ?
+1 [Whose] jacket is it? It's Sam's. / Who's:h / Of who:h = À qui est cette veste ? À Sam.
+h: « À qui » se dit whose. Who's veut dire who is.
+2 My [sister's flat] | has | a balcony. / flat's sister:c / sister flat:d = L'appartement de ma sœur a un balcon.
+3 That's the [neighbour's] cat. / neighbour:d / neighbours:d = C'est le chat du voisin.
+1 I borrowed [Max's gloves]. / the Max's gloves:a / the gloves Max's:c = J'ai emprunté les gants de Max.
+2 The [tenants'] names are on the door. / tenant:d / tenants:d = Les noms des locataires sont sur la porte.
+3 It's [Lucy's birthday] | tomorrow. / the Lucy's birthday:a / birthday's Lucy:c = C'est l'anniversaire de Lucy demain.
+i: 0 > sam car > Nora's car : à Nora > Sam's car : à Sam
+q: 0 max Nice car! Whose is it?
+q: 9 nora Where did you find those gloves?
+
+@no3
+k: this, these : près de moi ; that, those : là-bas
+F: this, these=près, un ou plusieurs ; that, those=loin, un ou plusieurs
+r: *This* key. > Près de moi, un seul : this. > sam.key |w *this|key
+r: *That* house. > Loin de moi, un seul : that. > sam.point tree house- |w *that|house
+r: *These* keys, *those* houses. > Au pluriel : these et those. > sam.key key key |w *these|keys|*those|houses
+a: Le nom est au pluriel : these ou those, donc {a}.
+b: Le nom est au singulier : this ou that, donc {a}.
+c: C'est loin de moi : that ou those.
+d: C'est tout près de moi : this ou these.
+1: sam.key key key
+2: nora.point tree house- 
+3: max.gloves bag
+1 [These] keys in my hand are yours. / This:a / Those:d = Ces clés dans ma main sont à toi.
+2 Can you see [that] house | over there? / this:c / those:b = Tu vois cette maison là-bas ?
+3 [Those] gloves over there are mine. / That:a / These:c = Ces gants là-bas sont à moi.
+1 Come here and look at [this] photo. / these:b / those:b = Viens ici et regarde cette photo.
+2 [Those] days are gone. / That:a / This:a = Ces temps-là sont révolus.
+3 [This] is my brother, Max. / These:b / Those:b = Voici mon frère, Max.
+1 What are [these] marks on my arm? / this:a / that:a = Qu'est-ce que c'est que ces marques sur mon bras ?
+2 Who's [that] | man | over there? / those:b / this:c = Qui est cet homme, là-bas ?
+3 I'm very busy [these] days. / this:a / that:a = Je suis très occupé ces jours-ci.
+1 Take [this] one, here. / these:b / those:b = Prends celui-ci, ici.
+2 [Those] | buildings | over there | are listed. / That:a / These:c = Ces immeubles là-bas sont classés.
+3 Hello, [this] is Nora speaking. / these:b / those:b = Bonjour, ici Nora. (au téléphone)
+i: 1 > sam house > that house over there : elle est loin > this house : elle est juste à côté
+q: 1 sam Where do you live?
+q: 7 sam Someone's looking at us.
+
+@no4
+k: his = à lui, her = à elle, quel que soit l'objet
+F: his mother=sa mère à lui ; her father=son père à elle
+r: « Sa voiture » : à lui ou à elle ? Le français ne le dit pas. > car q
+r: *Her* car. > À Nora : her. > nora car |w *her|car
+r: *His* car. > À Max : his. La voiture ne compte pas. > max car |w *his|car
+a: Le possesseur est une femme : her.
+b: Le possesseur est un homme : his.
+c: Le possesseur est une chose ou un animal : its, sans apostrophe.
+d: Its, c'est à une chose. À une personne : {a}.
+e: Ils sont plusieurs à posséder : their.
+g: It's veut dire it is. « Son, sa » : its.
+1: nora car
+2: max house
+3: sam nora dog
+1 Nora loves [her] | brother. / his:a / its:d = Nora adore son frère (à elle).
+2 Max lives with [his] | mother. / her:b / its:d = Max vit avec sa mère (à lui).
+3 They sold [their] | flat | last month. / his:e / its:e = Ils ont vendu leur appartement le mois dernier.
+1 The judge took off [her] glasses, and she smiled. / his:a / its:d = La juge a retiré ses lunettes et elle a souri.
+2 Sam called [his] | wife. / her:b / their:b = Sam a appelé sa femme (à lui).
+3 The dog hurt [its] paw. / it's:g / their:c = Le chien s'est blessé à la patte.
+1 My aunt drives [her] son to school. / his:a / its:d = Ma tante conduit son fils à l'école (son fils à elle).
+2 He broke [his] | hand. / her:b / the:h = Il s'est cassé la main.
+h: Pour le corps, l'anglais met le possessif, pas the.
+3 The company changed [its] name. / it's:g / his:c = L'entreprise a changé de nom.
+1 She washed [her] | hair. / his:a / the:h = Elle s'est lavé les cheveux.
+2 Is that Max's sister? No, it's [his] | cousin. / her:b / its:d = C'est la sœur de Max ? Non, c'est sa cousine.
+3 The tenants lost [their] keys. / his:e / its:e = Les locataires ont perdu leurs clés.
+i: 0 > max heart kid > her brother : Nora parle de son frère > his brother : c'est Max qui aime le sien
+q: 1 nora Does Max live alone?
+q: 5 max Why is the dog limping?
+
+@no5
+k: mine, yours, hers, ours, theirs : tout seuls, sans the
+F: my car=devant un nom ; mine=tout seul, le mien
+r: It's *my* car. > Devant un nom : my. > sam car |w *my|car
+r: It's *mine*. > Tout seul : mine, sans the. > sam car |w it's|xthe|*mine
+r: *Yours, his, hers, ours, theirs.* > Sauf mine, ils finissent tous en -s. > nora car |w it's|*hers
+a: Tout seul, sans nom derrière : {a}.
+b: « Le mien, la tienne » : jamais the devant {a}.
+c: Un nom suit : il faut l'adjectif possessif, {a}.
+d: Pas d'apostrophe à yours, hers, ours, theirs.
+1: sam car
+2: nora house
+3: max.gloves bag
+1 That car is [mine]. / my:a / the mine:b = Cette voiture est la mienne.
+2 Their flat is bigger than [ours]. / our:a / the ours:b = Leur appartement est plus grand que le nôtre.
+3 These aren't my gloves, they're [yours]. / your:a / your's:d = Ce ne sont pas mes gants, ce sont les tiens.
+1 Is this umbrella [hers]? / her:a / her's:d = Ce parapluie est à elle ?
+2 [My] | house | is | near the station. / Mine:c / Me:c = Ma maison est près de la gare.
+3 Your coach is good, but [mine] is better. / my:a / the mine:b = Ton entraîneur est bon, mais le mien est meilleur.
+1 Whose seat is it? It's [his]. / him:e / the his:b = À qui est ce siège ? C'est le sien.
+e: Him est un complément. « Le sien » : his.
+2 The decision is [theirs]. / their:a / their's:d = La décision leur appartient.
+3 [Our] | fight | starts | at nine. / Ours:c / Us:c = Notre combat commence à neuf heures.
+1 My phone is dead. Can I use [yours]? / your:a / the yours:b = Mon téléphone est déchargé. Je peux prendre le tien ?
+2 [Her] | garden | is | full of roses. / Hers:c / She:c = Son jardin est plein de roses.
+3 This isn't your bag, it's [mine]. / my:a / me:g = Ce n'est pas ton sac, c'est le mien.
+g: Me est un complément. « Le mien » : mine.
+i: 0 > nora car > mine : la voiture de celui qui parle > hers : la voiture de Nora
+q: 0 nora Whose car is blocking the gate?
+q: 9 nora Do you need to call someone?
+
+@no6
+k: le pronom complément passe après le verbe : I see him
+F: I see him=je le vois ; between you and me=après une préposition aussi
+r: Je le vois. > En français, « le » passe avant le verbe. > nora max
+r: I see *him*. > En anglais, him passe après. > nora.point max |w I|see|*him
+r: With *me*, for *them*. > Après une préposition aussi : me, him, her, us, them. > sam nora |w with|*me
+a: Le pronom complément se place après le verbe : {a}.
+b: Ici, c'est un complément : {a}, pas {w}.
+c: Ici, c'est le sujet du verbe : {a}.
+d: Il manque le complément après le verbe : {a}.
+1: nora.point max
+2: sam.phone nora
+3: webb kid dog
+1 I [know him] | very well. / him know:a / know he:b = Je le connais très bien.
+2 She [called me] | this morning. / me called:a / called I:b = Elle m'a appelé ce matin.
+3 The kids are late. Can you see [them]? / they:b / their:b = Les enfants sont en retard. Tu les vois ?
+1 Come with [us]! / we:b / our:b = Viens avec nous !
+2 [She] | and I | work | together. / Her:c / Hers:c = Elle et moi travaillons ensemble.
+3 It's a good dog. I [like it] a lot. / it like:a / like:d = C'est un bon chien. Je l'aime beaucoup.
+1 This is between you and [me]. / I:b / my:b = Cela reste entre toi et moi.
+2 I'll [send you] | the photos. / you send:a / send your:b = Je t'enverrai les photos.
+3 Look at [her], she's asleep. / she:b / hers:b = Regarde-la, elle dort.
+1 Max? I [saw him] at the gym. / him saw:a / saw his:b = Max ? Je l'ai vu à la salle.
+2 Tell [them] the truth. / they:b / their:b = Dis-leur la vérité.
+3 My son is ill. I'm worried about [him]. / he:b / his:b = Mon fils est malade. Je m'inquiète pour lui.
+i: 9 > nora^max gym > I saw him : je l'ai vu, il était là > I thought of him : je pensais à lui
+q: 9 nora Have you seen Max today?
+q: 0 max Do you trust that lawyer?
+
+@no7
+k: some quand il y en a, any dans la négation et la question, no = not any
+F: some=il y en a ; not any, no=il n'y en a pas
+r: There's *some* milk. > Il y en a : some. > sam milk |w *some|milk
+r: There is*n't any* milk. > Après une négation : any. > sam.sad ~milk |w isn't|*any
+r: There's *no* milk. > Ou bien no tout seul, sans autre négation. > sam.sad ~milk |w there's|*no|milk
+a: La phrase est déjà négative : any, pas {w}.
+b: Une seule négation suffit : {a}.
+c: Il y en a, la phrase est affirmative : some.
+d: La question ne sait pas s'il y en a : any.
+e: Il n'y en a pas du tout : no.
+1: sam.sad ~milk table
+2: nora.paper desk
+3: max gym
+1 We haven't got [any] milk. / no:b / some:a = Nous n'avons pas de lait.
+2 I need [some] information about the lease. / any:c / an:g = J'ai besoin d'informations sur le bail.
+g: Information est indénombrable : jamais an.
+3 There's [no] | time | to rest. / any:e / none:j = Il n'y a pas le temps de se reposer.
+1 I bought [some] | bread | this morning. / any:c / a:h = J'ai acheté du pain ce matin.
+h: Bread est indénombrable : some bread.
+2 There aren't [any] mistakes in the file. / some:a / no:b = Il n'y a aucune erreur dans le dossier.
+3 Did you see [any] boxers at the gym? / no:d / a:d = As-tu vu des boxeurs à la salle ?
+1 She has [no] | money | left. / any:e / none:j = Elle n'a plus d'argent.
+j: None s'emploie seul. Devant un nom : no.
+2 He never makes [any] mistakes. / no:b / some:a = Il ne fait jamais d'erreurs.
+3 I've got [some] | good news | for you. / any:c / a:g2 = J'ai de bonnes nouvelles pour toi.
+g2: News est indénombrable : jamais a news.
+1 We left without [any] food. / no:b / some:a2 = Nous sommes partis sans nourriture.
+a2: Without contient une négation : any.
+2 [No] | judge | will accept | that. / Any:e / None:j = Aucun juge n'acceptera ça.
+3 I don't have [any] plans tonight. / no:b / some:a = Je n'ai rien de prévu ce soir.
+i: 0 > sam.grin milk table > haven't got any : la bouteille n'est plus là > have got some : il en reste
+q: 0 nora Shall I make some tea?
+q: 11 nora Do you want to go out tonight?
+
+@no8
+k: une seule négation : I saw nothing ou I didn't see anything
+F: nobody knows=verbe positif ; I don't know anybody=verbe négatif
+r: I did*n't* see *anything*. > Verbe négatif : anything. > max.flat ~box |w didn't|see|*anything
+r: I saw *nothing*. > Verbe positif : nothing. > max.flat ~box |w saw|*nothing
+r: *Nobody* is here. > En sujet : nobody, avec un verbe positif au singulier. > ~sam chair |w *nobody|is
+a: La phrase a déjà une négation : {a}.
+b: Le mot négatif est déjà là : le verbe reste positif, {a}.
+c: Il faut un mot négatif, et le verbe est positif : {a}.
+d: Nobody, somebody, everything sont des singuliers : {a}.
+1: max.flat ~box
+2: ~nora desk chair
+3: sam^q door(9)
+1 I didn't say [anything]. / nothing:a / something:a = Je n'ai rien dit.
+2 [Nobody] | works | here | on Sundays. / Anybody:c / Not anybody:c = Personne ne travaille ici le dimanche.
+3 There's [nothing] | in the box. / anything:c / not nothing:c = Il n'y a rien dans la boîte.
+1 She [told] | nobody. / didn't tell:b / doesn't told:b = Elle ne l'a dit à personne.
+2 Everybody [is] | ready. / are:d / be:d = Tout le monde est prêt.
+3 I can't find my keys [anywhere]. / nowhere:a / somewhere:a = Je ne trouve mes clés nulle part.
+1 Is there [anything] else? / nothing:e / everything:e = Y a-t-il autre chose ?
+e: Dans une question ouverte : anything.
+2 Nobody [called] while you were out. / didn't call:b / wasn't call:b = Personne n'a appelé pendant ton absence.
+3 [Somebody] | is knocking | at the door. / Anybody:g / Nobody:g = Quelqu'un frappe à la porte.
+g: On entend frapper : il y a bien quelqu'un, somebody.
+1 Nothing [is] impossible. / isn't:b / are:d = Rien n'est impossible.
+2 We don't know [anybody] in this town. / nobody:a / somebody:a = Nous ne connaissons personne dans cette ville.
+3 He left and said [nothing]. / anything:c / not nothing:c = Il est parti et n'a rien dit.
+i: 1 > nora desk chair > nobody : le bureau est vide > somebody : quelqu'un travaille
+q: 0 nora What did you tell the police?
+q: 5 nora What are you looking for?
+
+@co1
+k: advice, information, news, furniture, luggage : jamais de -s, jamais a
+F: some advice=des conseils ; a piece of advice=un conseil
+r: Des conseils, des informations, des meubles. > En français, on les compte. > nora sam chair table
+r: *some advice, some furniture* > En anglais, c'est une matière, comme l'eau. > nora sam water |w some|*advice|xadvices
+r: *A piece of* advice. > Pour en compter un : a piece of. > nora sam |w *a piece of|advice
+plur: Ce mot ne se met jamais au pluriel et ne prend pas a : {a}.
+much: Ce mot ne se compte pas : much et singulier, {a}.
+1: nora.point sam
+2: chair table lamp
+3: sam.case case plane
+o: 112213
+2 All the [furniture] | is | new. / furnitures:plur / a furniture:plur = Tous les meubles sont neufs.
+1 Let me give you [a piece of advice]. / an advice:plur / a advices:plur = Laisse-moi te donner un conseil.
+3 There's too [much traffic] today. / many traffic:much / many traffics:much = Il y a trop de circulation aujourd'hui.
+1 This [information is] | confidential. / informations are:plur / information are:plur = Ces informations sont confidentielles.
+2 Ravi did some good [work] here. / works:plur / a work:plur = Ravi a fait du bon travail ici.
+3 I've done a lot of [research] | on this. / researches:plur / a research:plur = J'ai fait beaucoup de recherches là-dessus.
+i: 0 > nora.paper paper paper sam > some advice : une matière, on n'en compte pas > three letters : ça se compte
+q: 7 sam I don't know what to do about my lease.
+q: 8 webb Why are you so late?
+
+@ad1
+k: l'adjectif se met avant le nom et ne prend jamais de -s
+F: a red car=une voiture rouge ; red cars=des voitures rouges
+r: Une voiture rouge. > En français, l'adjectif suit. > car(red)
+r: A *red* car. > En anglais, il précède. > car(red) |w a|*red|car
+r: Two *red* cars. > Et il ne bouge jamais : pas de -s. > car(red) car(red) |w two|*red|xreds|cars
+a: L'adjectif passe avant le nom : {a}.
+b: L'adjectif ne prend jamais de -s : {a}.
+c: Après be ou look, l'adjectif reste seul : ni -s, ni the.
+1: car(red) car(red)
+2: house house tree
+3: max nora
+1 She drives | [a | red | car]. / a car red:a / a red's car:b = Elle conduit une voiture rouge.
+2 They own two [old houses]. / houses old:a / olds houses:b = Ils possèdent deux vieilles maisons.
+3 He has [strong legs]. / legs strong:a / strongs legs:b = Il a des jambes solides.
+1 I | like | [fast | cars]. / fasts cars:b / cars fast:a = J'aime les voitures rapides.
+2 The rooms are [small] but clean. / smalls:c / the small:c = Les pièces sont petites mais propres.
+3 We need [a good lawyer]. / a lawyer good:a / good a lawyer:a = Il nous faut un bon avocat.
+1 It's [an important meeting]. / a meeting important:a / an importants meeting:b = C'est une réunion importante.
+2 He signed | three | [different | contracts]. / differents contracts:b / contracts different:a = Il a signé trois contrats différents.
+3 Your shoes are [dirty]. / dirties:c / dirtys:c = Tes chaussures sont sales.
+1 I need some [new gloves]. / news gloves:b / gloves new:a = J'ai besoin de nouveaux gants.
+2 There's [a big garden] | behind | the house. / a garden big:a / a bigs garden:b = Il y a un grand jardin derrière la maison.
+3 These are [difficult questions]. / difficults questions:b / questions difficult:a = Ce sont des questions difficiles.
+i: 1 > house > old houses : deux vieilles maisons > an old house : une seule
+q: 0 sam Which one is Nora's?
+q: 5 sam The landlord is taking us to court.
+
+@ad2
+k: adjectif court + -er, adjectif long avec more, puis than
+F: cheaper than=court : -er ; more expensive than=long : more
+r: *Cheap*, cheap*er*. > Adjectif court : -er. > house- house+ |b 4=cheaper,8=cheap
+r: *More* expensive. > Adjectif long : more devant. > house- house+ |b 4=expensive,8=more expensive
+r: Cheaper *than*… > « Que » se dit than, pas that. > max sam |w cheaper|*than|xthat
+a: Adjectif court : on ajoute -er, sans more, {a}.
+b: Adjectif long : more devant, sans -er, {a}.
+c: « Que » dans une comparaison : than.
+d: Good et bad sont irréguliers : better, worse.
+1: house- house+ |b 4,8
+2: max sam |b 8,5
+3: train car |b 8,5
+1 This flat is [cheaper than] | the other one. / more cheap than:a / cheaper that:c = Cet appartement est moins cher que l'autre.
+2 Max is [stronger than] | Sam. / more strong than:a / stronger as:c = Max est plus fort que Sam.
+3 The train is [more comfortable] than the bus. / comfortabler:b / more comfortabler:b = Le train est plus confortable que le bus.
+1 London is [more expensive than] Leeds. / expensiver than:b / more expensive that:c = Londres est plus cher que Leeds.
+2 My English is [better] than last year. / more good:d / gooder:d = Mon anglais est meilleur que l'an dernier.
+3 It's [quicker] | by train. / more quick:a / more quicker:a = C'est plus rapide en train.
+1 The new office is [bigger] than the old one. / more big:a / more bigger:a = Le nouveau bureau est plus grand que l'ancien.
+2 He's two years older [than] me. / that:c / as:c = Il a deux ans de plus que moi.
+3 The traffic is [worse] today. / more bad:d / badder:d = La circulation est pire aujourd'hui.
+1 This contract is [more complicated] than I thought. / complicateder:b / more complicateder:b = Ce contrat est plus compliqué que je ne pensais.
+2 You look [happier] | than yesterday. / more happy:e / happyer:e = Tu as l'air plus heureux qu'hier.
+e: Happy finit en -y : happier.
+3 The coach is [slower] | but cheaper. / more slow:a / slowlier:a = Le car est plus lent mais moins cher.
+i: 1 > sam.gloves.grin max.sad |b 8,5 > stronger than Sam : Max a le dessus > ici, c'est Sam qui gagne
+q: 0 sam Why did you choose this one?
+q: 5 nora Shall we drive to London?
+
+@ad3
+k: the + -est, ou the most ; « de la ville » = in the city
+F: the cheapest=court : -est ; the most expensive=long : the most
+r: The *biggest* house. > Adjectif court : the + -est. > house- house house+ |b 3,5,9
+r: The *most* expensive house. > Adjectif long : the most. > house- house house+ |w *the most|expensive
+r: …*in* the street. > « De la rue, du monde » : in, pas of. > house- house house+ |w the biggest|*in|the world
+a: Adjectif court : the + -est, sans most, {a}.
+b: Adjectif long : the most, sans -est, {a}.
+c: Après un superlatif, le lieu se dit avec in.
+d: Good et bad sont irréguliers : best, worst.
+e: On compare tout un groupe : superlatif avec the, {a}.
+1: house- house house+ |b 3,5,9
+2: max.gloves trophy sam
+3: nora.think paper desk
+1 It's [the biggest] house in the street. / the most big:a / the bigger:e = C'est la plus grande maison de la rue.
+2 He's the best boxer [in] the country. / of:c / from:c = C'est le meilleur boxeur du pays.
+3 This is [the most important] clause. / the importantest:b / the more important:e = C'est la clause la plus importante.
+1 Which flat is [the cheapest]? / the most cheap:a / the cheaper:e = Quel appartement est le moins cher de tous ?
+2 It was [the worst] | day | of my life. / the most bad:d / the baddest:d = C'était le pire jour de ma vie.
+3 She's [the most patient] person I know. / the patientest:b / the more patient:e = C'est la personne la plus patiente que je connaisse.
+1 It's the oldest building [in] London. / of:c / from:c = C'est le plus vieil immeuble de Londres.
+2 Max is [the youngest] | of the three. / the most young:a / the younger:e = Max est le plus jeune des trois.
+3 That's [the best] | idea | so far. / the most good:d / the better:e = C'est la meilleure idée jusqu'ici.
+1 What's [the easiest] | way | to get there? / the most easy:a / the easyest:g = Quel est le chemin le plus simple pour y aller ?
+g: Easy finit en -y : easiest.
+2 That was [the hardest] | fight | of the year. / the most hard:a / the harder:e = C'était le combat le plus dur de l'année.
+3 It's the most expensive city [in] the world. / of:c / from:c = C'est la ville la plus chère du monde.
+i: 0 > house+ > the biggest in the street : comparée aux autres > une maison seule ne se compare à rien
+q: 3 sam We have three flats for you.
+q: 9 nora The station is quite far.

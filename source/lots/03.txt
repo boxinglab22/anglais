@@ -1,0 +1,586 @@
+@ad4
+k: as + adjectif + as ; not as… as = moins… que
+F: as big as=aussi grand que ; not as big as=pas aussi grand que
+r: *As* tall *as* Max. > « Aussi… que » : as des deux côtés. > max nora |b 7,7
+r: *Not as* tall *as* Max. > « Pas aussi… que », donc moins. > max kid |b 8,4
+r: As *much* money as, as *many* rooms as. > « Autant de » : much ou many entre les deux as. > house house |w as|*many rooms|as
+a: Aussi… que : as devant et as derrière l'adjectif, {a}.
+b: Entre as et as, l'adjectif ne change pas : pas de -er ni de more.
+c: « Autant de » + pluriel : as many… as. Au singulier indénombrable : as much… as.
+1: max nora |b 7,7
+2: max kid |b 8,4
+3: house- house+ |b 5,8
+1 Nora is [as tall as] | Max. / so tall than:a / as taller as:b = Nora est aussi grande que Max.
+2 He isn't [as fast as] before. / as fast than:a / as faster as:b = Il n'est pas aussi rapide qu'avant.
+3 This flat isn't [as big as] | the other one. / as bigger as:b / as big that:a = Cet appartement n'est pas aussi grand que l'autre.
+1 You're [as stubborn as] | your father. / as stubborn than:a / so stubborn that:a = Tu es aussi têtu que ton père.
+2 It's not [as easy as] it looks. / as easier as:b / as easy than:a = Ce n'est pas aussi facile que ça en a l'air.
+3 We have [as many] rooms as they do. / as much:c / as more:b = Nous avons autant de pièces qu'eux.
+1 I don't earn [as much] as you. / as many:c / as more:b = Je ne gagne pas autant que toi.
+2 Come [as soon as] you can. / as sooner as:b / so soon than:a = Viens dès que tu peux.
+3 The rent is twice [as high as] in 2010. / as higher as:b / as high than:a = Le loyer est deux fois plus élevé qu'en 2010.
+1 The fight wasn't [as long as] I expected. / as longer as:b / as long that:a = Le combat n'a pas été aussi long que je le pensais.
+2 Sam isn't [as strong as] he thinks. / as stronger as:b / as strong than:a = Sam n'est pas aussi fort qu'il le croit.
+3 There aren't [as many] shops as before. / as much:c / as more:b = Il n'y a plus autant de magasins qu'avant.
+i: 0 > max kid |b 8,4 > as tall as : ils sont à égalité > not as tall as : l'un dépasse l'autre
+q: 3 sam I will never change my mind!
+q: 7 sam When do you want me there?
+
+@ad5
+k: adjectif pour décrire une chose, adverbe pour décrire une action
+F: a good fight=adjectif + nom ; he fights well=verbe + adverbe
+r: A *good* boxer. > Good décrit la personne. > max.gloves |w a|*good|boxer
+r: He boxes *well*. > Well décrit l'action. > max.gloves bag |w he boxes|*well
+r: *Quick*, quick*ly*. > La plupart des adverbes : adjectif + -ly. > sam.run |w quick|*quick-ly
+a: On décrit une action : il faut l'adverbe, {a}.
+b: On décrit une personne ou une chose : adjectif, {a}.
+c: Fast et hard ne changent pas : jamais fastly, et hardly veut dire « à peine ».
+d: Après look, feel, sound, smell, taste : adjectif, {a}.
+1: max.gloves bag
+2: nora.paper desk
+3: car sam
+1 Max | boxes | [well]. / good:a / goodly:a = Max boxe bien.
+2 She speaks English [fluently]. / fluent:a / fluency:a = Elle parle anglais couramment.
+3 You drive too [fast]. / fastly:c / speedy:a = Tu conduis trop vite.
+1 He's a [careful] fighter. / carefully:b / care:b = C'est un combattant prudent.
+2 Read the lease [carefully]. / careful:a / care:a = Lis attentivement le bail.
+3 The car stopped [suddenly]. / sudden:a / suddenness:a = La voiture s'est arrêtée brusquement.
+1 Everyone trains [hard] here. / hardly:c / hardily:c = Tout le monde s'entraîne dur ici.
+2 That sounds [good] to me. / well:d / goodly:d = Ça me paraît bien.
+3 Speak more [slowly], please. / slowness:a / slowing:a = Parlez plus lentement, s'il vous plaît.
+1 I | [slept | badly] | before the fight. / slept bad:a / badly slept:e = J'ai mal dormi avant le combat.
+e: L'adverbe de manière suit le verbe : slept badly.
+2 It was an [easy] decision. / easily:b / ease:b = C'était une décision facile.
+3 This soup smells [terrible]. / terribly:d / awfully:d = Cette soupe sent très mauvais.
+i: 0 > max.sad.cast > boxes well : il boxe bien > il ne boxe pas du tout en ce moment
+q: 0 webb Is your friend any good?
+q: 7 sam Let's say nine o'clock on Monday.
+
+@ad6
+k: too devant l'adjectif, enough derrière ; enough devant un nom
+F: too small=trop petit ; big enough=assez grand ; enough money=assez d'argent
+r: *Too* small. > Trop : too, devant l'adjectif. > sam house- |w *too|small
+r: Big *enough*. > Assez : enough passe derrière l'adjectif. > sam house+ |w big|*enough|xenough big
+r: *Enough* money. > Mais devant un nom. > sam.money |w *enough|money
+a: Enough se place après l'adjectif ou l'adverbe : {a}.
+b: Enough se place devant le nom, sans of : {a}.
+c: Trop devant un adjectif : too. Too much et too many vont devant un nom.
+d: Trop de + pluriel : too many. Trop de + indénombrable : too much.
+1: sam house-
+2: max.gloves sam
+3: webb money
+1 This flat is [too small] | for us. / small too:c / too much small:c = Cet appartement est trop petit pour nous.
+2 He isn't [strong enough] yet. / enough strong:a / strong too:a = Il n'est pas encore assez fort.
+3 We haven't got [enough money]. / enough of money:b / enough moneys:b = Nous n'avons pas assez d'argent.
+1 The garage is [big enough] | for two cars. / enough big:a / big of enough:a = Le garage est assez grand pour deux voitures.
+2 You talk [too much]. / too many:d / much too:c = Tu parles trop.
+3 There are [too many] | rules | here. / too much:d / too:d = Il y a trop de règles ici.
+1 It's [too late] to call. / too much late:c / late too:c = Il est trop tard pour appeler.
+2 You didn't train [hard enough]. / enough hard:a / enough hardly:a = Tu ne t'es pas entraîné assez dur.
+3 Do you have [enough chairs]? / enough of chairs:b / chairs of enough:b = As-tu assez de chaises ?
+1 The rent is far [too high]. / too much high:c / high too:c = Le loyer est beaucoup trop élevé.
+2 She's [old enough] | to decide. / enough old:a / old of enough:a = Elle est assez grande pour décider.
+3 I ate [too much] cake. / too many:d / too:d = J'ai mangé trop de gâteau.
+i: 0 > sam house+ > too small : trop petit > big enough : assez grand
+q: 1 nora Can Sam fight on Saturday?
+q: 6 nora Shall we ring the landlord now?
+
+@ad7
+k: rien entre le verbe et son complément : I like it very much
+F: I like it very much=verbe + complément + adverbe
+r: J'aime beaucoup ce quartier. > Le français glisse « beaucoup » au milieu. > sam city
+r: I *like this area* very much. > L'anglais garde le verbe collé à son complément. > sam city |w I|*like this area|very much
+r: She speaks English well. > Pareil pour well, often, yesterday… > nora |w speaks|*English|well|xwell English
+a: Rien ne sépare le verbe de son complément : {a}.
+b: Le lieu et le temps vont à la fin, après le complément.
+c: Avec love, really se met avant le verbe ; very much, à la fin.
+1: sam heart city
+2: nora paper desk
+3: max.gloves bag
+1 I | like | [this area | very much]. / very much this area:a / very this area much:a = J'aime beaucoup ce quartier.
+2 She | [speaks | English | well]. / speaks well English:a / well speaks English:a = Elle parle bien anglais.
+3 He [hit the bag hard]. / hit hard the bag:a / hard hit the bag:a = Il a frappé fort dans le sac.
+1 We [visited the flat yesterday]. / visited yesterday the flat:a / yesterday visited the flat:b = Nous avons visité l'appartement hier.
+2 Read [the contract carefully]. / carefully the contract:a / careful the contract:a = Lis attentivement le contrat.
+3 I [met him at the gym]. / met at the gym him:a / at the gym met him:b = Je l'ai rencontré à la salle.
+1 They [love their garden very much]. / love very much their garden:a / very much their garden love:a = Ils aiment beaucoup leur jardin.
+2 She | [sent | the email | twice]. / sent twice the email:a / twice the email sent:a = Elle a envoyé le mail deux fois.
+3 He | [lost | the title | last year]. / lost last year the title:a / last year the title lost:b = Il a perdu le titre l'an dernier.
+1 I [know the owner well]. / know well the owner:a / well the owner know:a = Je connais bien le propriétaire.
+2 He [answered my question immediately]. / answered immediately my question:a / answered my immediately question:a = Il a tout de suite répondu à ma question.
+3 I [put my gloves in the bag]. / put in the bag my gloves:a / in the bag put my gloves:b = J'ai mis mes gants dans le sac.
+i: 0 > sam.mad city > I like it very much : il adore > I don't like it at all : il déteste
+q: 0 webb So, are you happy here?
+q: 9 nora Can we trust him about the roof?
+
+@ad8
+k: -ing : ce qui provoque ; -ed : ce que je ressens
+F: boring=ennuyeux, la cause ; bored=qui s'ennuie, l'effet
+r: The film is *boring*. > La cause : -ing. > tv |w it is|*bor-ing
+r: Sam is *bored*. > L'effet sur Sam : -ed. > sam.sleep tv |w Sam is|*bor-ed
+r: I'm boring. > Attention : ça veut dire « je suis ennuyeux » ! > sam.wow |w xI'm boring|*I'm bored
+a: C'est ce que la personne ressent : -ed, {a}.
+b: C'est ce qui provoque l'effet : -ing, {a}.
+1: sam.sleep tv
+2: nora.wow letter
+3: max.sleep bag
+1 I'm [bored], there's nothing to do. / boring:a / bore:a = Je m'ennuie, il n'y a rien à faire.
+2 The news was [shocking]. / shocked:b / shock:b = La nouvelle était choquante.
+3 I'm so [tired] | after training. / tiring:a / tire:a = Je suis tellement fatigué après l'entraînement.
+1 It's a very [boring] | film. / bored:b / bore:b = C'est un film très ennuyeux.
+2 We were [surprised] | by the price. / surprising:a / surprise:a = Nous avons été surpris par le prix.
+3 Training twice a day is [exhausting]. / exhausted:b / exhaust:b = S'entraîner deux fois par jour, c'est épuisant.
+1 Are you [interested] | in history? / interesting:a / interest:a = Tu t'intéresses à l'histoire ?
+2 The instructions are [confusing]. / confused:b / confuse:b = Les instructions prêtent à confusion.
+3 He was [disappointed] with the result. / disappointing:a / disappoint:a = Il était déçu du résultat.
+1 That was an [exciting] match! / excited:b / excite:b = C'était un match palpitant !
+2 I'm [worried] about the hearing. / worrying:a / worry:a = L'audience m'inquiète.
+3 What an [annoying] noise! / annoyed:b / annoy:b = Quel bruit agaçant !
+i: 0 > sam.grin tv > bored : il s'ennuie > interested : il se régale
+q: 0 nora What's wrong with you today?
+q: 2 nora You look terrible.
+
+@pr1
+k: chaque adjectif a sa préposition : responsible for, married to, good at
+F: responsible for=responsable de ; married to=marié avec ; interested in=intéressé par
+r: Marié *avec*, responsable *de*, bon *en*… > Le français a ses prépositions. > sam nora
+r: Married *to*, responsible *for*, good *at*. > L'anglais a les siennes : on les apprend par paires. > sam nora heart |w married|*to
+r: Apprends-les en bloc, comme un seul mot. > nora paper |w responsible|*for|good|*at
+calque: La préposition ne se traduit pas mot à mot : ici, {a}.
+1: nora.paper desk
+2: sam nora heart
+3: max.gloves house
+o: 131212
+1 She's proud [of] | her son. / from:calque / for:calque = Elle est fière de son fils.
+3 This town is famous [for] its beaches. / of:calque / by:calque = Cette ville est célèbre pour ses plages.
+2 Sam is angry [with] | me. / against:calque / after:calque = Sam est en colère contre moi.
+1 The file is full [of] | mistakes. / with:calque / from:calque = Le dossier est plein d'erreurs.
+3 Are you ready [for] the fight? / to:calque / at:calque = Es-tu prêt pour le combat ?
+2 We're worried [about] the rent. / for:calque / of:calque = Le loyer nous inquiète.
+i: 8 > sam.grin nora heart > angry with me : il est en colère > in love with her : il est amoureux
+q: 8 nora Why isn't Sam answering you?
+q: 11 max What's the matter with you two?
+
+@pr2
+k: depend on, listen to, wait for ; mais discuss, answer, enter sans rien
+F: depend on=dépendre de ; discuss=discuter de ; answer=répondre à
+r: It depends *on* you. > « Dépendre de » devient depend on. > nora sam |w depend|*on|xof
+r: We *discussed* it. > Certains verbes ne prennent rien. > nora sam table |w discuss|xabout|*it
+r: She *answered* me. > Answer, enter, discuss, marry, phone : complément direct. > nora.phone |w answer|xto|*me
+calque: Ce verbe a sa propre préposition : {a}.
+trop: Ce verbe se passe de préposition : {a}.
+manq: Il manque la préposition : {a}.
+1: nora sam table
+2: sam.think clock(3:00)
+3: nora.phone letter
+o: 212123
+2 I'm looking [for] | my keys. / after:calque / at:calque = Je cherche mes clés.
+3 Listen [to] | me. / at:calque / with:calque = Écoute-moi.
+1 She [married] a boxer. / married with:trop / married to:trop = Elle s'est mariée avec un boxeur.
+2 He [entered the room]. / entered in the room:trop / entered at the room:trop = Il est entré dans la pièce.
+3 I'll [pay for] | the drinks. / pay:manq / pay of:calque = Je paierai les boissons.
+1 This flat belongs [to] my aunt. / at:calque / of:calque = Cet appartement appartient à ma tante.
+i: 6 > sam.key house > looking for : il cherche > found them : il les a trouvées
+q: 6 nora What are you doing on the floor?
+q: 10 webb That's fourteen pounds for the three of you.
+
+@pr3
+k: at l'heure, on le jour, in le mois, l'année, la saison
+F: at six=l'heure ; on Monday=le jour ; in May=le mois, l'année
+r: *At* six o'clock. > L'heure précise : at. > clock(6:00) |w *at|six
+r: *On* Monday, *on* 3 May. > Le jour, la date : on. > cal(MON) |w *on|Monday
+r: *In* May, *in* 2020, *in* summer. > Plus large : in. > sun cal(MAY) |w *in|May
+a: Une heure précise : at.
+b: Un jour ou une date : on.
+c: Un mois, une année, une saison, un moment de la journée : in.
+d: Pas de préposition devant next, last, this, every.
+1: clock(6:00) sam.run
+2: cal(MON) nora.case
+3: sun cal(MAY) house
+1 The train leaves [at] | six. / on:a / in:a = Le train part à six heures.
+2 The hearing is [on] | Monday. / at:b / in:b = L'audience est lundi.
+3 We got married [in] | May. / on:c / at:c = Nous nous sommes mariés en mai.
+1 I train [in] | the morning. / at:c / on:c = Je m'entraîne le matin.
+2 She was born [on] 12 June. / in:b / at:b = Elle est née le 12 juin.
+3 The house was built [in] 1890. / on:c / at:c = La maison a été construite en 1890.
+1 I can't sleep [at] | night. / in the:e / on:e = Je n'arrive pas à dormir la nuit.
+e: Exception à retenir : at night.
+2 The office is closed [on] Sundays. / the:b / in:b = Le bureau est fermé le dimanche.
+3 It's very quiet here [in] | winter. / on:c / at:c = C'est très calme ici en hiver.
+1 Let's meet [at] noon. / on:a / in:a = Retrouvons-nous à midi.
+2 He's fighting [next Friday]. / on next Friday:d / at next Friday:d = Il combat vendredi prochain.
+3 We go to Spain [every summer]. / in every summer:d / on every summer:d = Nous allons en Espagne tous les étés.
+i: 0 > train cal(MON) > at six : une heure > on Monday : un jour
+q: 0 max When do we have to be at the station?
+q: 1 sam When do you go to court?
+
+@pr4
+k: at un point, on une surface ou un transport, in un volume
+F: at the door=un point ; on the wall=une surface ; in the box=dedans
+r: *In* the box. > Dedans, un volume : in. > box^key |w *in|the box
+r: *On* the table. > Posé, une surface : on. > table^key |w *on|the table
+r: *At* the door. > Un point de rendez-vous : at. > sam door(4) |w *at|the door
+a: C'est à l'intérieur d'un volume, d'une ville ou d'un pays : in.
+b: C'est une surface, un étage, ou un transport où l'on marche : on.
+c: C'est un point, un lieu d'activité ou une adresse complète : at.
+1: box table
+2: sam bus
+3: nora door(4)
+2 I'm [on] | the bus. / in:b / at:b = Je suis dans le bus.
+1 The keys are [in] | the box. / on:a / at:a = Les clés sont dans la boîte.
+3 A man is waiting [at] the door. / in:c / to:c = Un homme attend à la porte.
+1 There's a stain [on] | the wall. / in:b / at:b = Il y a une tache sur le mur.
+2 She lives [in] | Leeds. / at:a / on:a = Elle habite à Leeds.
+3 Meet me [at] the bus stop. / in:c / to:c = Retrouve-moi à l'arrêt de bus.
+1 The flat is [on] the third floor. / at:b / in:b = L'appartement est au troisième étage.
+2 He's [in] the car. / on:e / at:e = Il est dans la voiture.
+e: Dans une voiture, on est assis dedans, pas debout : in the car.
+3 I live [at] 12 Mill Road. / on:c / to:c = J'habite au 12 Mill Road.
+1 Your name is [on] the list. / in:b / at:b = Ton nom est sur la liste.
+2 We're [on] the train to Paris. / at:b / to:b = Nous sommes dans le train pour Paris.
+3 The kids are [at] | school. / on:c / to:c = Les enfants sont à l'école.
+i: 0 > sam car > on the bus : on peut y marcher > in the car : on est assis dedans
+q: 0 nora Where are you? We're waiting!
+q: 1 sam I can't open the garden shed.
+
+@pr5
+k: go to, mais arrive at un lieu, arrive in une ville
+F: go to=mouvement ; arrive at=un lieu ; arrive in=une ville, un pays
+r: I'm going *to* London. > Le mouvement : to. > sam.case arrow city |w go|*to|London
+r: We arrived *at* the station. > Arriver : at pour un bâtiment… > sam.case station |w arrive|*at|the station
+r: We arrived *in* London. > …in pour une ville. Jamais arrive to. > sam.case city |w arrive|*in|London|xto
+a: Le verbe décrit un déplacement vers un lieu : to.
+b: Arrive ne prend jamais to : at pour un lieu, in pour une ville ou un pays.
+c: Get to = arriver à : get to the station.
+d: Visit et enter prennent directement leur complément, sans préposition.
+1: sam.case arrow city
+2: sam.case station
+3: nora.run court
+1 We're going [to] | Scotland | in July. / at:a / in:a = Nous allons en Écosse en juillet.
+2 The train arrived [at] the station late. / to:b / on:b = Le train est arrivé en gare en retard.
+3 She walked [to] | the court. / at:a / in:a = Elle est allée au tribunal à pied.
+1 They arrived [in] | Dublin | last night. / to:b / on:b = Ils sont arrivés à Dublin hier soir.
+2 How do I get [to] the airport? / at:c / in:c = Comment est-ce que je vais à l'aéroport ?
+3 He moved [to] Leeds in 2020. / at:a / for:a = Il est parti vivre à Leeds en 2020.
+1 Have you ever been [to] | Japan? / in:e / at:e = Es-tu déjà allé au Japon ?
+e: « Être allé à » : have been to.
+2 We arrived [at] the hotel at midnight. / to:b / for:b = Nous sommes arrivés à l'hôtel à minuit.
+3 I [visited] | my lawyer | yesterday. / visited to:d / visited at:d = J'ai rendu visite à mon avocat hier.
+1 Welcome [to] London! / in:g / at:g = Bienvenue à Londres !
+g: Welcome est suivi de to.
+2 What time does the plane [arrive in] Rome? / arrive to:b / arrive on:b = À quelle heure l'avion arrive-t-il à Rome ?
+3 Come [to] my office. / at:a / in:a = Viens à mon bureau.
+i: 1 > sam.sleep train tree > arrived at the station : le train est en gare > il roule encore vers la gare
+q: 6 nora I love travelling. And you?
+q: 1 nora Why did you miss the meeting?
+
+@pr6
+k: go home, go abroad, come here : sans to
+F: go home=rentrer chez soi ; go to the house=aller à la maison là-bas
+r: I'm going *to* the gym. > Vers un lieu : to. > max.case gym |w go|*to|the gym
+r: I'm going *home*. > Home : pas de to. > max.case house |w go|xto|*home
+r: *Abroad, here, there, upstairs, downtown.* > Eux aussi refusent to. > sam.case plane |w go|xto|*abroad
+a: Pas de to devant home, abroad, here, there, upstairs : {a}.
+b: Pour dire qu'on y est, sans mouvement : at home.
+c: Un nom de lieu ordinaire demande to : {a}.
+1: max.case house
+2: sam.case plane map
+3: nora.walk gym
+1 I'm tired, I'm going [home]. / to home:a / at home:b2 = Je suis fatigué, je rentre chez moi.
+b2: At home, c'est quand on y est déjà. Pour y aller : go home.
+2 They want to live [abroad]. / to abroad:a / at the abroad:a = Ils veulent vivre à l'étranger.
+3 She goes [to the gym] | on Mondays. / the gym:c / at gym:c = Elle va à la salle le lundi.
+1 Is Nora [at home]? / to home:b / at the home:b = Est-ce que Nora est chez elle ?
+2 We went [there] | by train. / to there:a / at there:a = Nous y sommes allés en train.
+3 Come [here], please. / to here:a / at here:a = Viens ici, s'il te plaît.
+1 He got [home] at midnight. / to home:a / at the home:a = Il est rentré à minuit.
+2 My company sends me [abroad] a lot. / to abroad:a / to the abroad:a = Mon entreprise m'envoie souvent à l'étranger.
+3 Go [upstairs] and turn left. / to upstairs:a / at upstairs:a = Monte à l'étage et tourne à gauche.
+1 Let's go back [to the hotel]. / the hotel:c / at hotel:c = Retournons à l'hôtel.
+2 Have you ever worked [abroad]? / to abroad:a / in abroad:a = As-tu déjà travaillé à l'étranger ?
+3 I walk [home] | after work. / to home:a / to the home:a = Je rentre à pied après le travail.
+i: 0 > max.sleep bed > going home : il rentre > at home : il y est déjà
+q: 0 sam Are you coming for a drink?
+q: 4 webb How did you travel to Edinburgh?
+
+@qu4
+k: which quand le choix est limité, what quand il est ouvert
+F: What…?=choix ouvert ; Which…?=parmi ceux-ci
+r: *What* colour do you like? > Toutes les couleurs sont possibles : what. > sam^q |w *what|colour
+r: *Which* key is yours? > Parmi celles-ci : which. > sam key key key |w *which|key
+r: *Which one?* > Devant une liste, which. > nora house house house |w *which|one
+a: On choisit parmi quelques éléments connus : which.
+b: La question est ouverte, sans liste : what.
+c: Which demande one ou of derrière lui pour remplacer un nom : {a}.
+d: « Quel, quelle » devant un nom, ce n'est ni how ni who : {a}.
+1: sam key key key
+2: nora"?" sam
+3: max car car
+1 [Which] key is yours, the big one or the small one? / Who:d / How:d = Quelle clé est la tienne, la grande ou la petite ?
+2 [What] | is | your name? / Which:b / How:d = Comment t'appelles-tu ?
+3 There are two cars. [Which one] is yours? / What one:a / Which car one:c = Il y a deux voitures. Laquelle est la tienne ?
+1 [Which of] | these flats | do you prefer? / What of:a / Which:c = Lequel de ces appartements préfères-tu ?
+2 [What] | do you do | for a living? / Which:b / How:d = Que fais-tu dans la vie ?
+3 [What time] does the fight start? / Which hour:b / How time:d = À quelle heure commence le combat ?
+1 Tea or coffee: [which] do you want? / how:d / who:d = Thé ou café : lequel veux-tu ?
+2 [What] happened last night? / Which:b / How:d = Que s'est-il passé hier soir ?
+3 [What kind of] car do you drive? / Which kind:c / How kind of:d = Quel genre de voiture conduis-tu ?
+1 [Which] hand did he break, left or right? / Who:d / How:d = Quelle main s'est-il cassée, la gauche ou la droite ?
+2 [What] does this word mean? / Which:b / How:d = Que veut dire ce mot ?
+3 [Which] | of you | called | the police? / What:a / Whose:a = Lequel d'entre vous a appelé la police ?
+i: 0 > sam box > which key : il y a plusieurs clés > what's in the box : question ouverte
+q: 2 sam I'll drive you home, wait outside.
+q: 9 nora Max is in hospital with a broken hand.
+
+@qu5
+k: who = qui, whose = à qui
+F: Who is it?=c'est qui ? ; Whose is it?=c'est à qui ?
+r: *Who* is she? > « Qui » : who. > nora^q |w *who|is she
+r: *Whose* car is this? > « À qui » : whose, collé au nom. > car q |w *whose|car
+r: *Who's* that? > Who's = who is. Rien à voir avec whose. > sam^q |w *who's|=|who is
+a: « À qui, de qui » : whose, {a}.
+b: « Qui » est la personne : who, donc {a}.
+c: La préposition va à la fin de la question : {a}.
+d: Whose se colle au nom possédé : {a}.
+1: nora^q door(5)
+2: car q
+3: sam"?" nora
+1 [Who's] | at the door? / Whose:b / Whos:b = Qui est à la porte ?
+2 [Whose car] is this? / Who's car:a / Of who car:a = À qui est cette voiture ?
+3 [Who] | do you work | for? / Whose:b / Which:b = Pour qui travailles-tu ?
+1 [Who] wrote this letter? / Whose:b / Who's:b = Qui a écrit cette lettre ?
+2 [Whose] gloves are these? / Who's:a / Who:a = À qui sont ces gants ?
+3 Who did you [talk to]? / to talk:c / talk:c = À qui as-tu parlé ?
+1 [Who's] the owner of this building? / Whose:b / Who:e = Qui est le propriétaire de cet immeuble ?
+e: Il manque le verbe : who is, who's.
+2 [Whose idea] was it? / Who idea:a / The idea whose:d = C'était l'idée de qui ?
+3 Who are you [waiting for]? / waiting:c / for waiting:c = Qui attends-tu ?
+1 [Who] | lives | next door? / Whose:b / Whom:g = Qui habite à côté ?
+g: Whom est un complément. Ici, « qui » est le sujet : who.
+2 [Whose dog] is that? / Who's dog:a / Dog whose:d = À qui est ce chien ?
+3 Who is this letter [from]? / of:h / by:h = De qui est cette lettre ?
+h: La provenance se dit from.
+i: 1 > nora^q door(5) > whose car : à qui est-elle ? > who's at the door : qui est là ?
+q: 0 sam Listen, someone's knocking.
+q: 7 sam We all went swimming in the sea in January.
+
+@qu6
+k: how + adjectif : long, far, often, much, many, old
+F: how long=combien de temps ; how far=à quelle distance ; how often=tous les combien
+r: *How long* does it take? > Le temps : how long. > sam clock(2:00) |w *how long
+r: *How far* is it? > La distance : how far. > sam map house- |w *how far
+r: *How often* do you train? > La fréquence : how often. > max.gloves cal(MON) cal(WED) |w *how often
+a: On demande une durée : how long.
+b: On demande une distance : how far.
+c: On demande une fréquence : how often.
+d: How many + pluriel, how much + indénombrable ou prix.
+e: Pour l'âge ou la taille : how + adjectif, {a}.
+1: sam clock(2:00)
+2: sam map house-
+3: max.gloves cal(MON) cal(WED)
+1 [How long] does the flight take? / How many:a / How far:a = Combien de temps dure le vol ?
+2 [How far] is the station from here? / How long:b / How much:b = À quelle distance d'ici est la gare ?
+3 [How often] do you see your lawyer? Twice a year. / How many:c / How long:c = Tu vois ton avocat tous les combien ? Deux fois par an.
+1 [How much] did you pay? / How many:d / How long:d = Combien as-tu payé ?
+2 [How many] | rooms | are there? / How much:d / How long:d = Combien de pièces y a-t-il ?
+3 [How old] is your coach? / What age:e / How much:e = Quel âge a ton entraîneur ?
+1 [How long] have you been waiting? Ten minutes. / How often:a / How much:a = Tu attends depuis combien de temps ? Dix minutes.
+2 [How big] is the garden? / How much:e / What big:e = Quelle est la taille du jardin ?
+3 [How many times] | did he win? / How much times:d / How many time:d = Combien de fois a-t-il gagné ?
+1 [How much time] do we have? / How many time:d / How long time:d = De combien de temps disposons-nous ?
+2 [How tall] is Max? / How many tall:e / What tall:e = Combien mesure Max ?
+3 [How often] | does the bus | run? / How long:c / How many:c = Tous les combien passe le bus ?
+i: 1 > sam clock(2:00) > how far : la distance > how long : la durée
+q: 0 nora We're flying to Rome!
+q: 1 webb You can walk to the station, it's easy.
+
+@qu8
+k: What is it like? = c'est comment ? What does he look like? = à quoi ressemble-t-il ?
+F: What's it like?=description ; How is he?=sa santé
+r: *How* is Max? > How is : comment va-t-il ? La santé. > max.sad.cast |w *how|is he
+r: *What* is he *like*? > What… like : son caractère, une description. > max.smile kid |w *what|is he|*like
+r: What does he *look like*? > Son apparence. > max |w what does he|*look like
+a: On demande une description : what… like, {a}.
+b: On demande des nouvelles de quelqu'un : how is, how are.
+c: On demande l'apparence : what does… look like.
+d: What et like marchent ensemble. How et like, non.
+1: house tree q
+2: max.sad.cast
+3: sam^q nora
+1 [What's] | the new flat | like? / How's:d / How does:d = Comment est le nouvel appartement ?
+2 [How is] your hand? Better, thanks. / What is:b / What's like:b = Comment va ta main ? Mieux, merci.
+3 What | does | she | [look like]? | She's tall. / looks like:e / look how:d = À quoi ressemble-t-elle ? Elle est grande.
+e: Après does, le verbe reste nu : look like.
+1 What [was the weather like]? / was like the weather:g / the weather was like:g = Quel temps faisait-il ?
+g: Le sujet se glisse entre be et like : was the weather like.
+2 [How | are] | your parents? | They're fine. / What are:b / How do:b = Comment vont tes parents ? Ils vont bien.
+3 What's your new boss [like]? He's strict. / as:a / how:d = Comment est ton nouveau patron ? Il est strict.
+1 [What was] | the hotel | like? / How was:d / How did:d = Comment était l'hôtel ?
+2 How [do you feel] today? / are you feel:h / you feel:h = Comment te sens-tu aujourd'hui ?
+h: Feel est un verbe : la question passe par do.
+3 What did the thief [look like]? / looked like:e / be like how:d = À quoi ressemblait le voleur ?
+1 What's it [like] living abroad? / how:d / as:a = C'est comment, de vivre à l'étranger ?
+2 [How was] the fight? Great! / What was:i2 / How did:i2 = Comment s'est passé le combat ? Super !
+i2: Pour demander comment ça s'est passé, sans like : how was.
+3 [What does] the building look like? / How does:d / What is:c = À quoi ressemble l'immeuble ?
+i: 1 > max.gloves trophy > how is your hand : des nouvelles de sa main > what's he like : on le décrit
+q: 0 max I moved last week!
+q: 2 max Look for my sister at the station.
+
+@ve1
+k: say quelque chose, tell quelqu'un
+F: say something=dire quelque chose ; tell me=me dire, à quelqu'un
+r: « Il m'a dit » > En français, un seul verbe. > max sam
+r: He *told me*. > Tell + la personne, sans to. > max"…" sam |w *told|me|xsaid me
+r: He *said* yes. > Say + les mots. > max"Yes" |w *said|yes
+a: La personne suit directement : tell, donc {a}.
+b: Pas de personne juste après, ou des mots cités : say, donc {a}.
+c: Tell ne prend pas to devant la personne : {a}.
+d: Say demande to devant la personne : {a}.
+e: Expression figée : tell the truth, tell a lie, tell a story.
+1: max"…" sam
+2: nora"Yes" judge
+3: webb"…" kid
+1 He [told me] | he was ill. / said me:a / told to me:c = Il m'a dit qu'il était malade.
+2 She [said] | she was busy. / told:b / said me:a = Elle a dit qu'elle était occupée.
+3 Can you [tell us] the way? / say us:a / tell to us:c = Pouvez-vous nous indiquer le chemin ?
+1 What did he [say]? / tell:b / told:b = Qu'est-ce qu'il a dit ?
+2 Always [tell] the truth in court. / say:e / speak:e = Dis toujours la vérité au tribunal.
+3 She [told the kids] | a story. / said the kids:a / told to the kids:c = Elle a raconté une histoire aux enfants.
+1 I [said goodbye to] | everyone. / told goodbye:b / said goodbye:d = J'ai dit au revoir à tout le monde.
+2 Don't [tell anyone]. / say anyone:a / tell to anyone:c = Ne le dis à personne.
+3 “Come in,” she [said]. / told:b / says me:a = « Entrez », dit-elle.
+1 Who [told you] that? / said you:a / told to you:c = Qui t'a dit ça ?
+2 The contract [says] nothing about pets. / tells:b / speaks:b = Le contrat ne dit rien sur les animaux.
+3 I [told him] to wait. / said him:a / told to him:c = Je lui ai dit d'attendre.
+i: 0 > max"Hello" > told me : il parle à quelqu'un > said hello : juste les mots
+q: 0 nora Why isn't Max coming?
+q: 3 nora I've just spoken to the judge.
+
+@ve2
+k: do une activité ou un travail, make quelque chose qui n'existait pas
+F: make=fabriquer, créer ; do=accomplir, s'occuper de
+r: *Make* a cake. > On crée quelque chose : make. > webb cake() |w *make|a cake
+r: *Do* the shopping. > On accomplit une tâche : do. > sam.case shop |w *do|the shopping
+r: *Make* a mistake, *do* your best. > Et des couples à retenir par cœur. > nora paper |w *make|a mistake|*do|your best
+a: On crée ou on provoque quelque chose : make, donc {a}.
+b: On accomplit une tâche ou une activité : do, donc {a}.
+a2: Au passé : made.
+c: Prendre une décision, une photo : l'anglais a son verbe, {a}.
+1: webb cake() table
+2: sam desk paper
+3: max.gloves bag
+1 She [made] a cake for us. / did:a / make:a2 = Elle nous a fait un gâteau.
+2 I have to [do] | the housework. / make:b / to do:d = Je dois faire le ménage.
+d: Un seul to suffit : have to do.
+3 You [made] | a mistake. / did:a / were:a = Tu as fait une erreur.
+1 Don't [make] so much noise! / do:a / have:a = Ne fais pas autant de bruit !
+2 Have you [done] your homework? / made:b / did:e = As-tu fait tes devoirs ?
+e: Après have, le participe : done.
+3 I [did] some exercise this morning. / made:b / done:g = J'ai fait de l'exercice ce matin.
+g: Done ne va pas sans have. Au prétérit : did.
+1 We need to [make] a decision. / do:a / give:c = Nous devons prendre une décision.
+2 She [does] business with Japan. / makes:b / do:h = Elle fait des affaires avec le Japon.
+h: Avec she : does.
+3 Just [do] your best. / make:b / be:b = Fais de ton mieux, c'est tout.
+1 He [made] an appointment with the notary. / did:a / put:c = Il a pris rendez-vous chez le notaire.
+2 Could you [do] me a favour? / make:b / give:b = Tu pourrais me rendre un service ?
+3 That company [makes] | a lot of money. / does:a / wins:c = Cette entreprise gagne beaucoup d'argent.
+i: 0 > webb.sleep cake() shop > made a cake : elle l'a fabriqué > bought a cake : elle l'a acheté
+q: 1 nora Are you free this afternoon?
+q: 10 nora You look worried. Can I help?
+
+@nb1
+k: two hundred sans -s ; 1,000 = mille ; 1.5 = un virgule cinq
+F: two hundred=sans -s ; 1,000=la virgule sépare les milliers ; 1.5=le point sépare les décimales
+r: *Two hundred* people. > Hundred, thousand, million : pas de -s après un chiffre. > max nora sam |w two|*hundred|xhundreds
+r: *1,000* > La virgule sépare les milliers : mille. > money |w 1|*,|000|= mille
+r: *1.5* > Le point marque les décimales : one point five. > money |w 1|*.|5|= 1,5
+a: Après un nombre précis, hundred, thousand et million restent au singulier : {a}.
+b: Sans nombre devant, hundreds of ou thousands of prennent un -s et of.
+c: En anglais, la virgule sépare les milliers et le point les décimales : {a}.
+d: Il faut and entre les centaines et le reste, en anglais britannique.
+1: money house
+2: max nora sam webb
+3: nora.paper desk
+2 [Two hundred] people came. / Two hundreds:a / Two hundred of:a = Deux cents personnes sont venues.
+1 The house | costs | [three hundred thousand] | pounds. / three hundreds thousand:a / three hundred thousands:a = La maison coûte trois cent mille livres.
+3 One and a half is written [1.5]. / 1,5:c / 1'5:c = Un et demi s'écrit 1.5 en anglais.
+2 [Hundreds of] | fans | were waiting. / Hundred of:b / Hundreds:b = Des centaines de fans attendaient.
+1 The deposit is [£1,250], twelve hundred and fifty pounds. / £1.250:c / £1 250:c = Le dépôt est de 1 250 livres.
+3 It's a hundred [and] ten pages long. / of:d / with:d = Il fait cent dix pages.
+2 Five [million] | people | watched | the fight. / millions:a / millions of:a = Cinq millions de personnes ont regardé le combat.
+1 The rate is 2.5: two [point] five per cent. / comma:c / dot:e = Le taux est de 2,5 : deux virgule cinq pour cent.
+e: Pour un nombre, on dit point. Dot, c'est pour une adresse web.
+3 [Thousands of] documents were lost. / Thousand of:b / Thousands:b = Des milliers de documents ont été perdus.
+2 About | [a hundred] | people | signed. / hundred:g / one hundreds:a = Une centaine de personnes ont signé.
+g: Hundred ne reste jamais seul : a hundred ou one hundred.
+1 They paid [two million] pounds for it. / two millions:a / two millions of:a = Ils l'ont payé deux millions de livres.
+3 The flat measures [ninety] square metres. / four twenty ten:h / nineteen ten:h = L'appartement mesure quatre-vingt-dix mètres carrés.
+h: Quatre-vingt-dix : ninety.
+i: 0 > max nora > two hundred : une foule > two : deux personnes
+q: 0 nora How was the open day?
+q: 4 sam How much do I have to pay before I move in?
+
+@nb2
+k: half past, quarter to ; on 3 May ; at noon
+F: half past two=deux heures et demie ; a quarter to three=trois heures moins le quart
+r: *Half past* two. > La demie : half past. > clock(2:30) |w *half past|two
+r: *A quarter to* three. > Moins : to. Et quart : past. > clock(2:45) |w *a quarter to|three
+r: *On* 3 May. > La date : on, puis the third of May à l'oral. > cal(3_MAY) |w *on|the third of May
+a: « Et » se dit past, « moins » se dit to : {a}.
+b: Devant une date : on.
+c: Pour un jour du mois, l'anglais prend un ordinal : the third, the twenty-first.
+d: O'clock ne va qu'avec les heures pleines.
+1: clock(2:30) sam
+2: cal(3_MAY) nora.paper
+3: clock(12:00) max
+1 It's [half past] two. / half to:a / half and:a = Il est deux heures et demie.
+2 The lease | starts | [on] | 3 May. / the:b / at:b = Le bail commence le 3 mai.
+3 We always eat at [noon]. / the noon:e / twelve hours:h = Nous mangeons toujours à midi.
+e: At noon, at midnight : sans the.
+1 It's a quarter [to] three, we're late. / less:a / minus:a = Il est trois heures moins le quart, on est en retard.
+2 Today is the [twenty-first] | of June. / twenty-one:c / twenty-oneth:c = Aujourd'hui, nous sommes le 21 juin.
+3 The bus | leaves | at ten | [past] | nine. / and:a / plus:a = Le bus part à neuf heures dix.
+1 Sorry, what [time is it]? / hour is it:g / time it is:g = Pardon, quelle heure est-il ?
+g: L'heure se demande avec what time is it.
+2 My birthday is on the [second] of March. / two:c / twoth:c = Mon anniversaire est le deux mars.
+3 The gym opens at seven [o'clock]. / hours:h / clock:h = La salle ouvre à sept heures.
+h: Sept heures : seven o'clock. Hours compte une durée.
+1 See you at [five to eight]. / eight less five:a / eight minus five:a = On se voit à huit heures moins cinq.
+2 She was born [in] 1990. / on:j / the:j = Elle est née en 1990.
+j: Une année seule : in.
+3 The fight lasted [two hours]. / two o'clock:d / two hour:k2 = Le combat a duré deux heures.
+k2: Deux ou plus : hours, avec un -s.
+i: 0 > sam clock(2:45) > half past two : et demie > a quarter to three : moins le quart
+q: 0 nora What time is it?
+q: 1 nora When can the tenant move in?
+
+@li1
+k: because + une phrase, because of + un nom
+F: because + phrase=parce que ; because of + nom=à cause de
+r: *Because* it was raining. > Un sujet et un verbe suivent : because. > max^rain |w *because|it was raining
+r: *Because of* the rain. > Un nom suit : because of. > max^rain |w *because of|the rain
+r: …*so* we stayed in. > La conséquence : so. > sam rain house |w it was raining|*so|we stayed in
+a: Une phrase entière suit : because, sans of.
+b: Un nom seul suit : because of.
+c: C'est la conséquence, pas la cause : so.
+d: C'est la cause, pas la conséquence : {a}.
+1: max^rain house
+2: sam.worry train clock(9:30)
+3: nora.paper sam
+1 We stayed at home [because of] | the rain. / because:b / because the:b = Nous sommes restés à la maison à cause de la pluie.
+2 I'm late | [because] | the train | broke down. / because of:a / so:d = Je suis en retard parce que le train est tombé en panne.
+3 She left [because] | she was tired. / because of:a / so:d = Elle est partie parce qu'elle était fatiguée.
+1 It was cold, | [so] | we went | inside. / because:c / because of:c = Il faisait froid, alors nous sommes rentrés.
+2 The flight was cancelled [because of] the storm. / because:b / so:b = Le vol a été annulé à cause de la tempête.
+3 He lost the case [because of] one mistake. / because:b / because a:b = Il a perdu le procès à cause d'une seule erreur.
+1 The road is closed [because] they're repairing it. / because of:a / so:d = La route est fermée parce qu'ils la réparent.
+2 There were no seats left, [so] I stood. / because:c / because of:c = Il ne restait plus de places, alors je suis resté debout.
+3 I couldn't sleep [because of] the noise. / because:b / so:b = Je n'ai pas pu dormir à cause du bruit.
+1 [Because] it's Sunday, everything is closed. / Because of:a / So:d = Comme c'est dimanche, tout est fermé.
+2 He can't drive [because of] his eyes. / because:b / so:b = Il ne peut pas conduire à cause de ses yeux.
+3 I didn't sign [because] I didn't agree. / because of:a / so:d = Je n'ai pas signé parce que je n'étais pas d'accord.
+i: 0 > max sun tree > because of the rain : il pleut > ici, il fait beau : aucune raison de rester
+q: 1 nora You're thirty minutes late!
+q: 11 nora Why is this page still blank?

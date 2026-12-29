@@ -1,0 +1,556 @@
+@pp8
+k: had + participe : le passé d'avant le passé
+F: had + participe=arrivé en premier ; prétérit=arrivé ensuite
+r: Deux évènements passés. Lequel est arrivé en premier ? > sam.run train |tl .2,.4,n.8
+r: The train *had left*… > Le plus ancien : had + participe. > ~train station |tl .2=had left,.4,n.8
+r: …when I *arrived*. > Le suivant : prétérit. > sam.run.sad station |tl .2=had left,.4=arrived,n.8
+r: « J'étais parti » : had left, jamais was left. > sam.case |w xwas left|*had left
+a: Cette action s'est passée avant l'autre : had + participe, {a}.
+b: « J'étais parti » se dit avec had, pas avec was : {a}.
+c: Après had, le participe passé : {a}.
+d: Cette action vient en second : prétérit, {a}.
+1: sam.run.sad station ~train |tl .2,.4,n.8
+2: nora paper cal(HIER) |tl .2,.4,n.8
+3: max.gloves sam |tl .2,.4,n.8
+1 When I got to the station, the train [had left]. / was left:b / had leave:c = Quand je suis arrivé à la gare, le train était parti.
+2 She couldn't pay because she [had lost] her card. / has lost:a / had lose:c = Elle ne pouvait pas payer, car elle avait perdu sa carte.
+3 Max was nervous: he [had never fought] | abroad | before. / was never fought:b / had never fight:c = Max était nerveux : il n'avait jamais combattu à l'étranger.
+1 They [had already gone] when we arrived. / have already gone:a / had already go:c = Ils étaient déjà partis quand nous sommes arrivés.
+2 I realised I [had forgotten] the contract. / was forgotten:b / have forgotten:a = Je me suis rendu compte que j'avais oublié le contrat.
+3 He was tired because he [hadn't slept]. / hasn't slept:a / hadn't sleep:c = Il était fatigué parce qu'il n'avait pas dormi.
+1 [Had you met] | her | before the wedding? / Were you met:b / Have you met:a = L'avais-tu rencontrée avant le mariage ?
+2 The buyer refused because the price [had gone up]. / has gone up:a / had went up:c = L'acheteur a refusé parce que le prix avait augmenté.
+3 After he had won, he [thanked] his coach. / had thank:c / thanks:d = Après avoir gagné, il a remercié son entraîneur.
+1 The house was empty: everyone [had left]. / has left:a / was leaving:b2 = La maison était vide : tout le monde était parti.
+b2: L'action était déjà finie, pas en cours : had left.
+2 I [had seen] | the film, | so | I stayed | at home. / have seen:a / was seen:b = J'avais vu le film, alors je suis resté à la maison.
+3 It was the first time he [had lost]. / has lost:a / was losing:b2 = C'était la première fois qu'il perdait.
+i: 0 > sam.run train station |tl .3=arrived,.5=left,n.8 > had left : déjà parti avant mon arrivée > left after : il est parti ensuite
+q: 0 nora Why didn't you take the seven o'clock train?
+q: 1 max Why did you pay for Nora's lunch?
+
+@pp9
+k: been to = allé et revenu ; gone to = parti, encore là-bas
+F: he's been to Rome=il en est revenu ; he's gone to Rome=il y est encore
+r: He's *gone* to Rome. > Parti, pas encore rentré : gone. > ~sam desk plane |w *gone|= là-bas
+r: He's *been* to Rome. > Allé et revenu : been. > sam.grin map |w *been|= revenu
+r: *Have you* ever *been* to Rome? > Pour l'expérience, toujours been. > nora"?" sam map |w have you|*been to
+a: La personne est encore là-bas : gone.
+b: La personne y est allée et en est revenue : been.
+c: C'est une expérience de vie : been to.
+d: Il faut le participe passé après have : {a}.
+1: ~sam desk plane
+2: sam.grin map case
+3: nora"?" max map
+1 Sam isn't here, he's [gone] | to the bank. / been:a / went:d = Sam n'est pas là, il est parti à la banque.
+2 I've [been] to Rome twice. / gone:b / went:d = Je suis allé deux fois à Rome.
+3 Have you ever [been] | to | a boxing match? / gone:c / went:d = Es-tu déjà allé à un match de boxe ?
+1 Where's Nora? She's [gone] home. / been:a / go:d = Où est Nora ? Elle est rentrée chez elle.
+2 You're brown! Have you [been] on holiday? / gone:b / be:d = Tu es bronzé ! Tu es parti en vacances ?
+3 I've never [been] | to Japan. / gone:c / went:d = Je ne suis jamais allé au Japon.
+1 The office is empty: they've all [gone] to lunch. / been:a / went:d = Le bureau est vide : ils sont tous partis déjeuner.
+2 I've just [been] to the shop, here's your milk. / gone:b / went:d = Je reviens du magasin, voici ton lait.
+3 She's [been] to every city in Wales. / gone:c / be:d = Elle est allée dans toutes les villes du pays de Galles.
+1 My tenants have [gone] away, I don't know where. / been:a / went:d = Mes locataires sont partis, je ne sais pas où.
+2 The plumber has already [been], everything works. / gone:e / went:d = Le plombier est déjà passé, tout fonctionne.
+e: Il est venu puis reparti : has been.
+3 Has Max [been] to court before? / gone:c / went:d = Max est-il déjà allé au tribunal ?
+i: 1 > ~sam desk plane > been : il est rentré > gone : il est encore là-bas
+q: 0 webb I'd like to speak to Sam, please.
+q: 4 max I've just come back.
+
+@pp10
+k: get used to + -ing = s'habituer à
+F: get used to=s'habituer à ; be used to=être habitué à ; used to + verbe=avant, plus maintenant
+r: Tout nouveau, tout est difficile. > sam.worry snow clock(5:00)
+r: I*'m getting used to* it. > S'habituer : get used to. > sam.flat snow clock(5:00) |w get|*used to
+r: I *got used to getting* up early. > To est ici une préposition : -ing derrière. > sam.grin sun clock(5:00) |w get used to|*gett-ing|xget
+a: Ici, to est une préposition : elle appelle -ing, {a}.
+b: « S'habituer » se dit get used to, avec un -d : {a}.
+c: Used to sans be ni get parle d'une habitude disparue. Ici, on s'habitue : {a}.
+1: sam snow clock(5:00)
+2: nora.phone desk
+3: max.gloves ring
+1 I can't get used to [getting] up early. / get:a / got:a = Je n'arrive pas à m'habituer à me lever tôt.
+2 You'll soon [get used to] the noise. / use to:b / used to:c = Tu t'habitueras vite au bruit.
+3 He's getting used to [living] alone. / live:a / lives:a = Il s'habitue à vivre seul.
+1 It took me a year to [get used to] the weather. / get use to:b / used to:c = Il m'a fallu un an pour m'habituer au climat.
+2 She [is used to] | speaking | in public. / is use to:b / used to:c = Elle a l'habitude de parler en public.
+3 I'm not used to [losing]. / lose:a / lost:a = Je n'ai pas l'habitude de perdre.
+1 Did you [get used to] | driving | on the left? / got used to:d / get use to:b = T'es-tu habitué à conduire à gauche ?
+d: Après did, le verbe reste nu : get.
+2 I never [got used to] his voice. / got use to:b / used to:c = Je ne me suis jamais habitué à sa voix.
+3 We're used to [waiting] | for | the judge. / wait:a / waited:a = Nous avons l'habitude d'attendre le juge.
+1 The dog is [getting used to] the new house. / getting use to:b / using to:b = Le chien s'habitue à la nouvelle maison.
+2 [Are you used to] working at night? / Do you used to:e / Are you use to:b = Es-tu habitué à travailler la nuit ?
+e: « Être habitué à » : be used to, donc are you.
+3 They had to get used to [eating] less salt. / eat:a / eaten:a = Ils ont dû s'habituer à manger moins salé.
+i: 0 > sam.sleep bed sun clock(11:00) > can't get used to it : il souffre encore > plus la peine : il dort tard
+q: 0 nora You look exhausted this morning.
+q: 1 sam How can you work here? It's so loud!
+
+@fs2
+k: « je la connais depuis » : I have known her, pas I know
+F: I have known her=je la connais depuis ; for, since=la durée, le départ
+r: « Je la connais depuis dix ans » : présent en français. > sam nora |tl -1-7,n.7
+r: I *have known* her for ten years. > Le lien part du passé et dure encore : have + participe. > sam nora |tl -1-7=for ten years,n.7
+r: Know, be, have, own, want : ces verbes d'état refusent la forme en -ing. > sam nora |w xhave been knowing|*have known
+calque: Commencé dans le passé et toujours vrai : have + participe, {a}.
+etat: C'est un verbe d'état : pas de -ing, {a}.
+1: sam nora |tl -1-7,n.7
+2: webb house key |tl -1-7,n.7
+3: max.sad doctor |tl -3-7,n.7
+o: 132212
+2 Mrs Webb [has owned] | this house | since 1998. / owns:calque / has been owning:etat = Mrs Webb possède cette maison depuis 1998.
+1 I [have believed] him since the start. / believe:calque / have been believing:etat = Je le crois depuis le début.
+3 His hand [has been] | broken | for a month. / is:calque / has been being:etat = Sa main est cassée depuis un mois.
+1 We [have been] friends for twenty years. / are:calque / have been being:etat = Nous sommes amis depuis vingt ans.
+2 How long [have you had] this dog? / do you have:calque / have you been having:etat = Depuis combien de temps as-tu ce chien ?
+3 I [have hated] | hospitals | since I was a child. / hate:calque / have been hating:etat = Je déteste les hôpitaux depuis que je suis petit.
+i: 8 > max.grin.gloves |tl .2,.4,n.7 > has been broken : elle l'est encore > was broken : elle est guérie
+q: 9 nora How do you know Sam?
+q: 11 nora Why won't you see a doctor?
+
+@fs3
+k: « j'apprends depuis » : I have been learning
+F: have been + -ing=l'action dure encore ; for, since=la durée, le départ
+r: « Il pleut depuis ce matin » : présent en français. > rain house |tl -2-7,n.7
+r: It *has been raining*… > L'action a commencé et dure encore : have been + -ing. > rain house |tl -2-7=has been raining,n.7
+r: …*since* this morning. > For et since disent la durée ou le départ. > rain house clock(8:00) |tl .2=since,~2-7,n.7
+calque: L'action dure encore depuis un moment : have been + -ing, {a}.
+1: nora book desk |tl -2-7,n.7
+2: rain house |tl -2-7,n.7
+3: max.gloves bag |tl -1-7,n.7
+o: 121113
+2 Ravi [has been painting] | since | eight o'clock. / is painting:calque / paints:calque = Ravi peint depuis huit heures.
+3 How long [has he been training]? / is he training:calque / does he train:calque = Depuis combien de temps s'entraîne-t-il ?
+1 I [have been trying] to call you for days. / am trying:calque / try:calque = J'essaie de t'appeler depuis des jours.
+2 The dog [has been barking] all morning. / is barking:calque / barks:calque = Le chien aboie depuis ce matin.
+3 They [have been arguing] | for | twenty minutes. / are arguing:calque / argue:calque = Ils se disputent depuis vingt minutes.
+1 She [has been waiting] for the keys since Monday. / is waiting:calque / waits:calque = Elle attend les clés depuis lundi.
+i: 6 > ravi.paint wall(half) clock(NOW) |tl -6-8,n.7 > has been painting since eight : la durée compte > is painting now : juste l'instant
+q: 8 nora Oh, hello! I've just seen your messages.
+q: 9 webb What's wrong with your neighbour's dog?
+
+@pn9
+k: know, want, like, believe, need, understand : jamais en -ing
+F: I know=état, pas de -ing ; I'm working=action, -ing possible
+r: I*'m working*. > Une action peut être en cours : -ing. > nora.phone desk |tl -5-8,n.6
+r: I *know*. I *want*. > Un état ne « se déroule » pas : pas de -ing. > nora.think |w *I know|xI'm knowing
+r: Know, want, need, like, believe, understand, belong, cost… > sam^heart |w *want|*need|*like
+a: Ce verbe décrit un état, pas une action : pas de -ing, {a}.
+b: Il manque la bonne forme du présent simple : {a}.
+c: Ici, le verbe décrit une action en cours : -ing, {a}.
+1: nora.think sam
+2: sam^heart car
+3: max.gloves^pizza
+1 I [don't understand] | this clause. / am not understanding:a / not understand:b = Je ne comprends pas cette clause.
+2 He [wants] | a new car. / is wanting:a / want:b = Il veut une nouvelle voiture.
+3 I [need] some water right now. / am needing:a / needing:b = J'ai besoin d'eau tout de suite.
+1 [Do you know] | the answer? / Are you knowing:a / Are you know:b = Connais-tu la réponse ?
+2 This house [belongs] to a judge. / is belonging:a / belong:b = Cette maison appartient à un juge.
+3 This pizza [tastes] great. / is tasting:a / taste:b = Cette pizza est délicieuse.
+1 I [think] | you're | right. / am thinking:a / thinking:b = Je pense que tu as raison.
+2 She [is thinking] about moving. / thinks:c / thinking:b2 = Elle est en train de réfléchir à déménager.
+b2: Il faut be devant -ing : {a}.
+3 We [believe] him. / are believing:a / believes:b = Nous le croyons.
+1 The lawyer [sounds] tired on the phone. / is sounding:a / sound:b = L'avocate a l'air fatiguée au téléphone.
+2 [Does it cost] a lot? / Is it costing:a / Do it cost:b = Est-ce que ça coûte cher ?
+3 I [don't remember] his name. / am not remembering:a / not remember:b = Je ne me souviens pas de son nom.
+i: 0 > nora.grin paper > I don't understand : c'est un état > I'm reading : c'est une action
+q: 0 nora You can sign here.
+q: 11 nora Who gave you this letter?
+
+@fu4
+k: be about to + verbe = être sur le point de
+F: be about to + verbe=être sur le point de ; was about to=j'allais juste
+r: Le doigt est sur la poignée… > nora door(6) |tl n.5,.6
+r: She*'s about to* leave. > Sur le point de : be about to + verbe nu. > nora.case door(6) |tl n.5,.6=about to leave
+r: I *was about to* call you. > Au passé : was about to. > sam.phone |tl .4=about to,n.7
+a: « Être sur le point de » : be about to + verbe nu, {a}.
+b: Il manque be devant about : {a}.
+c: About to est suivi du verbe nu, sans -ing : {a}.
+d: Le récit est au passé : was ou were about to.
+1: nora.case door(6) |tl n.5,.6
+2: sam.phone nora |tl .4,n.7
+3: max.gloves ring |tl n.5,.6
+1 Hurry up, the train [is about to leave]. / is about leaving:c / about to leave:b = Dépêche-toi, le train est sur le point de partir.
+2 I [was about to call] you. / am about to call:d / was about calling:c = J'étais sur le point de t'appeler.
+3 Be quiet, the fight [is about to start]. / is about starting:c / about to start:b = Silence, le combat est sur le point de commencer.
+1 We [are about to sign] | the contract. / are about signing:c / are about sign:c = Nous sommes sur le point de signer le contrat.
+2 She looked as if she [was about to cry]. / is about to cry:d / was about crying:c = Elle avait l'air d'être sur le point de pleurer.
+3 He's [about to] make a mistake. / about:c2 / about of:c2 = Il est sur le point de faire une erreur.
+c2: Il manque to : about to + verbe.
+1 [Are you about to go] out? / Do you about to go:b / Are you about going:c = Tu es sur le point de sortir ?
+2 They [were about to close] when I arrived. / are about to close:d / were about closing:c = Ils étaient sur le point de fermer quand je suis arrivé.
+3 The referee [is about to stop] | the fight. / about to stop:b / is about stopping:c = L'arbitre est sur le point d'arrêter le combat.
+1 I think it's [about to rain]. / about raining:c / about rain:c = Je crois qu'il est sur le point de pleuvoir.
+2 I [was about to say] the same thing. / am about to say:d / was about saying:c = J'allais dire la même chose.
+3 Don't start now, dinner [is about to be] ready. / is about being:c / about to be:b = Ne commence pas, le dîner est presque prêt.
+i: 0 > ~train station |tl .3,n.6 > about to leave : il part dans un instant > has left : il est parti
+q: 1 nora You never phone me!
+q: 10 nora We should ask for a discount.
+
+@fu5
+k: un horaire officiel reste au présent simple
+F: the train leaves at eight=horaire, programme ; I'm leaving at eight=mon projet personnel
+r: Un horaire imprimé ne dépend de personne. > train clock(8:00) station
+r: The train *leaves* at eight. > Horaire, programme : présent simple. > train clock(8:00) station |w the train|*leaves|at eight
+r: I*'m leaving* at eight. > Mais mon projet à moi : be + -ing. > sam.case clock(8:00) |w I'm|*leav-ing|at eight
+a: C'est un horaire officiel : présent simple, {a}.
+b: Le sujet est au singulier : le verbe prend un -s, {a}.
+c: La question passe par do ou does : {a}.
+d: Le verbe s'accorde et n'a pas besoin de be : {a}.
+1: train clock(8:00) station
+2: shop clock(9:00) sign(OPEN)
+3: court clock(10:00) judge
+1 Our train [leaves] | at | six tomorrow. / leave:b / is leave:d = Notre train part à six heures demain.
+2 The shop [opens] | at nine | on Monday. / open:b / is opens:d = Le magasin ouvre à neuf heures lundi.
+3 The hearing [starts] at ten tomorrow. / start:b / starting:d = L'audience commence à dix heures demain.
+1 What time [does your flight land] tonight? / lands your flight:c / does your flight lands:c2 = À quelle heure atterrit ton vol ce soir ?
+c2: Does porte déjà le -s : land reste nu.
+2 The film [doesn't start] until nine. / not starts:c / don't start:b = Le film ne commence pas avant neuf heures.
+3 The course [ends] | on | 30 June. / end:b / is end:d = Le cours se termine le 30 juin.
+1 When [does the next bus go]? / goes the next bus:c / do the next bus go:b = Quand part le prochain bus ?
+2 The match [is] on Saturday at eight. / be:d / does be:d = Le match est samedi à vingt heures.
+3 The trial [lasts] three days, from 2 to 4 May. / last:b / lasting:d = Le procès dure trois jours, du 2 au 4 mai.
+1 The last train [gets] in at midnight. / get:b / getting:d = Le dernier train arrive à minuit.
+2 [Do the shops close] early tomorrow? / Close the shops:c / Does the shops close:b2 = Est-ce que les magasins ferment tôt demain ?
+b2: Le sujet est au pluriel : do.
+3 Term [begins] | in September. / begin:b / is begin:d = Le trimestre commence en septembre.
+i: 0 > sam.case clock(6:00) house > leaves at six : l'horaire du train > I'm leaving at six : mon projet
+q: 3 max I'll pick you up at the airport.
+q: 6 nora We've just missed this one.
+
+@if2
+k: if + prétérit, puis would : on imagine
+F: if I had=si j'avais ; I would buy=j'achèterais
+r: « Si j'avais plus de temps… » > sam.think^clock(1:00) |w if|irréel
+r: *If* I *had* more time… > Après if, le prétérit. Jamais would. > sam.think^clock(1:00) |w *if|I|*had|xwould have
+r: …I *would* train more. > Would va de l'autre côté. > max.gloves^bag |w I|*would|train
+r: *If* I *were* you… > Avec be : were, à toutes les personnes. > nora.think sam |w if I|*were|you
+willif: Juste après if, pas de would ni de will : prétérit, {a}.
+cran: C'est imaginaire : prétérit après if, would de l'autre côté. Donc {a}.
+1: nora.point sam.think
+2: webb^money house
+3: max.gloves^trophy
+o: 122321
+2 If I [won] | the lottery, | I'd buy | a castle. / would win:willif / win:cran = Si je gagnais à la loterie, j'achèterais un château.
+1 If I knew his number, I [would call] him. / will call:cran / called:cran = Si je connaissais son numéro, je l'appellerais.
+3 Max would win if he [trained] harder. / would train:willif / will train:willif = Max gagnerait s'il s'entraînait plus dur.
+2 Where would you live if you [could] choose? / would can:willif / can:cran = Où vivrais-tu si tu pouvais choisir ?
+1 If he were honest, he [would tell] you. / will tell:cran / told:cran = S'il était honnête, il te le dirait.
+3 If I [didn't have] | a job, | I'd travel. / wouldn't have:willif / don't have:cran = Si je n'avais pas de travail, je voyagerais.
+i: 6 > webb.grin money castle > if I won : ce n'est qu'un rêve > she won : c'est arrivé
+q: 6 max What would you do with ten million?
+q: 7 nora Why don't you ask the owner?
+
+@ti2
+k: unless = sauf si : la négation est déjà dedans
+F: unless=sauf si ; provided, as long as=à condition que ; in case=au cas où
+r: *Unless* you object… > Sauf si : unless contient déjà « ne pas ». > nora paper sam |w *unless|= if … not
+r: Unless you *pay*, I'll leave. > Donc un verbe positif derrière. > ravi.mad webb |w unless|*you pay|xyou don't pay
+r: *Provided, as long as, in case* + présent. > Jamais will après ces mots. > nora paper |w as long as|*you pay|xyou will pay
+will: Après unless, provided, as long as et in case, pas de will ni de would : {a}.
+neg: Unless veut déjà dire « sauf si » : pas d'autre négation, {a}.
+1: nora paper sam
+2: ravi.stop webb money
+3: sam.umbrella rain
+o: 122331
+2 The plumber won't come unless we [pay] | him | first. / don't pay:neg / will pay:will = Le plombier ne viendra pas sauf si nous le payons d'abord.
+1 You can borrow my car provided you [drive] carefully. / will drive:will / would drive:will = Tu peux prendre ma voiture à condition de conduire prudemment.
+3 I'll leave my number in case you [need] help. / will need:will / would need:will = Je laisse mon numéro au cas où tu aurais besoin d'aide.
+2 He'll lose unless he [changes] his plan. / doesn't change:neg / will change:will = Il perdra sauf s'il change de plan.
+1 You'll be fine as long as you [stay] | calm. / will stay:will / would stay:will = Tout ira bien tant que tu restes calme.
+3 Don't call me unless it [is] urgent. / isn't:neg / will be:will = Ne m'appelle pas sauf si c'est urgent.
+i: 11 > sam.wow fire phone > unless it's urgent : là, rien ne presse > ici, c'est urgent : appelle !
+q: 7 max Can I take your car tonight?
+q: 8 sam What if I get lost?
+
+@mo3
+k: used to = avant ; may well = pourrait bien ; had better = ferait mieux
+F: used to + verbe=autrefois ; may well + verbe=il se peut bien ; had better + verbe=il vaut mieux
+r: I *used to* smoke. > Avant oui, maintenant non : used to. > sam ~fire |tl -0-4=used to,x5,n.7
+r: She *may well* be right. > « Elle a peut-être bien raison ». > nora"!" |w *may well|be
+r: You*'d better* go. > « Tu ferais mieux de partir » : had better + verbe nu. > sam.run clock(5:55) |w you|*had better|go
+forme: Used to, may well, had better et could sont suivis du verbe nu, sans autre ajout : {a}.
+passe: C'était vrai avant, ou c'était une capacité passée : {a}.
+1: sam.box house |tl -0-4,x5,n.7
+2: nora.point paper
+3: sam.run clock(5:55)
+o: 132123
+1 He [used to be] | a champion. / was used to be:forme / use to be:forme = Il était champion autrefois.
+3 You [had better hurry]. / had better to hurry:forme / would better hurry:forme = Tu ferais mieux de te dépêcher.
+2 He [may well refuse] the offer. / may well to refuse:forme / may well refuses:forme = Il pourrait bien refuser l'offre.
+1 [Did you use to play] | the piano? / Did you used to play:u / Used you play:u = Tu jouais du piano, avant ?
+u: Avec did, le -d disparaît : did you use to.
+3 We [had better not] tell her. / hadn't better:n / had better don't:n = Nous ferions mieux de ne pas le lui dire.
+n: La négation : had better not + verbe.
+2 She [could read] when she was four. / can read:passe / could to read:forme = Elle savait lire à quatre ans.
+i: 6 > max.gloves trophy ring > used to be : c'était avant > is a champion : il l'est encore
+q: 7 max What time does the shop close?
+q: 6 nora Do you know that old man?
+
+@mo6
+k: may, might, could + verbe nu = il se peut que
+F: may, might, could=c'est possible ; may not, might not=peut-être pas
+r: Il viendra ? Peut-être. > nora^q door(2) |b 5=50 %
+r: He *might come*. > « Il se peut qu'il vienne » : might + verbe nu. > nora^sam door(2) |w he|*might|come
+r: He *may not* come. > Peut-être pas : may not, might not. > nora.flat ~sam door(2) |w he|*may not|come
+a: Après may, might ou could : le verbe nu, {a}.
+b: Pas de do ni de will avec may et might : {a}.
+c: « Peut-être » en un mot, c'est maybe, en tête de phrase. Ici : {a}.
+d: Couldn't = c'est impossible. « Peut-être pas » : {a}.
+1: nora^sam door(2)
+2: cloud sun umbrella
+3: max.sad.cast doctor
+1 She [might be] at home. / might is:a / maybe is:c = Elle est peut-être chez elle.
+2 Take an umbrella, it [may rain]. / may rains:a / will may rain:b = Prends un parapluie, il pourrait pleuvoir.
+3 He [might not fight] on Saturday. / doesn't might fight:b / couldn't fight:d = Il ne combattra peut-être pas samedi.
+1 They [may be] late. / maybe:c / may are:a = Ils seront peut-être en retard.
+2 The price [could go] down next year. / could goes:a / could to go:a = Le prix pourrait baisser l'an prochain.
+3 It [may not be] | broken. / doesn't may be:b / couldn't be:d = Ce n'est peut-être pas cassé.
+1 [Maybe] she forgot. / May be:c2 / Might:c2 = Peut-être qu'elle a oublié.
+c2: Devant une phrase entière : maybe, en un seul mot.
+2 I [might sell] | the flat | in spring. / might to sell:a / might selling:a = Je vendrai peut-être l'appartement au printemps.
+3 You [may need] | a lawyer. / may to need:a / may needs:a = Tu auras peut-être besoin d'un avocat.
+1 There [might be] a problem. / might have:e / might is:a = Il y a peut-être un problème.
+e: « Il y a » : there might be, pas have.
+2 We [might not have] enough time. / don't might have:b / might not to have:a = Nous n'aurons peut-être pas assez de temps.
+3 Be careful, you [could hurt] yourself. / could hurts:a / could to hurt:a = Attention, tu pourrais te blesser.
+i: 1 > rain house umbrella > may rain : ce n'est pas sûr > it's raining : c'est sûr
+q: 0 sam Where's Nora? Her phone is off.
+q: 7 webb What are your plans for the flat?
+
+@mo7
+k: must be = c'est sûrement ; can't be = c'est impossible
+F: must be=ça doit être ; can't be=ça ne peut pas être
+r: La lumière est allumée… > sam house lamp
+r: He *must be* at home. > J'en déduis que oui : must. > sam.point house lamp |w he|*must be|at home
+r: She *can't be* at home. > J'en déduis que non : can't, pas mustn't. > sam ~nora house |w *can't be|xmustn't be
+a: Déduction positive presque sûre : must + verbe nu, {a}.
+b: Déduction négative : can't, pas mustn't, qui interdit.
+c: Après must et can't, le verbe est nu : {a}.
+d: Les indices disent le contraire : {a}.
+1: sam house lamp
+2: nora.wow letter
+3: max.sleep clock(3:00)
+1 The lights are on: he [must be] | at home. / must is:c / can't be:d = La lumière est allumée : il doit être chez lui.
+2 That [can't be] true! / mustn't be:b / can't is:c = Ça ne peut pas être vrai !
+3 You trained all day, you [must be] tired. / can't be:d / must to be:c = Tu t'es entraîné toute la journée, tu dois être fatigué.
+1 It [can't be] Sam at the door, he's in Spain. / mustn't be:b / must be:d = Ça ne peut pas être Sam à la porte, il est en Espagne.
+2 She drives a sports car, she [must earn] a lot. / must earns:c / can't earn:d = Elle roule en voiture de sport, elle doit bien gagner sa vie.
+3 He [can't be] | serious. / mustn't be:b / can't to be:c = Il ne peut pas être sérieux.
+1 There [must be] a mistake: I've already paid. / must have:e / can't be:d = Il doit y avoir une erreur : j'ai déjà payé.
+e: « Il doit y avoir » : there must be, pas have.
+2 These keys [must belong] to Nora, her name is on them. / must belongs:c / can't belong:d = Ces clés doivent être à Nora, son nom est dessus.
+3 You [can't be] hungry, you've just eaten! / mustn't be:b / must be:d = Tu ne peux pas avoir faim, tu viens de manger !
+1 That [must be] | the postman. / must to be:c / must being:c = Ça doit être le facteur.
+2 He [must know], he works there. / must knows:c / can't know:d = Il doit être au courant, il travaille là-bas.
+3 This price [can't be] right, it's far too low. / mustn't be:b / must be:d = Ce prix ne peut pas être bon, il est bien trop bas.
+i: 0 > sam house moon > must be at home : la lumière le prouve > can't be at home : tout est éteint
+q: 1 nora They say the judge has resigned.
+q: 6 nora You still owe us two hundred pounds.
+
+@mo8
+k: réussir une fois : was able to ou managed to, pas could
+F: could=capacité générale ; was able to, managed to=j'y suis arrivé
+r: I *could* swim at five. > Capacité générale : could. > kid water |tl -1-5,n.8
+r: I *managed to* open it. > Réussi ce jour-là : managed to. Could ne marche pas. > sam.grin door(8) key |tl .4,n.8
+r: I'll *be able to* help. > Au futur, can devient be able to. > nora.box |w will|*be able to|xwill can
+a: C'est une réussite précise, une fois : was able to ou managed to, {a}.
+b: Will et have ne se combinent pas avec can : be able to, donc {a}.
+c: To + verbe nu après manage et able : {a}.
+d: Couldn't suffit pour l'échec, avec le verbe nu : {a}.
+1: sam.grin door(8) key
+2: nora.box house
+3: kid water
+1 The door was locked, but we [managed to] get in. / could:a / managed:c = La porte était fermée, mais nous avons réussi à entrer.
+2 I [will be able to help] you tomorrow. / will can help:b / will be able help:c = Je pourrai t'aider demain.
+3 She [could swim] when she was four. / can swim:e / could to swim:d2 = Elle savait nager à quatre ans.
+e: La phrase parle du passé : could.
+d2: Could est suivi du verbe nu : could swim.
+1 After an hour, they [were able to] open the safe. / could:a / were able:c = Au bout d'une heure, ils ont pu ouvrir le coffre.
+2 I haven't [been able to] sleep. / could:b / been able:c = Je n'ai pas pu dormir.
+3 I called, but I [couldn't] reach her. / didn't can:d / couldn't to:d = J'ai appelé, mais je n'ai pas pu la joindre.
+1 He [managed to finish] | the race. / managed finishing:c / could to finish:a = Il a réussi à finir la course.
+2 [Will you be able to come] on Friday? / Will you can come:b / Will you able to come:b2 = Pourras-tu venir vendredi ?
+b2: Il manque be : will you be able to.
+3 One day I'd like [to be able to] box. / to can:b / to be able:c = Un jour, j'aimerais savoir boxer.
+1 Did you [manage to] speak to the judge? / could:a / managed to:d3 = As-tu réussi à parler au juge ?
+d3: Après did, le verbe reste nu : manage.
+2 You need to [be able to] | drive. / can:b / be able:c = Il faut savoir conduire.
+3 It was dark: we [couldn't see] anything. / didn't could see:d / couldn't to see:d = Il faisait noir : nous ne voyions rien.
+i: 0 > sam.sad door(8) rain > managed to : la porte s'est ouverte > couldn't : elle est restée fermée
+q: 0 nora How did you get into the flat?
+q: 7 webb We're moving out this weekend.
+
+@mo9
+k: be supposed to + verbe = être censé
+F: is supposed to=est censé ; was supposed to=devait, mais…
+r: Ce qui est prévu… et ce qui arrive. > sam clock(9:00) chair
+r: He*'s supposed to* be here. > « Il est censé être là » : be supposed to. > ~sam clock(9:30) chair |w he is|*supposed to|be here
+r: She *was supposed to* call. > Au passé : c'était prévu, ça n'a pas eu lieu. > nora ~phone |w *was supposed to|call
+a: Il faut be et le -d : be supposed to, {a}.
+b: To + verbe nu derrière supposed : {a}.
+c: C'était prévu dans le passé : was ou were supposed to.
+d: Not supposed to = on n'a pas le droit : {a}.
+1: ~sam clock(9:30) chair
+2: nora ~phone
+3: max.sad.cast doctor
+1 He [is supposed to be] here at nine. / supposes to be:a / is supposed be:b = Il est censé être là à neuf heures.
+2 She [was supposed to call] me yesterday. / is supposed to call:c / was suppose to call:a = Elle devait m'appeler hier.
+3 You're [not supposed to] train with a broken hand. / not suppose to:a / not supposed:b = Tu n'es pas censé t'entraîner avec une main cassée.
+1 What [am I supposed to do] now? / do I supposed to do:a / am I suppose do:a = Que suis-je censé faire maintenant ?
+2 Tenants [are supposed to pay] | on the first. / are supposed pay:b / suppose to pay:a = Les locataires sont censés payer le premier du mois.
+3 You [aren't supposed to] smoke here. / don't supposed to:a / aren't suppose:a = Vous n'êtes pas censés fumer ici.
+1 The train [was supposed to arrive] an hour ago. / is supposed to arrive:c / was supposed arrive:b = Le train devait arriver il y a une heure.
+2 It's [supposed to be] | a secret. / suppose to be:a / supposed being:b = C'est censé être un secret.
+3 [Were we supposed to bring] | a gift? / Did we supposed to bring:a / Were we supposed bring:b = Étions-nous censés apporter un cadeau ?
+1 This contract is [supposed to protect] us. / supposed protect:b / suppose to protect:a = Ce contrat est censé nous protéger.
+2 I [wasn't supposed to know]. / didn't supposed to know:a / wasn't supposed know:b = Je n'étais pas censé le savoir.
+3 He [was supposed to rest], but he went to the gym. / supposed to rest:a / was supposed rest:b = Il était censé se reposer, mais il est allé à la salle.
+i: 0 > sam chair clock(9:00) > is supposed to be here : prévu, mais absent > is here : il est bien arrivé
+q: 1 nora Has the notary phoned?
+q: 2 max I'm just going to hit the bag a little.
+
+@ig1
+k: après une préposition, le verbe se met en -ing
+F: without reading=sans lire ; before signing=avant de signer ; look forward to meeting=to est ici une préposition
+r: « Sans lire, avant de signer » : infinitif en français. > sam.sign paper
+r: without read*ing* > Après without, before, after, by, for, at : -ing. > sam paper |w *without|read-ing|xto read
+r: I look forward *to meeting* you. > Même après to, quand to est une préposition. > nora sam |w look forward|*to|meet-ing
+prep: Après une préposition, le verbe prend -ing : {a}.
+1: nora paper sam
+2: sam.sign paper
+3: max.gloves ring
+o: 122131
+2 He left [without saying] goodbye. / without say:prep / without to say:prep = Il est parti sans dire au revoir.
+1 I'm interested in [buying] | this flat. / buy:prep / to buy:prep = Je suis intéressé par l'achat de cet appartement.
+3 After [losing], he trained even harder. / lose:prep / to lose:prep = Après avoir perdu, il s'est entraîné encore plus dur.
+2 You can save money by [cooking] | at home. / cook:prep / to cook:prep = Tu peux économiser en cuisinant chez toi.
+1 She apologised for [being] rude. / be:prep / to be:prep = Elle s'est excusée d'avoir été impolie.
+3 He's thinking of [retiring]. / retire:prep / to retire:prep = Il pense à prendre sa retraite.
+i: 6 > sam.wave"Bye!" nora door(1) > without saying goodbye : pas un mot > he said goodbye : il a salué
+q: 7 nora How can I help you today?
+q: 6 nora Did Max say anything?
+
+@ig4
+k: stop to call = s'arrêter pour appeler ; stop calling = cesser d'appeler
+F: stop to + verbe=s'arrêter pour ; stop + -ing=cesser de
+r: Sam marche dans la rue. > sam.walk tree |w walking
+r: He stopped *to call*. > To annonce le but : il s'arrête pour appeler. > sam.phone tree |w walking|*to call
+r: He stopped *calling*. > -ing, c'est ce qui cesse : il n'appelle plus. > sam.flat ~phone |w xcalling
+r: To : ce qu'il va faire. -ing : ce qu'il ne fait plus. > sam.phone nora |w stop *to|= pour|stop *-ing|= cesser
+a: « S'arrêter pour » : stop to + verbe, {a}.
+b: « Cesser de » : stop + -ing, {a}.
+c: Le but se dit avec to + verbe, jamais for + verbe.
+d: Il manque to ou -ing après stop : {a}.
+1: nora"…" sam tree
+2: nora.mad sam.sad
+3: sam.run webb clock(9:20)
+1 Nora stopped [to talk] | to Sam. / talking:a / for talk:c = Nora s'est arrêtée pour parler à Sam.
+3 I'm late because I stopped [to help] an old lady. / helping:a / for help:c = Je suis en retard, je me suis arrêté pour aider une vieille dame.
+2 Stop [shouting], I can hear you! / to shout:b / shout:d = Arrête de crier, je t'entends !
+1 We stopped [to buy] | some water. / buying:a / for buy:c = Nous nous sommes arrêtés pour acheter de l'eau.
+2 He stopped [eating] | meat | last year. / to eat:b / eat:d = Il a arrêté de manger de la viande l'an dernier.
+3 It has stopped [raining], let's go. / to rain:b / rain:d = Il a arrêté de pleuvoir, allons-y.
+1 She stopped [to read] the sign. / reading:a / for read:c = Elle s'est arrêtée pour lire le panneau.
+2 They stopped [paying] | the rent | in May. / to pay:b / pay:d = Ils ont cessé de payer le loyer en mai.
+3 Let's stop [to rest] for five minutes. / resting:a / for rest:c = Arrêtons-nous cinq minutes pour nous reposer.
+1 The driver stopped [to ask] | the way. / asking:a / for ask:c = Le conducteur s'est arrêté pour demander son chemin.
+2 Can you stop [making] that noise? / to make:b / make:d = Tu peux arrêter de faire ce bruit ?
+3 I stopped [to tie] my shoes. / tying:a / for tie:c = Je me suis arrêté pour lacer mes chaussures.
+i: 0 > nora.mad sam.sad > stopped to talk : elle s'arrête pour lui parler > stopped talking : elle ne lui parle plus
+q: 1 max You're late! What happened?
+q: 5 nora Is it still wet outside?
+
+@ig5
+k: remember to = penser à ; remember -ing = se souvenir d'avoir
+F: remember to lock=penser à, avant ; remember locking=se souvenir de, après
+r: *Remember to* lock the door. > Avant l'action : penser à, to. > sam^key door(3) |tl n.3,.6
+r: I *remember locking* it. > Après l'action : le souvenir, -ing. > sam.think^door(3) |tl .3,n.6
+r: *Try to* sleep. *Try drinking* tea. > Try to : s'efforcer. Try -ing : tester une solution. > max.sad bed |w try *to|= s'efforcer|try *-ing|= tester
+a: L'action reste à faire, il faut y penser : to, donc {a}.
+b: C'est un souvenir : l'action est déjà faite, -ing, donc {a}.
+c: C'est une solution à tester : try + -ing, {a}.
+d: C'est un effort difficile : try to, {a}.
+e: Il faut to ou -ing après ce verbe : {a}.
+e2: L'effort se dit try to + verbe nu : {a}.
+1: sam^key door(3)
+2: nora.think^plane
+3: max.sad bed clock(3:00)
+1 Remember [to lock] | the door | when you leave. / locking:a / lock:e = Pense à fermer la porte à clé en partant.
+2 I remember [meeting] him in 2015. / to meet:b / meet:e = Je me souviens de l'avoir rencontré en 2015.
+3 Can't sleep? Try [drinking] | warm milk. / to drink:c / drink:e = Tu n'arrives pas à dormir ? Essaie de boire du lait chaud.
+1 Don't forget [to call] | the notary. / calling:a / call:e = N'oublie pas d'appeler le notaire.
+2 I'll never forget [seeing] Paris for the first time. / to see:b / see:e = Je n'oublierai jamais la première fois que j'ai vu Paris.
+3 He tried [to lift] the car, but it was too heavy. / to lifting:e2 / lift:e2 = Il a essayé de soulever la voiture, mais elle était trop lourde.
+1 Did you remember [to post] the letter? / posting:a / post:e = As-tu pensé à poster la lettre ?
+2 She doesn't remember [signing] anything. / to sign:b / sign:e = Elle ne se souvient pas d'avoir signé quoi que ce soit.
+3 The printer is stuck. Have you tried [turning] it off? / to turn:c / turn:e = L'imprimante est bloquée. As-tu essayé de l'éteindre ?
+1 Please remember [to bring] your passport tomorrow. / bringing:a / bring:e = Pense à apporter ton passeport demain.
+2 Do you remember [playing] here as a child? / to play:b / play:e = Tu te souviens d'avoir joué ici, enfant ?
+3 I'm trying [to concentrate], be quiet. / concentrating:d / concentrate:e = J'essaie de me concentrer, tais-toi.
+i: 1 > nora.phone^max > remember meeting : c'est un souvenir > remember to meet him : ne pas oublier le rendez-vous
+q: 0 sam I'm off, see you tonight!
+q: 1 nora Do you know Mr Clark?
+
+@ig6
+k: le but : to + verbe, ou in order to ; jamais for + verbe
+F: to sell=pour vendre ; so as not to=pour ne pas ; for + nom=pour quelque chose
+r: « Pour vendre » > En français : pour + infinitif. > webb house sign(FOR_SALE)
+r: *To* sell the house… > En anglais : to + verbe, tout simplement. > webb.phone house |w xfor sell|*to sell
+r: *In order not to*, *so as not to* wake him. > Pour ne pas : not devant to. > nora.walk max.sleep |w so as|*not to|wake him
+a: Le but se dit avec to + verbe, pas avec for : {a}.
+b: « Pour ne pas » : so as not to ou in order not to, {a}.
+c: Un nom suit, pas un verbe : for.
+d: For + -ing donne la fonction d'un objet : {a}.
+1: webb.phone house sign(FOR_SALE)
+2: nora.walk max.sleep
+3: sam.case plane
+1 She called me [to sell] | her house. / for sell:a / for selling:a = Elle m'a appelé pour vendre sa maison.
+2 He whispered [so as not to wake] the baby. / for not wake:b / to don't wake:b = Il a chuchoté pour ne pas réveiller le bébé.
+3 I went to London [to see] | a client. / for see:a / for seeing:a = Je suis allé à Londres pour voir un client.
+1 You need a permit [to build] here. / for build:a / for to build:a = Il faut un permis pour construire ici.
+2 She left early [in order not to] miss the train. / for don't:b / for not:b = Elle est partie tôt pour ne pas rater le train.
+3 I bought a dictionary [for] my trip. / to:c / for to:c = J'ai acheté un dictionnaire pour mon voyage.
+1 They met [to discuss] | the lease. / for discuss:a / for discussing:a = Ils se sont vus pour discuter du bail.
+2 This knife is [for cutting] bread. / for cut:d / for to cut:d = Ce couteau sert à couper le pain.
+3 [To win], you must keep your hands up. / For win:a / For winning:a = Pour gagner, il faut garder les mains en l'air.
+1 I'm saving money [in order to] buy a flat. / for:a / in order:a2 = J'économise pour acheter un appartement.
+a2: L'expression complète est in order to.
+2 He turned off his phone [so as not to] be disturbed. / so not as:b / for to not:b = Il a éteint son téléphone pour ne pas être dérangé.
+3 She came [to help] us. / for help:a / for helping:a = Elle est venue pour nous aider.
+i: 2 > sam.case plane sun > to see a client : le but du voyage > for a holiday : un nom, donc for
+q: 0 max What did Mrs Webb want?
+q: 2 nora Where were you yesterday?
+
+@ig7
+k: it is + adjectif + to + verbe
+F: it's easy to say=c'est facile à dire ; it's important to read=il est important de lire
+r: « C'est facile *à* dire, il est important *de* lire » > Deux petits mots en français… > nora paper
+r: It's easy *to* say. It's important *to* read. > …un seul en anglais : to. > nora paper |w it's easy|*to|say
+r: It's hard *for me* to wait. > Pour préciser qui : for + personne, avant to. > sam.worry clock(4:00) |w it's hard|*for me|to wait
+a: Après it's + adjectif : to + verbe, {a}.
+b: Le sujet est it, pas this ni he : it's + adjectif.
+c: Pour dire à qui cela s'applique : for + personne + to, {a}.
+d: C'est l'adjectif qu'il faut, avec be : {a}.
+1: nora paper sam
+2: max.gloves bag
+3: sam.worry clock(4:00)
+1 It's important [to read] everything. / of read:a / read:a = Il est important de tout lire.
+2 It isn't easy [to win] | abroad. / of win:a / win:a = Ce n'est pas facile de gagner à l'étranger.
+3 It's hard for me [to wait]. / of wait:a / that I wait:c = J'ai du mal à attendre.
+1 [It's] impossible to say. / Is:b / He's:b = C'est impossible à dire.
+2 It's dangerous [for him to] | fight again. / that he:c / to him to:c = C'est dangereux pour lui de recombattre.
+3 Is it possible [to pay] later? / of paying:a / pay:a = Est-il possible de payer plus tard ?
+1 It was nice [to meet] | you. / of meet:a / meet:a = Ravi de vous avoir rencontré.
+2 It's cheaper [to rent] | than | to buy. / of rent:a / rent:a = C'est moins cher de louer que d'acheter.
+3 It took an hour [to find] | the office. / for find:a / for finding:a = Il a fallu une heure pour trouver le bureau.
+1 Your handwriting is difficult [to read]. / at read:a / for read:a = Ton écriture est difficile à lire.
+2 It's normal [for boxers to] be nervous. / that boxers to:c / to boxers to:c = C'est normal que les boxeurs soient nerveux.
+3 It would be better [to call] first. / of call:a / call:a = Il vaudrait mieux appeler d'abord.
+i: 0 > sam.sign paper |w xread > important to read : elle lit tout > il signe sans lire
+q: 0 sam This contract is forty pages long!
+q: 8 nora Why did you arrive at eleven?
