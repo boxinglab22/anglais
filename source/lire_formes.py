@@ -27,7 +27,7 @@ def ed(b):
     return b+'ed'
 # verbes dont la forme en -ed est admise, ou existe avec un autre sens : on ne la propose jamais comme erreur
 NOED=set('burn dream learn light smell spell spill spoil kneel lean leap speed sew sow swell show prove quit bet hang shed broadcast cost shine wake bid weave lie fly wind bear grind'.split())
-NOT2=set('shrink spring stink'.split());NOP3=set('show prove sew sow swell'.split())
+NOT2=set('shrink spring stink sink'.split());NOP3=set('show prove sew sow swell forget hide beat bite tread'.split())
 def ing(b):
     if b in('lie',):return 'lying'
     if b.endswith('ee') or b in('be',):return b+'ing'
@@ -35,6 +35,7 @@ def ing(b):
     if re.search(r'[^aeiou][aeiou][bdgmnpt]$',b) and b!='broadcast' or b in('quit',):return b+b[-1]+'ing'
     return b+'ing'
 def sform(b):return b+'es' if re.search(r'(o|ch|sh|ss|x)$',b) else b[:-1]+'ies' if re.search(r'[^aeiou]y$',b) else b+'s'
+NOB=set('beat spit'.split())
 AUX=set(MODAL+AIDE+"please let made 'll".split())
 def auto(verbe,forme,avant,k,ix=''):
     v=IR[verbe];b,p,t=v['f'];p=p.split(', ')[0];d=(ed(b),'d') if b not in NOED else None
@@ -43,6 +44,7 @@ def auto(verbe,forme,avant,k,ix=''):
     elif forme==3:c=([(p,'p')] if p!=t and b not in NOP3 else [])+([d,(b,'b')] if k%2 else [(b,'b'),d])+[(ing(b),'i'),(sform(b),'s')]
     elif ix!='Never' and ix.split()[0].lower() not in AUX:c=[(sform(b),'s'),(ing(b),'i')]   # présent tout simple : la 2e forme se défendrait
     else:c=([(p,'p')] if p!=b else [])+([('to '+b,'o')] if mot.lower() in MODAL and k%2 else [])+([(t,'t')] if t not in(p,b) else [])+[(sform(b),'s'),d,(ing(b),'i')]
+    if verbe in NOB and forme>1:c=[z for z in c if z and z[0]!=b]
     bon={1:b,2:p,3:t}[forme];w=[]
     for z in c:
         if z and z[0]!=bon and z[0] not in [q[0] for q in w]:w.append(z)

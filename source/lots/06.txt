@@ -40,7 +40,7 @@ d: Tout le groupe : all + pluriel, {a}.
 3 [All the tenants] | have | a key. / All tenant:d / Every tenants:a = Tous les locataires ont une clé.
 1 He calls me [every] | Sunday. / all the:c / the whole:c = Il m'appelle tous les dimanches.
 2 I read [the whole book] in one evening. / the all book:e / whole the book:e = J'ai lu tout le livre en une soirée.
-e: L'ordre : all the book, ou the whole book.
+e: L'ordre : all of the book, ou the whole book.
 3 [Every room] has a window. / Every rooms:a / All room:d = Chaque pièce a une fenêtre.
 1 The bus comes [every ten minutes]. / all the ten minutes:c / all ten minutes:c = Le bus passe toutes les dix minutes.
 2 We stayed there [the whole summer]. / whole the summer:e / the summer whole:e = Nous sommes restés là-bas tout l'été.

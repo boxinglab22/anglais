@@ -148,12 +148,12 @@ q: 0 nora How many keys do you have?
 q: 1 max Where are the boxes?
 
 @ba6
-k: un verbe a toujours un sujet : I work, it rains
+k: on dit le sujet : I work, it rains, sauf pour un ordre : Sit down!
 F: I work=je travaille ; you work=tu travailles ; it rains=il pleut
 r: « Pleut beaucoup ici. » > rain house
 r: *It* rains a lot here. > Pas de verbe sans sujet : it, même si « il » ne désigne personne. > rain house |w *It|rains|a lot
 r: *I work* here. > Le présent, c'est la forme de base, sans rien ajouter. > sam desk |w *I|work|here
-a: Il manque le sujet : en anglais, un verbe n'est jamais seul.
+a: Il manque le sujet. Sans sujet, un verbe donne un ordre : Work!
 b: Pas de be devant un verbe ordinaire au présent simple : I work, pas I am work.
 c: On dit le sujet une seule fois.
 d: Avec I, you, we, they, le verbe reste à la forme de base.
@@ -183,7 +183,7 @@ r: « Je ne suis pas », « je ne fume pas ». > sam.stop
 r: I *am not* tired. > Avec be, on ajoute not juste après. > sam.grin |w I|*am not|tired
 r: I *don't* like tea. > Avec un autre verbe, il faut don't. > max.stop tea |w I|*don't|like tea
 r: She *doesn't* like tea. > He, she, it : doesn't. Le verbe perd son -s. > nora.stop tea |w She|*doesn't|like tea
-a: Avec be, pas de don't : on ajoute not après am, are ou is.
+a: Avec be, on ajoute not après am, are ou is, sans don't. Seul un ordre dit don't be : Don't be late.
 b: Avec un verbe ordinaire, not ne suffit pas : don't ou doesn't.
 c: Avec he, she, it : doesn't.
 d: Après doesn't, le verbe reste à la forme de base.

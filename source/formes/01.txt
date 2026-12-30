@@ -3,11 +3,11 @@
 @fo1
 T: Un verbe, trois formes
 P: En anglais, on choisit une forme parmi trois
-k: la 1re pour le présent, la 2e pour hier, la 3e après have
+k: la 1re pour le présent, la 2e pour hier, la 3e après have ou be
 F: go=1re forme ; went=2e forme ; gone=3e forme
 r: I *go* every day. > Première forme : ce que je fais d'habitude. > nora.walk bus |tl .1,.3,.5=go,.7,.9
 r: I *went* yesterday. > Deuxième forme : c'était hier, c'est fini. > nora.walk bus cal(HIER) |tl .2=went,x5,n.8
-r: I have *gone* there twice. > Troisième forme : elle suit have. > nora.point map |tl .2,.4=gone,~2-7,n.7
+r: I have *gone* there twice. > Troisième forme : elle suit have. On la trouve aussi après be : it is gone, it was sold. > nora.point map |tl .2,.4=gone,~2-7,n.7
 r: Work, *worked*, *worked*. > Les verbes réguliers sont simples : on ajoute -ed, et la 2e et la 3e sont pareilles. > sam desk |w work|*work-ed|*work-ed
 1 I [take] the bus every morning. / takes:s / taking:i = Je prends le bus tous les matins. # every morning @ sam bus sun
 2 I [took] the bus yesterday. = J'ai pris le bus hier. # yesterday @ sam bus cal(HIER)
@@ -53,12 +53,12 @@ r: Work, *worked*, *worked*. > Les verbes réguliers sont simples : on ajoute -e
 @fo2
 T: La forme de base
 P: Celle du dictionnaire, sans rien ajouter
-k: au présent, et après will, can, must, should ou to
+k: au présent, et après will, can, must, should ou want to
 F: I work=présent ; I will work=après will ; I want to work=après to
 r: I *drive*, you *drive*, they *drive*. > La forme de base sert au présent, pour ce qui est vrai ou habituel. > ravi.key car |tl .1,.3,.5=drive,.7,.9
 r: She *drives*. > Seule surprise : avec he, she ou it, on ajoute un -s. > nora.key car |w she|*drive-s
 r: I will *call*. You must *pay*. > Après will, can, must et should, rien ne change : ni -s, ni -ed, ni to. > sam.phone money |tl n.3,.7=will call
-r: I want to *sell*. > Après to aussi : la forme de base. > webb.point house sign(FOR_SALE) |w want|to|*sell
+r: I want to *sell*. > Après want to, need to, have to aussi : la forme de base. > webb.point house sign(FOR_SALE) |w want|to|*sell
 1 I will [call] you tonight. / called:p / to call:o = Je t'appellerai ce soir. # will @ sam.phone nora moon
 1 She can [speak] four languages. = Elle sait parler quatre langues. # can @ nora"Hola!" flag
 1 You must [wear] a helmet on site. = Tu dois porter un casque sur le chantier. # must @ ravi.stop sam wall(built)
@@ -153,13 +153,13 @@ r: « J'ai vendu ma voiture hier. » > Piège : le français dit « j'ai », l'a
 @fo4
 T: Les mots qui annoncent le passé terminé
 P: Yesterday, last, ago, in 2015
-k: yesterday, last week, in 2015, two days ago : la 2e forme est obligatoire
+k: yesterday, last week, in 2015, two days ago : le passé terminé, sans have
 F: yesterday=hier ; last week=la semaine dernière ; in 2015=en 2015 ; two days ago=il y a deux jours
-r: *Yesterday*, *last week* > Ces mots disent quand, et ce moment est fini. Ils appellent toujours la 2e forme. > cal(HIER) cal(LAST_WEEK) |tl .2=last week,.6=yesterday,n.9
+r: *Yesterday*, *last week* > Ces mots disent quand, et ce moment est fini. Avec eux, pas de have : on prend le passé terminé. > cal(HIER) cal(LAST_WEEK) |tl .2=last week,.6=yesterday,n.9
 r: We bought it *in 2015*. > In devant un mois ou une année, on devant un jour. > webb.key building cal(2015) |w in 2015|in May|on Monday
 r: He left two days *ago*. > « Il y a » se dit ago, et ago vient après la durée. > ~sam.case door cal(-2_DAYS) |w two days|*ago
 r: *Last* week, sans the. > « La semaine dernière » : last week. Ni the, ni in. > nora.stop cal(LAST_WEEK) |w xthe last week|*last week
-last: On dit last week, last year, last night, sans rien devant.
+last: « La semaine dernière » : last week, sans rien devant. The last week veut dire « les sept derniers jours ».
 ago: « Il y a », pour dire quand, c'est ago, placé après la durée.
 in: In va devant une année ou un mois. On va devant un jour. At va devant une heure.
 quand: Ce mot ne parle pas d'un moment passé.
@@ -171,7 +171,7 @@ quand: Ce mot ne parle pas d'un moment passé.
 0 I spoke to the owner [last week]. / the last week:last / in last week:last = J'ai parlé à la propriétaire la semaine dernière. # Comment dit-on « la semaine dernière » ? ~ spoke @ sam webb cal(LAST_WEEK)
 2 Someone [stole] my bike last night. = Quelqu'un a volé mon vélo hier soir. # last night @ thief.run bike moon
 0 The fight took place [on] Saturday. / in:in / at:in = Le combat a eu lieu samedi. # Le petit mot qui va devant un jour ~ Saturday @ max.gloves ring cal(SAT)
-2 I [quit] my job three weeks ago. / quitted:d / have quit:h = J'ai démissionné il y a trois semaines. # three weeks ago @ sam.box building cal(-3_WEEKS)
+2 I [quit] my job three weeks ago. / quitting:i / have quit:h = J'ai démissionné il y a trois semaines. # three weeks ago @ sam.box building cal(-3_WEEKS)
 0 He called me [yesterday]. / tomorrow:quand / next week:quand = Il m'a appelé hier. # Le mot qui annonce un passé terminé ~ called @ sam.phone cal(HIER)
 2 She [wore] a red coat at the hearing yesterday. = Elle portait un manteau rouge à l'audience hier. # yesterday @ coat nora court
 0 The bank closed [at] five o'clock yesterday. / in:in / on:in = La banque a fermé à cinq heures hier. # Le petit mot qui va devant une heure ~ five o'clock @ bank clock(5:00)

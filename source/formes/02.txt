@@ -7,7 +7,7 @@ F: didn't=passé + non ; go, see, call=forme de base
 r: I *went*. I *didn't go*. > Pour dire non au passé : didn't, puis la forme de base. > sam.stop bus cal(HIER) |w didn't|*go
 r: She *didn't buy* it. > Didn't porte le passé. Le verbe n'a plus besoin de le montrer. > nora.stop coat |w didn't = passé|*buy = forme de base
 r: They *didn't call*. > Même règle avec un verbe régulier : pas de -ed après didn't. > !phone sam.flat |w didn't|*call|xcalled
-r: He *wasn't* late. > Une seule exception : be. On dit wasn't et weren't, sans did. > ravi clock(9:00) ok |w was|*n't
+r: He *wasn't* late. > Be se passe de did : wasn't, weren't. Can aussi : couldn't. > ravi clock(9:00) ok |w was|*n't
 be: Avec be, la négation au passé se fait sans did : wasn't, weren't.
 non: Au passé, « ne… pas » se dit didn't. Not tout seul, ou don't, ne va pas.
 1 We didn't [see] anyone. = Nous n'avons vu personne. # didn't @ sam.think nora.think city
@@ -116,13 +116,13 @@ F: have, has=l'outil ; gone, bought, seen=3e forme
 r: I *have lost* my keys. > Je les ai perdues, et je suis encore dehors. Have, puis la 3e forme. > sam.worry^~key door(12) |tl .2=lost,~2-7,n.7
 r: She *has written* it. > Avec he, she ou it : has. > nora.grin paper |w has|*written
 r: They've *arrived*. > Verbe régulier : la 3e forme est en -ed, comme la 2e. > ravi.wave nora.case door |w have|*arriv-ed
-r: I have *went*? Non : I have *gone*. > Après have, jamais la 2e forme. > nora.stop sam |w have|xwent|*gone
+r: I have *went*? Non : I have *gone*. > Après have, la 3e forme, pas la 2e. He is gone existe aussi : il n'est plus là. > nora.stop sam |w have|xwent|*gone
 aux: Avec he, she ou it : has. Avec I, you, we, they : have.
 3 We have [missed] the train. / miss:b / missing:i = Nous avons raté le train. # have @ sam.sad ~train
 3 She has [broken] her phone again. = Elle a encore cassé son téléphone. # has @ nora.sad phone
 3 They have [begun] the works. = Ils ont commencé les travaux. # have @ ravi.hammer wall(built)
 0 My brother [has] found a job. / have:aux / is:aux2 = Mon frère a trouvé un travail. # Have ou has ? ~ My brother @ ravi.grin building
-aux2: On fait un bilan : l'outil est have ou has, pas be.
+aux2: On raconte ce qui est arrivé : l'outil est have ou has. Be décrirait un état.
 3 I have [finished] my book. / finish:b / finishing:i = J'ai fini mon livre. # have @ sam.grin book
 3 Someone has [eaten] my sandwich. = Quelqu'un a mangé mon sandwich. # has @ sam.mad ~pizza
 3 The rain has [stopped]. / stop:b / stopping:i = La pluie s'est arrêtée. # has @ sun house nora

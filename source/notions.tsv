@@ -58,12 +58,12 @@ A2	ve2	Make ou do	« Faire » coupé en deux
 A2	nb1	Two hundred, 1,000 et 1.5	Virgule et point inversés, hundred sans -s
 A2	nb2	La date et l'heure	Half past, on 3 May, at noon
 A2	li1	Because ou because of	« À cause de » + nom, « parce que » + phrase
-B1	pp8	I had left : le passé du passé	« J'étais parti » : had, jamais was
+B1	pp8	I had left : le passé du passé	« J'étais déjà parti » : had left, pas was left
 B1	pp9	Been ou gone	Il y est allé, ou il y est encore ?
 B1	pp10	Get used to	« S'habituer à » : to + -ing
 B1	fs2	I have known her for years	« Je la connais depuis » : pas I know
 B1	fs3	I have been learning	« J'apprends depuis » : l'action dure encore
-B1	pn9	I know, I want : jamais en -ing	Les verbes d'état refusent la forme en -ing
+B1	pn9	I know, I want : pas de -ing	Les verbes d'état refusent la forme en -ing
 B1	fu4	About to	« Être sur le point de »
 B1	fu5	The train leaves at eight	Les horaires restent au présent simple
 B1	if2	Si j'étais vous	If I were, puis would
@@ -215,7 +215,7 @@ Bases	ba2	I, you, he, she, it, we, they	« Il » pour un objet devient it, et «
 Bases	ba3	I am, you are, he is	Le verbe être change avec la personne
 Bases	ba4	A ou an, puis the	« Un » devant un son voyelle : an hour, mais a university
 Bases	ba5	Two keys : le pluriel	Le -s s'entend en anglais, et the ne change pas
-Bases	ba6	I work, you work : dire ce qu'on fait	Un verbe a toujours un sujet : it rains, pas seulement rains
+Bases	ba6	I work, you work : dire ce qu'on fait	On dit le sujet : it rains, pas seulement rains
 Bases	ba7	I'm not, I don't	« Ne… pas » : not après be, don't devant les autres verbes
 Bases	ba8	Are you ready? Is she here?	Avec be, on échange simplement les deux premiers mots
 Bases	ba9	My, your, our, their	« Son, sa, ses » dépend de la personne qui possède

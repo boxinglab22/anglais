@@ -202,7 +202,7 @@ q: 2 max Can we keep him?
 @if11
 k: if you will, if you would : une demande polie, pas une condition
 F: if you would wait=si vous voulez bien patienter ; if he won't listen=s'il refuse d'écouter ; if only you would=si seulement tu voulais
-r: D'habitude : jamais will après if. > !paper
+r: D'habitude, pas de will après if. > !paper
 r: *If you would* follow me… > Ici, would veut dire « vouloir bien » : c'est une invitation. > webb.wave sam |w *If you would|follow me
 r: *If he won't* listen, leave. > Won't = il refuse. > sam.mad nora |w *If he won't|listen
 a: Demande polie : if you would, ou if you will, « si vous voulez bien ».

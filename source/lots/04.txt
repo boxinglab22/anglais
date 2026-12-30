@@ -4,7 +4,7 @@ F: had + participe=arrivé en premier ; prétérit=arrivé ensuite
 r: Deux évènements passés. Lequel est arrivé en premier ? > sam.run train |tl .2,.4,n.8
 r: The train *had left*… > Le plus ancien : had + participe. > ~train station |tl .2=had left,.4,n.8
 r: …when I *arrived*. > Le suivant : prétérit. > sam.run.sad station |tl .2=had left,.4=arrived,n.8
-r: « J'étais parti » : had left, jamais was left. > sam.case |w xwas left|*had left
+r: « J'étais déjà parti » : had left. I was gone existe aussi : je n'étais plus là. > sam.case |w xwas left|*had left
 a: Cette action s'est passée avant l'autre : had + participe, {a}.
 b: « J'étais parti » se dit avec had, pas avec was : {a}.
 c: Après had, le participe passé : {a}.
@@ -34,7 +34,7 @@ k: been to = allé et revenu ; gone to = parti, encore là-bas
 F: he's been to Rome=il en est revenu ; he's gone to Rome=il y est encore
 r: He's *gone* to Rome. > Parti, pas encore rentré : gone. > ~sam desk plane |w *gone|= là-bas
 r: He's *been* to Rome. > Allé et revenu : been. > sam.grin map |w *been|= revenu
-r: *Have you* ever *been* to Rome? > Pour l'expérience, toujours been. > nora"?" sam map |w have you|*been to
+r: *Have you* ever *been* to Rome? > Pour une expérience : been. Et he is gone, avec be : il n'est plus là. > nora"?" sam map |w have you|*been to
 a: La personne est encore là-bas : gone.
 b: La personne y est allée et en est revenue : been.
 c: C'est une expérience de vie : been to.
@@ -133,7 +133,7 @@ q: 8 nora Oh, hello! I've just seen your messages.
 q: 9 webb What's wrong with your neighbour's dog?
 
 @pn9
-k: know, want, like, believe, need, understand : jamais en -ing
+k: know, want, like, believe, need, understand : presque jamais en -ing
 F: I know=état, pas de -ing ; I'm working=action, -ing possible
 r: I*'m working*. > Une action peut être en cours : -ing. > nora.phone desk |tl -5-8,n.6
 r: I *know*. I *want*. > Un état ne « se déroule » pas : pas de -ing. > nora.think |w *I know|xI'm knowing
@@ -226,7 +226,7 @@ q: 6 nora We've just missed this one.
 k: if + prétérit, puis would : on imagine
 F: if I had=si j'avais ; I would buy=j'achèterais
 r: « Si j'avais plus de temps… » > sam.think^clock(1:00) |w if|irréel
-r: *If* I *had* more time… > Après if, le prétérit. Jamais would. > sam.think^clock(1:00) |w *if|I|*had|xwould have
+r: *If* I *had* more time… > Après if, le prétérit. Would va dans l'autre moitié. > sam.think^clock(1:00) |w *if|I|*had|xwould have
 r: …I *would* train more. > Would va de l'autre côté. > max.gloves^bag |w I|*would|train
 r: *If* I *were* you… > Avec be : were, à toutes les personnes. > nora.think sam |w if I|*were|you
 willif: Juste après if, pas de would ni de will : prétérit, {a}.

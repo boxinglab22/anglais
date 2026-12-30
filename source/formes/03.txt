@@ -6,7 +6,7 @@ F: I lost it yesterday=je dis quand ; I have lost it=le résultat compte
 r: I *broke* my arm *in May*. > Je dis quand : le passé terminé, la 2e forme toute seule. > max.sad cal(MAY) |tl .2=in May,x5,n.8
 r: I *have broken* my arm. > Je ne dis pas quand. Ce qui compte, c'est que je ne peux pas boxer aujourd'hui. > max.sad.cast cal(TODAY) |tl .2,~2-7,n.7
 r: « J'ai cassé » > Piège : le même passé composé a deux traductions. Demande-toi : est-ce que je dis quand ? > max.think |w quand = I broke|= pas quand|I have broken
-r: I *have eaten* today. I *ate* at noon. > Today n'est pas fini : have. At noon est fini : 2e forme. > sam pizza clock(12:00) |w today|have eaten|= at noon|*ate
+r: I *have eaten* today. I *ate* at noon. > Today n'est pas fini : have va bien. At noon est fini : 2e forme. > sam pizza clock(12:00) |w today|have eaten|= at noon|*ate
 quand: Le moment est dit et il est fini : le passé terminé, sans have.
 bilan: On ne dit pas quand, et le résultat compte maintenant : have ou has + 3e forme.
 forme: Après have ou has, il faut la 3e forme.
@@ -120,11 +120,11 @@ r: They *were working* at eight. > À un moment précis, l'action n'était pas f
 r: « Je dormais quand il a appelé. » > L'imparfait du décor devient was + -ing. Le passé composé devient la 2e forme. > sam.sleep phone |w je dormais = was sleeping|*il a appelé = he called
 decor: L'action était en cours : was ou were + -ing.
 event: Cet évènement arrive d'un coup : le passé terminé, la 2e forme.
-be: La forme en -ing a besoin de was ou were juste avant.
+be: Ici, la forme en -ing demande was ou were juste avant.
 accord: Was va avec I, he, she, it. Were va avec you, we, they.
 0 I [was sleeping] when the phone rang. / sleeping:be / were sleeping:accord = Je dormais quand le téléphone a sonné. # L'action en cours ~ when the phone rang @ sam.wow bed phone
 0 We were eating when the lights [went] out. / were going:event / gone:trois = Nous mangions quand les lumières se sont éteintes. # L'évènement qui coupe ~ when @ sam nora !lamp
-trois: La 3e forme a besoin de have ou had juste avant.
+trois: La 3e forme ne raconte pas une action toute seule : il faut have, had ou be juste avant.
 0 They [were waiting] outside when I arrived. / was waiting:accord / waiting:be = Ils attendaient dehors quand je suis arrivé. # L'action en cours ~ when I arrived @ ravi webb door
 0 She [was driving] home when it started to snow. / driving:be / were driving:accord = Elle rentrait en voiture quand il s'est mis à neiger. # L'action en cours ~ when it started @ nora car snow
 0 I was reading when someone [knocked] at the door. / was knocking:event / knock:base = Je lisais quand quelqu'un a frappé à la porte. # L'évènement qui coupe ~ when @ sam.book door
@@ -175,10 +175,10 @@ k: had + 3e forme : c'était arrivé avant une autre action passée
 F: had left=la première chose ; I arrived=la deuxième, 2e forme
 r: The bus *left*. Then I *arrived*. > Deux actions passées, dans l'ordre. > sam.run bus |tl .2=left,.5=arrived,n.8
 r: When I arrived, the bus *had left*. > La première action, celle d'avant, prend had + 3e forme. > sam.sad ~bus |tl .2=had left,.5=arrived,n.8
-r: « Il était parti » : he *had* left. > Piège : le français dit « était ». L'anglais dit toujours had, jamais was. > nora.stop ~ravi door |w xhe was left|*he had left
+r: « Il était parti » : he *had* left. > Piège : pour dire qu'il est parti avant, l'anglais dit had left. He was gone existe, mais décrit l'état : il n'était plus là. > nora.stop ~ravi door |w xhe was left|*he had left
 r: Had ne change jamais. > I had, she had, they had : la même forme pour tout le monde. > sam nora ravi |w I, she, they|*had
 had: L'action s'est passée avant l'autre : had + 3e forme.
-was: Le français dit « était parti », l'anglais dit had left.
+was: L'action d'avant se dit avec had, pas avec was.
 forme: Après had, il faut la 3e forme.
 bil: Have parle de maintenant. Ici, tout est passé : had.
 event: Cette action arrive en second : la 2e forme suffit.

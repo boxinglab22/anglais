@@ -296,7 +296,7 @@ q: 2 sam Which of these two do you prefer?
 k: twice as… as ; three times as… as ; half the price
 F: twice as big as=deux fois plus grand que ; half the price=moitié moins cher ; by half=de moitié
 r: Deux fois plus grand > house- house+ |b 4,8
-r: *Twice as big as* > Twice + as… as, jamais « two times more ». > house- house+ |w *twice|*as|big|*as
+r: *Twice as big as* > Twice + as… as, plutôt que « two times more ». > house- house+ |w *twice|*as|big|*as
 r: *Half the price* > La moitié : half, sans of ni a devant. > house house- |b 8,4
 a: Multiplier : twice ou three times + as… as, {a}.
 b: La moitié : half + the ou as… as, {a}.

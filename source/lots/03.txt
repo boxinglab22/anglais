@@ -478,7 +478,7 @@ d: Un seul to suffit : have to do.
 2 Have you [done] your homework? / made:b / did:e = As-tu fait tes devoirs ?
 e: Après have, le participe : done.
 3 I [did] some exercise this morning. / made:b / done:g = J'ai fait de l'exercice ce matin.
-g: Done ne va pas sans have. Au prétérit : did.
+g: Done suit have ou be : it's done. Pour raconter le passé, tout seul : did.
 1 We need to [make] a decision. / do:a / give:c = Nous devons prendre une décision.
 2 She [does] business with Japan. / makes:b / do:h = Elle fait des affaires avec le Japon.
 h: Avec she : does.
@@ -514,7 +514,7 @@ d: Il faut and entre les centaines et le reste, en anglais britannique.
 e: Pour un nombre, on dit point. Dot, c'est pour une adresse web.
 3 [Thousands of] documents were lost. / Thousand of:b / Thousands:b = Des milliers de documents ont été perdus.
 2 About | [a hundred] | people | signed. / hundred:g / one hundreds:a = Une centaine de personnes ont signé.
-g: Hundred ne reste jamais seul : a hundred ou one hundred.
+g: « Cent » se dit a hundred ou one hundred.
 1 They paid [two million] pounds for it. / two millions:a / two millions of:a = Ils l'ont payé deux millions de livres.
 3 The flat measures [ninety] square metres. / four twenty ten:h / nineteen ten:h = L'appartement mesure quatre-vingt-dix mètres carrés.
 h: Quatre-vingt-dix : ninety.

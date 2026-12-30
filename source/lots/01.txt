@@ -163,7 +163,7 @@ k: « il y a deux ans » = two years ago, avec le prétérit
 F: two years ago=il y a deux ans ; there are=il y a, il existe
 r: *There is* a house. > « Il y a » : la maison existe. > house tree sam
 r: I moved *two years ago*. > « Il y a deux ans » : ago, après la durée. > sam.box house cal(-2_ANS) |tl .3=two years ago,n.8
-r: On compte à partir de maintenant, vers l'arrière. Avec ago, toujours le prétérit. > sam house |tl .3,x5,n.8 
+r: On compte à partir de maintenant, vers l'arrière. Ago va avec un temps du passé, pas avec have. > sam house |tl .3,x5,n.8 
 a: « Il y a » + durée se dit durée + ago, en dernier.
 b: For donne une durée. Ici, on date un moment : ago.
 c: Since demande le point de départ. Ici, on date un moment : ago.
@@ -217,7 +217,7 @@ k: froid, faim, soif, peur, raison, âge : be, pas have
 F: I am cold=j'ai froid ; I am thirty=j'ai trente ans
 r: *I'm* cold. > « J'ai froid » : l'anglais est froid, il ne l'a pas. > sam.worry snow |w *I am|cold
 r: She *is* seventy. > L'âge aussi : she is, sans have. > webb cake(70) |w she|*is|seventy
-r: Hungry, thirsty, right, wrong, afraid, sleepy, lucky : toujours be. > max.sad^pizza
+r: Hungry, thirsty, right, wrong, afraid, sleepy, lucky : be, pas have. > max.sad^pizza
 a: En anglais, on est froid, affamé ou trentenaire : be, pas have.
 b: Il faut un verbe : am, is ou are. Donc {a}.
 c: Après be, l'adjectif : {a}, pas le nom.
@@ -277,7 +277,7 @@ F: do you work?=question ; he doesn't work=négation
 r: You work here. > Une affirmation. Et la question ? > sam nora |w you|work|here
 r: *Do* you *work* here? > Il faut do devant le sujet. > sam"?" nora |w *do|you|work|here
 r: *Does* he *work* here? > Avec he : does prend le -s, le verbe le perd. > sam"?" ravi |w *does|he|work
-a: Au présent simple, la question a besoin de do ou does devant le sujet.
+a: Avec un verbe ordinaire, la question au présent simple met do ou does devant le sujet.
 b: Do ou does porte déjà la marque : le verbe reste nu, {a}.
 c: Avec he, she, it : does ou doesn't.
 d: La négation passe par don't ou doesn't, avant le verbe.
@@ -396,7 +396,7 @@ q: 4 nora Hello, Sam! You look worried.
 k: always, often, never : avant le verbe, mais après be
 F: I always go=avant le verbe ; I am always late=après be
 r: I *always* walk. > « Je marche toujours » : always passe devant le verbe. > sam.walk |w I|*always|walk
-r: He is *always* late. > Seule exception : après be. > sam.run.worry clock(9:15) |w he is|*always|late
+r: He is *always* late. > Mais après be. > sam.run.worry clock(9:15) |w he is|*always|late
 r: I have *never* lost. > Avec un auxiliaire : juste après lui. > max.gloves trophy |w have|*never|lost
 a: L'adverbe de fréquence se place avant le verbe : {a}.
 b: Avec be, l'adverbe passe après : {a}.
@@ -545,7 +545,7 @@ q: 0 sam Any news about the sale?
 k: if + présent, puis will
 F: if + présent=la condition ; will=la conséquence
 r: S'il pleut demain… > max^rain cal(DEMAIN) |tl n.3,.6
-r: *If* it *rains*… > Après if : le présent, jamais will. > max^rain |w *if|it|rains
+r: *If* it *rains*… > Après if, pour une condition : le présent, pas will. > max^rain |w *if|it|rains
 r: …we*'ll* cancel. > Will va de l'autre côté. > max.sad sign(CANCELLED) |w if it rains|we *will|cancel
 willif: Juste après if, pas de will ni de would : le présent, {a}.
 cran: L'avenir est encore possible : présent d'un côté, will de l'autre. Donc {a}.

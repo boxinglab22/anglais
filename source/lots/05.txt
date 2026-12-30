@@ -2,7 +2,7 @@
 k: too tired to fight, old enough to drive
 F: too + adjectif + to=trop… pour ; adjectif + enough + to=assez… pour
 r: « Trop fatigué *pour* combattre » > En français : trop… pour. > max.sleep ring
-r: *Too* tired *to* fight. > En anglais : too… to, jamais for. > max.sleep ring |w *too|tired|*to|fight
+r: *Too* tired *to* fight. > En anglais, devant un verbe : too… to, pas for. > max.sleep ring |w *too|tired|*to|fight
 r: Old *enough to* drive. > Et enough passe derrière l'adjectif. > kid car |w old|*enough|*to|drive
 a: « Pour » + verbe, ici, se dit to : {a}.
 b: Enough se place après l'adjectif, mais avant le nom : {a}.
@@ -239,7 +239,7 @@ r: Where *does he live*? > Question directe : does passe devant. > nora"?" house
 r: Do you know where *he lives*? > Dans une autre question : ordre normal, sans does. > nora"?" sam^house |w do you know|where|*he lives
 r: I don't know if he*'s* here. > Sans mot interrogatif : if. > nora.think door(1) |w I don't know|*if|he's here
 inv: La question est déjà dans une phrase : ordre normal, sans do ni inversion, {a}.
-aux: Une question directe a besoin de do ou does : {a}.
+aux: Avec un verbe ordinaire, la question directe demande do ou does : {a}.
 ordre: Dans une question directe, do ou does passe devant le sujet : {a}.
 1: nora"?" sam^house
 2: sam"?" clock(7:00)

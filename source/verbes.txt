@@ -2,15 +2,15 @@
 # forme de base | 2e forme | 3e forme | traduction | variante ou piège (facultatif)
 be|was, were|been|être|Was avec I, he, she, it. Were avec you, we, they.
 have|had|had|avoir
-do|did|done|faire|Did tout seul est la 2e forme. Done a besoin de have.
+do|did|done|faire|Did tout seul est la 2e forme. Done suit have ou be : I have done it, it's done.
 say|said|said|dire|Said se prononce comme « sèd ».
-go|went|gone|aller|Went ne ressemble pas à go. Gone a besoin de have.
+go|went|gone|aller|Went ne ressemble pas à go. Gone suit have ou be : he has gone (il est parti), he is gone (il n'est plus là).
 get|got|got|obtenir, devenir|En anglais américain, la 3e forme est souvent gotten.
 make|made|made|fabriquer, faire
 know|knew|known|savoir, connaître
 think|thought|thought|penser
 take|took|taken|prendre
-see|saw|seen|voir|Saw tout seul, seen avec have.
+see|saw|seen|voir|Saw s'emploie tout seul. Seen suit have ou be : I have seen it, he was seen.
 come|came|come|venir|La 3e forme est la même que la forme de base.
 give|gave|given|donner
 find|found|found|trouver
@@ -80,7 +80,7 @@ ride|rode|ridden|monter à cheval, faire du vélo
 shoot|shot|shot|tirer, filmer
 stick|stuck|stuck|coller, coincer
 strike|struck|struck|frapper, faire grève
-hang|hung|hung|accrocher, pendre|Hanged s'emploie seulement pour une exécution.
+hang|hung|hung|accrocher, pendre|Hanged s'emploie surtout pour une exécution.
 seek|sought|sought|chercher, demander
 lend|lent|lent|prêter
 beat|beat|beaten|battre|La 2e forme est la même que la forme de base.
@@ -156,7 +156,7 @@ withdraw|withdrew|withdrawn|retirer
 withstand|withstood|withstood|résister à
 wring|wrung|wrung|essorer, tordre
 arise|arose|arisen|survenir
-bear|bore|borne|supporter|Born, sans e, ne sert que pour la naissance : I was born.
+bear|bore|borne|supporter|Born, sans e, sert pour la naissance : I was born.
 bid|bid|bid|enchérir, faire une offre
 overhear|overheard|overheard|entendre par hasard
 misunderstand|misunderstood|misunderstood|mal comprendre
