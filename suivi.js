@@ -48,6 +48,7 @@ const PAGES = {
   <h3>Tests</h3><p>${S.t0 ? `Test de départ, le ${dateC(S.t0[0])} : ${S.t0[1]} sur ${S.t0[2]}.` : S.t === undefined ? 'Test de départ en cours, dans le fil.' : `Test de départ : ${reussis()} bonnes réponses sur ${Object.keys(S.g).length}.`} </p>${(S.hb || []).length ? `<p>Tests de la semaine, ${HEB} phrases jamais vues : ${S.hb.slice(-6).map(z => `${dateC(z[0])}, ${z[1]} sur ${z[2]} (${pct(z[1], z[2])} %)`).join(' ; ')}.</p>` : ''}${S.t === undefined ? '' : S.hc ? '<p>Test de la semaine en cours, dans le fil.</p>' : hebdoDu() ? '<button class="tout" data-heb>Faire le test de la semaine</button>' : `<p>Prochain test de la semaine le ${dateC(hebdoLe())} : ${HEB} phrases jamais vues.</p>`}${(S.def || []).length ? `<p>Dernier défi rapide : ${S.def[S.def.length - 1][1]} sur 10 en ${S.def[S.def.length - 1][2]} s.</p>` : ''}`; },
   regl: () => `<button class="lien" data-mode><b>Mode d’emploi</b><span>Tout comprendre</span></button>
   <h3>Son</h3>${sonB()}
+  <h3>Mon personnage</h3><button class="perso" data-perso><span>${faceB(sexe(), etape())}</span><b>${titreB(etape())}</b><i>Changer</i></button>
   <h3>Objectif par jour</h3>${choixObj()}<p class="aide">L’objectif du mois se règle dans l’onglet Mois.</p>
   <h3>Vocabulaire</h3><div class="regl"><span>Mots nouveaux par jour</span><div><button data-mm="-1" aria-label="Moins">−</button><b>${S.o.mots}</b><button data-mm="1" aria-label="Plus">+</button></div></div>${(k => k ? `<p class="aide">À ce rythme, tous les mots seront ouverts dans ${pl(Math.ceil(k / S.o.mots), 'jour')}.</p>` : '')(VO.filter(m => !S.w[m.id]).length)}
   <h3>Prénom</h3><div class="regl"><input id="prenom2" aria-label="Prénom" maxlength="20" value="${esc(S.nom || '')}" placeholder="Ton prénom"><button class="tout" data-nom>Enregistrer</button></div>
@@ -60,7 +61,7 @@ REND.suivi = () => { const el = document.activeElement; if (el && el.id === 'chm
   V.suivi.scrollTop = h; const c = $('#chm'), i = $('#imp'); if (c) c.oninput = z => { chm = z.target.value; $('.lms', V.suivi).innerHTML = listeM(); }; if (i) i.onchange = restaure; brancheObj(V.suivi, () => { mot(dernDit, 3500); REND.suivi(); }); };
 V.suivi.onclick = v => { const b = v.target.closest('button'); if (!b) return; const q = b.dataset;
   if (q.volet) { volet = q.volet; moisVu = null; jourTouche = ''; propose = null; V.suivi.scrollTop = 0; REND.suivi(); }
-  else if ('rond' in q) ouvreJour(); else if ('mode' in q) ouvreMode(); else if (q.gant) ouvreF(feuilleGants(S.gants[+q.gant])); else if ('son' in q) { bouleSon(); REND.suivi(); }
+  else if ('rond' in q) ouvreJour(); else if ('mode' in q) ouvreMode(); else if ('perso' in q) choisitPers(REND.suivi); else if (q.gant) ouvreF(feuilleGants(S.gants[+q.gant])); else if ('son' in q) { bouleSon(); REND.suivi(); }
   else if (q.m) { moisVu = moisPlus(moisVu || moisDe(jour()), +q.m); jourTouche = ''; REND.suivi(); } else if (q.j) { jourTouche = q.j; REND.suivi(); }
   else if (q.h) { const m = objMois(); S.o.mois = Math.max(1, Math.min(90, m + +q.h * (m + (q.h > 0 ? 1 : 0) > 30 ? 5 : 1))); const j = parJour(S.o.mois); propose = j !== objectif() ? { jour: j } : null; noteMois(); save(); REND.suivi(); }
   else if ('garde' in q || 'ajuste' in q) { reponsePropose('ajuste' in q); REND.suivi(); }

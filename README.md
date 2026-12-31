@@ -3,7 +3,7 @@
 Un fil de cartes à balayer, pour francophones : https://boxinglab22.github.io/anglais/
 
 - Les formes du verbe (points `fo`), les verbes irréguliers (`vb`), le vocabulaire (`vo`), et 286 notions, des Bases au C1. 160 verbes, 2 337 mots, environ 9 300 phrases.
-- Barre du bas : Fil, Parcours, Verbes, Suivi, et l'aide « Comment choisir ? ».
+- Barre du bas : Fil, Carrière, Verbes, Suivi, et l'aide « Comment choisir ? ».
 - Sans compte. Le prénom et la progression restent dans le navigateur (`localStorage`, clé `gram2`).
 - Hors ligne : l'appli par `sw.js`, les voix par IndexedDB, un thème à la fois.
 
@@ -15,7 +15,9 @@ Un fil de cartes à balayer, pour francophones : https://boxinglab22.github.io/a
 | `choix.js` | le programme : quelle carte vient ensuite, et à quelle dose |
 | `cartes.js`, `exercices.js` | les types de cartes : grammaire, puis verbes et vocabulaire |
 | `termes.js` | les définitions des mots de grammaire et l'aide sous le doigt |
-| `ecrans.js`, `depart.js` | Parcours, Verbes, premier lancement |
+| `ecrans.js`, `depart.js` | les feuilles de détail, Verbes, premier lancement |
+| `carriere.js` | la carte de la carrière, les combats, le choix du personnage |
+| `boxeurs.js` | le boxeur et la boxeuse, les huit salles, les sept ceintures |
 | `jours.js` | le temps : objectif du jour, rond, série, bilan du mois |
 | `gants.js` | les paires de gants, une par semaine de série |
 | `suivi.js` | Suivi : Jour, Mois, Acquis, Réglages, et la feuille du rond |
@@ -40,5 +42,11 @@ Un fil de cartes à balayer, pour francophones : https://boxinglab22.github.io/a
 - `S.jo[jour]` est écrit au moment où l'objectif est atteint, avec l'objectif du moment. Il ne change plus ensuite.
 - Un jour manqué est un repos s'il n'y en a pas eu d'autre dans les six jours d'avant. Deux de suite arrêtent la série.
 - Les jours sont numérotés (`rang`, `deRang`) : un changement d'heure ne décale rien.
+
+## La carrière
+
+- Sept étapes (`ETAPES`) : Bases, A2, B1 en deux parties, B2 en deux parties, C1. `S.car.e` est l'étape en cours, 7 veut dire « programme terminé ».
+- Le combat s'ouvre quand toutes les notions de l'étape sont commencées et que 8 sur 10 sont solides. Il puise d'abord dans une réserve (`x.res`) que le fil ne montre pas.
+- `S.per` vaut `h` ou `f`. Tous les titres passent par `TITRE`.
 
 Dessins, phrases et code originaux. Voix : Kokoro (Apache 2.0), `bf_emma` et `bm_george`. Police : Archivo (OFL).

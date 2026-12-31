@@ -10,7 +10,10 @@ const sorte = n => ({ fo: 'fo', vb: 'vb', vo: 'vo' })[n.ch] || 'an';
 
 // ---- la base, indexée
 const D = {}, I = {}, TH = {};
-N.forEach((n, i) => { D[n.id] = n; n.passee = 0; n.ch = n.id.match(/^[a-z]+/)[0]; n.o = i; n.pal = PAL[i % PAL.length]; (TH[n.ch] = TH[n.ch] || []).push(n); n.x.forEach((x, k) => { x.id = n.id + '-' + k; x.k = k; x.n = n; x.v = full(x, x.a); I[x.id] = x; x.t = x.t || etiquettes(x); }); n.q.forEach((q, k) => { n.x[q[0]].q = [q[1], q[2], 'q' + k]; }); });
+N.forEach((n, i) => { D[n.id] = n; n.passee = 0; n.ch = n.id.match(/^[a-z]+/)[0]; n.o = i; n.pal = PAL[i % PAL.length]; (TH[n.ch] = TH[n.ch] || []).push(n); n.x.forEach((x, k) => { x.id = n.id + '-' + k; x.k = k; x.n = n; x.v = full(x, x.a); I[x.id] = x; x.t = x.t || etiquettes(x); }); n.q.forEach((q, k) => { n.x[q[0]].q = [q[1], q[2], 'q' + k]; });
+  // la réserve des combats : une phrase par notion, trois par point sur les formes, que le fil ne montre pas
+  if (n.lv === 'Formes') n.x.slice(-3).forEach(x => { x.res = 1; }); else if (sorte(n) === 'an') { const x = [...n.x].reverse().find(y => !y.q && n.i[0] !== y.k); if (x) x.res = 1; } });
+const libre = x => !x.res || !!S.i[x.id];
 const de = s => N.filter(n => n.ch === s), AN = N.filter(n => sorte(n) === 'an'), FO = de('fo'), VB = de('vb'), VO = de('vo');
 // du plus simple au plus avancé, un thème différent à chaque fois ; on part du niveau trouvé au test, les mots plus simples viennent après
 const THM = {}; MOTS.forEach(m => { THM[m.i] = m.t; }); const PARNIV = [0, 1, 2, 3].map(l => { const t = {}; VO.filter(m => m.nv === l).forEach(m => { const k = THM[m.id]; (t[k] = t[k] || []).push(m); }); const q = Object.values(t), o = []; for (let i = 0; q.some(z => z[i]); i++) q.forEach(z => z[i] && o.push(z[i])); return o; });

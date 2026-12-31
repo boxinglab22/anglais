@@ -3,7 +3,7 @@ const HEURE = 36e5;
 // ---- la carte « Aujourd'hui » : trois lignes, une fois par ouverture, pas si l'appli a servi dans l'heure
 const ouvertureDue = () => !S.ouv || Date.now() - S.ouv > HEURE;
 const aFaire = () => { const d = dues(Date.now()).length + motsDus(Date.now()).length, w = Math.max(0, quotaMots() - (S.wd[jour()] || []).length), l = [d ? `${pl(d, 'phrase')} à revoir` : '', w ? pl(w, 'mot nouveau', 'mots nouveaux') : ''].filter(Boolean).join(' et '); return atteint() ? `<b>Objectif atteint.</b> Ce que tu fais en plus, c’est du bonus.` : `<b>Encore ${pl(reste(), 'minute')}.</b> ${l ? `Il y a ${l}.` : 'Rien à revoir : place aux nouveautés.'}`; };
-const ouEnSuis = () => { if (S.t === undefined) return '<b>Test de départ.</b> Quelques questions pour trouver ton niveau.'; const p = pointEnCours(), nx = prochaine(), k = [...FO, ...AN].filter(m => etatN(m) === 'acq').length; return `<b>${p ? 'Les formes du verbe' : nx ? 'Niveau ' + nx.lv : 'Tout le programme est ouvert'}.</b> ${k ? `${pl(k, 'notion solide', 'notions solides')} sur ${FO.length + AN.length}.` : 'Aucune notion solide pour l’instant : ça demande quelques jours.'}`; };
+const ouEnSuis = () => { if (S.t === undefined) return '<b>Test de départ.</b> Quelques questions pour trouver ton niveau.'; const e = etape(); if (e >= 7) return `<b>${titreB(7)}.</b> Tout le programme est terminé.`; const c = compteE(e), k = seuil(e) - c.sol; return `<b>${titreB(e)}.</b> ${S.cb ? 'Ton combat est en cours.' : peutCombattre(e) ? 'Ton combat est ouvert.' : S.car.r > jour() ? 'Nouveau combat demain.' : k > 0 ? `Encore ${pl(k, 'notion')} à rendre solide${k > 1 ? 's' : ''} avant le combat.` : `Encore ${pl(c.tot - c.vu, 'notion')} à commencer avant le combat.`}`; };
 const picto = { rond: () => `<svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="23" fill="#fff" stroke="#141414" stroke-width="4"/><path d="M26 12v15l9 6" fill="none" stroke="#141414" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>`, route: () => `<svg viewBox="0 0 52 52"><path d="M12 44C12 28 40 32 40 20S20 16 20 8" fill="none" stroke="#141414" stroke-width="6" stroke-linecap="round"/><circle cx="12" cy="43" r="6" fill="#FFC81F" stroke="#141414" stroke-width="4"/><circle cx="20" cy="9" r="6" fill="#5FE3A1" stroke="#141414" stroke-width="4"/></svg>`, doigt: () => `<svg viewBox="0 0 52 52">${MAIN}</svg>` };
 const MAIN = '<path d="M20 30V9a5 5 0 0 1 10 0v15l11 3q6 2 5 8l-2 9q-1 5-6 5H24q-4 0-6-3L8 32q-3-5 1-7 4-2 7 2Z" fill="#fff" stroke="#141414" stroke-width="4" stroke-linejoin="round"/>';
 const ligneA = (p, h) => `<li>${picto[p]()}<p>${h}</p></li>`;
@@ -20,7 +20,7 @@ document.addEventListener('visibilitychange', () => document.hidden && part()); 
 const VISITE = [
   { c: () => active && $('.ch,.duo,.mots', active) || fil, t: 'Une carte à la fois', h: 'Touche une réponse. Lis pourquoi. Puis balaie vers le haut pour la carte suivante.' },
   { c: '#rond', t: 'Ton temps du jour', h: 'Le rond se remplit quand tu travailles. Le chiffre, ce sont les minutes qui restent. Plein et vert : la journée compte.' },
-  { c: '#barre [data-v=parcours]', t: 'Où tu en es', h: 'Parcours montre toutes les notions, des bases au C1. À côté, Verbes range les 160 verbes irréguliers.' },
+  { c: '#barre [data-v=parcours]', t: 'Ta carrière', h: 'Une route, une notion par point, un combat au bout de chaque étape. À côté, Verbes range les 160 verbes irréguliers.' },
   { c: '#aide', t: 'Une hésitation ?', h: 'Touche ce bouton quand tu ne sais pas quelle forme du verbe choisir. Trois questions, et tu as la réponse.' },
   { c: '#barre [data-v=suivi]', t: 'Tes résultats', h: 'Ta série, ton mois, tes réglages. Le mode d’emploi complet est ici aussi.' }];
 const visite = async () => { const z = $('#visite'); let i = 0; z.hidden = false; const clos = () => { z.hidden = true; z.innerHTML = ''; S.vis = 1; S.pres = 1; S.ouv = Date.now(); save(); removeEventListener('resize', pas); degeler(); };
@@ -33,7 +33,7 @@ const visite = async () => { const z = $('#visite'); let i = 0; z.hidden = false
   if (vueActive !== 'fil') va('fil'); await attends(400); geler(); addEventListener('resize', pas); pas(); };
 
 // ---- la première fois qu'on ouvre un onglet : une phrase
-const ONGLETS = { parcours: 'Parcours, c’est ton chemin : toutes les notions, et celles qui sont solides.', verbes: 'Verbes, c’est la liste des 160 verbes irréguliers : cherche, écoute, entraîne-toi.', suivi: 'Suivi, c’est ton carnet : ta série, ton mois et tes réglages.' };
+const ONGLETS = { parcours: 'Carrière, c’est ta route : chaque point est une notion. Au bout de l’étape, un combat.', verbes: 'Verbes, c’est la liste des 160 verbes irréguliers : cherche, écoute, entraîne-toi.', suivi: 'Suivi, c’est ton carnet : ta série, ton mois et tes réglages.' };
 const bandeau = v => S.ong[v] || !ONGLETS[v] ? '' : `<div class="onglet1"><p>${ONGLETS[v]}</p><button data-vu="${v}">Compris</button></div>`;
 document.addEventListener('click', v => { const b = v.target.closest('[data-vu]'); if (b) { S.ong[b.dataset.vu] = 1; save(); b.parentNode.remove(); } });
 
@@ -45,7 +45,9 @@ const etapesD = l => `<svg viewBox="0 0 330 96" aria-hidden="true">${P('M50 40H2
 const MODE = [
   ['Le but', () => scn_('nora.point max.gloves.grin', 0), ['Tu travailles un peu chaque jour.', 'L’appli choisit la carte suivante et fait revenir ce que tu oublies.', 'Tu n’as rien à préparer.']],
   ['Fil', () => scn_('sam.wave arrow-up', 4), ['C’est là que tu travailles.', 'Une carte, une réponse, une explication. Puis tu balaies vers le haut.', 'Une erreur ? L’idée revient un peu plus loin, avec d’autres phrases.']],
-  ['Parcours', () => scn_('nora.point map', 2), ['Toutes les notions, des bases au C1.', 'Jaune : en cours. Vert avec une coche : solide.', 'Touche une notion pour la revoir ou la commencer.']],
+  ['Carrière', () => `<div class="md">${sceneB(sexe(), 1, { par: 'xMidYMax meet' })}</div>`, ['Une route, sept étapes, des bases au C1. Chaque point est une notion.', 'Cadenas : pas commencée. Jaune : en cours. Vert avec une coche : solide.', 'Touche un point pour voir la notion, la revoir ou la commencer.']],
+  ['Les combats', () => dess(`<svg viewBox="-104 -54 208 100" aria-hidden="true">${ceinture(2)}</svg>`, '#FFE8C2'), ['Le combat s’ouvre quand toutes les notions de l’étape sont commencées et que 8 sur 10 sont solides.', '15 phrases jamais vues. Avec 12 bonnes réponses, tu gagnes la ceinture et tu passes à la suite.', 'Sinon, l’appli te dit quoi revoir et tu réessaies le lendemain.']],
+  ['Champion du monde ?', () => `<div class="md">${sceneB(sexe(), 7, { par: 'xMidYMax meet' })}</div>`, ['Ici, ça veut dire : programme C1 de l’appli terminé.', 'Ce n’est pas un diplôme officiel. Pour un certificat, il faut passer un examen reconnu.']],
   ['Verbes', () => scn_('ravi.book q', 1), ['Les 160 verbes irréguliers, du plus courant au plus rare.', 'Chaque forme a sa couleur : sue, à revoir, confondue avec une autre.']],
   ['Le bouton « ? »', () => scn_('sam.think q', 5), ['Il t’aide à choisir la forme du verbe.', 'Trois questions, une réponse.', 'Il devient jaune quand la carte porte sur un verbe.']],
   ['Suivi', () => scn_('nora.paper cal(7)', 6), ['Tes chiffres, ton calendrier, tes réglages.', 'Rien n’est arrondi pour te flatter.']],

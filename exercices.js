@@ -67,7 +67,7 @@ const gradeMot = (id, ok, seul) => { const t = Date.now(), o = S.w[id]; const d 
 const acquisM = id => (S.wj[id] || []).length >= 3;
 
 // ---- le jugement d'une réponse
-const semblables = x => { const l = shuf([...FO, ...VB].filter(m => apprise(m)).flatMap(m => m.x).filter(y => y !== x && y.o === x.o && y.o && y.vb !== x.vb && !recentes.includes(y.id) && !retours.some(r => r.x === y))), o = []; for (const y of l) if (!o.some(z => (z.vb || z.a) === (y.vb || y.a))) { o.push(y); if (o.length === 2) break; } return o; };
+const semblables = x => { const l = shuf([...FO, ...VB].filter(m => apprise(m)).flatMap(m => m.x).filter(y => libre(y) && y !== x && y.o === x.o && y.o && y.vb !== x.vb && !recentes.includes(y.id) && !retours.some(r => r.x === y))), o = []; for (const y of l) if (!o.some(z => (z.vb || z.a) === (y.vb || y.a))) { o.push(y); if (o.length === 2) break; } return o; };
 const juge = (c, x, ok, w, seul) => { if (c.test) return noteTest(c, x, ok, w); const m = x.n, so = sorte(m), premier = !S.i[x.id];
   compte(ok, premier && !c.declare); if (!premier) S.rv[jour()] = (S.rv[jour()] || 0) + 1; if (!ok && w) mistake(x, w[1]);
   if (x.vb) noteForme(x.vb, x.o, ok, w && w[1]); S.h[m.id] = ((S.h[m.id] || '') + (ok ? 1 : 0)).slice(-20);
