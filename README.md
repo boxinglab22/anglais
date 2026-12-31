@@ -14,6 +14,8 @@ Un fil de cartes à balayer, pour francophones : https://boxinglab22.github.io/a
 | `socle.js` | la base indexée, la progression, les voix |
 | `choix.js` | le programme : quelle carte vient ensuite, et à quelle dose |
 | `cartes.js`, `exercices.js` | les types de cartes : grammaire, puis verbes et vocabulaire |
+| `apprendre.js` | la fiche d'une notion, l'exemple résolu, les questions faciles, le point de départ |
+| `fiches.js` | les fiches, produites par `source/fiches.py` |
 | `termes.js` | les définitions des mots de grammaire et l'aide sous le doigt |
 | `ecrans.js`, `depart.js` | les feuilles de détail, Verbes, premier lancement |
 | `carriere.js` | la carte de la carrière, les combats, le choix du personnage |
@@ -34,9 +36,19 @@ Un fil de cartes à balayer, pour francophones : https://boxinglab22.github.io/a
 1. Notions, des Bases au C1 : `source/lots/` et `source/scenes.txt` (format en tête de `source/lire.py`), puis `python3 source/build.py`.
 2. Verbes et points : `source/verbes/`, `source/formes/`, liste dans `source/verbes.txt`. `python3 source/lire_formes.py quiz` pose les questions sans le corrigé, puis `python3 source/build_formes.py`.
 3. Mots : `source/mots_plus/` (une ligne par mot), `source/mots_phrases/` (trois phrases par mot, liste dans `source/mots.txt`). `python3 source/lire_mots.py` contrôle la forme, `python3 source/build_mots.py` choisit les mauvaises réponses et écrit `mots.js`.
-4. Garder les identifiants et l'ordre des phrases : la progression s'appuie dessus. Ajouter à la suite.
-5. Voix : `source/voix.py` et `source/colle.py` pour les notions, `source/voix_formes.py` pour le reste.
-6. Changer `V` dans `sw.js`, sinon les téléphones gardent l'ancienne version.
+4. Fiches : `source/fiches/` (format en tête de `source/fiches.py`). `python3 source/fiches.py` contrôle tout, dont les 40 mots par écran, puis écrit `fiches.js`. Voix : `KOK=… CLIPS=… python3 source/voix_fiches.py`.
+5. Garder les identifiants et l'ordre des phrases : la progression s'appuie dessus. Ajouter à la suite.
+6. Voix : `source/voix.py` et `source/colle.py` pour les notions, `source/voix_formes.py` pour le reste.
+7. Changer `V` dans `sw.js`, sinon les téléphones gardent l'ancienne version.
+
+## Apprendre avant de répondre
+
+- Aucune question sur une notion avant son explication : sa fiche si elle existe, sinon l'ancienne carte « règle ». Tant que l'explication n'est pas vue, aucune carte n'est posée derrière (`att`).
+- `S.fi[notion]` = [jour, bonnes réponses faciles, erreurs de suite, exemple vu]. `S.fg` = notions en cours : rien d'autre ne passe avant trois bonnes réponses.
+- Deux erreurs de suite sur une notion qui a une fiche : la fiche revient, sans bloquer.
+- `besoin(x)` dit quelle notion il faut avoir vue pour une phrase de verbe (did, had, be, -s).
+- `S.dep` = réponse à « Où en es-tu ? », `S.td` = réponses du test en cours. Le test : `NIVT`, trois questions par niveau, arrêt après trois erreurs de suite.
+- `ORDREB` (`carriere.js`) fixe l'ordre des Bases. `SOCLE` : ce qui passe avant les trois formes du verbe.
 
 ## Le temps et la série
 

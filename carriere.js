@@ -2,7 +2,9 @@
 // S.per = 'h' ou 'f' ; S.car = { e: étape en cours (0 à 7, 7 = programme C1 terminé), b: { étape: { d: jour, par: 'combat' | 'test' | 'acquis' | 'choix', s: score } }, r: jour où l'on peut réessayer, rev: notions à revoir, h: combats faits }
 // S.cb = combat en cours ; S.cv = phrases déjà vues en combat
 const cles = (...l) => new Set(l), T1 = cles('pp', 'fs', 'pn', 'fu', 'if', 'ti', 'mo', 'ig', 'ar', 'pa', 'wa', 'co', 'qu'), T2 = cles('pp', 'fu', 'if', 'mo', 'ig', 'pn', 'pa', 'wa', 've');
-const ETAPES = [{ lv: 'Bases', d: 'Les bases', de: -1, m: () => [...FO, ...AN.filter(m => m.lv === 'Bases')] }, { lv: 'A2', d: 'Se débrouiller', de: 0, m: () => AN.filter(m => m.lv === 'A2') },
+// les Bases dans l'ordre où on les apprend : la phrase, les pronoms, be, le présent ; les trois formes du verbe viennent après
+const ORDREB = ['ba1', 'ba2', 'ba3', 'ba6', 'ba7', 'ba8', 'ba4', 'ba5', 'ba9', 'ba10'];
+const ETAPES = [{ lv: 'Bases', d: 'Les bases', de: -1, m: () => [...ORDREB.map(i => D[i]), ...FO] }, { lv: 'A2', d: 'Se débrouiller', de: 0, m: () => AN.filter(m => m.lv === 'A2') },
   { lv: 'B1', d: 'Se faire comprendre, première partie', de: 1, m: () => AN.filter(m => m.lv === 'B1' && T1.has(m.ch)) }, { lv: 'B1', d: 'Se faire comprendre, seconde partie', m: () => AN.filter(m => m.lv === 'B1' && !T1.has(m.ch)) },
   { lv: 'B2', d: 'Nuancer, première partie', de: 2, m: () => AN.filter(m => m.lv === 'B2' && T2.has(m.ch)) }, { lv: 'B2', d: 'Nuancer, seconde partie', m: () => AN.filter(m => m.lv === 'B2' && !T2.has(m.ch)) },
   { lv: 'C1', d: 'Travailler en anglais', de: 3, m: () => AN.filter(m => m.lv === 'C1') }];
@@ -13,7 +15,7 @@ const estSolide = m => S.sn[m.id] !== undefined || etatN(m) === 'acq', etatC = m
 const compteE = i => { const l = ETAPES[i].n; return { tot: l.length, sol: l.filter(estSolide).length, vu: l.filter(apprise).length }; }, seuil = i => Math.ceil(ETAPES[i].n.length * .8);
 const mureE = i => { const c = compteE(i); return c.sol >= seuil(i) && c.vu >= c.tot; };
 // place de départ : le niveau trouvé au test, puis les étapes déjà solides. Personne ne repasse ce qu'il sait déjà.
-const placeCar = () => { if (S.car || S.t === undefined) return; const e0 = DEPART[S.t]; S.car = { e: e0, b: {} }; for (let i = 0; i < e0; i++) S.car.b[i] = { d: jour(), par: 'test' }; while (S.car.e < 7 && mureE(S.car.e)) { S.car.b[S.car.e] = { d: jour(), par: 'acquis' }; S.car.e++; } save(); };
+const placeCar = (par = 'test') => { if (S.car || S.t === undefined) return; const e0 = DEPART[S.t]; S.car = { e: e0, b: {} }; for (let i = 0; i < e0; i++) S.car.b[i] = { d: jour(), par }; while (S.car.e < 7 && mureE(S.car.e)) { S.car.b[S.car.e] = { d: jour(), par: 'acquis' }; S.car.e++; } save(); };
 const etape = () => { placeCar(); return S.car ? S.car.e : 0; };
 placeCar();
 

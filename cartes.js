@@ -5,7 +5,7 @@ const retiens = x => x.o !== undefined ? raisonForme(x) : esc(x.n.k[0].toUpperCa
 const choix = (box, bon, faux, cb) => { box.innerHTML = shuf([[bon, null], ...faux.map(w => [w[2] || w[0], w])]).map(([t, w], i) => `<button class="op" lang="en" data-w="${w ? 1 + faux.indexOf(w) : ''}">${esc(t)}</button>`).join('');
   box.onclick = v => { const b = v.target.closest('.op'); if (!b || box.clos) return; box.clos = 1; const ok = !b.dataset.w; $$('.op', box).forEach(o => { o.disabled = true; if (!o.dataset.w) o.classList.add('bon'); else if (o === b) o.classList.add('faux'); else o.remove(); }); cb(ok, ok ? null : faux[b.dataset.w - 1]); }; };
 const sansMots = s => s.replace(/\s*\|w .*$/, ''), scn = x => x.n.s[x.s] || x.s, decor = (x, s) => dessine(s || scn(x), 'var(--sol)') + bande(sansMots(s || scn(x)));
-const nom = c => `<div class="nom">${c.test ? `<small>${c.test}</small>` : ''}${esc(titre(c))}</div>`, titre = c => { const m = notion(c); return sorte(m) === 'vb' ? m.verbe.f[0] + ' : ' + m.p : sorte(m) === 'vo' ? m.p[0].toUpperCase() + m.p.slice(1) : m.t; }, art = (c, x = c.x) => `<div class="art vit">${nom(c)}${decor(x)}</div>`;
+const nom = c => `<div class="nom">${c.test ? `<small>${c.test}</small>` : ''}${titreB_(c)}</div>`, titreB_ = c => { const m = c.x && notionAide(c.x); return m ? boutonN(m, sorte(c.x.n) === 'vb' ? titre(c) : '') : esc(titre(c)); }, titre = c => { const m = notion(c); return sorte(m) === 'vb' ? m.verbe.f[0] + ' : ' + m.p : sorte(m) === 'vo' ? m.p[0].toUpperCase() + m.p.slice(1) : nomF(m); }, art = (c, x = c.x) => `<div class="art vit">${nom(c)}${decor(x)}</div>`;
 const NOM = { max: 'Max', nora: 'Nora', sam: 'Sam', webb: 'Mrs Webb', ravi: 'Ravi' }, tete = id => `<svg class="tt" viewBox="-46 -66 92 104" aria-hidden="true">${WHO[id].back ? WHO[id].back() : ''}${WHO[id].head(WHO[id].skin)}<g fill="${K}"><ellipse cx="-9" cy="3" rx="3.6" ry="5"/><ellipse cx="13" cy="3" rx="3.6" ry="5"/></g>${id === 'ravi' ? P('M-13 14q8 -7 16 -1q8 -6 16 1q-8 5 -16 2q-8 3 -16 -2Z', K, 2) : MOUTH.smile}</svg>`;
 
 const TYPES = {
@@ -18,19 +18,19 @@ const TYPES = {
     const va = i => { clearTimeout(tm); const s = r[i]; if (!s) { fini(); note(e, true); if (!$('.suite', e)) $('.bas', e).insertAdjacentHTML('beforeend', FLECHE); return; } idx = i; max = Math.max(max, i); if (max >= 1) fini();
       $$('.prog i', e).forEach((b, j) => { b.className = j < i ? 'fait' : ''; if (j === i) { b.style.setProperty('--t', dur[i] + 's'); void b.offsetWidth; b.className = 'va'; } }); plan(i);
       const cap = $('.cap', e).cloneNode(); cap.innerHTML = (s[0] ? `<p class="en" lang="${s[3] ? 'fr' : 'en'}">${M(s[0])}</p>` : '') + `<p class="fr">${tx(esc(s[1]))}</p>`; $('.cap', e).replaceWith(cap); if (!s[3]) parle(m.id, 'r' + i, e); else chut(); tm = setTimeout(() => va(i + 1), dur[i] * 1000); };
-    const fini = () => { if (e.su) return; e.su = 1; if (!apprise(m)) { S.n[m.id] = Date.now(); save(); } appris.add(m.id); };
-    plan(0); e.entre = () => va(0); e.sort = () => { clearTimeout(tm); if (!e.su && idx >= 0 && ++m.passee >= 2) fini(); if (!e.su) { rouge = rouge.filter(q => q !== m.id); neufs = neufs.filter(q => q.x.n !== m); } }; e.fige = () => clearTimeout(tm); e.reprend = () => { if (e === active && idx >= 0 && idx < r.length && !e.fait) va(idx); }; $('.art', e).onclick = v => { const k = $$('.prog i', e).findIndex(b => b.className === 'va'); va(k < 0 ? 0 : v.clientX < innerWidth * .33 ? Math.max(0, k - 1) : k + 1); };
+    const fini = () => { if (e.su) return; e.su = 1; if (!apprise(m)) { S.n[m.id] = Date.now(); save(); } appris.add(m.id); if (c.att && e === active && !e.nextElementSibling) pose(); };
+    plan(0); e.entre = () => va(0); e.sort = () => { clearTimeout(tm); if (!e.su && !c.att && idx >= 0 && ++m.passee >= 2) fini(); if (!e.su) { rouge = rouge.filter(q => q !== m.id); neufs = neufs.filter(q => q.x.n !== m); } }; e.fige = () => clearTimeout(tm); e.reprend = () => { if (e === active && idx >= 0 && idx < r.length && !e.fait) va(idx); }; $('.art', e).onclick = v => { const k = $$('.prog i', e).findIndex(b => b.className === 'va'); va(k < 0 ? 0 : v.clientX < innerWidth * .33 ? Math.max(0, k - 1) : k + 1); };
   },
   // scène : on me parle, je choisis ma réplique
   scene(e, c) {
     const x = c.x, [qui, q, vq] = x.q; e.innerHTML = `<div class="art vit">${nom(c)}<div class="bulles"></div>${decor(x)}</div><div class="bas"><p class="q">Que réponds-tu ?</p><div class="ch"></div></div>`;
     const B = $('.bulles', e), moi = ($$('.pers', e).map(p => p.dataset.who).find(w => w !== qui && WHO[w])) || 'sam';
-    choix($('.ch', e), x.v, x.w.map(w => [w[0], w[1], full(x, w[0]), w[3]]), (ok, w) => { $('.bub.d', e)?.remove(); B.insertAdjacentHTML('beforeend', `<div class="bub d" lang="en">${html(x)}</div>`); note(e, ok, w); dis(x, e, moi); $('.q', e).remove(); $('.bas', e).insertAdjacentHTML('beforeend', pourquoi(ok, ok ? '' : dire(x, w), trad(x))); });
+    choix($('.ch', e), x.v, x.w.map(w => [w[0], w[1], full(x, w[0]), w[3]]), (ok, w) => { $('.bub.d', e)?.remove(); B.insertAdjacentHTML('beforeend', `<div class="bub d" lang="en">${html(x)}</div>`); note(e, ok, w); dis(x, e, moi); $('.q', e).remove(); $('.bas', e).insertAdjacentHTML('beforeend', pourquoi(ok, ok ? '' : corrige(x, w), trad(x))); });
     B.innerHTML = `<div class="bub g" lang="en">${tete(qui)}<span>${esc(q)}</span></div>`; let vu = 0; e.entre = () => { if (vu++ || e.fait) return; parle(x.n.id, vq, e, qui).then(() => { if (!e.fait && !$('.bub.d', e)) B.insertAdjacentHTML('beforeend', '<div class="bub d att">…</div>'); }); };
   },
   // deux images, une phrase
   images(e, c) {
-    const x = c.x, [, contre, lg, ln] = x.n.i, vo = sorte(x.n) === 'vo', juste = vo ? x.n.im : null, lu = () => vo ? parle(x.n.id, 'm', e) : dis(x, e); e.innerHTML = `<div class="bas"><p class="en" lang="en">${esc(vo ? x.n.t : x.v)}</p><p class="fr">Touche l’image qui va avec.</p></div><div class="art vit">${shuf([1, 0]).map(k => `<button class="im vit" data-ok="${k}" aria-label="Image">${decor(x, k ? juste : contre)}</button>`).join('')}</div>`;
+    const x = c.x, [, contre, lg, ln] = x.n.i, vo = sorte(x.n) === 'vo', juste = vo ? x.n.im : null, lu = () => vo ? parle(x.n.id, 'm', e) : dis(x, e); e.innerHTML = `<div class="bas">${vo ? '' : boutonN(x.n)}<p class="en" lang="en">${esc(vo ? x.n.t : x.v)}</p><p class="fr">Touche l’image qui va avec.</p></div><div class="art vit">${shuf([1, 0]).map(k => `<button class="im vit" data-ok="${k}" aria-label="Image">${decor(x, k ? juste : contre)}</button>`).join('')}</div>`;
     $('.art', e).onclick = v => { const b = v.target.closest('.im'); if (!b || e.fait) return; const ok = b.dataset.ok === '1'; $$('.im', e).forEach(i => { const o = i.dataset.ok === '1'; i.classList.add(o ? 'bon' : i === b ? 'faux' : 'x'); i.insertAdjacentHTML('beforeend', `<div class="lg">${esc((o ? lg : ln).replace(/^./, z => z.toUpperCase()))}</div>`); }); note(e, ok); lu(); $('.fr', e).textContent = vo ? x.n.p : x.f; e.insertAdjacentHTML('beforeend', `<div class="fin">${pourquoi(ok, '')}</div>`); };
     e.entre = () => { if (!e.fait) lu(); };
   },
@@ -39,26 +39,26 @@ const TYPES = {
     const x = c.x, img = !c.test && x.n.i && sorte(x.n) === 'an' && x.n.i[0] === x.k, vrai = Math.random() < .5, w = vrai || img ? null : x.w[Math.random() * x.w.length | 0], t = w ? full(x, w[0]) : x.v;
     e.innerHTML = `<div class="art vit">${nom(c)}${decor(x, img && !vrai ? x.n.i[1] : null)}</div><div class="bas"><p class="q">${img ? 'Cette phrase va avec l’image ?' : esc(x.f)}</p><p class="en" lang="en">${esc(t)}</p><div class="chrono"><i></i></div><div class="duo"><button class="op" data-r="1">Vrai</button><button class="op" data-r="0">Faux</button></div></div>`;
     let tm; const fin = r => { if (e.fait) return; clearTimeout(tm); const ok = r === +vrai; $('.chrono', e).remove(); if (img) $('.q', e).textContent = x.f; const d = $('.duo', e); $$('.op', d).forEach(b => { b.disabled = true; const k = +b.dataset.r; b.classList.add(k === +vrai ? 'bon' : k === r ? 'faux' : 'x'); }); if (w) $('.en', e).innerHTML = html(x); note(e, ok, w || (ok ? null : undefined)); dis(x, e);
-      d.insertAdjacentHTML('afterend', pourquoi(ok, w ? dire(x, w) : img ? esc((vrai ? x.n.i[2] : x.n.i[3]).replace(/^./, z => z.toUpperCase())) + '.' : ok ? '' : retiens(x))); if (r === 2) $('.pq b', e).textContent = 'Trop tard !'; };
+      d.insertAdjacentHTML('afterend', pourquoi(ok, w ? corrige(x, w, 0) : img ? esc((vrai ? x.n.i[2] : x.n.i[3]).replace(/^./, z => z.toUpperCase())) + '.' : ok ? '' : retiens(x))); if (r === 2) $('.pq b', e).textContent = 'Trop tard !'; };
     $('.duo', e).onclick = v => { const b = v.target.closest('.op'); b && fin(+b.dataset.r); };
     e.entre = () => { if (e.fait) return; clearTimeout(tm); tm = setTimeout(() => { $('.chrono', e).classList.add('va'); tm = setTimeout(() => fin(2), 3000); }, 700 + mots(t + (img ? '' : ' ' + x.f)).length * 130); }; e.sort = () => { clearTimeout(tm); $('.chrono', e)?.classList.remove('va'); };
   },
   // trouve l'erreur
   error(e, c) {
     const x = c.x, l = fautes(x), f = l[Math.random() * l.length | 0]; e.innerHTML = `${art(c)}<div class="bas"><p class="q">Touche l’erreur.</p>${x.o ? `<p class="cons">Regarde ce qui annonce la forme du verbe.</p>` : ''}<p class="fr">${esc(x.f)}</p><div class="mots" lang="en">${f.m.map((m, i) => `<button class="mot" data-i="${i}">${esc(m)}</button>`).join('')}</div></div>`;
-    $('.mots', e).onclick = v => { const b = v.target.closest('.mot'); if (!b || e.fait) return; const la = i => i >= f.i && i < f.i + f.f, ok = la(+b.dataset.i); $$('.mot', e).forEach(m => { const i = +m.dataset.i; m.disabled = true; if (la(i)) { m.classList.add('barre'); if (f.c && i === f.i + f.f - 1) m.insertAdjacentHTML('afterend', `<span class="mot juste">${esc(f.c)}</span>`); } }); if (!ok) b.classList.add('rate'); $('.q', e).remove(); $('.cons', e)?.remove(); note(e, ok, f.w); dis(x, e); $('.bas', e).insertAdjacentHTML('beforeend', pourquoi(ok, dire(x, f.w))); };
+    $('.mots', e).onclick = v => { const b = v.target.closest('.mot'); if (!b || e.fait) return; const la = i => i >= f.i && i < f.i + f.f, ok = la(+b.dataset.i); $$('.mot', e).forEach(m => { const i = +m.dataset.i; m.disabled = true; if (la(i)) { m.classList.add('barre'); if (f.c && i === f.i + f.f - 1) m.insertAdjacentHTML('afterend', `<span class="mot juste">${esc(f.c)}</span>`); } }); if (!ok) b.classList.add('rate'); $('.q', e).remove(); $('.cons', e)?.remove(); note(e, ok, f.w); dis(x, e); $('.bas', e).insertAdjacentHTML('beforeend', pourquoi(ok, corrige(x, f.w, 0))); };
   },
   // écoute et complète
   listen(e, c) {
     const x = c.x; e.innerHTML = `${art(c)}<div class="bas"><button class="hp"><svg width="20" height="22" viewBox="0 0 20 22"><path d="M3 2l15 9L3 20Z" fill="#fff"/></svg>Écouter</button><p class="en" lang="en">${esc(x.e).replace('___', '<u>&nbsp;</u>')}</p><div class="ch"></div></div>`; $('.hp', e).onclick = () => dis(x, e);
-    choix($('.ch', e), x.a, x.w, (ok, w) => { $('.en', e).innerHTML = html(x); note(e, ok, w); if (!ok) dis(x, e); $('.hp', e).remove(); $('.bas', e).insertAdjacentHTML('beforeend', pourquoi(ok, ok ? '' : dire(x, w), trad(x))); });
+    choix($('.ch', e), x.a, x.w, (ok, w) => { $('.en', e).innerHTML = html(x); note(e, ok, w); if (!ok) dis(x, e); $('.hp', e).remove(); $('.bas', e).insertAdjacentHTML('beforeend', pourquoi(ok, ok ? '' : corrige(x, w), trad(x))); });
     e.entre = () => { if (!e.fait) dis(x, e); };
   },
   // complète, à partir de l'image et du français
   pick(e, c) {
     const x = c.x; e.innerHTML = `${art(c)}<div class="bas">${consigne(x)}<p class="fr">${esc(x.f)}</p><p class="en" lang="en">${esc(x.e).replace('___', '<u>&nbsp;</u>')}</p><div class="ch"></div></div>`;
-    choix($('.ch', e), x.a, x.w, (ok, w) => { $('.en', e).innerHTML = html(x); note(e, ok, w); dis(x, e); $('.cons', e)?.remove(); $('.bas', e).insertAdjacentHTML('beforeend', pourquoi(ok, ok ? retiens(x) : dire(x, w))); $('.nsp', e)?.remove(); });
-    if (c.test) { $('.bas', e).insertAdjacentHTML('beforeend', '<button class="nsp">Je ne sais pas</button>'); $('.nsp', e).onclick = () => { $('.nsp', e).remove(); $('.ch', e).clos = 1; $$('.op', e).forEach(o => { o.disabled = true; if (!o.dataset.w) o.classList.add('bon'); else o.remove(); }); $('.en', e).innerHTML = html(x); note(e, false); dis(x, e); $('.bas', e).insertAdjacentHTML('beforeend', pourquoi(false, retiens(x))); }; }
+    choix($('.ch', e), x.a, x.w, (ok, w) => { $('.en', e).innerHTML = html(x); note(e, ok, w); dis(x, e); $('.cons', e)?.remove(); $('.bas', e).insertAdjacentHTML('beforeend', pourquoi(ok, ok ? retiens(x) : corrige(x, w))); $('.nsp', e)?.remove(); });
+    if (c.test) { $('.bas', e).insertAdjacentHTML('beforeend', '<button class="nsp">Je ne sais pas</button>'); $('.nsp', e).onclick = () => { $('.nsp', e).remove(); $('.ch', e).clos = 1; $$('.op', e).forEach(o => { o.disabled = true; if (!o.dataset.w) o.classList.add('bon'); else o.remove(); }); $('.en', e).innerHTML = html(x); note(e, false); dis(x, e); $('.bas', e).insertAdjacentHTML('beforeend', pourquoi(false, retiens(x))); $('.pq b', e).textContent = 'Voici la réponse'; }; }
   },
   // remettre en ordre : glisser ou toucher
   order(e, c) {
@@ -81,13 +81,13 @@ const TYPES = {
   // mini-dialogue façon messagerie : deux messages, deux réponses
   chat(e, c) {
     const m = c.x.n, qs = [c.x, m.x[m.q.find(q => q[0] !== c.x.k)[0]]], gens = [...new Set(qs.map(x => x.q[0]))]; let i = 0, go = 0;
-    e.innerHTML = `<div class="tel"><div class="tete-c">${gens.map(tete).join('')}<div>${gens.map(g => NOM[g]).join(' et ')}<small>${esc(m.t)}</small></div></div><div class="msgs"></div></div><div class="bas"><p class="q">Que réponds-tu ?</p><div class="ch"></div></div>`;
+    e.innerHTML = `<div class="tel"><div class="tete-c">${gens.map(tete).join('')}<div>${gens.map(g => NOM[g]).join(' et ')}<small>${boutonN(m)}</small></div></div><div class="msgs"></div></div><div class="bas"><p class="q">Que réponds-tu ?</p><div class="ch"></div></div>`;
     const Q = $('.msgs', e), C = $('.ch', e), dit = h => Q.insertAdjacentHTML('beforeend', h);
     const arrive = () => { const x = qs[i]; dit(`<div class="ms" lang="en">${tete(x.q[0])}<span>${esc(x.q[1])}</span></div>` + (i ? '' : `<div class="ms img vit">${dessine(m.s[x.s], 'var(--sol)')}</div>`)); };
     const tour = async premier => { const x = qs[i]; if (!premier) { dit('<div class="ms tape">•••</div>'); await attends(800); $('.tape', Q)?.remove(); arrive(); if (active === e) parle(m.id, x.q[2], e); }
       C.clos = 0; $('.q', e).hidden = false; $$('.pq', e).forEach(z => z.remove());
-      choix(C, x.v, x.w.map(w => [w[0], w[1], full(x, w[0]), w[3]]), (ok, w) => { vib(ok ? 18 : [35, 45, 35]); $('.q', e).hidden = true; dit(`<div class="ms moi" lang="en">${html(x)}</div>`); juge(c, x, ok, w); i++; const der = i >= 2; if (der) e.fait = 1; const lu = attends(ok ? 1300 : 3600); Promise.all([dis(x, e), lu]).then(() => { if (!der && e.isConnected) tour(); }); if (der) C.innerHTML = '';
-        $('.bas', e).insertAdjacentHTML('beforeend', der ? pourquoi(ok, ok ? '' : dire(x, w), trad(x)) : `<div class="pq"><b class="${ok ? 'g' : 'r'}">${ok ? 'Exact' : 'Pas tout à fait'}</b>${ok ? '' : `<p>${dire(x, w)}</p>`}</div>`); }); };
+      choix(C, x.v, x.w.map(w => [w[0], w[1], full(x, w[0]), w[3]]), (ok, w) => { vib(ok ? 18 : [35, 45, 35]); $('.q', e).hidden = true; dit(`<div class="ms moi" lang="en">${html(x)}</div>`); juge(c, x, ok, w); if (!ok) revoir(e, x); i++; const der = i >= 2; if (der) e.fait = 1; const lu = attends(ok ? 1300 : 3600); Promise.all([dis(x, e), lu]).then(() => { if (!der && e.isConnected) tour(); }); if (der) C.innerHTML = '';
+        $('.bas', e).insertAdjacentHTML('beforeend', der ? pourquoi(ok, ok ? '' : corrige(x, w), trad(x)) : `<div class="pq"><b class="${ok ? 'g' : 'r'}">${ok ? 'Exact' : 'Pas tout à fait'}</b>${ok ? '' : `<p>${corrige(x, w)}</p>`}</div>`); }); };
     arrive(); tour(1); e.entre = () => { if (!go++) parle(m.id, qs[0].q[2], e); };
   },
 };

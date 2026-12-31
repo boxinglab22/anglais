@@ -18,7 +18,7 @@ document.addEventListener('visibilitychange', () => document.hidden && part()); 
 
 // ---- la visite : les vrais boutons, montrés du doigt
 const VISITE = [
-  { c: () => active && $('.ch,.duo,.mots', active) || fil, t: 'Une carte à la fois', h: 'Touche une réponse. Lis pourquoi. Puis balaie vers le haut pour la carte suivante.' },
+  { c: () => active && $('.ch,.duo,.mots,.grand', active) || fil, t: 'Une carte à la fois', h: 'Une notion nouvelle est d’abord expliquée. Ensuite, tu réponds. Balaie vers le haut pour la carte suivante.' },
   { c: '#rond', t: 'Ton temps du jour', h: 'Le rond se remplit quand tu travailles. Le chiffre, ce sont les minutes qui restent. Plein et vert : la journée compte.' },
   { c: '#barre [data-v=parcours]', t: 'Ta carrière', h: 'Une route, une notion par point, un combat au bout de chaque étape. Touche un point pour voir la notion.' },
   { c: '#barre [data-v=exos]', t: 'Pour aller plus loin', h: 'Exercices, c’est libre : douze villes, une compétence par ville. Ça compte dans ton temps, jamais dans ta carrière.' },
@@ -30,7 +30,7 @@ const visite = async () => { const z = $('#visite'); let i = 0; z.hidden = false
     z.innerHTML = `<svg width="${L}" height="${H}" aria-hidden="true"><path d="M0 0H${L}V${H}H0Z M${x + 14} ${y}h${w - 28}q14 0 14 14v${h - 28}q0 14 -14 14h${-(w - 28)}q-14 0 -14 -14v${-(h - 28)}q0 -14 14 -14Z" fill="#141414" fill-opacity=".72" fill-rule="evenodd"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="14" fill="none" stroke="#FFC81F" stroke-width="5"/><g transform="${main}"><g class="montre">${MAIN}</g></g></svg>
       <div class="v-txt" role="dialog" aria-label="Visite" style="${haut ? `bottom:${H - y + 74}px` : `top:${y + h + 74}px`}"><small>${i + 1} sur ${VISITE.length}</small><b>${e.t}</b><p>${e.h}</p><div class="duo"><button class="op" data-p>Passer</button><button class="op jaune" data-s>${i === VISITE.length - 1 ? 'C’est parti' : 'Suivant'}</button></div></div>`;
     $('[data-p]', z).onclick = clos; $('[data-s]', z).onclick = () => { if (++i >= VISITE.length) clos(); else pas(); }; if (i === VISITE.length - 1) $('[data-p]', z).remove(), $('.duo', z).classList.add('seul'); $('[data-s]', z).focus({ preventScroll: true }); };
-  if (vueActive !== 'fil') va('fil'); await attends(400); geler(); addEventListener('resize', pas); pas(); };
+  if (vueActive !== 'fil') va('fil'); await attends(400); for (let k = 0; k < 20 && !active; k++) await attends(100); geler(); addEventListener('resize', pas); pas(); };
 
 // ---- la première fois qu'on ouvre un onglet : une phrase
 const ONGLETS = { parcours: 'Carrière, c’est ta route : chaque point est une notion. Au bout de l’étape, un combat.', verbes: 'Verbes, c’est la liste des 160 verbes irréguliers : cherche, écoute, entraîne-toi.', exos: 'Exercices, c’est la salle libre : choisis une ville, fais une séance, sans rien bloquer.', suivi: 'Suivi, c’est ton carnet : ta série, ton mois et tes réglages.' };
@@ -44,7 +44,7 @@ const serieD = l => `<svg viewBox="0 0 ${l.length * 48 + 16} 74" aria-hidden="tr
 const etapesD = l => `<svg viewBox="0 0 330 96" aria-hidden="true">${P('M50 40H280', 'none', 7)}${l.map(([f, t, s], i) => `<g transform="translate(${50 + i * 115} 40)">${O(0, 0, 25, f)}${T(0, 9, t, 26)}${T(0, 48, s, 17)}</g>`).join('')}</svg>`;
 const MODE = [
   ['Le but', () => scn_('nora.point max.gloves.grin', 0), ['Tu travailles un peu chaque jour.', 'L’appli choisit la carte suivante et fait revenir ce que tu oublies.', 'Tu n’as rien à préparer.']],
-  ['Fil', () => scn_('sam.wave arrow-up', 4), ['C’est là que tu travailles.', 'Une carte, une réponse, une explication. Puis tu balaies vers le haut.', 'Une erreur ? L’idée revient un peu plus loin, avec d’autres phrases.']],
+  ['Fil', () => scn_('sam.wave arrow-up', 4), ['C’est là que tu travailles.', 'Une notion nouvelle commence par sa fiche, puis un exemple et trois questions faciles.', 'Touche le nom de la notion, en haut d’une carte, pour revoir sa fiche.', 'Une erreur ? L’idée revient un peu plus loin, avec d’autres phrases.']],
   ['Carrière', () => `<div class="md">${sceneB(sexe(), 1, { par: 'xMidYMax meet' })}</div>`, ['Une route, sept étapes, des bases au C1. Chaque point est une notion.', 'Cadenas : pas commencée. Jaune : en cours. Vert avec une coche : solide.', 'Touche un point pour voir la notion, la revoir ou la commencer.']],
   ['Les combats', () => dess(`<svg viewBox="-104 -54 208 100" aria-hidden="true">${ceinture(2)}</svg>`, '#FFE8C2'), ['Le combat s’ouvre quand toutes les notions de l’étape sont commencées et que 8 sur 10 sont solides.', '15 phrases jamais vues. Avec 12 bonnes réponses, tu gagnes la ceinture et tu passes à la suite.', 'Sinon, l’appli te dit quoi revoir et tu réessaies le lendemain.']],
   ['Champion du monde ?', () => `<div class="md">${sceneB(sexe(), 7, { par: 'xMidYMax meet' })}</div>`, ['Ici, ça veut dire : programme C1 de l’appli terminé.', 'Ce n’est pas un diplôme officiel. Pour un certificat, il faut passer un examen reconnu.']],

@@ -13,7 +13,7 @@ const D = {}, I = {}, TH = {};
 N.forEach((n, i) => { D[n.id] = n; n.passee = 0; n.ch = n.id.match(/^[a-z]+/)[0]; n.o = i; n.pal = PAL[i % PAL.length]; (TH[n.ch] = TH[n.ch] || []).push(n); n.x.forEach((x, k) => { x.id = n.id + '-' + k; x.k = k; x.n = n; x.v = full(x, x.a); I[x.id] = x; x.t = x.t || etiquettes(x); }); n.q.forEach((q, k) => { n.x[q[0]].q = [q[1], q[2], 'q' + k]; });
   // la réserve des combats : une phrase par notion, trois par point sur les formes, que le fil ne montre pas
   if (n.lv === 'Formes') n.x.slice(-3).forEach(x => { x.res = 1; }); else if (sorte(n) === 'an') { const x = [...n.x].reverse().find(y => !y.q && n.i[0] !== y.k); if (x) x.res = 1; } });
-const libre = x => !x.res || !!S.i[x.id];
+const libre = x => (!x.res || !!S.i[x.id]) && permis(x); // permis, dans apprendre.js : pas de question sur une forme jamais expliquée
 const de = s => N.filter(n => n.ch === s), AN = N.filter(n => sorte(n) === 'an'), FO = de('fo'), VB = de('vb'), VO = de('vo');
 // du plus simple au plus avancé, un thème différent à chaque fois ; on part du niveau trouvé au test, les mots plus simples viennent après
 const THM = {}; MOTS.forEach(m => { THM[m.i] = m.t; }); const PARNIV = [0, 1, 2, 3].map(l => { const t = {}; VO.filter(m => m.nv === l).forEach(m => { const k = THM[m.id]; (t[k] = t[k] || []).push(m); }); const q = Object.values(t), o = []; for (let i = 0; q.some(z => z[i]); i++) q.forEach(z => z[i] && o.push(z[i])); return o; });
@@ -33,7 +33,7 @@ const dire = (x, w) => { if (x.o !== undefined || w[3]) return raison(x, w); con
 // Ajouts de la version 4, sans rien renommer : S.nom prénom ; S.v[verbe] = { h: [derniers résultats par forme], c: exercices faits, j: [jours réussis] }
 // S.w[mot]=[niveau, échéance, vues, bonnes, dernier passage] ; S.wj[mot]=[jours où il est revenu sans aide] ; S.wd[jour]=[mots du jour] ; S.wu[jour]=[mots utilisés]
 // S.h[notion]=derniers résultats ; S.sec[jour]=secondes ; S.j[jour]=[réponses, premières fois, réussies du premier coup] ; S.tp[jour]=vitesse médiane ; S.o=réglages
-const VIDE = () => ({ i: {}, n: {}, e: {}, g: {}, d: {}, m: 0, k: '', v: {}, w: {}, wj: {}, wd: {}, wu: {}, h: {}, sec: {}, j: {}, tp: {}, o: { mots: 8 } });
+const VIDE = () => ({ i: {}, n: {}, e: {}, g: {}, d: {}, m: 0, k: '', v: {}, w: {}, wj: {}, wd: {}, wu: {}, h: {}, sec: {}, j: {}, tp: {}, fi: {}, fg: [], o: { mots: 8 } });
 let S = VIDE();
 try { const b = localStorage.getItem(KEY); if (b) { S = { ...S, ...JSON.parse(b) }; if (!localStorage.getItem(KEY + '-avant')) localStorage.setItem(KEY + '-avant', b); } } catch {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} };
@@ -52,13 +52,13 @@ BD.then(b => { if (!b) return; const q = b.transaction('v').objectStore('v').get
 const encours = {}, prends = id => encours[id] || (encours[id] = (async () => { let v = await lis(clef(id)); if (!v) { if (window.CHARGE) v = await window.CHARGE(id); else { const r = await fetch('audio/' + id + '.mp3?' + VOIX[id].v); if (!r.ok) throw 0; v = await r.arrayBuffer(); } if (await ecris(clef(id), v.slice(0))) ici.add(id); majVue(); } return v; })().finally(() => delete encours[id]));
 let file = [], marche = 0; const ouvrier = async () => { marche++; let rate = 0; while (file.length && rate < 3) { const id = file.shift(); if (ici.has(id)) continue; try { await prends(id); rate = 0; } catch { rate++; } } if (rate) file = []; marche--; majVue(); };
 const telecharge = (ids, vite) => { ids = ids.filter(i => VOIX[i] && !ici.has(i)); file = vite ? [...new Set([...ids, ...file])] : [...new Set([...file, ...ids])]; while (marche < 3 && marche < file.length) ouvrier(); };
-const theme = n => { if (!(navigator.connection && navigator.connection.saveData)) { telecharge(TH[n.ch].map(m => m.id)); telecharge([n.id], 1); } };
+const theme = n => { if (!(navigator.connection && navigator.connection.saveData)) { telecharge(TH[n.ch].flatMap(m => [m.id, 'f_' + m.id])); telecharge([n.id, 'f_' + n.id], 1); } };
 let ctx, src, attente; const sons = new Map();
 const ouvre = () => ctx || (ctx = new (window.AudioContext || window.webkitAudioContext)({ sampleRate: 24000 }));
 const tampon = async id => { if (sons.has(id)) { const b = sons.get(id); sons.delete(id); sons.set(id, b); return b; } const v = await prends(id), b = await ouvre().decodeAudioData(v.slice(0)); sons.set(id, b); if (sons.size > 6) sons.delete(sons.keys().next().value); return b; };
 const chut = () => { attente = null; jeton++; try { src && src.stop(); } catch {} src = null; try { window.speechSynthesis && speechSynthesis.cancel(); } catch {} $$('.voix').forEach(e => e.classList.remove('voix')); }; let jeton = 0;
 // en attendant qu'une voix soit enregistrée : la voix anglaise du téléphone, s'il en a une
-const texteDe = (id, k) => { const m = D[id]; if (!m) return VERBE[k] ? VERBE[k].f.join(', ') : ''; return k === 'm' ? m.t : /^\d+$/.test(k) ? m.x[k].v : /^t\d/.test(k) && m.tr ? full(m.tr[k[1]][k[2]], m.tr[k[1]][k[2]].a) : /^[ni]\d/.test(k) ? (m.x[k.slice(1)][k[0] === 'n' ? 'ng' : 'qu'] || [''])[0] : ''; };
+const texteDe = (id, k) => { const m = D[id], f = /^f_/.test(id) && FICHES[id.slice(2)]; if (f) return k === 'x' ? f.x[1] : (k === 'm' ? f.m[1] : f.a[2]).map(z => z[0]).join(' ') + '.'; if (!m) return VERBE[k] ? VERBE[k].f.join(', ') : ''; return k === 'm' ? m.t : /^\d+$/.test(k) ? m.x[k].v : /^t\d/.test(k) && m.tr ? full(m.tr[k[1]][k[2]], m.tr[k[1]][k[2]].a) : /^[ni]\d/.test(k) ? (m.x[k.slice(1)][k[0] === 'n' ? 'ng' : 'qu'] || [''])[0] : ''; };
 const secours = (id, k) => { const t = window.speechSynthesis && texteDe(id, k); if (!t) return; const u = new SpeechSynthesisUtterance(t), v = speechSynthesis.getVoices().filter(z => /^en/i.test(z.lang)); u.voice = v.find(z => /GB/i.test(z.lang)) || v[0] || null; u.lang = 'en-GB'; u.rate = .93; speechSynthesis.speak(u); };
 const parle = async (id, k, carte, qui) => {
   chut(); const j = jeton, r = VOIX[id] && VOIX[id].t[k]; if (S.m) return; if (!r) return secours(id, k); let b; try { b = await tampon(id); } catch { return; } if (carte !== active || j !== jeton) return;
