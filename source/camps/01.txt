@@ -1,0 +1,161 @@
+# Camp 1, Londres : la conjugaison
+S | Bases | Be et le présent, pour commencer
+c | My keys ___ on the kitchen table. | are | is ; am | Mes clés sont sur la table de la cuisine. | keys | Plusieurs clés, donc are. Is va avec une seule chose. | ba3
+c | Our neighbour ___ from Portugal. | is | are ; am | Notre voisin vient du Portugal. | neighbour | Un seul voisin : is. | ba3
+w | I ___ thirsty. | am | be | J’ai soif. | I | Avec I, be devient am. L’anglais dit « je suis assoiffé », sans have. | ba3
+c | They ___ football every Saturday. | play | plays ; playing | Ils jouent au foot tous les samedis. | They | Après they, le verbe reste tel quel. Le -s va avec he, she, it. | ba6
+w | We ___ in a small village. | live | live | Nous habitons dans un petit village. | We | Une habitude, avec we : la forme de base, sans -s. | ba6
+o | my/sister/is/a nurse | . | | Ma sœur est infirmière. | is | Le sujet, puis le verbe, puis le reste. | ba1
+e | You [is] very kind. | are | Tu es très gentil. | You | Avec you, c’est toujours are, même pour une seule personne. | ba3
+e | He [are] at the dentist. | is | Il est chez le dentiste. | He | He va avec is. | ba3
+t | Mets au pluriel. | The child is hungry. | The children are hungry. | children | Child devient children, et is devient are. | ba5
+d | We are ready for lunch. | Nous sommes prêts pour le déjeuner. | We are | We va avec are. À l’oral, on entend souvent we’re. | ba3
+f | Le train est en retard. | the/train/is/late | are ; has | . | | train | Un seul train : is. Être en retard, c’est to be late. | ba3
+a | I = am ; you = are ; the dog = is ; Tom and I = are | Tom and I, c’est nous : are. | ba3
+g | A: Where are you? // B: I ___ in the garden. | am | is ; are | Je suis dans le jardin. | I | Avec I, une seule forme : am. | ba3
+w | These shoes ___ too small. | are | be | Ces chaussures sont trop petites. | shoes | Plusieurs chaussures : are. | ba3
+c | The shops ___ at nine. | open | opens ; opening | Les magasins ouvrent à neuf heures. | shops | Plusieurs magasins, comme they : pas de -s au verbe. | ba6
+S | Bases | He, she, it : le -s au présent
+c | My brother ___ on Sundays. | works | work ; working | Mon frère travaille le dimanche. | My brother | Un seul homme, comme he : le verbe prend un -s. | pn2
+w | She ___ tea with milk. | drinks | drink | Elle boit du thé avec du lait. | She | Avec she, on ajoute un -s. | pn2
+w | Our cat ___ on the sofa. | sleeps | sleep | Notre chat dort sur le canapé. | cat | Un seul chat, comme it : -s. | pn2
+c | The bus ___ here at noon. | stops | stop ; stopping | Le bus s’arrête ici à midi. | bus | Un seul bus : le verbe prend un -s. | pn2
+w | He ___ TV every evening. | watches | watch | Il regarde la télé tous les soirs. | He | Après ch, sh, s, x ou o, on ajoute -es : watches. | pn2
+w | My daughter ___ maths. | studies | study | Ma fille étudie les maths. | daughter | Consonne + y : le y devient -ies. | pn2
+c | Our teacher ___ two children. | has | have ; haves | Notre professeur a deux enfants. | teacher | Have devient has avec he, she, it. Haves n’existe pas. | pn6
+e | Lucy [go] to school by bike. | goes | Lucy va à l’école à vélo. | Lucy | Lucy, c’est she : go devient goes. | pn2
+e | The boys [plays] outside. | play | Les garçons jouent dehors. | boys | Plusieurs garçons, comme they : pas de -s au verbe. | pn2
+o | the baby/cries/at night | . | | Le bébé pleure la nuit. | baby | Un seul bébé : cry devient cries. | pn2
+t | Remplace I par he. | I carry the bags. | He carries the bags. | he | Carry finit par consonne + y : carries. | pn2
+f | Elle finit à dix-huit heures. | she/finishes/at six | finish ; is finish | . | | She | Finish finit par sh : on ajoute -es. | pn2
+d | My father cooks on Fridays. | Mon père cuisine le vendredi. | My father | Un seul homme : cooks, avec un -s. | pn2
+a | do = does ; fly = flies ; wash = washes ; say = says | Après o, sh : -es. Consonne + y : -ies. Voyelle + y : un simple -s. | pn2
+g | A: What does your mum do? // B: She ___ English. | teaches | teach ; teachs | Elle enseigne l’anglais. | She | Teach finit par ch : teaches, avec -es. | pn2
+S | A2 | D’habitude ou en ce moment ?
+c | Be quiet, the baby ___. | is sleeping | sleeps ; sleep | Chut, le bébé dort. | Be quiet | On demande le silence maintenant : l’action est en cours, be + -ing. | pn4
+c | I usually ___ up at seven. | get | am getting ; gets | Je me lève d’habitude à sept heures. | usually | Usually annonce une habitude : le présent simple. | pn4
+w | Look! It ___. | is snowing ; ’s snowing | snow | Regarde ! Il neige. | Look | Look montre ce qui se passe maintenant : be + -ing. | pn4
+w | He never ___ meat. | eats | eat | Il ne mange jamais de viande. | never | Never parle d’une habitude : présent simple, avec -s après he. | pn7
+c | Where’s Paul? He ___ a shower. | is having | has ; have | Où est Paul ? Il prend une douche. | Where’s Paul | On demande où il est en ce moment : l’action est en cours. | pn4
+c | Water ___ at 100 degrees. | boils | is boiling ; boil | L’eau bout à 100 degrés. | Water | C’est vrai en général : le présent simple, avec un -s. | pn4
+e | I [am knowing] the answer. | know | Je connais la réponse. | knowing | Know décrit un état, pas une action : il ne prend pas -ing ici. | pn9
+e | She [works] from home today, for once. | is working ; ’s working | Elle travaille de chez elle aujourd’hui, pour une fois. | today, for once | Pour une fois : c’est temporaire, pas une habitude. On prend be + -ing. | pn4
+o | what/are/you/looking for | ? | | Qu’est-ce que tu cherches ? | are | En question, are passe devant you. | pn4
+t | Mets au présent en cours. | They wait outside. | They are waiting outside. ; They’re waiting outside. | They | They va avec are, puis wait + -ing. | pn4
+f | Je ne travaille pas aujourd’hui. | I’m/not/working/today | don’t ; work | . | today/I’m/not/working | today | Aujourd’hui seulement : be + -ing, avec not au milieu. | pn4
+d | He is talking to the manager. | Il parle au responsable. | is talking | L’action se passe maintenant : is + talking. | pn4
+a | every day = I run ; right now = I am running ; Look! = He is falling ; twice a week = We swim | Habitude : présent simple. En ce moment : be + -ing. | pn4
+g | A: Can you talk? // B: Sorry, I ___. | am driving | drive ; drives | Désolé, je conduis. | Can you talk | Il ne peut pas parler maintenant : l’action est en cours. | pn4
+w | The river ___ into the sea. | flows | flow | Le fleuve se jette dans la mer. | river | C’est toujours vrai : présent simple, avec un -s. | pn4
+S | A2 | Le passé terminé
+c | We ___ in Wales last summer. | were | was ; are | Nous étions au pays de Galles l’été dernier. | last summer | Last summer : c’est fini. We va avec were. | pp4
+w | They ___ the kitchen last month. | painted | paint | Ils ont peint la cuisine le mois dernier. | last month | Un moment fini : verbe régulier + -ed. | pp1
+w | The rain ___ an hour ago. | stopped | stop | La pluie s’est arrêtée il y a une heure. | ago | Ago annonce un moment fini. Stop double son p : stopped. | pp7
+c | I ___ him at the market yesterday. | saw | have seen ; see | Je l’ai vu au marché hier. | yesterday | Yesterday est fini : pas de have, juste la 2e forme. | fo4
+c | It ___ cold this morning, so I wore a coat. | was | were ; is | Il faisait froid ce matin, alors j’ai mis un manteau. | wore | On raconte ce qui s’est passé. It va avec was. | pp4
+w | She ___ her exam in June. | passed | pass | Elle a réussi son examen en juin. | in June | Un moment précis et fini. To pass an exam, c’est réussir. | pp1
+e | We didn’t [bought] anything. | buy | Nous n’avons rien acheté. | didn’t | Didn’t porte déjà le passé : le verbe revient à la forme de base. | fo5
+e | Did you [slept] well? | sleep | As-tu bien dormi ? | Did | Did porte déjà le passé : forme de base. | fo6
+o | when/did/the film/start | ? | | Quand le film a-t-il commencé ? | did | Mot de question, did, sujet, forme de base. | fo6
+t | Mets à la forme négative. | He called me. | He didn’t call me. ; He did not call me. | didn’t | Didn’t + forme de base : call, sans -ed. | fo5
+f | Il y avait trop de bruit. | there/was/too much/noise | were ; had | . | | There | « Il y avait » se dit there was. Noise est au singulier. | pn5
+d | I lost my phone on the bus. | J’ai perdu mon téléphone dans le bus. | lost | C’est arrivé à un moment fini : lost, sans have. | pp1
+a | plan = planned ; try = tried ; live = lived ; play = played | Une voyelle entre deux consonnes : on double. Consonne + y : -ied. | pp1
+g | A: How was the party? // B: Great! We ___ until two. | danced | dance ; have danced | Super ! On a dansé jusqu’à deux heures. | How was | On parle d’une soirée finie : le passé terminé. | pp1
+c | ___ you at home last night? | Were | Was ; Did | Étais-tu chez toi hier soir ? | you | You va avec were. Be n’a pas besoin de did. | pp4
+S | B1 | Passé terminé ou bilan ?
+c | I ___ my wallet. Can you lend me ten pounds? | have lost | was losing ; had lost | J’ai perdu mon portefeuille. Peux-tu me prêter dix livres ? | Can you lend me | La perte compte maintenant : have + 3e forme. | pp2
+c | She ___ in this street since 2019. | has lived | lives ; lived | Elle habite cette rue depuis 2019. | since 2019 | Since part du passé et arrive à maintenant : has + 3e forme. | fs1
+c | They ___ engaged in 2015. | got | have got ; have gotten | Ils se sont fiancés en 2015. | in 2015 | Une date finie refuse have. | fo8
+w | We ___ three emails from them so far. | have received ; ’ve received ; have had ; ’ve had | receive | Nous avons reçu trois courriels d’eux jusqu’ici. | so far | So far, c’est un bilan jusqu’à maintenant : have + 3e forme. | pp2
+w | He ___ the contract two days ago. | signed | sign | Il a signé le contrat il y a deux jours. | ago | Ago fixe un moment fini : pas de have. | pp7
+c | Have you ever ___ oysters? | eaten | ate ; eat | As-tu déjà mangé des huîtres ? | Have | Après have, la 3e forme : eaten. Ate s’emploie seul. | pp3
+e | I [have seen] her last week. | saw | Je l’ai vue la semaine dernière. | last week | Last week est fini : la 2e forme, sans have. | fo8
+e | We [know] each other for ten years. | have known ; ’ve known | Nous nous connaissons depuis dix ans. | for ten years | La situation a commencé il y a dix ans et dure encore : have + 3e forme. | fs2
+o | the parcel/hasn’t/arrived/yet | . | | Le colis n’est pas encore arrivé. | yet | Yet se met à la fin, après une négation. | pp3
+t | Mets have ou has et la 3e forme. | She finishes the report. | She has finished the report. ; She’s finished the report. | She | She va avec has, puis finished. | pp2
+f | Je viens de lui parler. | I’ve/just/spoken/to him | spoke ; I’m | . | | just | « Venir de » se dit have just + 3e forme. | pp3
+d | They have already sold the flat. | Ils ont déjà vendu l’appartement. | already | Already se place entre have et la 3e forme. | pp3
+a | yesterday = I called ; since Monday = I have been ill ; two years ago = we met ; so far = we have won twice | Moment fini : 2e forme. Jusqu’à maintenant : have + 3e forme. | fo8
+g | A: Is Emma here? // B: No, she ___ to the bank. She’ll be back at three. | has gone | has been ; went been | Non, elle est partie à la banque. Elle revient à trois heures. | She’ll be back | Elle y est encore : has gone. Has been voudrait dire qu’elle est déjà revenue. | pp9
+c | How long ___ this car? | have you had | do you have ; did you have had | Depuis combien de temps as-tu cette voiture ? | How long | La question part du passé et va jusqu’à maintenant : have you had. | fs2
+S | B1 | Action en cours, projets, promesses
+c | I was cooking when the lights ___ out. | went | were going ; go | Je cuisinais quand la lumière s’est éteinte. | when | L’action courte coupe l’action longue : passé terminé. | pp6
+w | They ___ cards when I came in. | were playing | play | Ils jouaient aux cartes quand je suis entré. | when I came in | L’action était en cours : were + -ing. | pp6
+c | Someone’s at the door. I ___ it. | ’ll open | ’m going to opening ; open | Il y a quelqu’un à la porte. Je vais ouvrir. | at the door | Décision prise à l’instant : will + forme de base. | fu1
+c | Look at those clouds. It ___ rain. | ’s going to | is going ; will to | Regarde ces nuages. Il va pleuvoir. | Look at those clouds | On voit un signe : be going to + forme de base. Will ne prend pas de to. | fu2
+c | We ___ the lawyer on Tuesday at ten. It’s in the diary. | are meeting | meet ourselves ; have met | Nous voyons l’avocate mardi à dix heures. C’est dans l’agenda. | in the diary | Un rendez-vous fixé : be + -ing. | fu3
+w | I promise I ___ late again. | won’t be ; will not be | not be | Je promets que je ne serai plus en retard. | promise | Une promesse : will. À la forme négative, won’t + forme de base. | fu1
+e | I’ll ring you when I [will arrive]. | arrive | Je t’appellerai quand j’arriverai. | when | Après when, l’anglais ne met pas will : le présent suffit. | ti1
+e | When I phoned, she [has] a bath. | was having ; was taking | Quand j’ai appelé, elle prenait un bain. | When I phoned | Le bain était en cours au moment de l’appel : was + -ing. | pp6
+o | what time/does/your flight/leave | ? | | À quelle heure part ton vol ? | does | Un horaire officiel se dit au présent simple, avec does en question. | fu5
+t | Mets avec be going to. | We will move in May. | We are going to move in May. ; We’re going to move in May. | We | Are going to + forme de base. | fu2
+f | Il était sur le point de partir. | he/was/about to/leave | leaving ; went | . | | about to | « Être sur le point de » : be about to + forme de base. | fu4
+d | She was reading when he knocked. | Elle lisait quand il a frappé. | when he knocked | Action longue : was reading. Action courte : knocked. | pp6
+a | I’ll help you = proposition immédiate ; I’m seeing Ann at six = rendez-vous fixé ; I’m going to learn Welsh = intention ; the shop closes at eight = horaire | Will : on décide sur le moment. Be going to : c’était déjà dans la tête. | fu3
+g | A: I can’t open this jar. // B: Give it to me, I ___ it. | ’ll do | do ; ’m doing | Donne-le-moi, je vais le faire. | Give it to me | Une aide proposée à l’instant : will. | fu1
+c | If it ___ tomorrow, we’ll stay in. | rains | will rain ; rained | S’il pleut demain, on restera à la maison. | If | Après if, le présent, même pour demain. | if1
+S | B2 | Avant, pendant, jusqu’à maintenant
+c | By the time we got there, the film ___. | had started | has started ; starts | Quand on est arrivés, le film avait commencé. | By the time we got there | Le film a commencé avant notre arrivée : had + 3e forme. | pp8
+c | My eyes hurt. I ___ at a screen all day. | have been looking | look ; am looking | J’ai mal aux yeux. Je regarde un écran depuis ce matin. | all day | L’action a duré jusqu’à maintenant, et on en voit l’effet : have been + -ing. | fs3
+w | She was tired because she ___ all night. | had been driving ; had driven | drive | Elle était fatiguée car elle avait conduit toute la nuit. | was tired | La conduite précède la fatigue passée : had been + -ing, ou had + 3e forme. | pp11
+w | We ___ for an hour when the bus finally came. | had been waiting ; had waited | wait | Nous attendions depuis une heure quand le bus est enfin arrivé. | when the bus finally came | Une attente avant un moment passé : had been + -ing, ou had + 3e forme. | pp11
+c | Who ___ my coffee? The cup’s empty. | has drunk | has been drinking ; drinks | Qui a bu mon café ? La tasse est vide. | empty | Le café est fini : on regarde le résultat, donc has + 3e forme. | fs3
+c | He realised he ___ his passport at home. | had left | has left ; leaves | Il s’est rendu compte qu’il avait laissé son passeport chez lui. | realised | L’oubli vient avant : had + 3e forme. | pp8
+e | It’s the second time you [ask] me that today. | have asked ; ’ve asked | C’est la deuxième fois que tu me demandes ça aujourd’hui. | the second time | It’s the first, second, last time + have + 3e forme. | pp15
+e | Before he moved here he [has never seen] the sea. | had never seen | Avant de venir ici, il n’avait jamais vu la mer. | Before he moved | On regarde en arrière depuis un moment passé : had. | pp8
+o | how long/have/you/been learning/Greek | ? | | Depuis combien de temps apprends-tu le grec ? | How long | Une activité commencée avant et encore en cours : have been + -ing. | fs3
+t | Mets l’action avant. Commence par When I arrived. | When I arrived, they left. | When I arrived, they had left. ; When I arrived, they had already left. | they | They had left : ils étaient déjà partis. | pp8
+f | Il vient à peine d’arriver. | he/has/only just/arrived | is ; hardly just | . | | only just | Only just renforce just : has + only just + 3e forme. | pp3
+d | They had been arguing for hours. | Ils se disputaient depuis des heures. | had been arguing | L’action durait, avant un autre moment du passé. | pp11
+a | I’ve cut the grass = le travail est fini ; I’ve been cutting the grass = voilà pourquoi j’ai chaud ; I had cut the grass = c’était fait avant ; I was cutting the grass = c’était en cours | Résultat, activité, avant dans le passé, en cours dans le passé. | fs3
+g | A: You’re out of breath. // B: Yes, I ___. | have been running | run ; had run | Oui, je viens de courir. | out of breath | L’activité explique l’état d’aujourd’hui : have been + -ing. | fs3
+c | I’d never ___ such a mess until that day. | seen | saw ; been seeing | Je n’avais jamais vu un tel désordre jusqu’à ce jour-là. | I’d | I’d, c’est ici I had : 3e forme. | pp8
+S | B2 | Le futur vu d’ailleurs
+c | This time next week, I ___ on a beach. | will be lying | will lie down ; am lying | La semaine prochaine à cette heure, je serai allongé sur une plage. | This time next week | L’action sera en cours à ce moment-là : will be + -ing. | fu7
+c | By 2030, they ___ the bridge. | will have finished | will finish have ; have finished | D’ici 2030, ils auront fini le pont. | By 2030 | Ce sera fait avant cette date : will have + 3e forme. | fu6
+w | By Friday, we ___ all the invoices. | will have paid ; ’ll have paid | pay | D’ici vendredi, nous aurons payé toutes les factures. | By Friday | By + une date future : will have + 3e forme. | fu6
+c | I ___ call you, but my battery died. | was going to | will ; am going to | J’allais t’appeler, mais ma batterie est morte. | but my battery died | Un projet passé qui a échoué : was going to. | fu8
+w | Don’t ring at eight. We ___ dinner. | will be having ; ’ll be having ; will be eating ; ’ll be eating | have | N’appelle pas à huit heures. Nous serons en train de dîner. | at eight | L’action sera en cours à huit heures : will be + -ing. | fu7
+c | When I was a boy, we ___ to my gran’s every Sunday. | used to go | are used to go ; use to going | Quand j’étais petit, on allait chez ma grand-mère tous les dimanches. | When I was a boy | Une habitude passée : used to + forme de base. | mo3
+e | He [would] own a motorbike when he was young, but he sold it. | used to | Il avait une moto quand il était jeune, mais il l’a vendue. | own | Would raconte des actions répétées. Pour un état comme own, il faut used to. | pp12
+e | I’ll text you as soon as I [will have] landed. | have ; ’ve | Je t’écrirai dès que j’aurai atterri. | as soon as | Après as soon as, pas de will : have + 3e forme suffit. | ti1
+o | she/will/have been/teaching/for twenty years/by then | . | by then/she/will/have been/teaching/for twenty years | Elle enseignera depuis vingt ans à ce moment-là. | by then | Durée comptée jusqu’à un moment futur : will have been + -ing. | fu6
+t | Raconte l’habitude passée avec would. | On Fridays he bought flowers. | On Fridays he would buy flowers. ; On Fridays he’d buy flowers. | On Fridays | Would + forme de base : une action qui se répétait. | pp12
+f | Ils sont censés livrer lundi. | they/are supposed to/deliver/on Monday | delivering ; suppose | . | | supposed to | Be supposed to + forme de base. | mo9
+d | I will be working until late tonight. | Je travaillerai jusque tard ce soir. | will be working | Une action qui occupera la soirée : will be + -ing. | fu7
+a | will be flying = en plein vol ; will have flown = vol terminé ; was going to fly = vol annulé ; used to fly = autrefois | On regarde l’action pendant, après, ou comme un projet manqué. | fu6
+g | A: Could I borrow your car on Saturday? // B: Sure, I ___ it. | won’t be using | haven’t used ; don’t be using | Bien sûr, je ne m’en servirai pas. | on Saturday | On parle de la situation prévue samedi : won’t be + -ing. | fu7
+c | The results are ___ out tomorrow. | due | about ; bound | Les résultats doivent sortir demain. | out tomorrow | Be due out : c’est prévu à cette date. About et bound demanderaient to + verbe. | fu9
+S | C1 | Récit et ordre des faits
+c | No sooner had we sat down ___ the alarm went off. | than | when ; that | À peine étions-nous assis que l’alarme s’est déclenchée. | No sooner | No sooner va avec than. Hardly va avec when. | pp16
+c | Hardly ___ the letter when he burst out laughing. | had he read | he had read ; did he have read | À peine avait-il lu la lettre qu’il a éclaté de rire. | Hardly | Hardly en tête inverse le verbe et le sujet : had he read. | em3
+w | I had hoped you ___ us, but I understand. | would join ; ’d join ; would be joining ; might join ; could join | join | J’avais espéré que tu te joindrais à nous, mais je comprends. | had hoped | L’espoir est passé : would + forme de base. | pp14
+c | Only when the smoke cleared ___ the damage. | did we see | we saw ; we did see | C’est seulement quand la fumée s’est dissipée qu’on a vu les dégâts. | Only when | Only when en tête : on inverse dans la seconde partie, avec did. | em8
+c | It’s high time the roof ___. | was repaired | is repaired ; will be repaired | Il est grand temps que le toit soit réparé. | high time | Après it’s high time, une forme du passé, même pour maintenant. | wa10
+w | He spoke as if he ___ the place, but he was only a guest. | owned | own | Il parlait comme si l’endroit lui appartenait, mais il n’était qu’un invité. | as if | As if + passé : ce n’est pas la réalité. | li11
+e | Scarcely had she closed the door [than] the phone rang. | when | À peine avait-elle fermé la porte que le téléphone a sonné. | Scarcely | Scarcely et hardly vont avec when. Than va avec no sooner. | pp16
+e | I’d rather you [don’t] mention it to my parents. | didn’t | Je préférerais que tu n’en parles pas à mes parents. | I’d rather you | Would rather + une autre personne : le verbe se met au passé. | wa3
+o | not until/midnight/did/the noise/stop | . | | Le bruit n’a cessé qu’à minuit. | Not until | Not until en tête : on inverse avec did. | em3
+t | Commence par Never. | I have never felt so calm. | Never have I felt so calm. | Never | Never en tête : have passe devant I. | em3
+f | Les parties doivent se réunir demain. | the parties/are to/meet/tomorrow | meeting ; are for | . | tomorrow/the parties/are to/meet | are to | Be to + forme de base : un programme officiel. | fu10
+d | Had we known, we would have waited. | Si nous avions su, nous aurions attendu. | Had we known | Had en tête remplace if we had. | if7
+a | no sooner = than ; hardly = when ; only then = did he ; by the time he came = we had left | Chaque tournure demande sa suite. | pp16
+g | A: Did you mean to upset her? // B: Of course not. I had meant ___ her. | to help | helping ; help | Bien sûr que non. J’avais voulu l’aider. | had meant | Mean, dans le sens d’avoir l’intention : to + forme de base. | pp14
+c | The minister is ___ to resign, according to two newspapers. | set | bound for ; verge | Le ministre s’apprête à démissionner, selon deux journaux. | to resign | Be set to + verbe : c’est sur le point d’arriver. On the verge demande of + -ing. | fu11
+S | C1 | Hypothèses et nuances
+c | If I ___ you, I would have rung earlier. | had known you needed | knew you need ; would know you needed | Si j’avais su que tu avais besoin d’aide, je t’aurais appelé plus tôt. | would have rung | Un regret sur le passé : if + had + 3e forme. | if3
+c | Were the bank ___, we would have to sell. | to refuse | refused ; refusing | Si la banque refusait, il faudrait vendre. | Were | Were + sujet + to : une hypothèse, dans un style soigné. | if12
+w | If she ___ medicine, she would be a doctor now. | had studied ; ’d studied | study | Si elle avait fait médecine, elle serait médecin aujourd’hui. | would be a doctor now | La condition est passée, le résultat est présent : had + 3e forme, puis would. | if3
+c | The board insisted that he ___ at once. | leave | to leave ; leaving | Le conseil a exigé qu’il parte sur-le-champ. | insisted that | Après insist that, dans un style soutenu : la forme de base, sans to. | wa7
+c | But for your help, we ___ the deadline. | would have missed | will miss ; had missed | Sans ton aide, on aurait raté la date limite. | But for | But for veut dire « sans » : l’autre moitié prend would have + 3e forme. | if8
+w | Should you ___ any questions, please contact us. | have | have | Si vous avez des questions, contactez-nous. | Should you | Should en tête remplace if. Le verbe reste à la forme de base. | if7
+e | If it [wasn’t] been for the traffic, we would have arrived on time. | hadn’t ; had not | Sans les bouchons, on serait arrivés à l’heure. | been | La tournure est if it hadn’t been for, « sans ». | if9
+e | He demanded that the letter [to be] destroyed. | be ; should be | Il a exigé que la lettre soit détruite. | demanded that | Demand that est suivi d’un sujet et d’un verbe, sans to : be destroyed. | wa7
+o | I/wish/you/had/told me/sooner | . | | J’aurais aimé que tu me le dises plus tôt. | wish | Un regret sur le passé : wish + had + 3e forme. | if5
+t | Remplace if par had. | If I had seen it, I would have called. | Had I seen it, I would have called. ; Had I seen it I would have called. ; Had I seen it, I’d have called. | Had | On supprime if et on met had devant le sujet. | if7
+f | Il est probable qu’elle refusera. | she/is/likely/to refuse | refusing ; probable | . | | likely | Be likely to + forme de base. On ne dit pas she is probable. | fu9
+d | I wish he would stop complaining. | J’aimerais qu’il arrête de se plaindre. | I wish he would | Wish + would : on voudrait que quelqu’un change. | if5
+a | I wish I knew = je ne sais pas ; I wish I had known = je ne savais pas ; if only it would stop = ça m’agace ; if need be = si nécessaire | Le passé pour maintenant, had pour avant, would pour ce qui agace. | if5
+g | A: Why didn’t you say anything? // B: I would have ___ I known. | had | if ; have | J’aurais dit quelque chose si j’avais su. | known | Had I known : had remplace if. Avec if, il faudrait if I had known. | if7
+c | Supposing he ___ no, what would you do? | said | would say ; had say | Supposons qu’il dise non, que ferais-tu ? | what would you do | Supposing marche comme if : le passé, puis would. | if8

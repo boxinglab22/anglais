@@ -52,9 +52,9 @@ const solide = m => { if ((S.sol || {})[m.id]) return true; const h = S.h[m.id] 
 const pointEnCours = () => FO.find(m => !solide(m)) || null;
 const verbesDuJour = () => VB.filter(m => S.n[m.id] && jour(S.n[m.id]) === jour()), VERBES_MAX = 6;
 const verbesVus = () => VB.filter(apprise);
-let depuisVerbe = 9, dernVerbes = [], depuisDefi = 0, depuisMot = 2, depuisF3 = 0;
+let depuisX = 5, depuisVerbe = 9, dernVerbes = [], depuisDefi = 0, depuisMot = 2, depuisF3 = 0;
 const FAIT = {
-  R: () => { const d = dues(Date.now()); return d.length ? parmi(d.sort((a, b) => S.i[a.id][1] - S.i[b.id][1])) : null; },
+  R: () => { const xd = exosDus(); if (xd.length && depuisX > 6) { depuisX = 0; return { t: 'exo', id: xd[0], m: D[exoDe(xd[0]).n] || FO[0] }; } const d = dues(Date.now()); return d.length ? parmi(d.sort((a, b) => S.i[a.id][1] - S.i[b.id][1])) : null; },
   E: () => { const i = retours.findIndex(q => q.a <= n && q.x.n.id !== dernNot); if (i >= 0) { const r = retours[i], c = carte(r.x, { re: S.i[r.x.id] && !r.s ? 1 : 0 }); if (c) { retours.splice(i, 1); return c; } }
     if (retours.length) return null; const e = tenace(); if (!e.length) return null; const k = e[Math.random() * e.length | 0][0], c = parmi(shuf(avecErreur(k).filter(x => !attendue(x)))); if (c) S.e[k][2] = Date.now(); return c; },
   N: () => { neufs.sort((a, b) => a.a - b.a); const i = neufs.findIndex(q => q.a <= n && q.x.n.id !== dernNot); if (i >= 0) { const c = carte(neufs[i].x); if (c) { neufs.splice(i, 1); return c; } }
@@ -78,7 +78,7 @@ const FAIT = {
     for (const x of l.slice(0, 8)) { const c = carte(x); if (c) return c; } return null; },
 };
 const vuMot = {};
-const suivante = () => { n++; depuisRegle++; depuisVerbe++; depuisDefi++; depuisMot++; depuisF3++; let c = null, cat = '';
+const suivante = () => { n++; depuisRegle++; depuisVerbe++; depuisDefi++; depuisMot++; depuisF3++; depuisX++; let c = null, cat = '';
   if (n > 5 && !test && !forces.length && S.hp !== jour() && hebdoDu()) forces.push({ info: { t: 'Ton test de la semaine', s: 'nora.point paper cal(7)', pal: 5, h: `<b>${HEB} phrases jamais vues</b>, du A2 au C1, sans explication sur le moment. Compte une dizaine de minutes. Tu peux t’arrêter et reprendre. Sinon, balaie : je te le proposerai demain.`, b: '<button class="grand" data-heb>Commencer</button>', vu: () => { S.hp = jour(); save(); }, fait: e => { $('[data-heb]', e).onclick = () => { lanceHebdo(); allerFil(); }; } } });
   if (forces.length && forces[0].info) c = { t: 'info', i: forces.shift().info };
   if (!c && forces.length) { const f = forces.shift(); c = f.c ? f.c : f.m ? (dernier === 'rule' ? (forces.push(f), null) : regle(f.m)) : carte(f.x, { force: 1 }); }

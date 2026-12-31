@@ -3,7 +3,7 @@
 Un fil de cartes à balayer, pour francophones : https://boxinglab22.github.io/anglais/
 
 - Les formes du verbe (points `fo`), les verbes irréguliers (`vb`), le vocabulaire (`vo`), et 286 notions, des Bases au C1. 160 verbes, 2 337 mots, environ 9 300 phrases.
-- Barre du bas : Fil, Carrière, Verbes, Suivi, et l'aide « Comment choisir ? ».
+- Barre du bas : Fil, Carrière, Exercices, Suivi, et l'aide « Comment choisir ? ».
 - Sans compte. Le prénom et la progression restent dans le navigateur (`localStorage`, clé `gram2`).
 - Hors ligne : l'appli par `sw.js`, les voix par IndexedDB, un thème à la fois.
 
@@ -20,6 +20,8 @@ Un fil de cartes à balayer, pour francophones : https://boxinglab22.github.io/a
 | `boxeurs.js` | le boxeur et la boxeuse, les huit salles, les sept ceintures |
 | `jours.js` | le temps : objectif du jour, rond, série, bilan du mois |
 | `gants.js` | les paires de gants, une par semaine de série |
+| `exos.js`, `villes.js` | l’espace Exercices : camps, séances, passeport, et les décors des villes |
+| `campN.js` | les exercices d’un camp, chargés à la demande, produits par `source/camps.py` |
 | `suivi.js` | Suivi : Jour, Mois, Acquis, Réglages, et la feuille du rond |
 | `guide.js` | la carte « Aujourd’hui », la visite, le mode d’emploi |
 | `fil.css`, `plus.css` | les styles |
@@ -48,5 +50,12 @@ Un fil de cartes à balayer, pour francophones : https://boxinglab22.github.io/a
 - Sept étapes (`ETAPES`) : Bases, A2, B1 en deux parties, B2 en deux parties, C1. `S.car.e` est l'étape en cours, 7 veut dire « programme terminé ».
 - Le combat s'ouvre quand toutes les notions de l'étape sont commencées et que 8 sur 10 sont solides. Il puise d'abord dans une réserve (`x.res`) que le fil ne montre pas.
 - `S.per` vaut `h` ou `f`. Tous les titres passent par `TITRE`.
+
+## Les exercices
+
+- Un camp = `source/camps/NN.txt` : 10 séances de 15 lignes. Le format est en tête de `source/camps.py`.
+- `python3 source/camps.py` contrôle la forme, refuse les phrases déjà utilisées dans le fil et écrit `campN.js`. `python3 source/camps.py quiz 01` pose les questions sans le corrigé.
+- Voix : `KOK=… CLIPS=… python3 source/voix_camps.py 0 1`, puis `python3 source/voix_camps.py colle`. Un mp3 par séance, téléchargé camp par camp.
+- Un camp n'apparaît que si son numéro est dans `PRETS` (`exos.js`) et son fichier dans `sw.js`.
 
 Dessins, phrases et code originaux. Voix : Kokoro (Apache 2.0), `bf_emma` et `bm_george`. Police : Archivo (OFL).

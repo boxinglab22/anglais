@@ -1,0 +1,162 @@
+# Camp 2, New York : les verbes irréguliers
+S | Bases | Les plus courants, au passé
+w | We ___ to the zoo on Sunday. | went | go | Nous sommes allés au zoo dimanche. | on Sunday | Dimanche est passé : go devient went. | fo3
+w | I ___ a big breakfast this morning. | ate ; had | eat | J’ai mangé un gros petit-déjeuner ce matin. | this morning | Le petit-déjeuner est fini : eat devient ate. Had marche aussi. | fo3
+c | She ___ to my house last night. | came | come ; comed | Elle est venue chez moi hier soir. | last night | Come devient came au passé. Comed n’existe pas. | fo3
+c | He ___ a lovely cake for us. | made | maked ; make | Il nous a fait un beau gâteau. | He | Make est irrégulier : made. Au présent, il faudrait makes. | fo3
+w | I ___ two foxes in the park yesterday. | saw | see | J’ai vu deux renards dans le parc hier. | yesterday | See devient saw. | fo3
+w | She ___ hello and sat down. | said | say | Elle a dit bonjour et s’est assise. | sat down | Le récit est au passé : say devient said. | fo3
+c | They ___ a dog when they were kids. | had | haved ; has | Ils avaient un chien quand ils étaient enfants. | when they were kids | Have devient had, pour tout le monde. | fo3
+e | We [taked] a taxi to the airport. | took | Nous avons pris un taxi pour l’aéroport. | taked | Take ne prend pas -ed : take, took, taken. | pp5
+e | He [getted] up at five. | got | Il s’est levé à cinq heures. | getted | Get devient got. | pp5
+a | go = went ; do = did ; give = gave ; come = came ; see = saw | Ces cinq verbes sont partout : apprends-les par paires. | fo1
+o | I/did/my homework/on the train | . | | J’ai fait mes devoirs dans le train. | did | Do devient did. Ici, did est le vrai verbe. | fo3
+t | Mets au passé. | I give him a pen. | I gave him a pen. | gave | Give devient gave. | fo3
+f | Ils ont trouvé un petit hôtel. | they/found/a small hotel | finded ; founded | . | | found | Find devient found. Founded veut dire « fondé ». | pp5
+d | He told us a funny story. | Il nous a raconté une histoire drôle. | told | Tell devient told. | fo3
+g | A: Where did you find this hat? // B: My aunt ___ it to me. | gave | gived ; given | Ma tante me l’a donné. | did you find | Le cadeau est passé : gave, tout seul. Given demande have ou be. | fo8
+S | Bases | Did, didn’t et la forme de base
+c | Did they ___ the letter? | read | reads ; readed | Ont-ils lu la lettre ? | Did | Après did, la forme de base. Readed n’existe pas. | fo6
+c | I didn’t ___ your message. | see | saw ; seen | Je n’ai pas vu ton message. | didn’t | Didn’t porte le passé : see reste tel quel. | fo5
+w | Did you ___ the bill? | pay | pay | As-tu payé l’addition ? | Did | Did suffit pour le passé : pay ne bouge pas. | fo6
+w | She didn’t ___ her coat. | wear ; put on | wear | Elle n’a pas mis son manteau. | didn’t | Après didn’t, la forme de base. | fo5
+e | Did he [took] the money? | take | A-t-il pris l’argent ? | Did | Un seul verbe porte le passé, et c’est did. | fo6
+e | We didn’t [went] far. | go | Nous ne sommes pas allés loin. | didn’t | Didn’t + forme de base : go. | fo5
+c | What ___ you tell them? | did | do told ; have | Que leur as-tu dit ? | tell | Tell est à la forme de base : il faut did devant. | fo6
+o | where/did/she/buy/that lamp | ? | | Où a-t-elle acheté cette lampe ? | did | Mot de question, did, sujet, forme de base. | fo6
+o | they/didn’t/tell/me/the truth | . | | Ils ne m’ont pas dit la vérité. | didn’t | Didn’t, puis la forme de base : tell. | fo5
+t | Mets à la forme négative. | She knew the address. | She didn’t know the address. ; She did not know the address. | didn’t | Knew redevient know après didn’t. | fo5
+t | Pose la question avec Did. | You slept in the tent. | Did you sleep in the tent? | Did | Slept redevient sleep après did. | fo6
+d | Did you leave the lights on? | As-tu laissé les lumières allumées ? | Did you leave | Did, sujet, puis la forme de base : leave. | fo6
+a | didn’t = go ; did you = go ; we = went ; have you = gone | Did et didn’t : forme de base. Seul : 2e forme. Avec have : 3e forme. | fo8
+g | A: Did you win? // B: No, we ___ by one point. | lost | lose ; losed | Non, on a perdu d’un point. | Did you win | Dans la réponse, plus de did : le verbe passe à la 2e forme, lost. | fo3
+w | Why did you ___ the window? | break | break | Pourquoi as-tu cassé la fenêtre ? | did | Did est déjà là : break, pas broke. | fo6
+S | A2 | Bought, thought, caught : les verbes en -ought
+w | She ___ a second-hand bike. | bought | buy | Elle a acheté un vélo d’occasion. | She | Buy devient bought. Au présent, il faudrait buys. | pp5
+w | I ___ you were at work. | thought | think | Je croyais que tu étais au travail. | were | Le reste est au passé : think devient thought. | pp5
+c | He ___ a cold at the swimming pool. | caught | catched ; cought | Il a attrapé un rhume à la piscine. | caught | Catch donne caught, avec au. | pp5
+c | My uncle ___ me to swim. | taught | teached ; thought | Mon oncle m’a appris à nager. | to swim | Teach donne taught. Thought vient de think. | pp5
+c | They ___ a cake to the party. | brought | bought it ; bringed | Ils ont apporté un gâteau à la fête. | to the party | Apporter, c’est bring, brought. Bought vient de buy. | ve3
+e | The two brothers [fighted] over a toy. | fought | Les deux frères se sont battus pour un jouet. | fighted | Fight, fought, fought. | pp5
+e | I’ve [think] about it all night. | thought | J’y ai pensé toute la nuit. | ’ve | Après have, la 3e forme : thought, comme la 2e. | fo7
+o | have/you/bought/the tickets | ? | | As-tu acheté les billets ? | Have | Have passe devant you, puis la 3e forme. | fo7
+f | Nous avons apporté du vin. | we/brought/some wine | bringed ; bought | . | | brought | Apporter : bring, brought. Acheter : buy, bought. | ve3
+t | Mets au passé. | They buy fresh bread. | They bought fresh bread. | bought | Buy devient bought. | pp5
+d | The police caught him in the end. | La police a fini par l’attraper. | caught | Catch, caught, caught. | pp5
+a | bring = brought ; buy = bought ; catch = caught ; teach = taught ; fight = fought | Bring garde son r : brought. Catch et teach prennent au. | pp5
+g | A: Your English is great. // B: Thanks, a friend ___ me. | taught | learnt ; teached | Merci, un ami m’a appris. | a friend | Quelqu’un enseigne : teach, taught. Learn, c’est apprendre soi-même. | pp5
+w | We’ve ___ enough food for ten people. | bought | buy | Nous avons acheté assez à manger pour dix. | ’ve | Have + 3e forme : bought. | fo7
+T | t3 | I had a strange evening. I thought the concert started at nine, but it started at eight. I bought a sandwich outside and missed half of it. Later, I caught the last train and fell asleep.
+x | t3 | What did the writer catch? | the last train | a cold ; a taxi | I caught the last train | Le texte dit : I caught the last train. | pp5
+S | A2 | Même forme deux fois, ou trois fois
+c | I ___ my finger with a bread knife. | cut | cutted ; cuts | Je me suis coupé le doigt avec un couteau à pain. | cut | Cut ne change jamais : cut, cut, cut. | pp5
+c | She ___ the keys on the shelf an hour ago. | put | putted ; puts | Elle a posé les clés sur l’étagère il y a une heure. | an hour ago | Put reste put au passé. | pp5
+w | We ___ in a hostel last weekend. | slept | sleep | Nous avons dormi dans une auberge le week-end dernier. | last weekend | Sleep, slept, slept. | pp5
+w | He ___ the parcel on Monday morning, and it arrived the next day. | sent | send | Il a envoyé le colis lundi matin, et il est arrivé le lendemain. | arrived | Send, sent, sent : le d devient t. | pp5
+w | I ___ the answer in my heart, but I said nothing. | felt | feel | Je sentais la réponse au fond de moi, mais je n’ai rien dit. | said | Feel, felt, felt. Fell vient de fall. | pp5
+c | They have ___ their old flat. | sold | selled ; sell | Ils ont vendu leur ancien appartement. | have | Sell, sold, sold. Après have, la 3e forme. | fo7
+e | I [keeped] all her letters. | kept | J’ai gardé toutes ses lettres. | keeped | Keep, kept, kept, comme sleep et slept. | pp5
+e | The coat [costed] too much. | cost | Le manteau coûtait trop cher. | costed | Cost ne change pas : cost, cost, cost. | pp5
+o | she/left/her bag/in the car | . | | Elle a laissé son sac dans la voiture. | left | Leave, left, left. | pp5
+f | Il a dépensé tout son argent. | he/spent/all his money | spended ; paid | . | | spent | Spend, spent, spent. | pp5
+t | Mets au passé. | We meet at the station. | We met at the station. | met | Meet, met, met. | pp5
+d | I heard a noise upstairs. | J’ai entendu un bruit à l’étage. | heard | Hear, heard, heard. | pp5
+a | sleep = slept ; build = built ; shut = shut ; hold = held ; lose = lost | Lose perd un o : lost. Build remplace d par t. | pp5
+g | A: Is the shop still there? // B: No, it ___ last year. | shut | shutted ; shuts | Non, il a fermé l’an dernier. | last year | Shut ne change pas : shut, shut, shut. | pp5
+w | Who ___ the race yesterday? | won | win | Qui a gagné la course hier ? | yesterday | Win, won, won. Quand who est le sujet, pas de did. | qu7
+S | B1 | I, a, u : drink, drank, drunk
+c | She ___ the song without a microphone. | sang | sung ; singed | Elle a chanté la chanson sans micro. | She | Tout seul, au passé : sang, avec a. Sung suit have. | fo8
+c | Have you ever ___ in a lake at night? | swum | swam ; swimmed | As-tu déjà nagé dans un lac la nuit ? | Have | Après have : swum, avec u. | fo8
+w | The lesson has already ___. | begun ; started | begin | Le cours a déjà commencé. | has | Begin, began, begun : après has, avec u. | fo7
+w | Someone ___ the bell twice, then left. | rang | ring | Quelqu’un a sonné deux fois, puis est parti. | then left | Récit au passé : rang, avec a. | fo8
+w | He has ___ three cups of coffee. | drunk ; had | drink | Il a bu trois tasses de café. | has | Drink, drank, drunk. | fo7
+c | The ship ___ in less than an hour. | sank | sinked ; sink | Le navire a coulé en moins d’une heure. | in less than an hour | Sink, sank, sunk. Au passé : sank. | pp5
+e | I [drunk] some water and felt better. | drank | J’ai bu de l’eau et je me suis senti mieux. | felt | Sans have, la 2e forme : drank. | fo8
+e | My jumper has [shrank] in the wash. | shrunk | Mon pull a rétréci au lavage. | has | Après has : shrunk, avec u. | fo8
+o | the phone/has/rung/six times/today | . | today/the phone/has/rung/six times | Le téléphone a sonné six fois aujourd’hui. | has | Has + 3e forme : rung. | fo7
+t | Mets avec have ou has. | We sang this at school. | We have sung this at school. ; We’ve sung this at school. | have | Sang devient sung après have. | fo8
+f | Il a commencé à pleuvoir. | it/began/to rain | begun ; beginned | . | | began | Au passé, sans have : began. | fo8
+d | We swam across the river. | Nous avons traversé la rivière à la nage. | swam | Swim, swam, swum. | pp5
+a | drink = drunk ; sing = sung ; swim = swum ; begin = begun ; ring = rung | La 3e forme de cette famille prend un u. | pp5
+g | A: You sound hoarse. // B: I ___ too loudly at the match. | sang | sung ; have sang | J’ai chanté trop fort au match. | at the match | Le match est fini : 2e forme, sang. | fo8
+c | The bell ___ and everyone stood up. | rang | rung ; ringed | La cloche a sonné et tout le monde s’est levé. | stood up | Deux actions finies : rang et stood. | fo8
+S | B1 | La 3e forme en -en : spoken, broken, chosen
+c | Which colour have you ___? | chosen | chose ; choosen | Quelle couleur as-tu choisie ? | have | Choose, chose, chosen : un seul o après le ch. | fo8
+c | She has ___ to the landlord twice. | spoken | spoke ; speaked | Elle a parlé au propriétaire deux fois. | has | Speak, spoke, spoken. | fo8
+w | Oh no, I’ve ___ my glasses. | broken | break | Oh non, j’ai cassé mes lunettes. | ’ve | Break, broke, broken. | fo7
+w | Thieves ___ two paintings on Friday night. | stole | steal | Des voleurs ont volé deux tableaux vendredi soir. | on Friday night | Un moment fini : stole. Stolen suivrait have. | fo8
+w | He’s ___ his password again. | forgotten | forget | Il a encore oublié son mot de passe. | ’s | ’s remplace has : forgotten, avec deux t. | fo7
+c | The pipes ___ last January. | froze | frozen ; freezed | Les tuyaux ont gelé en janvier dernier. | last January | Freeze, froze, frozen. Seul, au passé : froze. | fo8
+c | That story was ___ by a teenager. | written | wrote ; writed | Cette histoire a été écrite par une adolescente. | was | Après be, au passif, la 3e forme : written. | fo12
+e | I’ve never [drove] on the left. | driven | Je n’ai jamais conduit à gauche. | ’ve | Après have : driven. | fo8
+e | The children [woken] me at six. | woke | Les enfants m’ont réveillé à six heures. | at six | Pas de have : woke. | fo8
+o | the dog/has/eaten/my sandwich | . | | Le chien a mangé mon sandwich. | has | Eat, ate, eaten. | fo7
+t | Mets avec have ou has. | She hides the presents. | She has hidden the presents. ; She’s hidden the presents. | has | Hide, hid, hidden : deux d dans hidden. | fo7
+f | Ma montre a été volée. | my watch/was/stolen | stole ; has | . | | was | « A été » se dit was + 3e forme : stolen. | fo12
+d | Prices have fallen since the summer. | Les prix ont baissé depuis l’été. | have fallen | Fall, fell, fallen. | pp5
+a | ride = ridden ; bite = bitten ; shake = shaken ; give = given ; wear = worn | Après une voyelle courte, la consonne double : ridden, bitten. | pp5
+g | A: Why is your arm bandaged? // B: I’ve been ___ by a dog. | bitten | bit ; bite | J’ai été mordu par un chien. | been | Après been, au passif, la 3e forme : bitten. | fo12
+S | B2 | Les paires qui trompent
+c | He ___ on the sofa and fell asleep. | lay | laid ; lied | Il s’est allongé sur le canapé et s’est endormi. | on the sofa | Être allongé : lie, lay, lain. Laid demande un objet : he laid the book down. | ve8
+c | She ___ the baby on the bed. | laid | lay ; lied | Elle a posé le bébé sur le lit. | the baby | Poser quelque chose : lay, laid, laid. | ve8
+c | Rents have ___ by eight per cent. | risen | raised ; rose | Les loyers ont augmenté de huit pour cent. | Rents | Les loyers montent tout seuls : rise, rose, risen. | ve8
+c | They have ___ the rent again. | raised | risen ; rose | Ils ont encore augmenté le loyer. | the rent | Quelqu’un augmente quelque chose : raise, qui est régulier. | ve8
+w | She ___ off her horse and hurt her back. | fell | fall | Elle est tombée de son cheval et s’est fait mal au dos. | hurt | Fall, fell, fallen. Felt vient de feel. | pp5
+w | I ___ a bit nervous before the interview. | felt | feel | Je me sentais un peu nerveux avant l’entretien. | nervous | Feel, felt, felt. Fell vient de fall. | pp5
+e | The company was [found] in 1962. | founded | L’entreprise a été fondée en 1962. | in 1962 | Fonder : found, founded, founded, régulier. Found veut dire « trouvé ». | pp5
+e | He [leaved] a note on the door. | left | Il a laissé un mot sur la porte. | leaved | Leave, left. Live, lived, est régulier. | pp5
+o | who/lent/you/that jacket | ? | | Qui t’a prêté cette veste ? | lent | Lend, lent : prêter. Who est le sujet, donc pas de did. | ve4
+t | Mets au passé. | The moon rises over the hill. | The moon rose over the hill. | rose | Rise devient rose. Raise deviendrait raised. | ve8
+f | Je lui ai emprunté dix livres. | I/borrowed/ten pounds/from him | lent ; to him | . | | from him | Emprunter à quelqu’un : borrow from. Lend, c’est prêter. | ve4
+d | The keys were lying under the mat. | Les clés étaient sous le paillasson. | lying | Lie donne lying : c’est l’état, pas l’action de poser. | ve8
+a | fall = fell ; feel = felt ; fill = filled ; fly = flew ; flow = flowed | Fill et flow sont réguliers. | pp5
+g | A: Where was the letter? // B: It had ___ behind the desk. | fallen | felt ; fell | Elle était tombée derrière le bureau. | had | Après had : fallen. | fo11
+c | The dog ___ in the shade all afternoon. | lay | layed ; laid | Le chien est resté couché à l’ombre tout l’après-midi. | in the shade | Être couché, au passé : lay. Layed n’existe pas. | ve8
+S | B2 | Moins fréquents, mais utiles
+c | The news ___ through the village in minutes. | spread | spreaded ; sprode | La nouvelle s’est répandue dans le village en quelques minutes. | spread | Spread ne change pas : spread, spread, spread. | pp5
+c | I’ve ___ my best jeans on a nail. | torn | tore ; teared | J’ai déchiré mon meilleur jean sur un clou. | ’ve | Tear, tore, torn. Après have : torn. | fo8
+w | He ___ down to tie his laces. | bent | bend | Il s’est baissé pour faire ses lacets. | tie his laces | Bend, bent, bent : le d devient t. Au présent, il faudrait bends. | pp5
+w | She has ___ with difficult clients for years. | dealt | deal | Elle gère des clients difficiles depuis des années. | has | Deal, dealt, dealt. | fo7
+w | They ___ a tunnel under the wall and escaped. | dug | dig | Ils ont creusé un tunnel sous le mur et se sont échappés. | escaped | Dig, dug, dug. | pp5
+c | He ___ to tell the truth in court. | swore | sworn ; sweared | Il a juré de dire la vérité au tribunal. | He | Swear, swore, sworn. Sans have : swore. | fo8
+c | A wasp ___ me on the neck. | stung | stang ; stinged | Une guêpe m’a piqué dans le cou. | wasp | Sting, stung, stung. Stang n’existe pas en anglais moderne. | pp5
+e | The picture was [hanged] above the fireplace. | hung | Le tableau était accroché au-dessus de la cheminée. | picture | Accrocher un objet : hang, hung, hung. Hanged se dit d’une personne pendue. | pp5
+e | We had [strove] to find a deal. | striven ; strived | Nous nous étions efforcés de trouver un accord. | had | Strive, strove, striven. Strived existe aussi. | fo11
+o | the referee/shook/hands/with both players | . | | L’arbitre a serré la main des deux joueurs. | shook | Shake, shook, shaken. | pp5
+t | Mets avec had. | The tree fell. | The tree had fallen. ; The tree’d fallen. | had | Fell devient fallen après had. | fo11
+f | Le chat s’est caché sous le lit. | the cat/hid/under the bed | hidden ; hided | . | | hid | Hide, hid, hidden. Sans have : hid. | fo8
+d | The thief had fled before we came. | Le voleur s’était enfui avant notre arrivée. | had fled | Flee, fled, fled. | fo11
+a | sweep = swept ; swing = swung ; stick = stuck ; seek = sought ; bend = bent | Seek suit la famille de bought : sought. | pp5
+g | A: What’s wrong with the lamp? // B: The bulb has ___. | blown | blew ; blowed | L’ampoule a grillé. | has | Blow, blew, blown. Après has : blown. | fo8
+S | C1 | Registre soutenu : undergo, withdraw, forbid
+c | The building has ___ major repairs. | undergone | underwent ; undergo | L’immeuble a subi de gros travaux. | has | Undergo suit go : undergo, underwent, undergone. | fo8
+c | The buyer ___ his offer the next morning. | withdrew | withdrawn ; withdrawed | L’acheteur a retiré son offre le lendemain matin. | the next morning | Withdraw suit draw : withdrew, withdrawn. | fo8
+w | Smoking was ___ in the whole building. | forbidden | forbid | Il était interdit de fumer dans tout le bâtiment. | was | Be + 3e forme : forbidden, avec deux d. | fo12
+w | A problem has ___ with the heating. | arisen | arise | Un problème est survenu avec le chauffage. | has | Arise, arose, arisen, comme rise. | fo7
+w | They have finally ___ their fear of flying. | overcome | overcome | Ils ont enfin vaincu leur peur de l’avion. | have | Overcome suit come : overcame, overcome. | fo7
+c | Nobody ___ the scale of the crisis. | foresaw | foreseen ; foreseed | Personne n’a prévu l’ampleur de la crise. | Nobody | Foresee suit see : foresaw, foreseen. | fo8
+c | The bridge ___ the storm. | withstood | withstanded ; withstand | Le pont a résisté à la tempête. | bridge | Withstand suit stand : withstood. Au présent, il faudrait withstands. | pp5
+e | She has [undertook] to repay the loan by June. | undertaken | Elle s’est engagée à rembourser le prêt d’ici juin. | has | Undertake suit take : undertaken. | fo8
+e | The letter was badly [misunderstand]. | misunderstood | La lettre a été très mal comprise. | was | Misunderstand suit understand : misunderstood. | fo12
+o | the witness/has/withdrawn/her statement | . | | Le témoin a retiré sa déclaration. | has | Withdraw, withdrew, withdrawn. | fo7
+t | Mets au passé. | He clings to his old habits. | He clung to his old habits. | clung | Cling, clung, clung. | pp5
+f | L’accusé a été reconnu coupable. | the accused/was/found/guilty | founded ; find | . | | found | Be found guilty : find, found. | pa1
+d | The firm underwent a complete change. | L’entreprise a connu un changement complet. | underwent | Undergo au passé : underwent. | pp5
+a | arise = arose ; forbid = forbade ; mistake = mistook ; overtake = overtook ; bear = bore | Cherche le verbe caché : take, took ; rise, rose. | pp5
+g | A: Did the talks succeed? // B: No, one side had already ___. | withdrawn | withdrew ; withdraw | Non, une des parties s’était déjà retirée. | had | Après had, la 3e forme : withdrawn. | fo11
+S | C1 | Expressions toutes faites
+c | The plan ___ apart at the last minute. | fell | felt ; fallen | Le projet s’est effondré à la dernière minute. | at the last minute | Fall apart : s’écrouler. Au passé : fell. | pr15
+c | She ___ a blind eye to the mess. | turned | closed ; shut | Elle a fermé les yeux sur le désordre. | a blind eye | L’expression est turn a blind eye. Turn est régulier. | pr17
+c | He ___ the ice with a joke. | broke | cut ; broken | Il a brisé la glace avec une blague. | the ice | Break the ice, comme en français. Au passé : broke. | pr17
+w | The deal has ___ through, sadly. | fallen | fall | L’affaire est tombée à l’eau, malheureusement. | has | Fall through : échouer. Après has : fallen. | pr15
+w | I finally ___ to terms with the decision. | came | come | J’ai fini par accepter la décision. | finally | Come to terms with : accepter. Au passé : came. | pr17
+w | They ___ corners to finish on time, and it shows. | cut | cut | Ils ont bâclé le travail pour finir à temps, et ça se voit. | corners | Cut corners : bâcler. Cut ne change pas. | pr17
+c | Negotiations have ___ down. | broken | broke ; breaked | Les négociations ont échoué. | have | Break down : échouer. Après have : broken. | pr15
+e | He [holded] his tongue all evening. | held | Il a tenu sa langue toute la soirée. | holded | Hold, held, held. | pp5
+e | The rumour has [gave] rise to panic. | given | La rumeur a provoqué la panique. | has | Give rise to : provoquer. Après has : given. | fo8
+o | the bank/took/the matter/very seriously | . | | La banque a pris l’affaire très au sérieux. | took | Take something seriously. | pp5
+t | Mets au passé. | We keep an eye on it. | We kept an eye on it. | kept | Keep an eye on : surveiller. Keep, kept, kept. | pp5
+f | Ça m’est sorti de l’esprit. | it/slipped/my mind | left ; from my mind | . | | slipped | It slipped my mind. Slip est régulier. | pr17
+d | She stood her ground and won. | Elle a tenu bon et elle a gagné. | stood her ground | Stand your ground : tenir bon. Stand, stood, stood. | pp5
+a | pay = attention ; draw = a conclusion ; bear = in mind ; catch = sight of something | Chaque verbe a ses mots préférés. | pr17
+g | A: Did you persuade him? // B: No, he ___ to his guns. | stuck | sticked ; struck | Non, il n’a pas cédé. | guns | Stick to your guns : ne pas céder. Stick, stuck. Strike donne struck. | pr17

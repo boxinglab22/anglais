@@ -20,9 +20,9 @@ document.addEventListener('visibilitychange', () => document.hidden && part()); 
 const VISITE = [
   { c: () => active && $('.ch,.duo,.mots', active) || fil, t: 'Une carte à la fois', h: 'Touche une réponse. Lis pourquoi. Puis balaie vers le haut pour la carte suivante.' },
   { c: '#rond', t: 'Ton temps du jour', h: 'Le rond se remplit quand tu travailles. Le chiffre, ce sont les minutes qui restent. Plein et vert : la journée compte.' },
-  { c: '#barre [data-v=parcours]', t: 'Ta carrière', h: 'Une route, une notion par point, un combat au bout de chaque étape. À côté, Verbes range les 160 verbes irréguliers.' },
-  { c: '#aide', t: 'Une hésitation ?', h: 'Touche ce bouton quand tu ne sais pas quelle forme du verbe choisir. Trois questions, et tu as la réponse.' },
-  { c: '#barre [data-v=suivi]', t: 'Tes résultats', h: 'Ta série, ton mois, tes réglages. Le mode d’emploi complet est ici aussi.' }];
+  { c: '#barre [data-v=parcours]', t: 'Ta carrière', h: 'Une route, une notion par point, un combat au bout de chaque étape. Touche un point pour voir la notion.' },
+  { c: '#barre [data-v=exos]', t: 'Pour aller plus loin', h: 'Exercices, c’est libre : douze villes, une compétence par ville. Ça compte dans ton temps, jamais dans ta carrière.' },
+  { c: '#barre [data-v=suivi]', t: 'Tes résultats', h: 'Ta série, ton mois, tes réglages, et le mode d’emploi. Le bouton « ? », au milieu, aide à choisir la forme d’un verbe.' }];
 const visite = async () => { const z = $('#visite'); let i = 0; z.hidden = false; const clos = () => { z.hidden = true; z.innerHTML = ''; S.vis = 1; S.pres = 1; S.ouv = Date.now(); save(); removeEventListener('resize', pas); degeler(); };
   const pas = () => { const e = VISITE[i], b = typeof e.c === 'string' ? $(e.c) : e.c(), r = b.getBoundingClientRect(), L = innerWidth, H = innerHeight, m = 7, x = Math.max(2, r.left - m), y = Math.max(2, r.top - m), w = Math.min(L - x - 2, r.width + 2 * m), h = Math.min(H - y - 2, r.height + 2 * m), haut = y + h / 2 > H / 2, cx = x + w / 2;
     // la main vient du côté du texte et touche le bord du bouton
@@ -33,8 +33,8 @@ const visite = async () => { const z = $('#visite'); let i = 0; z.hidden = false
   if (vueActive !== 'fil') va('fil'); await attends(400); geler(); addEventListener('resize', pas); pas(); };
 
 // ---- la première fois qu'on ouvre un onglet : une phrase
-const ONGLETS = { parcours: 'Carrière, c’est ta route : chaque point est une notion. Au bout de l’étape, un combat.', verbes: 'Verbes, c’est la liste des 160 verbes irréguliers : cherche, écoute, entraîne-toi.', suivi: 'Suivi, c’est ton carnet : ta série, ton mois et tes réglages.' };
-const bandeau = v => S.ong[v] || !ONGLETS[v] ? '' : `<div class="onglet1"><p>${ONGLETS[v]}</p><button data-vu="${v}">Compris</button></div>`;
+const ONGLETS = { parcours: 'Carrière, c’est ta route : chaque point est une notion. Au bout de l’étape, un combat.', verbes: 'Verbes, c’est la liste des 160 verbes irréguliers : cherche, écoute, entraîne-toi.', exos: 'Exercices, c’est la salle libre : choisis une ville, fais une séance, sans rien bloquer.', suivi: 'Suivi, c’est ton carnet : ta série, ton mois et tes réglages.' };
+const bandeau = v => S.ong[v] || !ONGLETS[v] ? '' : `<div class="onglet1"><p>${esc(ONGLETS[v])}</p><button data-vu="${v}">Compris</button></div>`;
 document.addEventListener('click', v => { const b = v.target.closest('[data-vu]'); if (b) { S.ong[b.dataset.vu] = 1; save(); b.parentNode.remove(); } });
 
 // ---- le mode d'emploi : une idée, un dessin, des phrases courtes
@@ -48,7 +48,8 @@ const MODE = [
   ['Carrière', () => `<div class="md">${sceneB(sexe(), 1, { par: 'xMidYMax meet' })}</div>`, ['Une route, sept étapes, des bases au C1. Chaque point est une notion.', 'Cadenas : pas commencée. Jaune : en cours. Vert avec une coche : solide.', 'Touche un point pour voir la notion, la revoir ou la commencer.']],
   ['Les combats', () => dess(`<svg viewBox="-104 -54 208 100" aria-hidden="true">${ceinture(2)}</svg>`, '#FFE8C2'), ['Le combat s’ouvre quand toutes les notions de l’étape sont commencées et que 8 sur 10 sont solides.', '15 phrases jamais vues. Avec 12 bonnes réponses, tu gagnes la ceinture et tu passes à la suite.', 'Sinon, l’appli te dit quoi revoir et tu réessaies le lendemain.']],
   ['Champion du monde ?', () => `<div class="md">${sceneB(sexe(), 7, { par: 'xMidYMax meet' })}</div>`, ['Ici, ça veut dire : programme C1 de l’appli terminé.', 'Ce n’est pas un diplôme officiel. Pour un certificat, il faut passer un examen reconnu.']],
-  ['Verbes', () => scn_('ravi.book q', 1), ['Les 160 verbes irréguliers, du plus courant au plus rare.', 'Chaque forme a sa couleur : sue, à revoir, confondue avec une autre.']],
+  ['Exercices', () => `<div class="md">${decorV(1)}</div>`, ['Un tour du monde : 12 villes, une compétence par ville. Tu choisis l’ordre.', 'Dans chaque ville, 10 séances de 15 exercices, de plus en plus dures. Une séance est réussie à 12 sur 15.', '10 séances réussies : un tampon sur ton passeport. Les 12 tampons ouvrent le grand camp.', 'C’est libre. Ça compte dans ton temps du jour, mais ça ne change rien à ta carrière.', 'Tes erreurs reviennent dans le fil. Tu peux l’arrêter dans Suivi, Réglages.']],
+  ['Verbes irréguliers', () => scn_('ravi.book q', 1), ['Un grand bouton y mène, dans Carrière et dans Exercices.', 'Les 160 verbes irréguliers, du plus courant au plus rare.', 'Chaque forme a sa couleur : sue, à revoir, confondue avec une autre.']],
   ['Le bouton « ? »', () => scn_('sam.think q', 5), ['Il t’aide à choisir la forme du verbe.', 'Trois questions, une réponse.', 'Il devient jaune quand la carte porte sur un verbe.']],
   ['Suivi', () => scn_('nora.paper cal(7)', 6), ['Tes chiffres, ton calendrier, tes réglages.', 'Rien n’est arrondi pour te flatter.']],
   ['Le rond en haut à droite', () => dess(`<svg viewBox="0 0 330 120" aria-hidden="true">${rondD(.25, '15', 0, 60)}${rondD(.7, '6', 0, 165)}${rondD(1, '', 1, 270)}</svg>`), ['Il montre les minutes qui restent aujourd’hui.', 'Il avance quand tu travailles. Il s’arrête si tu ne touches plus l’écran pendant une minute et demie.', 'Plein, vert, avec une coche : l’objectif est atteint.', 'Touche-le pour voir ta journée et changer l’objectif.']],
