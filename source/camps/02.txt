@@ -49,7 +49,7 @@ w | We’ve ___ enough food for ten people. | bought | buy | Nous avons acheté 
 T | t3 | I had a strange evening. I thought the concert started at nine, but it started at eight. I bought a sandwich outside and missed half of it. Later, I caught the last train and fell asleep.
 x | t3 | What did the writer catch? | the last train | a cold ; a taxi | I caught the last train | Le texte dit : I caught the last train. | pp5
 S | A2 | Même forme deux fois, ou trois fois
-c | I ___ my finger with a bread knife. | cut | cutted ; cuts | Je me suis coupé le doigt avec un couteau à pain. | cut | Cut ne change jamais : cut, cut, cut. | pp5
+c | I ___ my finger with a bread knife. | cut | cutted ; cuts | Je me suis coupé le doigt avec un couteau à pain. | cut | Cut garde la même forme au passé : cut, cut, cut. | pp5
 c | She ___ the keys on the shelf an hour ago. | put | putted ; puts | Elle a posé les clés sur l’étagère il y a une heure. | an hour ago | Put reste put au passé. | pp5
 w | We ___ in a hostel last weekend. | slept | sleep | Nous avons dormi dans une auberge le week-end dernier. | last weekend | Sleep, slept, slept. | pp5
 w | He ___ the parcel on Monday morning, and it arrived the next day. | sent | send | Il a envoyé le colis lundi matin, et il est arrivé le lendemain. | arrived | Send, sent, sent : le d devient t. | pp5

@@ -2,7 +2,12 @@
 import json,sys,os,hashlib,subprocess,collections,numpy as np
 from dire import dire
 ICI=os.path.dirname(os.path.abspath(__file__));KOK=os.environ.get('KOK',ICI);CL=os.environ.get('CLIPS',ICI+'/clips');os.makedirs(CL,exist_ok=True)
-L=[(a,k,v,dire(t)) for a,k,v,t in json.load(open(ICI+'/liste_camps.json'))];h=lambda v,t:hashlib.sha1((v+t).encode()).hexdigest()[:16]
+# mots à deux prononciations que la voix lit mal ici : on écrit le son voulu
+MAL=[('he read the letter','he red the letter'),('that I read was','that I red was'),('friends live abroad','friends liv abroad'),('rich live here','rich liv here'),('friend lives next','friend livs next'),('landlord lives in','landlord livs in')]
+def dit(t):
+    for a,b in MAL:t=t.replace(a,b)
+    return dire(t)
+L=[(a,k,v,dit(t)) for a,k,v,t in json.load(open(ICI+'/liste_camps.json'))];h=lambda v,t:hashlib.sha1((v+t).encode()).hexdigest()[:16]
 if sys.argv[1]!='colle':
     os.environ['OMP_NUM_THREADS']='1'
     import onnxruntime as rt

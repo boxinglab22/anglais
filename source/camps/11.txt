@@ -1,0 +1,161 @@
+# Camp 11, Montréal : la traduction
+S | Bases | Le mot à mot qui trompe
+f | J’ai froid. | I/am/cold | have ; the | . | | cold | L’anglais est « je suis froid » : be cold. | pn1
+f | Il a dix ans. | he/is/ten | has ; years | . | | ten | L’âge se dit avec be : he is ten. | pn1
+f | Elle est professeur. | she/is/a/teacher | the ; has | . | | teacher | Un métier demande a. | ar2
+f | J’aime les chiens. | I/like/dogs | the dogs ; a | . | | dogs | Les chiens en général : pas de the. | ar1
+f | Où habites-tu ? | where/do/you/live | are ; lives | ? | | where | Mot de question, do, sujet, verbe. | pn3
+f | Il ne mange pas de viande. | he/doesn’t/eat/meat | don’t ; eats | . | | he | Doesn’t + forme de base. | pn3
+c | « Quel âge a ta mère ? » ___ | How old is your mother? | What age has your mother? ; How many years does your mother have? | Quel âge a ta mère ? | Quel âge | L’âge se demande avec how old et be. | qu6
+c | « Ma voiture est rouge. » ___ | My car is red. | My red car is. ; My car is a red. | Ma voiture est rouge. | rouge | Après be, l’adjectif est seul. | ad1
+c | « Il fait beau. » ___ | The weather is nice. | He does beautiful. ; It makes nice. | Il fait beau. | beau | Le temps se dit avec be : it is nice, the weather is nice. | pn1
+t | Traduis. | Je suis fatigué. | I am tired. ; I’m tired. | fatigué | Be + adjectif. | ba3
+t | Traduis. | Nous avons deux chats. | We have two cats. ; We’ve got two cats. ; We have got two cats. | deux | Two + pluriel. | ba5
+e | I [have] hungry. | am ; ’m | J’ai faim. | hungry | Avoir faim : be hungry. | pn1
+w | It’s ___ here. Open the window. | hot ; warm | hot, cold | Il fait chaud ici. Ouvre la fenêtre. | Open the window | Il fait chaud : it’s hot. | pn1
+a | J’ai soif = I’m thirsty ; J’ai peur = I’m scared ; J’ai raison = I’m right ; J’ai sommeil = I’m sleepy ; J’ai tort = I’m wrong | Le français dit avoir, l’anglais dit be. | pn1
+d | I am right and you are wrong. | J’ai raison et tu as tort. | am right | Avoir raison : be right. Avoir tort : be wrong. | pn1
+S | Bases | Petites phrases utiles
+f | Il y a un chat dans le jardin. | there/is/a cat/in/the garden | it ; has | . | | a cat | Il y a : there is, au singulier. | pn5
+f | Combien coûte ce vase ? | how much/does/this vase/cost | is ; how many | ? | | cost | How much + does + sujet + cost. | co1
+f | Je ne comprends pas. | I/don’t/understand | am not ; understanding | . | | understand | Don’t + forme de base. | ba7
+f | Mon frère et moi, nous jouons au tennis. | my brother/and I/play/tennis | me ; plays | . | | and I | Deux personnes : play, sans -s. | ba6
+f | À quelle heure ouvre la boutique ? | what time/does/the shop/open | do ; opens | ? | | what time | Does porte le -s : open. | pn3
+f | C’est à moi. | it’s/mine | my ; to me | . | | mine | Mine remplace my + nom. | no5
+c | « Ce livre est à Paul. » ___ | This book is Paul’s. | This book is to Paul. ; This is book of Paul. | Ce livre est à Paul. | Paul | L’appartenance : ’s. | no2
+c | « Asseyez-vous. » ___ | Sit down, please. | You sit. ; Sit you. | Asseyez-vous. | Asseyez | Une demande : la forme de base, sans sujet. | pn8
+c | « Je vous en prie », en réponse à merci : ___ | You’re welcome. | Please. ; I pray you. | Je vous en prie. | merci | Répondre à merci : you’re welcome. Please sert à demander. | ve1
+t | Traduis. | Elle parle anglais. | She speaks English. | Elle | Un -s au verbe, une majuscule à English. | pn2
+t | Traduis. | Je sais nager. | I can swim. ; I know how to swim. | sais | Savoir faire quelque chose : can. | ba10
+e | I [know] drive a tractor. | can | Je sais conduire un tracteur. | drive | Savoir faire : can + verbe. | ba10
+w | See you ___! | tomorrow | tomorrow, yesterday | À demain ! | See you | Demain : tomorrow, avec deux r. | ba1
+a | D’accord = OK ; Bien sûr = Of course ; Désolé = Sorry ; Tant pis = Never mind ; Bonne chance = Good luck | Des réponses toutes faites. | ve1
+d | Have a nice day. | Bonne journée. | Have a | Bonne journée se dit have a nice day. | pn8
+S | A2 | Le passé en français, le passé en anglais
+f | J’ai vu ce film hier. | I/saw/this film/yesterday | have ; seen | . | yesterday/I/saw/this film | yesterday | Yesterday est fini : saw, sans have. | fo8
+f | Il est né en Irlande. | he/was/born/in Ireland | is ; has | . | | born | Naître : be born. Au passé : was born. | pa1
+f | Nous sommes arrivés tard. | we/arrived/late | are ; have | . | | late | Arriver au passé : arrived, sans be. | pp1
+f | Quand j’étais petit, je détestais le lait. | when/I was/little/I hated/milk | I have ; the milk | . | I hated/milk/when/I was/little | when | Le lait en général : milk, sans the. | pp1
+f | Qu’as-tu fait ce week-end ? | what/did/you/do/this weekend | have ; done | ? | | did | Did + you + do. | fo6
+f | Je n’ai jamais mangé d’huîtres. | I’ve/never/eaten/oysters | ate ; ever | . | | never | Une expérience : have never + 3e forme. | pp3
+c | « Je travaille ici depuis deux ans. » ___ | I have worked here for two years. | I work here since two years. ; I work here for two years. | Je travaille ici depuis deux ans. | depuis | Depuis + durée : have + 3e forme + for. | fs1
+c | « Il y a deux ans » ___ | two years ago | there are two years ; it has two years | Il y a deux ans. | deux ans | Durée + ago. | pp7
+t | Traduis. | Elle a perdu ses clés hier. | She lost her keys yesterday. ; Yesterday she lost her keys. | hier | Hier est fini : lost. | fo4
+t | Traduis. | Je viens de manger. | I have just eaten. ; I’ve just eaten. ; I just ate. | viens de | Venir de : have just + 3e forme. | pp3
+e | I [have] twenty years old when we met. | was | J’avais vingt ans quand on s’est rencontrés. | years old | L’âge : be. Au passé, was. | pn1
+w | The plane has just ___. | landed ; arrived | land | L’avion vient d’atterrir. | just | Have just + 3e forme. | pp3
+a | hier soir = last night ; ce soir = tonight ; avant-hier = the day before yesterday ; il y a une semaine = a week ago | Last night : hier soir ou la nuit dernière. | fo4
+d | I haven’t seen her for ages. | Je ne l’ai pas vue depuis une éternité. | for ages | For ages : depuis très longtemps. | fs1
+g | A: Tu es déjà allé à Rome ? // B: Yes, I’ve ___ there twice. | been | gone ; was | Oui, j’y suis allé deux fois. | twice | On y est allé et on en est revenu : been. | pp9
+S | A2 | Dire ce qu’on veut dire
+f | Mes parents me manquent. | I/miss/my parents | me ; misses | . | | miss | C’est moi qui ressens le manque : I miss my parents. | ve6
+f | Peux-tu me prêter ton échelle ? | can/you/lend me/your ladder | borrow me ; to me | ? | | lend me | Prêter : lend. | ve4
+f | J’ai besoin d’un conseil. | I need/some/advice | an ; advices | . | | advice | Advice ne se compte pas. | co1
+f | Je cherche mon chargeur. | I’m/looking for/my charger | searching to ; look | . | | looking for | Chercher : look for. | pr11
+f | Il fait la cuisine et moi la vaisselle. | he does/the cooking/and I do/the dishes | makes ; the kitchen | . | | dishes | Do the cooking, do the dishes. | ve2
+f | Raconte-moi une histoire. | tell/me/a story | say ; to me | . | | story | Tell + une personne. Say to + une personne. | ve1
+c | « J’ai hâte ! » ___ | I can’t wait! | I have haste! ; I’m in a hurry! | J’ai hâte ! | hâte | I can’t wait. In a hurry veut dire pressé. | pr17
+c | « Ça me plaît. » ___ | I like it. | It pleases to me. ; I please it. | Ça me plaît. | plaît | Le sujet change : I like it. | ve6
+c | « À qui est-ce ? » ___ | Whose is this? | To who is this? ; Who’s is this? | À qui est-ce ? | À qui | Whose, pour la possession. Who’s, c’est who is. | qu5
+t | Traduis. | J’ai mal à la tête. | I have a headache. ; I’ve got a headache. ; My head hurts. ; I have got a headache. | tête | Have a headache. | pn6
+t | Traduis. | Je suis d’accord avec Nora. | I agree with Nora. | d’accord | Agree est un verbe : pas de am. | pr2
+e | She [said] me a secret. | told | Elle m’a dit un secret. | me | Avec une personne juste après : tell, told. | ve1
+w | Can you ___ me of her name? | remind | remind, remember | Peux-tu me rappeler son nom ? | me of | Rappeler à quelqu’un : remind. Remember, c’est se souvenir. | ve9
+a | attendre = wait ; assister à = attend ; aider = assist ; s’attendre à = expect | Attend et assist sont deux faux amis. | fa1
+d | Don’t forget to bring your passport. | N’oublie pas d’apporter ton passeport. | bring | Bring : vers l’endroit où l’on sera. | ve3
+S | B1 | Les faux amis courants
+c | « Il est actuellement en réunion. » ___ | He is currently in a meeting. | He is actually in a meeting. ; He is in a reunion. | Il est actuellement en réunion. | actuellement | Actuellement : currently. Actually veut dire en fait. | fa1
+c | « C’est une librairie. » ___ | It’s a bookshop. | It’s a library. ; It’s a bookcase. | C’est une librairie. | librairie | Librairie : bookshop. Library, c’est la bibliothèque. | fa1
+c | « Elle est très sensible. » ___ | She is very sensitive. | She is very sensible. ; She is very sensed. | Elle est très sensible. | sensible | Sensible en français : sensitive. | fa1
+c | « Quelle journée ! » ___ | What a day! | Which day! ; What day! | Quelle journée ! | journée | L’exclamation : what a. | co6
+f | Je me demande pourquoi elle rit. | I/wonder/why/she’s laughing | ask me ; is she laughing | . | | wonder | Se demander : wonder, puis l’ordre normal. | qu1
+f | Elle a réussi à ouvrir la porte. | she/managed/to open/the door | succeeded ; opening | . | | managed | Réussir à : manage to. | mo8
+f | Il fait semblant de dormir. | he’s/pretending/to sleep | asleeping ; making | . | | pretending | Faire semblant : pretend to. | fa1
+f | J’en ai marre d’attendre. | I’m/fed up/with/waiting | wait ; of to | . | | fed up | Fed up with + -ing. | pr1
+t | Traduis. | Je lui ai demandé d’attendre. (à lui) | I asked him to wait. | demandé | Ask + une personne + to + verbe. | wa1
+t | Traduis. | Il vaut mieux partir maintenant. | It is better to leave now. ; It’s better to leave now. ; We’d better leave now. ; We had better leave now. ; It is better to go now. ; It’s better to go now. ; It’s best to leave now. | vaut mieux | Il vaut mieux : it’s better to, ou we’d better. | mo3
+e | I [passed] my exam yesterday but I’ll get the results in June. | took ; sat | J’ai passé mon examen hier, mais j’aurai les résultats en juin. | results in June | Passer un examen : take ou sit. Pass veut dire réussir. | fa1
+e | I met an old [parent] at the wedding: a cousin of my mother’s. | relative ; relation | J’ai rencontré un vieux parent au mariage : un cousin de ma mère. | cousin | Parents, en anglais : le père et la mère. Un membre de la famille : relative. | fa1
+w | He made a ___ speech: everyone left happy. | great ; brilliant ; wonderful ; good | great | Il a fait un discours formidable : tout le monde est parti content. | happy | Formidable en français : great. En anglais, formidable veut dire redoutable. | fa1
+a | une phrase = a sentence ; un médicament = a medicine ; une veste = a jacket ; la monnaie = the change ; le patron = the boss | Vest, au Royaume-Uni, c’est un maillot de corps. | fa1
+d | He spends all his free time reading. | Il passe tout son temps libre à lire. | spends | Passer du temps à : spend time + -ing. | ig12
+S | B1 | Que, dont, ce qui
+f | La femme que j’ai rencontrée est avocate. | the woman/I met/is/a lawyer | who she ; lawyer | . | | I met | Que : who, that, ou rien du tout. | re2
+f | C’est l’homme dont la fille est actrice. | he’s/the man/whose/daughter/is an actress | who his ; which | . | | whose | Dont + possession : whose. | re3
+f | Ce que tu dis est vrai. | what/you say/is/true | that ; which | . | | what | Ce que : what. | re4
+f | Il a tout mangé, ce qui m’a surpris. | he ate/everything/which/surprised me | what ; that he | . | | which | Ce qui, pour toute la phrase d’avant : which. | re4
+f | Je veux que tu viennes. | I/want/you/to come | that ; comes | . | | want | Vouloir que : want + une personne + to. | wa1
+f | Le jour où nous nous sommes mariés, il neigeait. | the day/we got married/it was/snowing | where ; which it | . | it was/snowing/the day/we got married | the day | Le jour où : the day, sans rien, ou the day when. | re5
+c | « Tout ce que j’ai » ___ | everything I have | all what I have ; all which I have | Tout ce que j’ai. | Tout | Everything I have, ou all I have. All what est un piège du français. | re4
+c | « C’est toi qui décides. » ___ | It’s up to you. | It’s you who decides it is. ; You are who decide. | C’est toi qui décides. | décides | It’s up to you : une expression très courante. | em2
+t | Traduis. | Je ne sais pas où il est. | I don’t know where he is. ; I do not know where he is. | où | Question indirecte : he is, dans l’ordre normal. | qu1
+t | Traduis. | C’est la plus belle ville du monde. | It is the most beautiful city in the world. ; It’s the most beautiful city in the world. ; This is the most beautiful city in the world. | du monde | Après un superlatif : in the world. | ad3
+e | That’s all [what] we have left. | Ø ; that | C’est tout ce qu’il nous reste. | all | All we have, ou all that we have. | re4
+w | She’s the friend I went to school ___. | with | with, whom | C’est l’amie avec qui je suis allée à l’école. | friend | La préposition va à la fin : with. | re6
+a | ce dont j’ai besoin = what I need ; celui qui parle = the one who is speaking ; n’importe qui = anyone ; où que tu ailles = wherever you go | Peu de mot à mot possible ici. | re9
+d | The thing I like most is the view. | Ce que je préfère, c’est la vue. | The thing | The thing I like : ce que j’aime. | re2
+g | A: De quoi as-tu besoin ? // B: All I ___ is a pen. | need | needs ; needing | Il me faut juste un stylo. | I | Avec I : need, sans -s. | re4
+S | B2 | On, faire faire, il paraît que
+f | On m’a volé mon vélo. | my bike/has been/stolen | someone has ; one stole | . | | my bike | On : souvent un passif en anglais. | pa1
+f | Je me suis fait couper les cheveux. | I/had/my hair/cut | made ; cutting | . | | my hair | Se faire faire : have + objet + 3e forme. | pa3
+f | Il paraît qu’ils vont divorcer. | apparently/they’re/getting/divorced | it seems of ; divorcing them | . | they’re/getting/divorced/apparently | apparently | Il paraît que : apparently. | ad27
+f | On dirait qu’il va neiger. | it looks/as if/it’s going/to snow | like that ; one says | . | | as if | On dirait que : it looks as if, ou like. | li11
+f | J’aurais dû suivre ton conseil. | I/should have/taken/your advice | must have ; took | . | | taken | Aurais dû : should have + 3e forme. | mo2
+f | Plus tu attends, plus c’est cher. | the longer/you wait/the more expensive/it gets | more ; the most | . | | the longer | Plus… plus… : the + comparatif, deux fois. | ad10
+c | « Il a failli tomber. » ___ | He nearly fell. | He failed to fall. ; He missed falling. | Il a failli tomber. | failli | Faillir : nearly ou almost + passé. | ad18
+c | « Tu aurais pu m’attendre ! » ___ | You could have waited for me! | You could wait for me! ; You would have can wait for me! | Tu aurais pu m’attendre ! | aurais pu | Aurais pu : could have + 3e forme. | mo11
+c | « Ça ne me dit rien », en refusant une invitation : ___ | I don’t feel like it. | It says me nothing. ; It doesn’t tell me. | Ça ne me dit rien. | invitation | Avoir envie de : feel like. | ig2
+t | Traduis avec make. | Ce film m’a fait pleurer. | This film made me cry. ; That film made me cry. ; The film made me cry. | fait pleurer | Make + une personne + forme de base. | wa2
+t | Traduis. | Il a dû se tromper. | He must have been wrong. ; He must’ve been wrong. ; He must have made a mistake. ; He must’ve made a mistake. ; He must have got it wrong. | a dû | Une déduction : must have + 3e forme. | mo2
+e | I’ve been here [since] ten minutes. | for | Je suis là depuis dix minutes. | ten minutes | Une durée : for. Since demande un point de départ. | fs1
+w | He didn’t ___ to call me back. | bother | bother | Il n’a pas pris la peine de me rappeler. | call me back | Prendre la peine de : bother to. | ig3
+a | en avoir assez = be fed up ; s’en sortir = manage ; se tromper = be wrong ; s’ennuyer = be bored ; se taire = keep quiet | Le « se » français disparaît souvent. | no9
+d | There’s no point in shouting. | Ça ne sert à rien de crier. | no point | No point in + -ing. | ig11
+S | B2 | Tournures plus libres
+f | Ça vaut le coup d’essayer. | it’s/worth/a try | the blow ; to try it | . | | worth | Worth a try, ou worth trying. | ig11
+f | Quoi qu’il arrive, je serai là. | whatever/happens/I’ll be/there | what ; it happens | . | I’ll be/there/whatever/happens | whatever | Quoi qu’il arrive : whatever happens. | re9
+f | Il a beau être riche, il est malheureux. | he may be/rich/but/he’s unhappy | has nice ; been | . | | but | Avoir beau : may… but. | li2
+f | Je n’arrive pas à dormir. | I/can’t/sleep | arrive ; to sleep | . | | can’t | Ne pas arriver à : can’t. | ba10
+f | À force d’insister, elle a obtenu gain de cause. | by/insisting/she/got her way | force of ; insist | . | she/got her way/by/insisting | by | À force de : by + -ing. | ig1
+f | Il est hors de question que je paie. | there’s/no way/I’m/paying | out question ; that pay | . | | no way | There’s no way + sujet + verbe : un refus net. | em7
+c | « Autant que je sache » ___ | as far as I know | as much as I know it ; so far I know | Autant que je sache. | sache | As far as I know. | li8
+c | « Il a pris un coup de vieux. » ___ | He has aged a lot. | He took a hit of old. ; He caught old age. | Il a pris un coup de vieux. | vieux | On traduit l’idée, pas les mots : age est aussi un verbe. | pr17
+c | « Ça y est ! », quand le travail est fini : ___ | Done! | It there is! ; That is there! | Ça y est ! | fini | Un seul mot suffit : done. | pa12
+t | Traduis avec wish. | J’aimerais être plus jeune. | I wish I were younger. ; I wish I was younger. | plus jeune | Un souhait irréel : wish + passé. | if4
+t | Traduis avec supposed to. | Tu étais censé m’aider. | You were supposed to help me. | censé | Be supposed to + forme de base. | mo9
+e | It [arrives] to me to forget names. | happens | Il m’arrive d’oublier des noms. | to me | Arriver à quelqu’un : happen to. | ve7
+w | I can’t ___ to work with him any longer. I need a change. | bear ; stand ; afford | bear | Je ne supporte plus de travailler avec lui. J’ai besoin de changer. | any longer | Supporter : bear to, ou stand + -ing. | ig3
+a | tant mieux = so much the better ; tant pis = too bad ; au fait = by the way ; en fait = in fact ; quand même = all the same | De petites charnières très utiles. | li6
+d | I could do with a holiday. | J’aurais bien besoin de vacances. | could do with | Could do with : avoir bien besoin de. | mo17
+S | C1 | Du français soigné à l’anglais soigné
+f | Encore faut-il qu’il accepte. | provided/of course/that/he agrees | still must ; accept him | . | | provided | Encore faut-il que : provided, of course, that. | if10
+f | Force m’est d’admettre que tu avais raison. | I have to/admit/that/you were right | force is ; you had | . | | admit | Avoir raison : be right. | pn1
+f | Il s’est avéré que la lettre était fausse. | it/turned out/that/the letter was/a fake | revealed itself ; false of | . | | turned out | S’avérer : turn out. | pr14
+f | Peu s’en est fallu que nous abandonnions. | we/came/close to/giving up | give up ; little | . | | close to | Come close to + -ing. | ig17
+f | Rien ne sert de courir. | there’s/no use/in running | to nothing ; run | . | | no use | There’s no use in + -ing. | ig11
+c | « Il ne manquait plus que ça ! » ___ | That’s all we needed! | It missed only that! ; We lacked more! | Il ne manquait plus que ça ! | manquait | Une ironie qui passe bien : that’s all we needed. | em7
+c | « Le jeu n’en vaut pas la chandelle. » ___ | It’s not worth the trouble. | The game isn’t worth candles of it. ; It isn’t a bright game. | Le jeu n’en vaut pas la chandelle. | vaut | On garde l’idée : pas assez de résultat pour l’effort. | ig11
+c | « Il s’agit d’une erreur. » ___ | It is a mistake. | It acts of a mistake. ; It’s about of a mistake. | Il s’agit d’une erreur. | erreur | Il s’agit de + nom : souvent un simple it is. | em4
+t | Traduis avec whether. | Je doute qu’il vienne. | I doubt whether he will come. ; I doubt whether he’ll come. | doute | Doubt whether, ou doubt if. | dr2
+t | Traduis avec in spite of. Commence par In spite of. | Malgré tout, je l’aime bien. (lui) | In spite of everything, I like him. ; In spite of everything I like him. ; In spite of it all, I like him. | Malgré tout | In spite of everything : malgré tout. | li2
+e | The meeting was [reported] to June. | postponed ; put off ; moved | La réunion a été reportée à juin. | June | Reporter une date : postpone. Report veut dire rapporter. | fa2
+w | It’s a foregone ___: they’ll refuse. | conclusion | conclusion | C’est couru d’avance : ils vont refuser. | they’ll refuse | A foregone conclusion : une issue connue d’avance. | pr17
+a | mettre en demeure = to give formal notice ; faire appel = to appeal ; porter plainte = to press charges ; avoir gain de cause = to win the case | Du vocabulaire de tribunal. | dl6
+d | He did so of his own accord. | Il l’a fait de son plein gré. | of his own accord | Of your own accord : de son plein gré. | em9
+g | A: Que faut-il en retenir ? // B: The key ___ is simple: act early. | takeaway | take off ; taken | L’essentiel à retenir est simple : agir tôt. | The key | A takeaway : ce qu’il faut retenir. Au Royaume-Uni, c’est aussi un plat à emporter. | no15
+S | C1 | Tout est dans la nuance
+f | Il n’est pas sans savoir que la loi a changé. | he is/well aware/that/the law/has changed | not without know ; is changed | . | | aware | Une double négation : il sait très bien. | em7
+f | Elle a accepté, non sans hésiter. | she/agreed/not without/some hesitation | hesitate ; no without | . | | not without | Not without + nom. | em7
+f | Quand bien même il s’excuserait, je refuserais. | even if/he apologised/I would/refuse | even though ; will | . | I would/refuse/even if/he apologised | even if | Une hypothèse : even if + passé. Even though parle d’un fait réel. | li2
+f | Pour peu qu’on lui sourie, il est content. | you only/have to/smile at him/and he’s happy | for little ; smiling | . | | only | Pour peu que : you only have to… and. | li12
+f | Nul n’est censé ignorer la loi. | ignorance/of the law/is/no excuse | nobody is ; ignore | . | | the law | Une maxime connue dans les deux langues. | dl1
+c | « Il est loin d’être bête. » ___ | He’s no fool. | He’s far of fool. ; He’s a long fool. | Il est loin d’être bête. | bête | No + nom : une négation forte et élégante. | ig17
+c | « Je n’en reviens pas. » ___ | I can’t get over it. | I don’t come back. ; I don’t return it. | Je n’en reviens pas. | reviens | Get over it : s’en remettre. | pr17
+c | « C’est du pareil au même. » ___ | It’s six of one and half a dozen of the other. | It’s the similar to the same. ; It’s half of six dozens. | C’est du pareil au même. | même | Six et une demi-douzaine : la même chose. | pr17
+t | Traduis avec rather than. Commence par Rather than. | Plutôt que d’attendre, agissons. | Rather than wait, let’s act. ; Rather than waiting, let’s act. ; Rather than wait let’s act. | Plutôt que | Rather than + forme de base, ou -ing. | li5
+t | Traduis avec should have. | On aurait dû me consulter. | I should have been consulted. ; They should have consulted me. ; Someone should have consulted me. | aurait dû | On devient souvent un passif. | pa2
+e | He [pretends] to be innocent, and he may well be. | claims | Il prétend être innocent, et il l’est peut-être. | he may well be | Prétendre : claim. Pretend veut dire faire semblant. | fa1
+w | The news left me ___. | speechless | speech, -less | La nouvelle m’a laissé sans voix. | left me | Le suffixe -less veut dire sans. | ad26
+a | une évidence = an obvious fact ; une preuve = a piece of evidence ; un procès = a trial ; un processus = a process ; une procédure = proceedings | Evidence veut dire preuve. | fa3
+d | It’s easier said than done, I must say. | C’est plus facile à dire qu’à faire, je dois dire. | said than done | Easier + 3e forme : une tournure figée. | ad2
+g | A: Tu crois qu’il bluffe ? // B: I wouldn’t ___ it past him. | put | place ; get | Il en serait bien capable. | past him | I wouldn’t put it past him : il en est capable, et ce n’est pas un compliment. | pr17

@@ -6,7 +6,7 @@ w | I ___ thirsty. | am | be | J’ai soif. | I | Avec I, be devient am. L’ang
 c | They ___ football every Saturday. | play | plays ; playing | Ils jouent au foot tous les samedis. | They | Après they, le verbe reste tel quel. Le -s va avec he, she, it. | ba6
 w | We ___ in a small village. | live | live | Nous habitons dans un petit village. | We | Une habitude, avec we : la forme de base, sans -s. | ba6
 o | my/sister/is/a nurse | . | | Ma sœur est infirmière. | is | Le sujet, puis le verbe, puis le reste. | ba1
-e | You [is] very kind. | are | Tu es très gentil. | You | Avec you, c’est toujours are, même pour une seule personne. | ba3
+e | You [is] very kind. | are | Tu es très gentil. | You | Avec you : are, même pour une seule personne. | ba3
 e | He [are] at the dentist. | is | Il est chez le dentiste. | He | He va avec is. | ba3
 t | Mets au pluriel. | The child is hungry. | The children are hungry. | children | Child devient children, et is devient are. | ba5
 d | We are ready for lunch. | Nous sommes prêts pour le déjeuner. | We are | We va avec are. À l’oral, on entend souvent we’re. | ba3
@@ -46,7 +46,7 @@ f | Je ne travaille pas aujourd’hui. | I’m/not/working/today | don’t ; wor
 d | He is talking to the manager. | Il parle au responsable. | is talking | L’action se passe maintenant : is + talking. | pn4
 a | every day = I run ; right now = I am running ; Look! = He is falling ; twice a week = We swim | Habitude : présent simple. En ce moment : be + -ing. | pn4
 g | A: Can you talk? // B: Sorry, I ___. | am driving | drive ; drives | Désolé, je conduis. | Can you talk | Il ne peut pas parler maintenant : l’action est en cours. | pn4
-w | The river ___ into the sea. | flows | flow | Le fleuve se jette dans la mer. | river | C’est toujours vrai : présent simple, avec un -s. | pn4
+w | The river ___ into the sea. | flows | flow | Le fleuve se jette dans la mer. | river | C’est vrai en permanence : présent simple, avec un -s. | pn4
 S | A2 | Le passé terminé
 c | We ___ in Wales last summer. | were | was ; are | Nous étions au pays de Galles l’été dernier. | last summer | Last summer : c’est fini. We va avec were. | pp4
 w | They ___ the kitchen last month. | painted | paint | Ils ont peint la cuisine le mois dernier. | last month | Un moment fini : verbe régulier + -ed. | pp1

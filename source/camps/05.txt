@@ -1,0 +1,162 @@
+# Camp 5, Mexico : articles et quantités
+S | Bases | A, an, the
+c | I need ___ umbrella. | an | a ; the a | J’ai besoin d’un parapluie. | umbrella | Umbrella commence par un son de voyelle : an. | ba4
+c | She has ___ uniform for work. | a | an ; some | Elle a un uniforme pour le travail. | uniform | Uniform se prononce « you- » : un son de consonne, donc a. | ba4
+c | We waited for ___ hour. | an | a ; one of | Nous avons attendu une heure. | hour | Le h de hour ne se prononce pas : an. | ba4
+c | There’s a dog in the garden. ___ dog is barking. | The | A ; An | Il y a un chien dans le jardin. Le chien aboie. | There’s a dog | On sait maintenant de quel chien on parle : the. | ba4
+w | Can you close ___ window, please? | the ; that ; this | the | Peux-tu fermer la fenêtre, s’il te plaît ? | window | On voit de quelle fenêtre il s’agit : the. | ba4
+c | He wants to be ___ engineer. | an | a ; the an | Il veut devenir ingénieur. | engineer | Un métier demande a ou an. Engineer commence par une voyelle. | ar2
+e | I have [a] old computer. | an | J’ai un vieil ordinateur. | old | On regarde le son juste après : old, donc an. | ba4
+e | It was [an] useful lesson. | a | C’était une leçon utile. | useful | Useful se prononce « youse- » : un son de consonne, donc a. | ba4
+o | there’s/a fly/in/my soup | . | | Il y a une mouche dans ma soupe. | a fly | Une mouche, dont on n’a pas encore parlé : a. | ba4
+f | Le soleil est très fort aujourd’hui. | the sun/is/very strong/today | a sun ; sun | . | today/the sun/is/very strong | the sun | Il n’y a qu’un soleil : the. | ba4
+t | Mets au pluriel. | A cat has a tail. | Cats have tails. | Cats | A disparaît au pluriel. | ba5
+d | I saw an owl in the tree. | J’ai vu un hibou dans l’arbre. | an owl | Owl commence par une voyelle : an. | ba4
+a | a = European city ; an = honest man ; the = moon ; two = apples | European commence par le son « y », honest par une voyelle. | ba4
+g | A: What’s that? // B: It’s ___ onion. | an | a ; the an | C’est un oignon. | onion | Onion commence par un son de voyelle : an. | ba4
+c | Where’s ___ key to the garage? | the | a ; an | Où est la clé du garage ? | to the garage | On parle d’une clé précise : the. | ba4
+S | Bases | Un, plusieurs, pluriels
+c | I bought three ___. | dresses | dress ; dresss | J’ai acheté trois robes. | three | Après s, sh, ch, x : -es. | ba5
+c | There are two ___ in the box. | knives | knifes ; knife | Il y a deux couteaux dans la boîte. | two | Knife devient knives au pluriel. | no1
+w | Those ___ are very tall. | men | man | Ces hommes sont très grands. | Those | Man devient men, sans -s. | no1
+w | My ___ hurt after the walk. | feet | foot | J’ai mal aux pieds après la marche. | hurt | Foot devient feet. | no1
+w | The ___ are playing outside. | children | child | Les enfants jouent dehors. | are | Child devient children. | no1
+c | How many ___ do you have? | babies | babys ; baby | Combien de bébés avez-vous ? | many | Consonne + y : -ies. | ba5
+e | She has two [childs]. | children | Elle a deux enfants. | two | Child fait children. | no1
+e | I need new [glass], I can’t read this. | glasses | J’ai besoin de nouvelles lunettes, je n’arrive pas à lire ça. | read | Les lunettes : glasses, au pluriel. Glass, c’est le verre. | no1
+o | these/tomatoes/are/very cheap | . | | Ces tomates sont très bon marché. | tomatoes | Tomato fait tomatoes. | ba5
+f | Il y a des souris dans la cave. | there are/mice/in the cellar | mouses ; there is | . | in the cellar/there are/mice | mice | Mouse devient mice. | no1
+t | Mets au pluriel. | This box is heavy. | These boxes are heavy. | These | This devient these, box devient boxes, is devient are. | no3
+d | The women at the desk were very helpful. | Les femmes à l’accueil ont été très serviables. | women | Woman devient women. | no1
+a | tooth = teeth ; leaf = leaves ; sheep = sheep ; party = parties ; potato = potatoes | Sheep ne change pas. | no1
+g | A: How many ___ were there? // B: About fifty. | people | persons people ; peoples | Combien de gens y avait-il ? | fifty | Le pluriel courant de person est people. | no1
+c | Where are my ___? | scissors | scissor ; a scissors | Où sont mes ciseaux ? | are | Scissors est au pluriel, même pour une seule paire. | no1
+S | A2 | Some, any, a, rien
+c | Is there ___ milk left? | any | a ; many | Est-ce qu’il reste du lait ? | Is there | Dans une question, any. Le lait ne se compte pas : ni a, ni many. | no7
+c | I’d like ___ water, please. | some | a ; many | Je voudrais de l’eau, s’il vous plaît. | water | L’eau ne se compte pas : some. | no7
+c | There aren’t ___ eggs in the fridge. | any | some ; no | Il n’y a pas d’œufs dans le frigo. | aren’t | Après une négation : any. | no7
+c | Would you like ___ cake? | some | any of ; a few | Veux-tu du gâteau ? | Would you like | Quand on propose, on dit some, même en question. | no7
+w | We have ___ time to lose. Hurry! | no | no, any | On n’a pas de temps à perdre. Dépêche-toi ! | Hurry | Le verbe est positif : no + nom. | no7
+c | Can I have ___ advice? | some | an ; a | Je peux avoir un conseil ? | advice | Advice ne se compte pas : pas de a, pas de -s. | co1
+e | I need [an information]. | some information ; information ; a piece of information | J’ai besoin d’un renseignement. | need | Information ne se compte pas : some information. | co1
+e | She has [much] friends in Rome. | many ; a lot of ; lots of | Elle a beaucoup d’amis à Rome. | friends | Des amis, ça se compte : many. | co1
+o | there/isn’t/any/bread left | . | | Il ne reste plus de pain. | isn’t | Isn’t + any. | no7
+f | J’ai acheté du pain et des pommes. | I bought/some bread/and/some apples | a bread ; any | . | I bought/some apples/and/some bread | bought | Some marche avec ce qui se compte et ce qui ne se compte pas. | no7
+t | Mets à la forme négative avec any. | I have some money. | I don’t have any money. ; I haven’t any money. ; I haven’t got any money. ; I do not have any money. | any | Some devient any après une négation. | no7
+d | Is there any sugar in this tea? | Y a-t-il du sucre dans ce thé ? | any | Question : any. | no7
+a | a = sandwich ; some = rice ; two = biscuits ; an = orange | A et an pour une chose qu’on compte. Some pour le reste. | co1
+g | A: How ___ sugar do you take? // B: Just one spoonful. | much | many ; lot | Combien de sucre prends-tu ? | sugar | Le sucre ne se compte pas : how much. | co1
+c | I’ve got a lot of ___ today. | work | works ; a work | J’ai beaucoup de travail aujourd’hui. | a lot of | Work, « le travail », ne se compte pas : pas de -s. | co1
+S | A2 | Avec ou sans article ?
+c | ___ are friendly animals. | Dogs | The dogs ; Dog | Les chiens sont des animaux affectueux. | animals | On parle des chiens en général : pas de the. | ar1
+c | He plays ___ piano every evening. | the | a the ; some | Il joue du piano tous les soirs. | piano | Jouer d’un instrument : play the piano. | ar1
+c | We play ___ tennis on Sundays. | Ø | the ; a | Nous jouons au tennis le dimanche. | tennis | Les sports se passent d’article. | ar1
+c | I never eat ___ lunch at work. | Ø | the ; a | Je ne déjeune jamais au travail. | lunch | Les repas se passent d’article. | ar1
+c | He can’t live without ___. | music | the music ; a music | Il ne peut pas vivre sans musique. | without | La musique en général : pas d’article. | ar1
+c | ___ music in this film is great. | The | A ; Some of | La musique de ce film est super. | in this film | Une musique précise, celle du film : the. | ar1
+w | I’m allergic to ___. | nuts | nut | Je suis allergique aux noix. | allergic | Les noix en général : le pluriel, sans the. | ar1
+e | [The life] is short. | Life | La vie est courte. | short | La vie en général : life, sans the. | ar1
+e | My mother is [the] nurse in Leeds. | a | Ma mère est infirmière à Leeds. | nurse | Un métier : a nurse. The voudrait dire qu’il n’y en a qu’une. | ar2
+o | children/need/a lot of/sleep | . | | Les enfants ont besoin de beaucoup de sommeil. | children | Les enfants en général : pas de the. | ar1
+f | J’ai pris le petit-déjeuner à huit heures. | I had/breakfast/at eight | the breakfast ; a breakfast | . | at eight/I had/breakfast | breakfast | Les repas se passent d’article : have breakfast. | ar1
+t | Parle des chats en général. | The cat likes milk. | Cats like milk. | Cats | Le pluriel sans the donne une généralité. | ar1
+d | Honesty is always best. | L’honnêteté est toujours préférable. | Honesty | Une idée générale : pas d’article devant honesty. | ar1
+g | A: What do you do? // B: I’m ___. | a plumber | plumber ; the plumber | Je suis plombier. | What do you do | Un métier au singulier : a. | ar2
+c | What ___ beautiful garden! | a | the ; Ø | Quel beau jardin ! | garden | Exclamation avec un nom au singulier : what a. | ar1
+S | B1 | Pays, lieux, habitudes
+c | They live in ___. | the Netherlands | Netherlands ; a Netherlands | Ils habitent aux Pays-Bas. | live in | Les pays au pluriel prennent the. | ar4
+c | She was born in ___. | Italy | the Italy ; an Italy | Elle est née en Italie. | born in | La plupart des pays n’ont pas d’article. | ar4
+c | He’s been in ___ bed all day with flu. | Ø | the ; a | Il est au lit toute la journée avec la grippe. | bed | In bed, « couché » : pas d’article. | ar3
+c | We crossed ___ Thames on foot. | the | a ; Ø | Nous avons traversé la Tamise à pied. | Thames | Les fleuves prennent the. | ar4
+c | He goes to ___ by bus. | school | the school ; a school | Il va à l’école en bus. | goes | L’élève qui va en cours : go to school, sans the. | ar3
+c | I parked in front of ___. My daughter’s teacher waved. | the school | school ; a schools | Je me suis garé devant l’école. La maîtresse de ma fille m’a fait signe. | in front of | On parle du bâtiment précis : the school. | ar3
+w | He spent two years in ___ for theft. | prison ; jail | prison | Il a passé deux ans en prison pour vol. | theft | Être détenu : in prison, sans the. | ar3
+e | We flew over [Alps]. | the Alps | Nous avons survolé les Alpes. | over | Les chaînes de montagnes prennent the. | ar4
+e | [The] Lake Como is beautiful. | Ø | Le lac de Côme est magnifique. | Lake Como | Les lacs se passent de the, contrairement aux fleuves et aux mers. | ar4
+o | the/United States/is/a huge country | . | | Les États-Unis sont un pays immense. | United States | Un pays avec States ou Kingdom prend the, et le verbe se met au singulier. | ar4
+f | Elle travaille de nuit. | she/works/at night | in the night ; on night | . | at night/she/works | works | At night, sans the. | pr3
+t | Ajoute l’article là où il faut. | UK has left. | The UK has left. | The | The UK, the USA : the devant un nom de ce type. | ar4
+d | I left my umbrella at work. | J’ai laissé mon parapluie au travail. | at work | At work, at home, at school : pas de the. | ar3
+a | the = Pacific ; in = bed ; go to = the cinema ; at = home | Un océan prend the. At home et in bed, non. | ar3
+g | A: Where’s Dad? // B: He’s gone to ___. His shift starts at six. | work | the work ; a work | Il est parti au travail. Son service commence à six heures. | shift | Go to work, sans article. | ar3
+S | B1 | Few, little, both, each
+c | There’s ___ milk left, enough for one cup. | a little | little ; a few | Il reste un peu de lait, assez pour une tasse. | enough | Une petite quantité qui suffit : a little. Little voudrait dire « presque pas ». | co2
+c | ___ people know this beach, so it’s quiet. | Few | A few ; Little | Peu de gens connaissent cette plage, donc elle est calme. | quiet | Few, sans a : presque personne. | co2
+c | I’ve got ___ minutes. Come in. | a few | few ; a little | J’ai quelques minutes. Entre. | Come in | Assez pour te recevoir : a few. | co2
+c | ___ of my parents are retired. | Both | All ; Either | Mes deux parents sont à la retraite. | parents, are | Deux personnes, toutes les deux : both. | co4
+c | You can take ___ road. They both lead to the village. | either | both ; neither | Tu peux prendre l’une ou l’autre route. Elles mènent toutes les deux au village. | road | L’une ou l’autre, au choix, avec un nom au singulier : either. | co4
+c | ___ child has a locker. | Each | All ; Both | Chaque enfant a un casier. | has | Each + nom au singulier + verbe au singulier. | co3
+w | ___ of the students passed. It was too hard. | None ; Few ; Hardly any | none | Aucun des étudiants n’a réussi. C’était trop dur. | too hard | None of + groupe : zéro. | co9
+e | Every [rooms have] a view. | room has | Toutes les chambres ont une vue. | Every | Every + nom au singulier + verbe au singulier. | co3
+e | [The most] people hate Mondays. | Most | La plupart des gens détestent le lundi. | people | En général, « la plupart des » se dit most, sans the ni of. | co2
+o | most of/my friends/live/abroad | . | | La plupart de mes amis vivent à l’étranger. | my friends | Un groupe précis : most of. En général, on dit most people. | co2
+f | Il reste très peu d’argent. | there’s/very little/money/left | very few ; stays | . | | money | L’argent ne se compte pas : very little. | co2
+t | Mets avec every. | All the shops are closed. | Every shop is closed. | Every | Every + singulier : shop is. | co3
+d | Neither of them spoke French. | Aucun des deux ne parlait français. | Neither | Neither of them : zéro sur deux. Le verbe reste positif. | co4
+a | both = les deux ; either = l’un ou l’autre ; neither = aucun des deux ; none = aucun, sur trois ou plus | Both, either et neither parlent de deux. | co4
+g | A: Tea or coffee? // B: ___, thanks. I’ve just had a drink. | Neither | None of both ; Either | Ni l’un ni l’autre, merci. Je viens de boire. | just had a drink | Refus de deux choses : neither. | co4
+S | B2 | L’article qui change le sens
+c | She has ___ good command of Arabic. | a | an ; the | Elle a une bonne maîtrise de l’arabe. | good command | Un nom abstrait précisé par un adjectif prend souvent a. | ar5
+c | It was such ___ relief to hear from you. | a | Ø ; the | Quel soulagement d’avoir de tes nouvelles. | such | Such a + nom au singulier. | co6
+c | She plays ___ role in the project. | a key | key ; the keys | Elle joue un rôle clé dans le projet. | role | Un nom au singulier qui se compte : il faut a. | ar5
+c | He has ___ experience in sales. | a lot of | a ; many | Il a beaucoup d’expérience dans la vente. | in sales | L’expérience acquise ne se compte pas : a lot of. | ar5
+c | ___ poor often pay more for less. | The | A ; Some | Les pauvres paient souvent plus pour moins. | pay | The + adjectif : tout un groupe de personnes. | no12
+c | The flat costs £900 ___ month. | a | the ; in | L’appartement coûte 900 livres par mois. | month | « Par » se dit a : £900 a month. | co14
+w | The police ___ looking for a white van. | are | be | La police recherche une camionnette blanche. | police | Police est un pluriel en anglais : are. | no13
+e | The news [were] on at eight. | was | Les informations passaient à huit heures. | news | News est au singulier, malgré le s : was. | co1
+e | It’s [a such] good book. | such a | C’est un si bon livre. | good book | L’ordre est such a + adjectif + nom. | co6
+o | the accused/has/a right/to silence | . | | L’accusé a droit au silence. | a right | A right to : un droit parmi d’autres. | no16
+f | Les jeunes utilisent moins la télévision. | young people/watch/less television | the young people ; fewer | . | | television | Un groupe en général : pas de the. Television ne se compte pas : less. | ar1
+t | Dis-le avec twice as many. | I have ten books and she has twenty. | She has twice as many books as I do. ; She has twice as many books as me. ; She has twice as many books. ; She has twice as many books as I have. | twice | Twice as many + nom au pluriel + as. | co10
+d | There were fewer cars than usual. | Il y avait moins de voitures que d’habitude. | fewer | Les voitures se comptent : fewer. Less va avec ce qui ne se compte pas. | co2
+a | fewer = mistakes ; less = traffic ; a number of = complaints ; an amount of = money | Ce qui se compte : fewer, number. Le reste : less, amount. | co2
+g | A: Have you had ___ news? // B: Yes, they’ve signed! | any | a ; many | Tu as eu des nouvelles ? | news | News ne se compte pas : any news. | co1
+S | B2 | Quantités, proportions, comparaisons
+c | Half ___ staff work from home. | the | a ; some | La moitié du personnel travaille à domicile. | staff | Half the + nom, ou half of the. | co10
+c | ___ of the information was wrong. | Much | Many ; A number | Une grande partie des informations était fausse. | information, was | Information ne se compte pas : much of. | co2
+c | She earns ___ as I do. | twice as much | twice more ; two times much | Elle gagne deux fois plus que moi. | as | Twice as much as. L’anglais ne dit pas « twice more ». | co10
+c | Three ___ of the voters stayed at home. | quarters | fourth ; quarter | Les trois quarts des électeurs sont restés chez eux. | Three | Three quarters, au pluriel. | nb3
+w | There’s hardly ___ room in here. | any | any, some | Il n’y a presque pas de place ici. | hardly | Hardly est négatif : any. | co5
+w | The flat is ___ the size of ours. | twice | twice | L’appartement fait deux fois la taille du nôtre. | the size of | Twice the size of + nom. | co10
+c | The number of complaints ___ risen. | has | have ; are | Le nombre de plaintes a augmenté. | The number | Le sujet est number, au singulier : has. | co11
+c | A number of trains ___ been cancelled. | have | has ; is | Un certain nombre de trains ont été annulés. | A number of | A number of veut dire « plusieurs » : pluriel. | co11
+e | There are too [much] cars in the centre. | many | Il y a trop de voitures dans le centre. | cars | Les voitures se comptent : too many. | co1
+e | We have [enough of] money. | enough | Nous avons assez d’argent. | money | Enough + nom, sans of. Of revient devant the ou my. | ad6
+o | the vast/majority of/residents/agree | . | | La grande majorité des habitants est d’accord. | majority | The vast majority of + pluriel. | co13
+f | La plupart du travail est fait. | most of/the work/is/done | the most ; are | . | | the work | Un travail précis : most of the work, au singulier. | co2
+d | One in five homes is empty. | Un logement sur cinq est vide. | One in five | Une proportion : one in five, avec un verbe au singulier. | nb3
+a | a bit of = luck ; a few = minutes ; plenty of = time ; a couple of = days ; a slice of = bread | Few et couple vont avec ce qui se compte. | co2
+g | A: How much did you pay? // B: ___ what they asked at first. | Half | The half of ; Half than | La moitié de ce qu’ils demandaient au départ. | what | Half what : la moitié de ce que. | co10
+S | C1 | Précision et registre
+c | ___ little evidence there is points to him. | What | The what ; Which a | Le peu de preuves qui existe le désigne. | there is | What little : « le peu de… qu’il y a ». | co12
+c | ___ number of witnesses have come forward. | A growing | The growing ; Growing | Un nombre croissant de témoins se sont manifestés. | have | Le verbe est au pluriel : a growing number of. | co11
+c | There’s ___ to be said for waiting. | a great deal | a great many ; great number | Il y a beaucoup de raisons d’attendre. | to be said | A great deal remplace much. A great many irait avec un pluriel. | co13
+c | He knows next to ___ about tax law. | nothing | anything ; none | Il ne connaît presque rien au droit fiscal. | next to | Next to nothing : « presque rien ». | co5
+c | The contract contains ___ errors. | several | a several ; much | Le contrat contient plusieurs erreurs. | errors | Several + pluriel, sans a. | co11
+w | Quite a ___ people have already left. | few | few, many | Pas mal de gens sont déjà partis. | Quite | Quite a few veut dire « pas mal de », donc beaucoup. | co11
+w | They have a ___ of experience in this field. | wealth ; lot ; great deal | wealth | Ils ont une très riche expérience dans ce domaine. | of experience | A wealth of : une grande richesse de. | co13
+e | The majority of the [tenant] are against it. | tenants | La majorité des locataires est contre. | are | Majority of + nom au pluriel : tenants. | no13
+e | Not [much] of the applicants had a degree. | many | Peu de candidats avaient un diplôme. | applicants | Des candidats se comptent : not many of. | co2
+o | the bulk of/the work/remains/to be done | . | | Le gros du travail reste à faire. | the bulk of | The bulk of : « la plus grande partie de ». | co13
+t | Dis-le avec no fewer than. | At least ten people applied. | No fewer than ten people applied. | No fewer than | No fewer than insiste sur un nombre élevé. | co11
+f | Il a fait preuve d’un grand courage. | he/showed/great courage | a great courage ; courages | . | | great | Courage ne se compte pas : pas de a. | ar5
+d | A handful of residents turned up. | Une poignée d’habitants est venue. | A handful of | A handful of + pluriel. | co11
+a | a sense of = humour ; a lack of = evidence ; a series of = meetings ; a pair of = trousers | Chaque quantité a ses noms préférés. | co13
+g | A: Did many people object? // B: ___, actually. Around two hundred. | A good many | A good much ; A great deal | Un bon nombre, en fait. Environ deux cents. | two hundred | Des personnes se comptent : a good many. | co11
+S | C1 | Textes et pièges
+T | m1 | The landlord has agreed to replace the boiler. Few tenants had complained, but those who had were persistent. A little patience was needed: the work took three weeks. In the end, each household received a small refund, though hardly anyone had asked for one.
+x | m1 | How many tenants had complained? | not many | most of them ; none of them | Few tenants had complained | Few, sans a : presque personne. | co2
+x | m1 | Who got some money back? | every household | only those who complained ; hardly anyone | each household received a small refund | Each household : chaque foyer, sans exception. | co3
+x | m1 | Did many people ask for a refund? | almost nobody did | almost everybody did ; exactly half did | hardly anyone had asked | Hardly anyone : presque personne. | co5
+c | He was elected ___ of the committee. | chairman | the a chairman ; a the chair | Il a été élu président du comité. | elected | Un titre unique après elect se passe d’article. | ar5
+c | On ___ whole, the tenants were satisfied. | the | a ; its | Dans l’ensemble, les locataires étaient satisfaits. | whole | On the whole : une expression figée. | ar5
+c | As ___ rule, we reply within two days. | a | the ; any | En règle générale, nous répondons sous deux jours. | rule | As a rule : une expression figée. | ar5
+w | It’s only a matter of ___ before they notice. | time | time, the time | Ce n’est qu’une question de temps avant qu’ils s’en rendent compte. | matter of | A matter of time, sans article. | ar5
+e | He took [the] advantage of the situation. | Ø | Il a profité de la situation. | advantage of | Take advantage of : pas d’article. | ar5
+e | She broke [the] leg while skiing. | her | Elle s’est cassé la jambe au ski. | She | Les parties du corps prennent my, his, her. | ba9
+o | the more/you/practise/the easier/it/gets | . | | Plus tu pratiques, plus ça devient facile. | the more | The + comparatif, deux fois. | ad10
+t | Remplace rich people par the + adjectif. | Rich people live here. | The rich live here. | The rich | The + adjectif : le groupe entier, sans -s. | no12
+f | Il est venu en tant qu’ami. | he/came/as/a friend | like ; as friend | . | | as | As a friend : l’anglais garde a après as. | ad15
+c | The two flats are ___ same size. | the | a ; Ø | Les deux appartements font la même taille. | same | Same prend the, ou un mot comme this : the same size. | ar5
+d | Many a tenant has made the same mistake. | Plus d’un locataire a fait la même erreur. | Many a | Many a + singulier : une tournure littéraire. | co11
+g | A: Is he a member? // B: Yes, he’s ___ the youngest members. | one of | the one of ; one from | Oui, c’est l’un des plus jeunes membres. | members | One of the + superlatif + pluriel. | ad3

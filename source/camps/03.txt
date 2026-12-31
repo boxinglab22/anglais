@@ -86,7 +86,7 @@ c | Remember ___ the lights off when you leave. | to turn | turning ; turn | Pen
 c | I remember ___ her at a party years ago. | meeting | to meet ; meet | Je me souviens de l’avoir rencontrée à une soirée il y a des années. | years ago | Un souvenir : remember + -ing. | ig5
 w | I forgot ___ the cat this morning. Poor thing! | to feed | feed | J’ai oublié de nourrir le chat ce matin. Le pauvre ! | Poor thing | Ce n’est pas fait : forget to. | ig5
 w | I’ll never forget ___ the Alps for the first time. | seeing | see | Je n’oublierai jamais la première fois que j’ai vu les Alpes. | the first time | Un souvenir qui reste : forget + -ing. | ig5
-e | He tried [open] the door, but it was stuck. | to open ; opening | Il a essayé d’ouvrir la porte, mais elle était coincée. | tried | Après try : to + verbe pour un effort, -ing pour tester une solution. Jamais le verbe nu. | ig5
+e | He tried [open] the door, but it was stuck. | to open ; opening | Il a essayé d’ouvrir la porte, mais elle était coincée. | tried | Après try : to + verbe pour un effort, -ing pour tester une solution. Le verbe nu ne marche pas ici. | ig5
 e | I came here [for see] you. | to see | Je suis venu ici pour te voir. | came here | Le but se dit avec to + verbe. | ig6
 o | she/went out/to buy/some bread | . | | Elle est sortie acheter du pain. | to buy | Pour dire dans quel but : to + verbe. | ig6
 f | Il est trop jeune pour voter. | he’s/too young/to vote | for vote ; voting | . | | too young | Too + adjectif + to + verbe. | ig8

@@ -1,0 +1,161 @@
+# Camp 10, Édimbourg : l'écriture
+S | Bases | Une phrase complète
+t | Mets les mots dans l’ordre et écris la phrase. | tea / likes / Emma | Emma likes tea. | Emma | Le sujet, le verbe, puis le reste. | ba1
+t | Mets les mots dans l’ordre et écris la phrase. | small / a / have / garden / we | We have a small garden. | We | L’adjectif se met avant le nom : small garden. | ad1
+t | Écris le contraire avec not. | The water is cold. | The water is not cold. ; The water isn’t cold. | not | Not se place après is. | ba7
+t | Remplace Tom and Lisa par they. | Tom and Lisa are married. | They are married. ; They’re married. | They | Plusieurs personnes : they. | ba2
+t | Remplace the car par it. | The car is old. | It is old. ; It’s old. | It | Une chose : it. | ba2
+w | My name ___ Oliver. | is ; ’s | be | Je m’appelle Oliver. | name | Un seul nom : is. | ba3
+w | I ___ two brothers. | have ; ’ve got ; have got | have | J’ai deux frères. | I | Avec I : have. | pn6
+w | They ___ from Spain. | are ; come ; ’re | be | Ils viennent d’Espagne. | They | Be from : venir de. | ba3
+e | [Is] a beautiful day. | It is ; It’s | C’est une belle journée. | beautiful day | Il faut un sujet devant le verbe : it is. | ba2
+e | I [have] twenty years old. | am ; ’m | J’ai vingt ans. | years old | L’âge se dit avec be : I am twenty years old. | pn1
+o | on Sundays/we/visit/my parents | . | we/visit/my parents/on Sundays | Le dimanche, nous rendons visite à mes parents. | on Sundays | Le temps se met au début ou à la fin, pas entre le verbe et le complément. | ba1
+f | Elle a les yeux bleus. | she/has/blue eyes | the blue eyes ; is | . | | has | Have + adjectif + nom, sans the. | ad1
+d | My best friend lives next door. | Mon meilleur ami habite à côté. | next door | Next door : juste à côté. | ad1
+c | Which sentence is correct? ___ | It’s a red car. | It’s a car red. ; Is a red car. | C’est une voiture rouge. | red | L’adjectif se met avant le nom, et il faut un sujet : it. | ad1
+c | I live in London ___ I work in a shop. | and | but ; or | J’habite à Londres et je travaille dans un magasin. | live, work | Deux faits qui s’ajoutent : and. | li1
+S | Bases | Se présenter, décrire
+t | Parle d’elle. Remplace I par she. | I live in Paris. | She lives in Paris. | She | Avec she, le verbe prend un -s. | pn2
+t | Pose cette question à quelqu’un. Commence par Do. | I like jazz. | Do you like jazz? | Do | Do you + forme de base. | pn3
+t | Mets au pluriel. | My friend is nice. | My friends are nice. | friends | Friends au pluriel, donc are. | ba5
+t | Relie avec because. | I’m happy. It’s Friday. | I’m happy because it’s Friday. ; I am happy because it is Friday. | because | Because donne la raison. | li1
+t | Relie avec but. | He is rich. He is not happy. | He is rich but he is not happy. ; He is rich, but he is not happy. ; He is rich but not happy. ; He is rich but he isn’t happy. ; He’s rich but he’s not happy. | but | But oppose deux idées. | li1
+w | What ___ your address? | is ; ’s | be | Quelle est ton adresse ? | your address | Be : what is your address? | ba8
+w | There ___ a park near my house. | is ; ’s | be | Il y a un parc près de chez moi. | a park | Un seul parc : there is. | pn5
+w | There ___ two cinemas in town. | are | be | Il y a deux cinémas en ville. | two cinemas | Plusieurs : there are. | pn5
+e | She is [more tall] than me. | taller | Elle est plus grande que moi. | than | Un adjectif court prend -er : taller. | ad2
+e | I like [very much football]. | football very much | J’aime beaucoup le football. | like | Rien ne sépare le verbe et son complément : I like football very much. | ad7
+o | my house/has/three/bedrooms | . | | Ma maison a trois chambres. | has | Une seule maison : has. | pn6
+o | what/do/you/do/at the weekend | ? | | Que fais-tu le week-end ? | do | Le premier do pose la question, le second est le verbe faire. | pn3
+f | Il porte une chemise blanche. | he’s/wearing/a white shirt | a shirt white ; carrying | . | | wearing | Porter un vêtement : wear. Carry, c’est porter un objet. | ad1
+d | I don’t have any brothers or sisters. | Je n’ai ni frère ni sœur. | any | Après don’t : any. | no7
+c | He’s tall, thin ___ very funny. | and | but ; so | Il est grand, mince et très drôle. | tall, thin | Le dernier élément d’une liste prend and. | li1
+S | A2 | Raconter au passé
+t | Mets au passé. | I wake up late. | I woke up late. | woke | Wake devient woke. | pp5
+t | Mets au passé. | They don’t believe me. | They didn’t believe me. ; They did not believe me. | didn’t | Don’t devient didn’t : believe ne bouge pas. | fo5
+t | Mets au passé. | He is at home. | He was at home. | was | Is devient was. | pp4
+t | Relie avec so. | It rained. We stayed in. | It rained, so we stayed in. ; It rained so we stayed in. | so | So donne la conséquence. | li1
+t | Relie avec when. Commence par When. | I arrived. Everyone clapped. | When I arrived, everyone clapped. ; When I arrived everyone clapped. | When | When + première action, puis la seconde. | pp6
+w | First we ate, ___ we danced. | then ; and then ; afterwards | then | D’abord on a mangé, puis on a dansé. | First | Then : ensuite. Than sert à comparer. | li1
+w | I ___ nobody at the party. | knew ; saw | know | Je ne connaissais personne à la fête. | party | Know devient knew. Nobody porte déjà la négation. | no8
+c | We went to bed early ___ we were tired. | because | so ; but | On s’est couchés tôt parce qu’on était fatigués. | tired | La raison : because. So donnerait la conséquence. | li1
+e | Yesterday I [go] to the market. | went | Hier, je suis allé au marché. | Yesterday | Yesterday : le passé. | pp1
+e | [It was] a lot of people there. | There were | Il y avait beaucoup de monde. | people | « Il y avait » : there were, avec un pluriel. | pn5
+o | the next day/we/drove/to the coast | . | we/drove/to the coast/the next day | Le lendemain, nous sommes allés sur la côte en voiture. | the next day | The next day : le lendemain. | li1
+f | Nous sommes restés dix jours. | we/stayed/for/ten days | during ; are stayed | . | | ten days | Une durée : for. | pr7
+d | Suddenly, somebody shouted my name. | Soudain, quelqu’un a crié mon nom. | Suddenly | Suddenly se met bien en début de phrase. | li1
+g | A: How did the story end? // B: In the ___, they got married. | end | final ; finish | À la fin, ils se sont mariés. | end | In the end : finalement. | li1
+c | I was scared, ___ I opened the door. | but | because ; or | J’avais peur, mais j’ai ouvert la porte. | scared | Une opposition : but. | li2
+S | A2 | Messages et petits mots
+t | Rends la demande polie avec Could you. | Send me the address. | Could you send me the address? ; Could you send me the address, please? ; Could you please send me the address? | Could you | Could you + forme de base. | mo4
+t | Rends la demande polie avec Would you mind. | Move your car. | Would you mind moving your car? ; Would you mind moving your car, please? | Would you mind | Would you mind + -ing. | mo18
+t | Propose avec Shall we. | meet at six | Shall we meet at six? | Shall we | Shall we + forme de base. | mo4
+t | Propose avec How about. | go to the park | How about going to the park? | How about | How about + -ing. | ig1
+w | Thank you ___ your message. | for | for, of, to | Merci pour ton message. | Thank you | Thank you for + nom ou -ing. | pr2
+w | We look forward to ___ with you. | working | work | Nous nous réjouissons de travailler avec vous. | forward to | To est une préposition : working. | ig1
+w | Sorry ___ the late reply. | for ; about | for | Désolé de répondre si tard. | Sorry | Sorry for, ou sorry about, + nom. | pr1
+c | Dear Mr Hill, … ___ sincerely, Anna Reed | Yours | Your ; You’re | Cher Monsieur Hill, … Cordialement, Anna Reed | Dear Mr Hill | Yours sincerely, quand on connaît le nom. | em5
+c | Dear Sir or Madam, … Yours ___, Anna Reed | faithfully | fatefully ; faithful | Madame, Monsieur, … Veuillez agréer mes salutations. | Sir or Madam | Yours faithfully, quand on ne connaît pas le nom. | em5
+e | Can you [to call] me back? | call | Peux-tu me rappeler ? | Can | Après can, pas de to. | ba10
+e | I [am agree] with you. | agree | Je suis d’accord avec toi. | with you | Agree est déjà un verbe : I agree, sans am. | pr2
+o | let me/know/if/you’re free | . | | Dis-moi si tu es libre. | let me | Let me know : dis-moi, tiens-moi au courant. | wa2
+f | Je t’écris pour te remercier. | I’m writing/to/thank you | for ; thanking | . | | to | Le but : to + verbe. | ig6
+d | Please find my address below. | Vous trouverez mon adresse ci-dessous. | below | Below : ci-dessous. Above : ci-dessus. | pr18
+g | A: Are you free on Friday? // B: Yes, Friday ___ me fine. | suits | likes ; goes | Oui, vendredi me va très bien. | Friday | Convenir : suit. Friday suits me. | ve13
+S | B1 | Relier ses idées
+t | Relie avec although. Commence par Although. | He was ill. He went to work. | Although he was ill, he went to work. ; Although he was ill he went to work. | Although | Although + phrase complète. Pas de but ensuite. | li2
+t | Relie avec who. | I met a man. He speaks six languages. | I met a man who speaks six languages. | who | Who remplace he. | re1
+t | Relie avec which ou that. | This is the bus. It goes to Leeds. | This is the bus which goes to Leeds. ; This is the bus that goes to Leeds. | bus | Which ou that remplace it, pour une chose. | re1
+t | Dis-le avec too. | He isn’t old enough to vote. | He is too young to vote. ; He’s too young to vote. | too young | Not old enough = too young. | ad6
+t | Relie avec so that. | I spoke slowly. They could understand. | I spoke slowly so that they could understand. | so that | So that + sujet + could : pour que. | li3
+w | ___ of the rain, the match was cancelled. | Because | because | À cause de la pluie, le match a été annulé. | rain | Because of + nom. Because tout seul demande un verbe. | li1
+w | He’s the man ___ car was stolen. | whose | who, whose | C’est l’homme dont la voiture a été volée. | car | Whose : dont, pour la possession. | re3
+c | I like the flat. ___, it’s too expensive. | However | Although ; Despite | L’appartement me plaît. Cependant, il est trop cher. | too expensive | However se met en début de phrase, avec une virgule. | li6
+c | ___ the noise, she fell asleep. | Despite | Although ; However | Malgré le bruit, elle s’est endormie. | the noise | Despite + nom. Although + phrase. | li2
+e | Despite [of] the cold, we swam. | Ø | Malgré le froid, nous avons nagé. | Despite | Despite sans of. Mais in spite of. | li2
+e | The book [who] I read was long. | that ; which ; Ø | Le livre que j’ai lu était long. | book | Une chose : that ou which. On peut aussi ne rien mettre. | re1
+o | first of all/I’d like to/thank/everyone | . | | Tout d’abord, je voudrais remercier tout le monde. | first of all | First of all : tout d’abord. | li6
+f | Plus j’y pense, moins j’ai envie d’y aller. | the more/I think about it/the less/I want to go | more ; less than | . | | the more | The + comparatif, deux fois. | ad10
+d | As a result, prices went up. | En conséquence, les prix ont augmenté. | As a result | As a result : en conséquence. | li6
+g | A: Why did you move? // B: Mainly ___ my job. | because of | because ; due | Surtout à cause de mon travail. | my job | Because of + nom. Due demanderait to. | li1
+S | B1 | Reformuler
+t | Dis-le avec used to. | I smoked when I was young. | I used to smoke when I was young. | used to | Used to + forme de base. | mo3
+t | Mets au passif. Commence par The windows. | He cleans the windows. | The windows are cleaned. ; The windows are cleaned by him. | are cleaned | Are + 3e forme. | pa2
+t | Rapporte ses paroles. Commence par She said. | I am tired. | She said she was tired. ; She said that she was tired. | She said | Am devient was, et I devient she. | dr1
+t | Dis-le avec know et since. | I met her in May. | I have known her since May. ; I’ve known her since May. | since | Have + 3e forme + since. | fs2
+t | Dis-le avec not as big as. | My flat is smaller than yours. | My flat is not as big as yours. ; My flat isn’t as big as yours. | as big as | Not as… as : moins… que. | ad4
+t | Dis-le avec let. | They allowed me to leave. | They let me leave. | let | Let + une personne + forme de base. | wa2
+w | It took me two hours ___ the shelf. | to build ; to make ; to put up ; to fix | build | J’ai mis deux heures à monter l’étagère. | took me | It takes me + durée + to + verbe. | ig7
+w | I’m not ___ to driving on the left. | used ; accustomed | used | Je n’ai pas l’habitude de conduire à gauche. | driving | Be used to + -ing : avoir l’habitude. | pp10
+c | She didn’t go out. She stayed at home ___. | instead | in place ; rather than | Elle n’est pas sortie. Elle est restée à la maison à la place. | didn’t go out | Instead, seul en fin de phrase : à la place. | li5
+e | I’m the [more old] person here. | oldest | Je suis la personne la plus âgée ici. | the | Le superlatif d’un adjectif court : the + -est. | ad3
+e | I suggested [to go] home. | going | J’ai proposé de rentrer. | suggested | Suggest + -ing. | ig2
+o | it’s/the worst meal/I’ve/ever/eaten | . | | C’est le pire repas que j’aie jamais mangé. | the worst | Superlatif + have ever + 3e forme. | ad3
+f | Cela ne vaut pas la peine de se plaindre. | it isn’t/worth/complaining | to complain ; the pain | . | | worth | Worth + -ing. | ig11
+d | I’d rather walk than take the bus. | Je préfère marcher que prendre le bus. | rather | Would rather + forme de base + than. | wa3
+g | A: What does this word mean? // B: It’s another ___ of saying yes. | way | mean ; road | C’est une autre façon de dire oui. | of saying | A way of + -ing : une façon de. | co8
+S | B2 | Un ton plus soigné
+t | Rends la phrase plus formelle : remplace get par receive. | We got your letter. | We received your letter. ; We have received your letter. | received | Receive est plus soigné que get. | ve5
+t | Rends la phrase plus formelle : enlève la contraction. | We can’t accept this. | We cannot accept this. | cannot | Cannot s’écrit en un seul mot. | mo1
+t | Rends la phrase impersonnelle. Commence par It is. | People say that he is ill. | It is said that he is ill. ; It’s said that he is ill. | It is said | It is + 3e forme + that. | pa11
+t | Insiste sur le nom. Commence par It was. | Nora found the key. | It was Nora who found the key. ; It was Nora that found the key. | It was | It was… who : c’est… qui. | em2
+t | Dis-le avec having. Commence par Having. | He read the report, then he resigned. | Having read the report, he resigned. ; Having read the report he resigned. | Having | Having + 3e forme : après avoir. | ig13
+w | I am writing with ___ to your letter of May. | regard ; reference ; respect | regard | Je vous écris au sujet de votre lettre de mai. | letter | With regard to, with reference to : au sujet de. | pr16
+w | If anything is unclear, do not ___ to ask. | hesitate | hesitate | Si quelque chose n’est pas clair, n’hésitez pas à demander. | ask | Hesitate to + forme de base : une formule de fin de lettre. | ig3
+c | ___, sales rose by ten per cent. | Overall | Although ; Whereas | Dans l’ensemble, les ventes ont augmenté de dix pour cent. | sales | Overall : globalement. | li6
+c | The first flat is cheap, ___ the second is close to work. | whereas | despite ; however | Le premier appartement est bon marché, tandis que le second est près du travail. | the second | Whereas relie deux phrases qui s’opposent. However demanderait une nouvelle phrase. | li4
+e | [Concerning to] your request, we agree. | Concerning ; Regarding | Concernant votre demande, nous sommes d’accord. | your request | Concerning s’emploie sans to. | li6
+e | The letter [who] you sent was late. | which ; that | La lettre que vous avez envoyée est arrivée en retard. | letter | Une chose : which ou that. | re1
+o | not only/is it/cheap/but/it’s also/central | . | | Non seulement c’est bon marché, mais c’est aussi central. | not only | Not only en tête : is it. | em3
+f | Je vous serais reconnaissant de bien vouloir répondre. | I would be/grateful/if you could/reply | thankful of ; if you | . | | grateful | I would be grateful if you could : très poli. | if2
+d | We regret to inform you that the post has been filled. | Nous avons le regret de vous informer que le poste est pourvu. | regret to inform | Regret to inform : annoncer une mauvaise nouvelle. | ig10
+g | A: Is this email all right? // B: It’s a bit ___. Take out the slang. | informal | formal ; unformal | Il est un peu familier. Enlève l’argot. | slang | L’argot rend le texte informal. Unformal n’existe pas. | ad26
+S | B2 | Construire un avis
+t | Donne ton avis avec In my opinion. | This law is unfair. | In my opinion, this law is unfair. ; In my opinion this law is unfair. | In my opinion | In my opinion, puis la phrase normale. | li6
+t | Relie avec while. Commence par While. | I understand your point. I disagree. | While I understand your point, I disagree. ; While I understand your point I disagree. | While | While, ici : même si. Une façon polie de s’opposer. | li4
+t | Dis-le avec unlike. Commence par Unlike. | My brother likes meat. I don’t. | Unlike my brother, I don’t like meat. ; Unlike my brother I don’t like meat. ; Unlike my brother, I do not like meat. | Unlike | Unlike + nom : contrairement à. | ad15
+t | Dis-le avec such. Commence par It was. | The book was so good. | It was such a good book. | such | So + adjectif, mais such a + adjectif + nom. | co6
+w | On the one hand, it’s cheap. On the ___ hand, it’s far. | other | other, another | D’un côté, c’est bon marché. De l’autre, c’est loin. | On the one hand | On the one hand… on the other hand. | li4
+w | There is no ___ that rents are rising. | doubt ; question | doubt | Il ne fait aucun doute que les loyers augmentent. | rising | There is no doubt that : une certitude. | mo7
+w | In ___, the plan is risky but useful. | conclusion ; short ; summary | conclusion | En conclusion, le projet est risqué mais utile. | risky but useful | In conclusion annonce la fin du texte. | li6
+c | It could be ___ that the rule is too strict. | argued | discussed ; argue | On pourrait soutenir que la règle est trop stricte. | could be | It could be argued that : avancer un argument avec prudence. | pa11
+c | ___ from the price, everything was perfect. | Apart | Except ; Part | À part le prix, tout était parfait. | from | Apart from : à part. Except for existe aussi, mais avec for. | pr16
+e | The advantages [outweighs] the risks. | outweigh | Les avantages l’emportent sur les risques. | advantages | Le sujet est au pluriel : pas de -s. | pn2
+e | I’m convinced [of] we can win. | that ; Ø | Je suis convaincu qu’on peut gagner. | we can win | Devant une phrase : that, ou rien. Of demande un nom. | pr1
+o | the main/reason/is/that/it saves/time | . | | La raison principale est que cela fait gagner du temps. | reason | The reason is that : la raison est que. | re5
+f | Cela dépend de ce que l’on entend par riche. | it depends/on what/you mean/by rich | of what ; as rich | . | | depends | Depend on + what. | pr2
+d | That being said, there are some risks. | Cela dit, il y a des risques. | That being said | That being said : cela dit. | li7
+g | A: Did your essay persuade them? // B: Yes, I backed it ___ with figures. | up | off ; on | Oui, je l’ai appuyé avec des chiffres. | figures | Back up : appuyer un argument. | pr14
+S | C1 | Mettre en valeur, nuancer
+t | Commence par What I need. | I need more time. | What I need is more time. | What I need | What… is : la phrase insiste sur la fin. | em2
+t | Commence par Only. | He understood only later. | Only later did he understand. | Only later | Only later en tête : did he understand. | em8
+t | Commence par Were it not. | If it were not for you, I would leave. | Were it not for you, I would leave. ; Were it not for you, I’d leave. ; Were it not for you I would leave. | Were it not | Were en tête remplace if it were. | if9
+t | Rends la phrase plus prudente avec tend to. | Small flats are cheaper. | Small flats tend to be cheaper. | tend to | Tend to + forme de base : avoir tendance à. | em4
+t | Dis-le avec whose. | He is a writer. His books sell well. | He is a writer whose books sell well. ; He’s a writer whose books sell well. | whose | Whose remplace his. | re3
+w | It would ___ that the figures are wrong. | appear ; seem | appear | Il semblerait que les chiffres soient faux. | figures | It would appear that : une prudence polie. | em4
+w | Suffice it to ___, nobody was pleased. | say | say | Il suffit de dire que personne n’était content. | Suffice it to | Suffice it to say : une formule figée. | em7
+c | ___ surprising is how fast it happened. | What is | That is ; Which is | Ce qui est surprenant, c’est la vitesse à laquelle c’est arrivé. | surprising | What… is : ce qui… c’est. | em2
+c | The plan is ambitious, ___ risky. | albeit | however ; despite | Le projet est ambitieux, quoique risqué. | ambitious | Albeit + adjectif : quoique. | li7
+e | So [the noise was loud] that we left. | loud was the noise | Le bruit était si fort que nous sommes partis. | that we left | So en tête : adjectif, puis was, puis le sujet. | em7
+e | It is high time we [act]. | acted | Il est grand temps d’agir. | high time | It’s high time + passé. | wa10
+o | no matter/how hard/he tries/he fails | . | he fails/no matter/how hard/he tries | Il a beau essayer, il échoue. | no matter | No matter how + adjectif ou adverbe. | li12
+f | Aussi étrange que cela paraisse, c’est vrai. | strange/as it may seem/it’s true | also strange ; it may seem | . | it’s true/strange/as it may seem | as it may seem | Adjectif + as + sujet + verbe : une concession. | ad21
+d | It goes without saying that we are grateful. | Il va sans dire que nous sommes reconnaissants. | goes without saying | Without + -ing. | ig1
+g | A: Is the tone too strong? // B: Perhaps tone it ___ a little. | down | off ; under | Peut-être faudrait-il l’adoucir un peu. | too strong | Tone down : adoucir. | pr15
+S | C1 | Écrire pour convaincre
+t | Dis-le avec in light of. Commence par In light of. | Because of this report, we must act. | In light of this report, we must act. ; In light of this report we must act. | In light of | In light of + nom : au vu de. | pr16
+t | Mets le nom à la place du verbe. Commence par The decision. | They decided to sell. This surprised us. | The decision to sell surprised us. | The decision | Un nom rend le texte plus dense : the decision to + verbe. | no21
+t | Dis-le avec should. Commence par Should. | If you wish to reply, write to us. | Should you wish to reply, write to us. ; Should you wish to reply write to us. | Should you | Should en tête remplace if. | if7
+t | Dis-le avec fail to. | They did not meet the deadline. | They failed to meet the deadline. | failed | Fail to + forme de base. | ig3
+w | The results speak ___ themselves. | for | for, to, of | Les résultats parlent d’eux-mêmes. | themselves | Speak for themselves. | no9
+w | I would like to draw your ___ to clause five. | attention | attention | J’aimerais attirer votre attention sur la clause cinq. | draw | Draw someone’s attention to. | pr17
+w | The argument does not hold ___. | water ; up | water | L’argument ne tient pas la route. | argument | Hold water : tenir debout, pour un raisonnement. | pr17
+c | The report is both clear ___ concise. | and | but ; as | Le rapport est à la fois clair et concis. | both | Both… and. | co4
+c | ___ to popular belief, the law has not changed. | Contrary | Opposite ; Against | Contrairement à ce que l’on croit, la loi n’a pas changé. | popular belief | Contrary to : contrairement à. | li7
+e | The evidence [suggest] otherwise. | suggests | Les preuves indiquent le contraire. | evidence | Evidence est au singulier en anglais. | co1
+e | He raised a number of points, [neither] of which was new. | none | Il a soulevé plusieurs points, dont aucun n’était nouveau. | a number of | Neither parle de deux. Pour plus de deux : none. | re10
+o | there is/every/reason/to believe/her | . | | Il y a toutes les raisons de la croire. | every reason | Every reason to + verbe : une insistance. | co3
+f | Force est de constater que rien n’a changé. | the fact/remains/that/nothing has changed | force ; is to see | . | | remains | The fact remains that : il n’en reste pas moins que. | em4
+d | We stand by our original decision. | Nous maintenons notre décision initiale. | stand by | Stand by : maintenir, soutenir. | pr14
+g | A: How should I end the letter? // B: With a clear ___ to action. | call | cry ; ask | Par un appel clair à agir. | end | A call to action : un appel à agir. | pr12

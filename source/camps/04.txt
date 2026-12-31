@@ -1,0 +1,161 @@
+# Camp 4, Dublin : questions et négations
+S | Bases | Be : poser une question, dire non
+c | ___ your sister at home? | Is | Are ; Does | Ta sœur est-elle à la maison ? | sister | Une seule personne : is. Be n’a pas besoin de do ou does. | ba8
+c | ___ these your gloves? | Are | Is ; Do | Est-ce que ce sont tes gants ? | gloves | Plusieurs gants : are. | ba8
+w | I ___ hungry, thank you. | am not ; ’m not | not be | Je n’ai pas faim, merci. | I | Avec I : am not. L’anglais n’a pas de forme courte amn’t. | ba7
+c | The soup ___ hot. | isn’t | aren’t ; doesn’t | La soupe n’est pas chaude. | soup | Une seule soupe : isn’t. Avec be, on ajoute seulement not. | ba7
+w | We ___ late, relax! | are not ; aren’t ; ’re not | not be | On n’est pas en retard, détends-toi ! | We | Avec we : are not, ou aren’t. | ba7
+o | is/this seat/free | ? | | Cette place est-elle libre ? | is | En question, is passe devant le sujet. | ba8
+o | they/are/not/from here | . | | Ils ne sont pas d’ici. | not | Not se place après be. | ba7
+e | [Does] he your boss? | Is | Est-ce ton patron ? | he | « Est-il » : c’est be. Does va avec un autre verbe. | ba8
+e | My parents [isn’t] in the kitchen. | aren’t ; are not | Mes parents ne sont pas dans la cuisine. | parents | Deux personnes : aren’t. | ba7
+t | Pose la question. | You are tired. | Are you tired? | Are | On échange you et are. | ba8
+f | Il n’est pas malade. | he/is/not/ill | doesn’t ; no | . | | he | Is + not. Doesn’t ne va pas avec un adjectif seul. | ba7
+d | Are your friends still here? | Tes amis sont-ils encore là ? | Are | Are passe devant le sujet pour la question. | ba8
+a | Is he = French? ; Are they = brothers? ; Am I = late? ; Is it = raining? | Chaque sujet a sa forme de be. | ba8
+g | A: Is that your car? // B: No, it ___. Mine is red. | isn’t | doesn’t ; not | Non. La mienne est rouge. | Is that | On répond avec le même verbe : is, donc isn’t. | ba8
+c | Why ___ you sad? | are | do ; is | Pourquoi es-tu triste ? | you | Mot de question, puis are, puis you. | ba8
+S | Bases | Do, does, don’t, doesn’t
+c | ___ you like olives? | Do | Are ; Does | Aimes-tu les olives ? | like | Like est un verbe d’action ou de goût : la question se fait avec do. | pn3
+c | ___ he play the guitar? | Does | Do ; Is | Joue-t-il de la guitare ? | he | Avec he : does, et le verbe perd son -s. | pn3
+w | I ___ coffee after dinner. | don’t drink ; do not drink | not drink | Je ne bois pas de café après le dîner. | I | Don’t + forme de base. | ba7
+w | She ___ near the school. | doesn’t live ; does not live | not live | Elle n’habite pas près de l’école. | She | Doesn’t + forme de base, sans -s. | pn3
+c | This machine ___ work. | doesn’t | don’t ; isn’t | Cette machine ne marche pas. | machine | Une seule machine, comme it : doesn’t. | pn3
+e | Does she [works] on Saturdays? | work | Travaille-t-elle le samedi ? | Does | Le -s est déjà dans does. | pn3
+e | My dad [don’t] eat fish. | doesn’t ; does not | Mon père ne mange pas de poisson. | dad | Un seul homme : doesn’t. | pn3
+o | do/your neighbours/speak/English | ? | | Tes voisins parlent-ils anglais ? | do | Do passe devant le sujet. | pn3
+o | he/doesn’t/know/my name | . | | Il ne connaît pas mon nom. | doesn’t | Doesn’t + forme de base. | pn3
+t | Pose la question. | They sell stamps. | Do they sell stamps? | Do | Do, le sujet, la forme de base. | pn3
+t | Mets à la forme négative. | He smokes. | He doesn’t smoke. ; He does not smoke. | doesn’t | Le -s passe dans doesn’t : smoke. | pn3
+f | Le bus ne passe pas ici. | the bus/doesn’t/stop/here | stops ; isn’t | . | | doesn’t | Doesn’t + stop, sans -s. | pn3
+d | Do we need an umbrella? | Avons-nous besoin d’un parapluie ? | Do we | Do + we + forme de base. | pn3
+g | A: Do you have a pet? // B: No, I ___. | don’t | haven’t ; not | Non. | Do you | Do dans la question, don’t dans la réponse. | pn3
+c | ___ it hurt when I press here? | Does | Is ; Do | Ça fait mal quand j’appuie ici ? | hurt | Hurt est un verbe : does it hurt. | pn3
+S | A2 | Les mots de question
+c | ___ is your birthday? In May? | When | What ; Where | C’est quand, ton anniversaire ? En mai ? | In May | On demande une date : when. | qu1
+c | ___ bag is this? It’s Anna’s. | Whose | Who’s ; Which of | À qui est ce sac ? C’est celui d’Anna. | Anna’s | On demande à qui c’est : whose. Who’s, c’est who is. | qu5
+c | ___ are you laughing? | Why | What ; Because | Pourquoi ris-tu ? | laughing | On demande la raison : why. Because sert à répondre. | qu1
+c | How ___ does this lamp cost? | much | many ; expensive | Combien coûte cette lampe ? | cost | Un prix : how much. | co1
+c | How ___ people came to the wedding? | many | much ; often | Combien de personnes sont venues au mariage ? | people | Des personnes, ça se compte : how many. | co1
+c | ___ one do you prefer, the blue one or the green one? | Which | What ; Who | Lequel préfères-tu, le bleu ou le vert ? | the blue one or the green one | Le choix est limité à deux : which. | qu4
+w | How ___ do you see your cousins? Once a month? | often | often, long | À quelle fréquence vois-tu tes cousins ? Une fois par mois ? | Once a month | Une fréquence : how often. | qu6
+w | How ___ is it from here to the station? Two miles? | far | far, long | C’est à quelle distance d’ici à la gare ? Deux miles ? | miles | Une distance : how far. | qu6
+o | what time/do/you/start work | ? | | À quelle heure commences-tu le travail ? | What time | Mot de question, do, sujet, verbe. | qu1
+e | What does this sign [means]? | mean | Que veut dire ce panneau ? | does | Does porte déjà le -s : mean. | pn3
+e | Where [you are] going? | are you | Où vas-tu ? | Where | Après le mot de question, are passe devant you. | qu1
+f | Qui est cette dame ? | who/is/that lady | which ; does | ? | | who | Une personne : who. | qu5
+d | How long does the journey take? | Combien de temps dure le trajet ? | How long | Une durée : how long. | qu6
+a | who = a person ; where = a place ; when = a time ; why = a reason ; how = a way | Chaque mot attend sa réponse. | qu1
+g | A: ___ does the shop close? // B: At half past five. | What time | How long ; How much | À quelle heure ferme le magasin ? | At half past five | La réponse donne l’heure : what time. | qu1
+S | A2 | Au passé, et avec never, nobody, nothing
+c | ___ your team win? | Did | Was ; Does it | Ton équipe a-t-elle gagné ? | win | Win est à la forme de base : did devant. | fo6
+c | I ___ hear the doorbell. | didn’t | wasn’t ; haven’t | Je n’ai pas entendu la sonnette. | hear | Hear est à la forme de base : didn’t devant. | fo5
+c | There’s ___ in the fridge. We must go shopping. | nothing | anything ; something | Il n’y a rien dans le frigo. Il faut faire les courses. | We must go shopping | Il est vide. Nothing dit déjà non, sans not. | no8
+c | I don’t know ___ in this town. | anybody | nobody ; somebody not | Je ne connais personne dans cette ville. | don’t | Don’t dit déjà non : anybody. Deux négations s’annulent. | no8
+w | ___ you at the meeting this morning? | Were | be | Étais-tu à la réunion ce matin ? | you | Be au passé, avec you : were. Pas de did. | pp4
+w | They ___ the last train. | didn’t catch ; did not catch | not catch | Ils n’ont pas eu le dernier train. | last | Didn’t + forme de base. | fo5
+e | I don’t want [nothing], thanks. | anything | Je ne veux rien, merci. | don’t | Après don’t : anything. | no8
+e | He [didn’t never] apologised. | never | Il ne s’est jamais excusé. | apologised | Never suffit, et le verbe se met au passé tout seul. | no8
+o | why/didn’t/you/call me | ? | | Pourquoi ne m’as-tu pas appelé ? | why | Why + didn’t + sujet + forme de base. | fo6
+o | nobody/remembered/my birthday | . | | Personne ne s’est souvenu de mon anniversaire. | nobody | Nobody porte la négation : le verbe reste positif. | no8
+t | Mets à la forme négative. | We were lucky. | We weren’t lucky. ; We were not lucky. | weren’t | Were + not. Be se passe de did. | pp4
+t | Pose la question avec Where. | She parked the car. | Where did she park the car? | Where | Where + did + she + forme de base : park. | fo6
+f | Je n’ai rien vu. | I/didn’t/see/anything | nothing ; saw | . | | didn’t | Didn’t + see + anything. | no8
+d | We didn’t have enough time. | Nous n’avons pas eu assez de temps. | didn’t have | Have est ici un vrai verbe : didn’t have. | fo5
+g | A: Did you like the play? // B: No, I ___. Too long. | didn’t | don’t ; wasn’t | Non. Trop long. | Did you | Did dans la question, didn’t dans la réponse. | fo6
+S | B1 | Qui a appelé ? C’est comment ?
+c | Who ___ this mess? | made | did make ; make | Qui a mis ce désordre ? | Who | Who est le sujet : pas de did, le verbe se met directement au passé. | qu7
+c | Who ___ you invite? | did | have ; were | Qui as-tu invité ? | you | Le sujet est you : il faut did. | qu7
+c | What’s the new manager ___? Is he strict? | like | as ; how | Il est comment, le nouveau chef ? Il est strict ? | strict | What is he like? demande de décrire. | qu8
+c | How ___ is your brother? About six feet? | tall | high ; long | Ton frère mesure combien ? Environ un mètre quatre-vingts ? | six feet | La taille d’une personne : tall. High sert pour une montagne ou un mur. | qu6
+w | What ___ to your arm? | happened | happen | Qu’est-il arrivé à ton bras ? | What | What est le sujet : pas de did. | qu7
+w | Who ___ you that? It’s not true! | told | tell | Qui t’a dit ça ? Ce n’est pas vrai ! | Who | Who est le sujet : told, sans did. | qu7
+c | What ___ of music do you like? | kind | type is ; way | Quel genre de musique aimes-tu ? | of music | What kind of + nom. | qu4
+e | Who [did break] the vase? | broke | Qui a cassé le vase ? | Who | Who fait l’action : broke, sans did. | qu7
+e | What [looks she] like? | does she look | À quoi ressemble-t-elle ? | like | What does she look like? : does, puis le sujet. | qu8
+o | how many/people/work/here | ? | | Combien de personnes travaillent ici ? | how many people | How many people est le sujet : pas de do. | qu7
+o | what/are/you/talking about | ? | | De quoi parles-tu ? | talking about | La préposition reste à la fin. | qu1
+t | Pose la question avec Who. | Somebody paid the bill. | Who paid the bill? | Who | Who prend la place de somebody. Rien d’autre ne bouge. | qu7
+f | À qui as-tu écrit ? | who/did/you/write to | wrote ; to who | ? | | write to | Did + you + write, et to à la fin. | qu1
+d | How old were you when you moved here? | Quel âge avais-tu quand tu es arrivé ici ? | How old were | L’âge se dit avec be : how old were you. | qu6
+g | A: ___ taught you to cook? // B: My gran did. | Who | Who did ; Whom did | Qui t’a appris à cuisiner ? | My gran did | La réponse donne le sujet : who + verbe au passé. | qu7
+S | B1 | Questions polies, moi aussi, moi non plus
+c | Do you know where ___? | the toilets are | are the toilets ; do the toilets be | Savez-vous où sont les toilettes ? | Do you know | La question est déjà posée au début : après where, l’ordre normal. | qu1
+c | Can you tell me what time ___? | the museum opens | does the museum open ; opens the museum | Pouvez-vous me dire à quelle heure ouvre le musée ? | Can you tell me | Après can you tell me : sujet, puis verbe. | qu1
+c | I’m not sure ___ she’ll agree. | if | that if ; what | Je ne suis pas sûr qu’elle soit d’accord. | not sure | Un doute, oui ou non : if ou whether. | dr2
+c | “I love this song.” “___ do I.” | So | Neither ; Too | « J’adore cette chanson. » « Moi aussi. » | love | Phrase positive : so + do + I. | qu3
+c | “I can’t swim.” “___ can I.” | Neither | So ; Either | « Je ne sais pas nager. » « Moi non plus. » | can’t | Phrase négative : neither + can + I. | qu3
+w | “I was bored.” “So ___ I.” | was | be | « Je me suis ennuyé. » « Moi aussi. » | was bored | On reprend le même auxiliaire : was. | qu3
+w | “She hasn’t paid.” “Neither ___ he.” | has | have | « Elle n’a pas payé. » « Lui non plus. » | hasn’t | On reprend has, sans not : neither dit déjà non. | qu3
+e | Could you tell me how much [is it]? | it is | Pourriez-vous me dire combien ça coûte ? | Could you tell me | Après could you tell me : it is, dans l’ordre normal. | qu1
+e | He asked me where [did I live]. | I lived | Il m’a demandé où j’habitais. | asked | Question rapportée : ordre normal, sans did. | dr2
+o | I/wonder/why/he/left | . | | Je me demande pourquoi il est parti. | wonder | Après I wonder : l’ordre normal, sans did. | qu1
+t | Commence par Do you know. | Where does he live? | Do you know where he lives? | he lives | Does disparaît, et le -s revient sur lives. | qu1
+f | Sais-tu si le magasin est ouvert ? | do you know/if/the shop/is/open | is the shop ; that | ? | | if | Une question oui ou non devient if + ordre normal. | qu1
+d | Could you tell me where the lift is? | Pourriez-vous me dire où est l’ascenseur ? | the lift is | L’ordre normal après where : the lift is. | qu1
+a | I do = So do I. ; I don’t = Neither do I. ; I have = So have I. ; I wasn’t = Neither was I. | So pour oui, neither pour non, avec le même auxiliaire. | qu3
+g | A: I’ve never been skiing. // B: ___. | Neither have I | So have I ; Neither did I | Moi non plus. | never | Never rend la phrase négative : neither, avec have comme dans la phrase. | qu3
+S | B2 | N’est-ce pas ? Tu ne trouves pas ?
+c | It’s a lovely day, ___? | isn’t it | is it ; doesn’t it | Belle journée, n’est-ce pas ? | It’s | Phrase positive avec is : reprise négative, isn’t it. | qu2
+c | You haven’t told him, ___? | have you | haven’t you ; did you | Tu ne lui as rien dit, n’est-ce pas ? | haven’t | Phrase négative avec have : reprise positive. | qu2
+c | She works with you, ___? | doesn’t she | isn’t she ; works she | Elle travaille avec toi, non ? | works | Un verbe au présent simple se reprend avec does. | qu2
+c | Let’s have lunch, ___? | shall we | will we ; do we | On déjeune, d’accord ? | Let’s | Après let’s, la reprise est shall we. | qu2
+w | They won, ___ they? | didn’t ; did not | do | Ils ont gagné, non ? | won | Won est au passé : la reprise se fait avec didn’t. | qu2
+w | You could help us, ___ you? | couldn’t | can | Tu pourrais nous aider, non ? | could | Could positif : reprise couldn’t. | qu2
+c | ___ you think it’s a bit expensive? | Don’t | Aren’t ; Not do | Tu ne trouves pas que c’est un peu cher ? | think | Une question négative pour donner son avis : don’t you think. | qu9
+e | Nobody knows, [does] they? | do | Personne ne sait, n’est-ce pas ? | Nobody, they | Nobody se reprend par they, et la reprise est positive : do they. | qu2
+e | I’m right, [am not] I? | aren’t | J’ai raison, non ? | I’m | L’anglais dit aren’t I, faute de forme courte pour am not. | qu2
+o | haven’t/we/met/before | ? | | On ne s’est pas déjà rencontrés ? | haven’t | Une question négative : l’auxiliaire avec n’t passe devant. | qu9
+o | why/don’t/we/take a taxi | ? | | Et si on prenait un taxi ? | why don’t we | Why don’t we sert à proposer. | qu9
+t | Ajoute la reprise. | He can drive. | He can drive, can’t he? | can | Can positif : can’t he. | qu2
+f | Tu n’as pas faim ? | aren’t/you/hungry | don’t ; have | ? | | hungry | Avoir faim, c’est be hungry : aren’t you. | qu9
+d | You didn’t lock the door, did you? | Tu n’as pas fermé à clé, si ? | didn’t | Didn’t dans la phrase, did dans la reprise. | qu2
+g | A: You’re not leaving already, ___? // B: I’m afraid so. | are you | aren’t you ; do you | Tu ne pars pas déjà, si ? | not | Phrase négative : reprise positive, are you. | qu2
+S | B2 | Je crois que oui, j’espère que non
+c | “Is it going to rain?” “I hope ___.” | not | no ; don’t | « Il va pleuvoir ? » « J’espère que non. » | hope | Hope + not. I don’t hope so ne se dit pas. | qu10
+c | “Is the bank open?” “I think ___.” | so | yes ; it | « La banque est ouverte ? » « Je crois que oui. » | think | Think so : on ne répète pas toute la phrase. | qu10
+c | “Will he come?” “I ___ think so.” | don’t | not ; doesn’t | « Il viendra ? » « Je ne crois pas. » | think so | Avec think, la négation va devant : I don’t think so. | qu10
+c | I ___ think he’s guilty. | don’t | think not ; no | Je ne pense pas qu’il soit coupable. | think | L’anglais préfère nier think plutôt que la suite. | qu10
+w | You ___ worry. It’s sorted. | needn’t ; need not ; don’t need to ; don’t have to | not need | Tu n’as pas besoin de t’inquiéter. C’est réglé. | sorted | Needn’t + forme de base : ce n’est pas nécessaire. | mo1
+w | You ___ touch that wire. It’s live! | mustn’t ; must not ; shouldn’t ; should not | not must | Il ne faut pas toucher ce fil. Il est sous tension ! | live | Un danger : mustn’t interdit. | mo1
+c | He asked ___ I had any allergies. | whether | that ; do | Il a demandé si j’avais des allergies. | asked | Une question oui ou non rapportée : whether ou if. | dr2
+e | She asked me what [did I want]. | I wanted | Elle m’a demandé ce que je voulais. | asked me | Question rapportée : ordre normal, sans did, et le verbe au passé. | dr2
+e | I [can’t] hardly hear you. | can | Je t’entends à peine. | hardly | Hardly est déjà négatif : can hardly. | co5
+o | I’d/rather/not/discuss it | . | | Je préférerais ne pas en parler. | rather not | Would rather + not + forme de base. | wa3
+t | Rapporte la question. Commence par He asked me. | Are you married? | He asked me if I was married. ; He asked me whether I was married. ; He asked if I was married. | if | If ou whether, ordre normal, et are devient was. | dr2
+f | J’ai peur que non. | I’m/afraid/not | no ; don’t | . | | afraid | I’m afraid not : une réponse polie et négative. | qu10
+d | She told us not to wait. | Elle nous a dit de ne pas attendre. | not to | Not se place devant to. | dr4
+a | I think so. = Je crois que oui. ; I hope not. = J’espère que non. ; I doubt it. = J’en doute. ; I’m afraid so. = Malheureusement oui. | So remplace oui, not remplace non. | qu10
+g | A: Did she get the job? // B: ___. She looks miserable. | I guess not | I guess no ; I don’t guess so not | J’imagine que non. Elle a l’air malheureuse. | miserable | Guess + not, comme hope not. | qu10
+S | C1 | La négation qui passe devant
+c | Under no circumstances ___ this door. | should you open | you should open ; you open should | Vous ne devez en aucun cas ouvrir cette porte. | Under no circumstances | Une négation en tête : on inverse, should you open. | em3
+c | Not only ___ late, but he also forgot the files. | was he | he was ; did he be | Non seulement il était en retard, mais il a aussi oublié les dossiers. | Not only | Not only en tête : was passe devant he. | em3
+c | At no point ___ me of the risk. | did they warn | they warned ; they did warn | À aucun moment ils ne m’ont averti du risque. | At no point | On inverse, avec did et la forme de base. | em3
+c | He didn’t call, ___ did he write. | nor | or not ; neither he | Il n’a pas appelé, et il n’a pas écrit non plus. | didn’t | Nor + auxiliaire + sujet prolonge la négation. | qu3
+w | Rarely ___ such a clear explanation. | have I heard ; do I hear | I have heard | J’ai rarement entendu une explication aussi claire. | Rarely | Rarely en tête : have passe devant I. | em3
+w | Little ___ that the shop had already closed. | did she know | she knew | Elle était loin de savoir que le magasin avait déjà fermé. | Little | Little en tête : did she know. | co12
+e | Never [I have] been so insulted! | have I | Jamais on ne m’a autant insulté ! | Never | Never en tête : have I. | em3
+e | Nowhere else [you will] find such prices. | will you | Vous ne trouverez de tels prix nulle part ailleurs. | Nowhere | Nowhere en tête : will you find. | em3
+o | on no account/must/this information/be shared | . | | Ces informations ne doivent en aucun cas être partagées. | on no account | On no account en tête : must passe devant le sujet. | em3
+t | Commence par Seldom. | We seldom see him. | Seldom do we see him. | Seldom | Seldom en tête : on ajoute do devant we. | em3
+f | Il n’a ni téléphoné ni écrit. | he/neither/phoned/nor/wrote | or ; not | . | | neither | Neither va avec nor. Le verbe reste positif. | co4
+d | Not once did he say thank you. | Pas une seule fois il n’a dit merci. | Not once | Not once en tête : did he say. | em3
+a | neither = nor ; not only = but also ; either = or ; no sooner = than | Des paires fixes. | co4
+g | A: Was it your idea? // B: ___ . I was against it from the start. | By no means | By no way ; At no mean | Absolument pas. J’étais contre dès le début. | against | By no means : « en aucune façon ». | em7
+c | There is hardly ___ evidence against her. | any | no ; none | Il n’y a presque aucune preuve contre elle. | hardly | Hardly est déjà négatif : any. | co5
+S | C1 | Nuances de l’oral et de l’écrit
+c | ___ on earth did you do that? | Why | What for ; Whyever that | Mais pourquoi donc as-tu fait ça ? | on earth | On earth renforce un mot de question. | qu1
+c | “Has anyone called?” “Not ___ I know of.” | that | what ; which | « Quelqu’un a appelé ? » « Pas que je sache. » | know of | Not that I know of : une tournure figée. | qu10
+c | He’s no ___ a beginner: he’s been boxing for years. | longer | more ; further | Il n’est plus débutant : il boxe depuis des années. | for years | No longer : « ne plus », dans un style soigné. | ad13
+c | It’s not uncommon ___ tenants to complain. | for | to ; that | Il n’est pas rare que des locataires se plaignent. | to complain | It’s + adjectif + for quelqu’un + to + verbe. | ig7
+w | I couldn’t agree ___. You’re absolutely right. | more | more, less | Je suis tout à fait d’accord. Tu as entièrement raison. | absolutely right | I couldn’t agree more : on ne pourrait pas être plus d’accord. | em7
+w | Not ___ single person complained. | a ; one | a, one | Pas une seule personne ne s’est plainte. | single | Not a single + nom au singulier. | co9
+c | Who ___ you like to represent you? | would | should ; do | Par qui aimeriez-vous être représenté ? | like to | Would like : un souhait poli. | qu1
+e | [What for] a stupid thing to say! | What | Quelle bêtise ! | stupid thing | L’exclamation : what a + nom. What for demande un but. | em7
+e | He didn’t say anything, [and neither] I. | and neither did ; nor did | Il n’a rien dit, et moi non plus. | didn’t | Neither demande un auxiliaire : neither did I. | qu3
+o | what/makes/you/so sure | ? | | Qu’est-ce qui te rend si sûr ? | what makes | What est le sujet : pas de does. | qu7
+t | Dis-le avec fail to. | He didn’t mention the debt. | He failed to mention the debt. | failed | Fail to + verbe : une négation plus formelle. | ig3
+f | Ce n’est pas sans risque. | it/is not/without/risk | no ; its | . | | without | Deux négations qui se nuancent : c’est un peu risqué. | em7
+d | Would you mind if I opened the window? | Cela vous dérange si j’ouvre la fenêtre ? | Would you mind if | Would you mind if + passé : très poli. | mo18
+a | lack = ne pas avoir assez ; refuse = ne pas vouloir ; fail = ne pas réussir ; deny = dire que non ; ignore = faire semblant de ne pas voir | Beaucoup de verbes portent déjà la négation. | dr3
+g | A: Do you mind if I smoke? // B: ___, my son has asthma. | I’d rather you didn’t | I’d rather you don’t ; I’d prefer you not | J’aimerais mieux pas, mon fils est asthmatique. | asthma | I’d rather you + passé : un refus poli. | wa3

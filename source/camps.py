@@ -8,12 +8,15 @@ t transformer : consigne | phrase | réponses | indice | explication | notion
 d dictée : phrase | français | indice | explication | notion        (« ;; » sépare d'autres graphies acceptées)
 f traduire : français | morceaux | intrus | ponctuation | autres ordres ~ | indice | explication | notion
 a associer : gauche = droite ; ... | explication | notion
-T texte : id | texte          x question : id | question | réponse | erreurs | indice | explication | notion
+T texte : id | texte          h entendre : phrase dite | phrases proches | français | explication | notion          y : comme x, mais le texte s'écoute
+x question : id | question | réponse | erreurs | indice | explication | notion
 g dialogue : A: … // B: … ___ … | réponse | erreurs | français | indice | explication | notion"""
 import json,re,sys,os,glob,subprocess
-ICI=os.path.dirname(os.path.abspath(__file__));NB=dict(c=7,w=7,o=7,e=6,t=6,d=5,f=8,a=3,x=7,g=7)
+ICI=os.path.dirname(os.path.abspath(__file__));NB=dict(h=5,y=7,c=7,w=7,o=7,e=6,t=6,d=5,f=8,a=3,x=7,g=7)
 def L(s):return [z.strip() for z in s.split(' ; ') if z.strip()]
-def colle(e,a):return re.sub(r'\s+([’,.?!])',r'\1',e.replace('___',a).replace('  ',' ')).strip()
+def colle(e,a):
+    if a=='Ø':e=re.sub(r'^___ (\w)',lambda m:m[1].upper(),e);e=e.replace('___ ','');a=''
+    return re.sub(r'\s+([’,.?!])',r'\1',e.replace('___',a).replace('  ',' ')).strip()
 def cap(s):
     i=next((k for k,c in enumerate(s) if c.isalpha()),0);return s[:i]+s[i].upper()+s[i+1:]
 def lire(f):
@@ -29,7 +32,7 @@ def lire(f):
         if len(p)!=NB[t]:E(f'{len(p)} champs au lieu de {NB[t]}');continue
         q=dict(t=t,n=p[-1],x=p[-2])
         if t in 'cw':
-            q.update(e=p[0],a=L(p[1]),f=p[3],i=p[4]);q['w' if t=='c' else 'h']=L(p[2]) if t=='c' else p[2];q['v']=colle(p[0],q['a'][0])
+            q.update(e=p[0],a=L(p[1]),f=p[3],i=p[4]);q['w' if t=='c' else 'h']=L(p[2]) if t=='c' else p[2];q['v']=q['a'][0] if '»' in p[0] else colle(p[0],q['a'][0])
             if p[0].count('___')!=1:E('un seul trou attendu')
         elif t=='o':
             k=p[0].split('/');q.update(k=k,p=p[1],a=[z.strip().split('/') for z in p[2].split('~') if z.strip()],f=p[3],i=p[4]);q['v']=cap(' '.join(k))+p[1]
@@ -43,25 +46,27 @@ def lire(f):
         elif t=='a':
             q.update(k=[[y.strip() for y in z.split(' = ',1)] for z in L(p[0])]);q['v']=''
             if any(len(z)!=2 for z in q['k']):E('paire incomplète')
-        elif t=='x':
+        elif t=='h':q.update(a=[p[0]],w=L(p[1]),f=p[2],i='',v=p[0])
+        elif t in 'xy':
             q.update(T=p[0],e=p[1],a=[p[2]],w=L(p[3]),i=p[4]);q['v']=''
             if p[0] not in S[-1]['T'] and p[0] not in open(f).read():E('texte absent')
         elif t=='g':
             q.update(l=[y.strip() for y in p[0].split('//')],a=[p[1]],w=L(p[2]),f=p[3],i=p[4]);b=next((y for y in q['l'] if '___' in y),'');q['v']=colle(b.split(':',1)[1],p[1]) if b else E('dialogue sans trou') or ''
-        if 'w' in q and t in 'cgx' and len(q['w'])!=2:E('deux erreurs attendues')
+        if 'w' in q and t in 'cgxhy' and len(q['w'])!=2:E('deux erreurs attendues')
         if any(a in q.get('w',[]) for a in q.get('a',[]) if isinstance(a,str)):E('bonne réponse parmi les erreurs')
         src=' '.join(str(q.get(z,'')) for z in ('e','v','l','k'))+(S[-1]['T'].get(q.get('T'),''))
         for z in (q.get('i') or '').split(', '):
             if z and z.lower().replace('’','') not in src.lower().replace('’',''):E('indice absent de la phrase : '+z)
-        if t in 'wtd' and any(re.search(r"[^A-Za-z’,.?! ]",a) for a in q['a']):E('caractère absent du clavier')
+        if t in 'wtde' and any(re.search(r"[^A-Za-z’,.?! ]",a) for a in q['a'] if a!='Ø'):E('caractère absent du clavier')
         if t in 'wt' and any(re.search(r"\b(he|she|it|that|there|who|what)’s\b",a,re.I) and not any(re.search(r"\b(is|has)\b",b) for b in q['a']) for a in q['a']):E('’s ambigu : écrire la forme entière')
         if t=='t' and len(q['a'][0])>62:E('trop long à taper')
         S[-1]['x'].append(q)
     for n,s in enumerate(S,1):
         for q in s['x']:
-            if q['t']=='x' and q['T'] not in s['T']:err.append(f'{f} séance {n} texte {q["T"]} absent')
+            if q['t'] in 'xy' and q['T'] not in s['T']:err.append(f'{f} séance {n} texte {q["T"]} absent')
         if len(s['x'])!=15:err.append(f'{f} séance {n} : {len(s["x"])} exercices')
     if len(S)!=10:err.append(f'{f} : {len(S)} séances')
+    F_=open(f).read()
     return S,err
 if __name__=='__main__':
     F=sorted(glob.glob(ICI+'/camps/*.txt'));nor=lambda s:re.sub(r'[^a-z ]','',s.lower().replace('’','')).strip()

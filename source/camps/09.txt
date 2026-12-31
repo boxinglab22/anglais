@@ -1,0 +1,172 @@
+# Camp 9, Sydney : l'écoute. h : on entend une phrase, on choisit laquelle ; d : dictée ; y : on écoute un texte, puis une question
+S | Bases | Des phrases courtes
+h | He has a cat. | He has a cap. ; He has a car. | Il a un chat. | Écoute la fin du mot : cat, cap, car. | ba1
+h | She is thirty. | She is thirteen. ; She is dirty. | Elle a trente ans. | Thirty a l’accent au début, thirteen à la fin. | nb1
+h | I live in a big house. | I leave in a big house. ; I live in a big horse. | J’habite une grande maison. | Live a un i court, leave un i long. | pp5
+h | We have two dogs. | We have two docks. ; We have two dog. | Nous avons deux chiens. | Le pluriel s’entend : dogs, avec un z. | ba5
+h | They aren’t here. | They are here. ; They are hot. | Ils ne sont pas là. | Aren’t se termine par un petit n. | ba7
+d | The door is open. | La porte est ouverte. | open | Le mot the se dit très vite. | ba1
+d | I like your hat. | J’aime ton chapeau. | your | Your et hat se suivent sans pause. | ba9
+d | He works in a bank. | Il travaille dans une banque. | works | Le -s de works s’entend. | pn2
+d | This is my sister. | Voici ma sœur. | This is | This is se lie en un seul souffle. | no3
+d | Do you want some tea? | Veux-tu du thé ? | Do you | Do you se dit presque « djou ». | pn3
+T | e1 | Hello, my name is Claire. I am a nurse and I live in Bristol. I have one son. His name is Peter and he is nine. On Saturdays we go to the swimming pool.
+y | e1 | What is Claire’s job? | She is a nurse. | She is a teacher. ; She is a swimmer. | I am a nurse | Elle dit : I am a nurse. | ar2
+y | e1 | How old is her son? | nine | five ; nineteen | he is nine | Elle dit : he is nine. | pn1
+y | e1 | When do they go swimming? | on Saturdays | on Sundays ; every day | On Saturdays | Elle dit : on Saturdays. | pr3
+h | Can I have a pear? | Can I have a bear? ; Can I have a beer? | Je peux avoir une poire ? | Pear et bear ne changent que par la première lettre. | ba4
+h | It’s a small room. | It’s a small broom. ; It’s a small moon. | C’est une petite pièce. | Le r anglais se dit sans rouler. | ba4
+S | Bases | Nombres, heures, prix
+h | The train leaves at ten past two. | The train leaves at ten to two. ; The train leaves at two. | Le train part à deux heures dix. | Past : après l’heure. To : avant l’heure. | nb2
+h | It costs fifteen pounds. | It costs fifty pounds. ; It costs five pounds. | Ça coûte quinze livres. | Fifteen a l’accent à la fin, fifty au début. | nb1
+h | My birthday is on the third of May. | My birthday is on the first of May. ; My birthday is on the third of March. | Mon anniversaire est le trois mai. | Third : troisième. First : premier. | nb2
+h | He’s got forty books. | He’s got fourteen books. ; He’s got four books. | Il a quarante livres. | Forty a l’accent au début. | nb1
+h | The bank closes at half past four. | The bank closes at half past five. ; The bank closes at four. | La banque ferme à quatre heures et demie. | Half past four : quatre heures et demie. | nb2
+d | It is a quarter to nine. | Il est neuf heures moins le quart. | quarter to | To : avant l’heure. | nb2
+d | She was born in April. | Elle est née en avril. | April | Un mois prend une majuscule en anglais. | pr3
+d | We need six more chairs. | Il nous faut six chaises de plus. | six more | Six more chairs : le nombre, more, puis le nom. | co1
+d | The shop is on the second floor. | Le magasin est au deuxième étage. | second | Second : deuxième. | pr4
+d | I have two hundred euros. | J’ai deux cents euros. | two hundred | Hundred ne prend pas de -s après un nombre. | nb1
+T | e2 | The next train to York is at twelve twenty, from platform four. A single ticket is eleven pounds. A return is nineteen pounds. Please buy your ticket before you get on the train.
+y | e2 | What time is the train? | twelve twenty | twelve thirty ; two twenty | twelve twenty | La voix dit : twelve twenty. | nb2
+y | e2 | How much is a return ticket? | nineteen pounds | eleven pounds ; ninety pounds | nineteen pounds | Nineteen, avec l’accent à la fin. Ninety serait 90. | nb1
+y | e2 | Where does the train leave from? | platform four | platform five ; platform forty | platform four | La voix dit : platform four. | pr4
+h | Call me on Tuesday. | Call me on Thursday. ; Call me one Tuesday. | Appelle-moi mardi. | Tuesday commence par « tiou », Thursday par le son th. | pr3
+h | There are eighteen of us. | There are eighty of us. ; There are eight of us. | Nous sommes dix-huit. | Eighteen a l’accent à la fin. | nb1
+S | A2 | Présent ou passé ?
+h | We looked at the house. | We look at the house. ; We looked at the horse. | Nous avons regardé la maison. | Looked finit par le son t. | pp1
+h | They live near the lake. | They lived near the lake. ; They leave near the lake. | Ils habitent près du lac. | Sans son d à la fin : c’est le présent. | pn2
+h | She walked to work. | She walks to work. ; She walked at work. | Elle est allée au travail à pied. | Walked finit par le son t. | pp1
+h | I’ll call you. | I called you. ; I’d call you. | Je t’appellerai. | I’ll : un petit l après I. | fu1
+h | He’s lost his keys. | He lost his keys. ; He’s losing his keys. | Il a perdu ses clés. | Le s de he’s s’entend juste avant lost. | pp2
+d | They wanted a bigger garden. | Ils voulaient un plus grand jardin. | wanted | Après t ou d, -ed ajoute une syllabe : want-ed. | pp1
+d | I stayed at home all day. | Je suis resté chez moi toute la journée. | stayed | Le -ed de stayed se dit simplement d. | pp1
+d | What did you buy? | Qu’as-tu acheté ? | did you | Did you se dit presque « didjou ». | fo6
+d | He doesn’t like his new job. | Il n’aime pas son nouveau travail. | doesn’t | Le t de doesn’t s’entend à peine. | pn3
+d | We’re going to be late. | Nous allons être en retard. | going to | Going to se dit souvent « gonna » à l’oral. | fu2
+T | e3 | Last weekend I visited my grandmother in Wales. It rained on Saturday, so we stayed inside and cooked. On Sunday the sun came out and we walked along the beach. I left at six and got home at midnight.
+y | e3 | What did they do on Saturday? | They cooked. | They walked on the beach. ; They went home. | cooked | Il pleuvait : we stayed inside and cooked. | pp1
+y | e3 | How was the weather on Sunday? | sunny | rainy ; snowy | the sun came out | The sun came out : le soleil est sorti. | pp1
+y | e3 | How long was the journey home? | six hours | twelve hours ; one hour | I left at six and got home at midnight | De six heures à minuit : six heures. | qu6
+h | It was raining. | It’s raining. ; It was training. | Il pleuvait. | Was se dit très court, mais il est là. | pp6
+h | Did he pay? | Does he pay? ; Did she pay? | A-t-il payé ? | Did he se dit presque « didi ». | fo6
+S | A2 | Les sons qui se ressemblent
+h | That’s a nice ship. | That’s a nice sheep. ; That’s a nice shop. | C’est un beau navire. | Ship a un i court, sheep un i long. | no1
+h | I can’t eat this. | I can eat this. ; I can heat this. | Je ne peux pas manger ça. | Can’t a un a long, au Royaume-Uni. | ba10
+h | He bought a new pan. | He bought a new pen. ; He bought a new pin. | Il a acheté une nouvelle casserole. | Pan : casserole, avec un a ouvert. | pp5
+h | She’s washing the glass. | She’s watching the glass. ; She’s washing the grass. | Elle lave le verre. | Washing a le son ch, watching le son tch. | pn4
+h | I think so. | I sink so. ; I thought so. | Je crois que oui. | Think commence avec la langue entre les dents. | qu10
+h | It’s a hard test. | It’s a hard taste. ; It’s a heart test. | C’est un examen difficile. | Hard finit par d, heart par t. | ad17
+d | Three free tickets. | Trois billets gratuits. | Three free | Three : la langue entre les dents. Free : la lèvre sur les dents. | nb1
+d | My brother hates the heat. | Mon frère déteste la chaleur. | hates, heat | Le h se souffle au début des deux mots. | pn2
+d | Which witch is which? | Quelle sorcière est laquelle ? | Which witch | Which et witch se prononcent pareil pour beaucoup de gens. | qu4
+d | Wait by the white van. | Attends près de la camionnette blanche. | white | Wait et white : seule la voyelle change. | pr19
+d | The bird heard a word. | L’oiseau a entendu un mot. | bird, heard, word | Trois écritures pour un seul son. | pp5
+T | e4 | Excuse me, I bought this coat here on Monday, but it is too small. Could I change it for a bigger one? I still have the receipt. If you don’t have my size, I’d like my money back, please.
+y | e4 | What is wrong with the coat? | It’s too small. | It’s too big. ; It’s dirty. | it is too small | La cliente dit : it is too small. | ad6
+y | e4 | What does the customer still have? | the receipt | the bag ; the price | I still have the receipt | Receipt : le p ne se prononce pas. | ad13
+y | e4 | What does she want first? | a bigger coat | her money ; a cheaper coat | Could I change it for a bigger one? | D’abord un échange, sinon un remboursement. | ad2
+h | We need more paper. | We need more pepper. ; We need some paper. | Il nous faut plus de papier. | Paper : é long. Pepper : è court. | co1
+S | B1 | Les petits mots avalés
+h | I’d have told him. | I have told him. ; I’d told him. | Je le lui aurais dit. | I’d have se dit « aïdev ». | if3
+h | He should’ve called. | He should call. ; He shouldn’t have called. | Il aurait dû appeler. | Should’ve se dit « choudev ». | mo2
+h | She’s been waiting for an hour. | She’s waiting for an hour. ; She’d been waiting for an hour. | Elle attend depuis une heure. | Been se dit très court après she’s. | fs3
+h | I used to smoke. | I’m used to smoke. ; I use to smoke it. | Je fumais, avant. | Le d de used to ne s’entend presque pas. | mo3
+h | There’s a lot of traffic. | There’s not a lot of traffic. ; There was a lot of traffic. | Il y a beaucoup de circulation. | A lot of se dit « alotev ». | co1
+d | We could have taken a taxi. | On aurait pu prendre un taxi. | could have | Could have se dit « coudev ». | mo11
+d | I’ve never been to Canada. | Je ne suis jamais allé au Canada. | been to | I’ve se réduit à un petit v. | pp9
+d | What are you staring at? | Qu’est-ce que tu regardes comme ça ? | What are you | What are you se dit très vite, presque « whatcha ». | qu1
+d | They told us to wait outside. | Ils nous ont dit d’attendre dehors. | told us | Told us se lie : « toldus ». | dr4
+d | He must have forgotten. | Il a dû oublier. | must have | Must have se dit « mustev ». | mo2
+T | e5 | Hi, it’s Mark. I’m calling about the flat in Mill Lane. I’m afraid I can’t come at five because my car has broken down. Would Thursday at the same time be all right? If not, call me back tonight. My number hasn’t changed.
+y | e5 | Why can’t Mark come? | His car has broken down. | He is ill. ; He has to work. | my car has broken down | Break down : tomber en panne. | pr14
+y | e5 | When does he want to come instead? | on Thursday at five | on Thursday at nine ; tonight at five | Thursday at the same time | The same time : la même heure, donc cinq heures. | pr3
+y | e5 | What should the person do if Thursday is impossible? | call him tonight | send him a letter ; go to Mill Lane | If not, call me back tonight | If not remplace if Thursday is not all right. | li13
+h | You mustn’t park here. | You must park here. ; You must’ve parked here. | Il ne faut pas se garer ici. | Dans mustn’t, on entend « mussent ». | mo1
+h | It might have been worse. | It might be worse. ; It must have been worse. | Ça aurait pu être pire. | Might have been : trois mots collés. | mo11
+S | B1 | Annonces et messages
+T | e6 | Good morning, everyone. The museum will close at four today instead of six, because of a private event. The café is open until three. Photography is allowed in all the rooms, but please don’t use a flash. Guided tours start every half hour at the main entrance.
+y | e6 | When does the museum close today? | at four | at six ; at three | close at four today instead of six | Instead of : au lieu de. | pr8
+y | e6 | Can visitors take photos? | Yes, but without a flash. | No, never. ; Only in one room. | Photography is allowed | Allowed : autorisé. | mo4
+y | e6 | How often do the tours start? | every thirty minutes | every hour ; twice a day | every half hour | Every half hour : toutes les demi-heures. | co14
+T | e7 | Attention, please. The ten fifteen flight to Lisbon is delayed by about two hours. Passengers can get a free drink at the desk near gate nine. We will give you more information at eleven o’clock.
+y | e7 | What is the problem? | The flight is late. | The flight is cancelled. ; The gate is closed. | delayed by about two hours | Delayed : retardé. Cancelled : annulé. | pa2
+y | e7 | What can passengers get for free? | a drink | a meal ; a new ticket | a free drink | Free : gratuit. | co1
+y | e7 | When will there be more news? | at eleven | at nine ; at ten fifteen | more information at eleven o’clock | La voix dit : at eleven o’clock. | fu1
+d | Please leave a message after the tone. | Veuillez laisser un message après le signal. | leave | Leave a message : laisser un message. | pn8
+d | The lift is out of order. | L’ascenseur est en panne. | out of order | Out of se dit « aoutov ». | pr14
+d | Please keep your bags with you. | Gardez vos bagages avec vous. | keep | Une demande : la forme de base. | pn8
+d | We apologise for any inconvenience. | Veuillez nous excuser pour la gêne occasionnée. | apologise for | Une formule fixe des annonces. | pr2
+h | The meeting’s been put off. | The meeting’s been put on. ; The meeting’s been cut off. | La réunion a été reportée. | Put off : reporter. | pr14
+h | Your order is ready. | Your order was ready. ; Your older is ready. | Votre commande est prête. | Order : la commande. | pa2
+h | I’m calling to cancel. | I’m calling the council. ; I’m calling to counsel. | J’appelle pour annuler. | Cancel a l’accent au début. | ig6
+g | A: Did you catch what she said? // B: No, it was too ___. | noisy | noise ; noisily | Non, il y avait trop de bruit. | too | Too + adjectif : noisy. | ad6
+c | I couldn’t hear you, the line was ___. | bad | badly ; worst | Je ne t’entendais pas, la ligne était mauvaise. | was | Après was, un adjectif : bad. | ad5
+S | B2 | Suivre une explication
+T | e8 | The rent is nine hundred pounds a month, and that includes water but not electricity. We ask for one month’s rent as a deposit, which you get back if the flat is in good condition when you leave. Pets are fine as long as the neighbours don’t complain. You’d have to give two months’ notice.
+y | e8 | What is not included in the rent? | electricity | water ; the deposit | includes water but not electricity | But not : la suite n’est pas comprise. | fa2
+y | e8 | When do you lose the deposit? | if the flat is damaged | if you leave ; if you have a pet | if the flat is in good condition | On récupère la caution si le logement est en bon état. | if1
+y | e8 | Are pets allowed? | Yes, if nobody complains. | No, they are not. ; Only small dogs. | as long as the neighbours don’t complain | As long as : à condition que. | ti2
+y | e8 | How much notice must you give? | two months | one month ; two weeks | two months’ notice | Notice : le préavis. | no14
+d | The boiler was replaced two years ago. | La chaudière a été remplacée il y a deux ans. | was replaced | Was replaced : le passif. | pa2
+d | You can move in whenever you like. | Vous pouvez emménager quand vous voulez. | whenever | Whenever you like : quand vous voulez. | re9
+d | I’d rather not wait. | Je préfère ne pas attendre. | rather not | I’d rather not + forme de base. | wa3
+d | It’s not as bad as it sounds. | Ce n’est pas aussi grave que ça en a l’air. | as bad as | As bad as se dit d’un seul souffle. | ad4
+h | He denied taking it. | He tried taking it. ; He denied eating it. | Il a nié l’avoir pris. | Deny + -ing : nier avoir fait. | dr3
+h | They’ve hardly eaten. | They’re hard to eat. ; They’ve already eaten. | Ils ont à peine mangé. | Hardly : à peine. | ad17
+h | She was made to leave. | She was mad to leave. ; She was made to live. | On l’a obligée à partir. | Made to : obligée de. Mad : folle. | pa7
+h | I’ll have finished by six. | I’ll have to finish by six. ; I have finished by six. | J’aurai fini pour six heures. | I’ll have finished : pas de to. | fu6
+h | If I’d known, I’d have come. | If I know, I’ll come. ; If I’d known, I’d come. | Si j’avais su, je serais venu. | I’d have come : le petit « ev » compte. | if3
+h | What a waste of time! | What’s the waste of time? ; What a waist of mine! | Quelle perte de temps ! | What a + nom : une exclamation. | co6
+g | A: I didn’t quite get that. // B: I said the price is ___. | negotiable | negotiate ; negotiation | J’ai dit que le prix est négociable. | is | Après is, un adjectif : negotiable. | ad26
+S | B2 | Opinions et sous-entendus
+T | e9 | Honestly, I expected more from this film. The actors are brilliant, I’ll give them that, but the story goes nowhere. By the second hour, half the audience was looking at their phones. If you love beautiful pictures, go and see it. If you want a plot, stay at home.
+y | e9 | What did the speaker like? | the actors | the story ; the ending | The actors are brilliant | I’ll give them that : je le leur accorde. | co6
+y | e9 | How did the audience feel? | bored | excited ; frightened | looking at their phones | Regarder son téléphone : un signe d’ennui. | ad8
+y | e9 | Would the speaker recommend it for its story? | No, not at all. | Yes, strongly. ; Only to children. | If you want a plot, stay at home | Plot : l’intrigue. | if1
+y | e9 | How does the speaker feel overall? | disappointed | delighted ; furious | I expected more | Expect more : s’attendre à mieux. | ve12
+d | I couldn’t care less. | Je m’en moque complètement. | couldn’t | Le t de couldn’t s’entend à peine. | em7
+d | She’s supposed to be on holiday. | Elle est censée être en vacances. | supposed to | Supposed to : le d disparaît à l’oral. | mo9
+d | You might want to sit down. | Tu ferais peut-être mieux de t’asseoir. | might want to | Une façon douce de donner un conseil. | mo6
+d | That’s easier said than done. | C’est plus facile à dire qu’à faire. | than | Than se dit très court : « then ». | ad2
+h | I’m not surprised. | I’m surprised. ; I was not surprised. | Je ne suis pas surpris. | Écoute not entre I’m et surprised. | ad8
+h | He’s far from happy. | He’s fairly happy. ; He was far from happy. | Il est loin d’être content. | Far from : loin de. Fairly : assez. | ig17
+h | It’s hardly worth it. | It’s really worth it. ; It’s hard work. | Ça n’en vaut guère la peine. | Hardly : à peine, guère. | ad17
+h | You can’t be serious! | You can be serious! ; You can’t be series! | Tu plaisantes ! | Can’t be : une déduction négative. | mo7
+h | I wouldn’t say no. | I would say no. ; I wouldn’t say so. | Je ne dirais pas non. | Wouldn’t say no : une façon d’accepter. | if2
+h | They might as well stay. | They may as well say. ; They might stay as well. | Autant qu’ils restent. | Might as well : autant. | mo15
+g | A: What did you make of his speech? // B: It was all right, I ___. | suppose | supposed ; am supposing | C’était pas mal, j’imagine. | all right | I suppose : une opinion tiède. | qu10
+S | C1 | Un ton plus rapide
+T | e10 | Had the council listened to residents in the first place, we wouldn’t be in this mess. The figures were there for all to see: rents up by a third, waiting lists twice as long, and not a single new home built. What they came up with instead was yet another report. Needless to say, nobody has read it.
+y | e10 | Who does the speaker blame? | the council | the residents ; the builders | Had the council listened | Had… listened : si la mairie avait écouté. | if7
+y | e10 | How many homes were built? | none | one ; a few | not a single new home built | Not a single : pas une seule. | co9
+y | e10 | What did the council produce? | a report | a new law ; more homes | yet another report | Yet another : encore un, avec agacement. | co8
+y | e10 | What does the speaker think of the report? | It is useless. | It is excellent. ; It is too short. | nobody has read it | Needless to say : inutile de préciser. | em7
+d | Not that it matters now. | Non pas que ça compte, maintenant. | Not that | Not that : « non pas que ». | em6
+d | He was nowhere to be seen. | On ne le voyait nulle part. | nowhere to be seen | Nowhere to be seen : introuvable. | pa12
+d | We’d better be off. | On ferait mieux d’y aller. | better | We’d better : le d s’efface presque. | mo3
+d | As far as I’m concerned, it’s over. | En ce qui me concerne, c’est fini. | As far as | As far as I’m concerned : pour ma part. | li8
+h | She’d have loved it. | She’d loved it. ; She’ll have loved it. | Elle aurait adoré. | She’d have : « chidev ». | if3
+h | They’d been warned. | They’ve been warned. ; They’d be warned. | On les avait prévenus. | They’d been : le d est très léger. | pa9
+h | It’s bound to happen. | It’s about to happen. ; It’s bound to open. | Ça va forcément arriver. | Bound to : c’est inévitable. | mo16
+h | He’s not half bad. | He’s half mad. ; He’s not that bad. | Il n’est pas mauvais du tout. | Not half bad : un compliment à l’anglaise. | em7
+h | Were it not for you, I’d leave. | We’re not for you, I’d leave. ; Were it not for you, I’ll leave. | Sans toi, je partirais. | Were it not for : sans. | if9
+h | The whole thing fell through. | The whole thing fell to you. ; The old thing fell through. | Tout est tombé à l’eau. | Fell through : a échoué. | pr15
+g | A: Did he take it well? // B: Let’s just say he wasn’t ___. | thrilled | thrilling ; thrill | Disons qu’il n’était pas ravi. | wasn’t | Ce qu’on ressent : -ed. Une façon douce de dire qu’il était fâché. | ad8
+S | C1 | Droit, travail, débat
+T | e11 | My client doesn’t dispute the amount. What she does dispute is the date. The letter was sent on the third, but it wasn’t delivered until the nineteenth, by which time the deadline had passed. She can hardly be held responsible for that. We would therefore ask the court to extend the period by a month.
+y | e11 | What does the client disagree with? | the date | the amount ; the address | What she does dispute is the date | What she does… is : la phrase insiste sur un point. | em2
+y | e11 | When did the letter arrive? | on the nineteenth | on the third ; on the ninth | it wasn’t delivered until the nineteenth | Not until : pas avant. | em3
+y | e11 | According to the lawyer, whose fault is the delay? | not the client’s | the client’s ; the court’s | She can hardly be held responsible | Hardly : difficilement, à peine. | co5
+y | e11 | What does the lawyer want? | more time | more money ; a new judge | extend the period by a month | Extend : prolonger. | pr8
+d | The hearing has been adjourned until Monday. | L’audience a été ajournée à lundi. | adjourned | Adjourned : le d ne s’entend pas vraiment. | pa2
+d | I’m not at liberty to say. | Je n’ai pas le droit d’en parler. | at liberty to | At liberty to : autorisé à. | pr16
+d | Let me put it another way. | Laissez-moi le dire autrement. | another way | Put it another way : reformuler. | co8
+d | That’s beside the point. | Ce n’est pas la question. | beside | Beside the point : hors sujet. | pr17
+h | The lease was null and void. | The lease was full and void. ; The least was null and void. | Le bail était nul et non avenu. | Null and void : nul. Lease : bail. | dl5
+h | We object to being recorded. | We object to be recorded. ; We objected to being recorded. | Nous refusons d’être enregistrés. | Object to + -ing. | wa6
+h | She was found not guilty. | She was found guilty. ; She was not found guilty. | Elle a été déclarée non coupable. | Not change tout : non coupable. | dl10
+h | I take your point. | I’ll take your point. ; I take your pen. | Je comprends votre argument. | Take your point : admettre un argument. | pr17
+h | With all due respect, you’re wrong. | With all new respect, you’re wrong. ; With all due respect, you were wrong. | Sauf votre respect, vous avez tort. | Due respect : une formule polie avant un désaccord. | pr16
+h | The parties failed to agree. | The parties failed to a degree. ; The parties fail to agree. | Les parties n’ont pas réussi à s’entendre. | Failed : le d disparaît devant to. | ig3
+g | A: Could you clarify that? // B: Certainly. What I ___ is that we need more time. | mean | am meaning ; meaning | Bien sûr. Ce que je veux dire, c’est qu’il nous faut plus de temps. | What I | What I mean is that : reformuler. | em2

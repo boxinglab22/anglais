@@ -57,5 +57,8 @@ Un fil de cartes à balayer, pour francophones : https://boxinglab22.github.io/a
 - `python3 source/camps.py` contrôle la forme, refuse les phrases déjà utilisées dans le fil et écrit `campN.js`. `python3 source/camps.py quiz 01` pose les questions sans le corrigé.
 - Voix : `KOK=… CLIPS=… python3 source/voix_camps.py 0 1`, puis `python3 source/voix_camps.py colle`. Un mp3 par séance, téléchargé camp par camp.
 - Un camp n'apparaît que si son numéro est dans `PRETS` (`exos.js`) et son fichier dans `sw.js`.
+- Les 12 camps sont en ligne (1 800 exercices). Le grand camp final ne contient pas de texte à lui : `grandCamp()` tire 150 exercices des 12 camps.
+- Types d'écoute : `h` (entendre une phrase et la retrouver), `y` (écouter un texte et répondre). `Ø` = « (rien) ».
+- Mots à deux prononciations (*live*, *read*) : la liste `MAL` de `source/voix_camps.py` corrige ce que la voix lit mal.
 
 Dessins, phrases et code originaux. Voix : Kokoro (Apache 2.0), `bf_emma` et `bm_george`. Police : Archivo (OFL).

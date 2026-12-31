@@ -1,0 +1,161 @@
+# Camp 8, Le Cap : le vocabulaire courant
+S | Bases | La maison et la famille
+c | We cook dinner in the ___. | kitchen | bathroom ; chicken | Nous préparons le dîner dans la cuisine. | cook | La pièce où l’on cuisine : kitchen. Chicken, c’est le poulet. | ve2
+c | My mother’s sister is my ___. | aunt | niece ; ant | La sœur de ma mère est ma tante. | mother’s sister | Tante : aunt. Ant, c’est une fourmi. | no2
+c | It’s cold. Close the ___, please. | window | floor ; ceiling | Il fait froid. Ferme la fenêtre, s’il te plaît. | Close | Floor, c’est le sol, et ceiling, le plafond : ça ne se ferme pas. | pr4
+w | The plates are ___. Can you wash them? | dirty | dirty, clean, empty | Les assiettes sont sales. Peux-tu les laver ? | wash | Sale : dirty. Clean veut dire propre. | ad1
+w | My parents’ parents are my ___. | grandparents | grandparents, cousins | Les parents de mes parents sont mes grands-parents. | parents’ parents | Grand + parents, en un seul mot. | no2
+e | I sleep in the [living room]. My bed is there. | bedroom | Je dors dans la chambre. Mon lit y est. | bed | La chambre : bedroom. Living room, c’est le salon. | pr4
+e | My uncle’s children are my [nephews]. | cousins | Les enfants de mon oncle sont mes cousins. | uncle | Nephews, ce sont les fils de mon frère ou de ma sœur. | no2
+o | the towels/are/in the cupboard/upstairs | . | | Les serviettes sont dans le placard, à l’étage. | upstairs | Upstairs : à l’étage. | pr4
+f | Mets la table, s’il te plaît. | lay/the table/please | put ; make | . | please/lay/the table | table | Mettre la table : lay the table, ou set the table. | pp5
+d | There’s a mirror above the sink. | Il y a un miroir au-dessus du lavabo. | above | Mirror : miroir. Sink : évier ou lavabo. | pr18
+a | a fridge = keeps food cold ; an oven = bakes bread ; a lamp = gives light ; a key = opens a door ; a pillow = goes under your head | Oven : four. Pillow : oreiller. | pn2
+a | wide = narrow ; full = empty ; heavy = light ; cheap = expensive | Des contraires. Light veut dire à la fois léger et clair. | ad1
+g | A: Is Anna your wife? // B: No, she’s my ___. We have the same mum. | sister | cousin ; daughter | Non, c’est ma sœur. On a la même mère. | the same mum | La même mère : sister. | no2
+c | I’m going to ___ the dishes. | wash | brush ; sweep | Je vais faire la vaisselle. | dishes | Wash the dishes, ou do the dishes. | ve2
+c | It’s my turn to ___ the beds. | make | do ; build | C’est mon tour de faire les lits. | beds | On dit make the bed. | ve2
+S | Bases | Manger et faire les courses
+c | I’m ___. Is there any water? | thirsty | hungry ; angry | J’ai soif. Il y a de l’eau ? | water | Avoir soif : thirsty. Hungry, c’est avoir faim. Angry, c’est en colère. | pn1
+c | Can I have the ___, please? I want to pay. | bill | menu ; card | L’addition, s’il vous plaît. Je veux payer. | pay | L’addition : bill. Menu, c’est la carte. | ve5
+c | These strawberries are very ___. | sweet | sweat ; kind | Ces fraises sont très sucrées. | strawberries | Sucré : sweet. Sweat, c’est la sueur. | ad1
+c | I’d like a ___ of milk. | bottle | loaf ; slice | Je voudrais une bouteille de lait. | milk | Bottle pour un liquide. Loaf et slice vont avec le pain. | co1
+w | An apple a day is good for your ___. | health | health, wealth | Une pomme par jour, c’est bon pour la santé. | good for | La santé : health. Wealth, c’est la richesse. | ar1
+w | This soup needs salt and ___. | pepper | pepper, paper | Cette soupe a besoin de sel et de poivre. | salt | Le poivre : pepper. Paper, c’est le papier. | co1
+e | I bought a [loaf] of cheese and some ham. | piece ; slice | J’ai acheté un morceau de fromage et du jambon. | cheese | Loaf, c’est une miche de pain. | co1
+e | The butcher sells [fish]. | meat | Le boucher vend de la viande. | butcher | Butcher : boucher. Fishmonger : poissonnier. | pn2
+o | how much/are/these/lemons | ? | | Combien coûtent ces citrons ? | how much | Le prix : how much are…? | co1
+f | Je voudrais un kilo de pommes de terre. | I’d like/a kilo/of/potatoes | potatos ; I like | . | | I’d like | Une demande polie : I’d like. | co1
+t | Dis le contraire. | This shop is expensive. | This shop is cheap. | cheap | Le contraire de expensive : cheap. | ad1
+d | We need butter, flour and three eggs. | Il nous faut du beurre, de la farine et trois œufs. | flour | Flour, la farine, se prononce comme flower, la fleur. | co1
+a | breakfast = in the morning ; dinner = in the evening ; a snack = between meals ; dessert = at the end of the meal | Snack : un en-cas. | ar1
+g | A: Would you like some more? // B: No thanks, I’m ___. | full | fool ; hungry | Non merci, je n’ai plus faim. | more | Ne plus avoir faim : I’m full. Fool, c’est un idiot. | pn1
+c | Can you ___ the bread, please? I can’t reach it. | pass | past ; bring back | Peux-tu me passer le pain ? Je n’arrive pas à l’attraper. | reach | Passer quelque chose à quelqu’un : pass. | ve10
+S | A2 | Le corps et la santé
+c | I have a ___. I need an aspirin. | headache | toothache ; backache | J’ai mal à la tête. Il me faut une aspirine. | aspirin | Mal de tête : headache. Mal de dents : toothache. | ar2
+c | She broke her ___ and can’t walk. | leg | elbow ; arm | Elle s’est cassé la jambe et ne peut plus marcher. | walk | La jambe : leg. Elbow : coude. | no4
+c | Take this ___ twice a day. | medicine | doctor ; illness | Prenez ce médicament deux fois par jour. | Take | Un médicament : medicine. Illness, c’est la maladie. | co14
+c | You should ___ some rest. | get | do ; make | Tu devrais te reposer. | rest | Get some rest : se reposer. | ve5
+w | I can’t speak. I’ve got a sore ___. | throat | throat, tooth, back | Je ne peux pas parler. J’ai mal à la gorge. | speak | La gorge : throat. | pn6
+w | Drink some water, you’ll feel ___. | better | better, best | Bois de l’eau, tu te sentiras mieux. | feel | Mieux : better, le comparatif de good et de well. | ad5
+e | He’s in hospital because he’s very [healthy]. | ill ; sick ; unwell | Il est à l’hôpital parce qu’il est très malade. | hospital | Healthy veut dire en bonne santé. Malade : ill. | ad26
+e | I’ve got a high [heat]. | temperature ; fever | J’ai une forte fièvre. | high | Avoir de la fièvre : have a temperature. | pn6
+o | how long/have/you/been ill | ? | | Depuis combien de temps es-tu malade ? | how long | How long + have you been. | fs2
+f | Il a mal au dos. | his back/hurts | is hurt ; he hurts to | . | | back | His back hurts, ou he has a backache. | no4
+t | Dis le contraire avec worse. | I feel better today. | I feel worse today. | worse | Better, mieux. Worse, moins bien. | ad5
+d | I’d like to make an appointment. | Je voudrais prendre rendez-vous. | make an appointment | Un rendez-vous chez le médecin : appointment. Entre amis, on ne dit pas appointment. | ve2
+a | knee = middle of the leg ; wrist = between hand and arm ; chin = under the mouth ; heel = back of the foot | Chin : menton. Wrist : poignet. | pr19
+g | A: Are you OK? // B: Not really, I’ve ___ a cold. | caught | held ; thrown | Pas vraiment, j’ai attrapé un rhume. | a cold | Attraper un rhume : catch a cold. | pp5
+c | Don’t eat that! You’re ___ to nuts. | allergic | allergy ; afraid | Ne mange pas ça ! Tu es allergique aux noix. | to nuts | Allergic to. Allergy est le nom. | pr1
+S | A2 | L’école et le travail
+c | He ___ his driving test: he can drive alone now! | passed | failed ; missed | Il a eu son permis : il peut conduire seul, maintenant ! | he can drive alone | Réussir un examen : pass. Failed, c’est avoir échoué. | fa1
+c | She’s ___ a job at the moment. | looking for | waiting for ; looking after | Elle cherche du travail en ce moment. | job | Chercher : look for. Look after, c’est s’occuper de. | pr11
+c | My boss gave me a pay ___. | rise | up ; growing | Mon chef m’a augmenté. | pay | Une augmentation : a pay rise. | ve8
+c | He was late, so the ___ was angry. | teacher | pupil ; neighbour | Il était en retard, alors le professeur était fâché. | late | Pupil : élève. Teacher : professeur. Professor sert à l’université. | fa1
+w | I ___ my homework in the kitchen. | do ; did | do, make | Je fais mes devoirs dans la cuisine. | homework | On dit do homework. | ve2
+w | She ___ a lot of mistakes, but she learns fast. | makes ; made | do, make | Elle fait beaucoup de fautes, mais elle apprend vite. | mistakes | On dit make a mistake. | ve2
+e | I [learn] French to children. I’m their teacher. | teach | J’enseigne le français à des enfants. Je suis leur professeur. | teacher | Enseigner : teach. Learn, c’est apprendre soi-même. | ve3
+e | He works in an [desk] on the third floor. | office | Il travaille dans un bureau au troisième étage. | on the third floor | La pièce : office. Le meuble : desk. | fa1
+o | what/does/your wife do/for a living | ? | | Que fait votre femme dans la vie ? | for a living | Demander le métier. | pn3
+f | J’ai une réunion à neuf heures. | I have/a meeting/at nine | reunion ; a meet | . | at nine/I have/a meeting | a meeting | Une réunion : meeting. Reunion, ce sont des retrouvailles. | fa2
+t | Dis le contraire. | He passed the exam. | He failed the exam. | failed | Réussir : pass. Échouer : fail. | fa1
+d | She earns more than her brother. | Elle gagne plus que son frère. | earns | Gagner de l’argent en travaillant : earn. Win, c’est gagner un match. | ve5
+a | full-time = all week ; part-time = a few hours ; retired = no longer working ; unemployed = without a job | Retired : à la retraite. | no12
+g | A: Why did he leave? // B: He ___ his job last week. | lost | missed ; forgot | Il a perdu son travail la semaine dernière. | job | Perdre : lose. Miss, c’est rater ou manquer. | ve6
+c | Can you ___ me your pen for a minute? | lend | borrow ; hire | Peux-tu me prêter ton stylo une minute ? | me | Prêter : lend. Borrow, c’est emprunter. | ve4
+S | B1 | Voyager, se déplacer
+c | We ___ the train by two minutes! | missed | lost ; failed | On a raté le train de deux minutes ! | train | Rater un train : miss. | ve6
+c | The ___ was long, but the scenery was lovely. | journey | travel ; day | Le trajet a été long, mais le paysage était beau. | long | Un trajet : a journey. Travel ne se compte pas. | fa1
+c | You need to ___ in two hours before the flight. | check | control ; sign | Il faut s’enregistrer deux heures avant le vol. | flight | S’enregistrer : check in. | pr14
+c | There was a terrible traffic ___ on the ring road. | jam | cork ; stop | Il y avait un énorme bouchon sur la rocade. | traffic | Un bouchon : traffic jam. | no15
+w | How much ___ do you have? Just one bag? | luggage ; baggage | luggage | Combien de bagages as-tu ? Juste un sac ? | How much | Luggage ne se compte pas : pas de -s, et how much. | co1
+w | We got ___ and ended up in the wrong village. | lost | lose | On s’est perdus et on a fini dans le mauvais village. | wrong village | Se perdre : get lost. | pa5
+e | We [assisted] a concert in the park. | attended ; saw ; went to | Nous avons assisté à un concert dans le parc. | concert | Assist veut dire aider. Assister à : attend. | fa1
+e | The plane [took out] an hour late. | took off | L’avion a décollé avec une heure de retard. | plane | Décoller : take off. | pr14
+o | is/there/a bank/near here | ? | | Y a-t-il une banque près d’ici ? | near here | Près d’ici : near here. | pn5
+f | Je voudrais un aller-retour pour Bath. | I’d like/a return/to Bath | a back ; at Bath | . | | a return | Un aller-retour : a return ticket. Un aller simple : a single. | pr5
+t | Mets au pluriel. | The journey was tiring. | The journeys were tiring. | journeys | Voyelle + y : un simple -s. | ba5
+d | Mind the gap between the train and the platform. | Attention à l’espace entre le train et le quai. | platform | Le quai d’une gare : platform. | pr19
+a | a coach = travels between towns ; a ferry = carries cars across the sea ; a lorry = carries goods ; a tram = runs on rails | Coach : un car. Lorry : un camion, au Royaume-Uni. | pn2
+g | A: Can I help you? // B: Yes, where can I ___ a car? | hire | borrow ; lend | Oui, où peut-on louer une voiture ? | car | Louer pour peu de temps : hire, ou rent. Borrow, c’est emprunter sans payer. | ve4
+c | Turn right and go straight ___. | on | out ; right | Tournez à droite et continuez tout droit. | straight | Tout droit : straight on. | pr4
+S | B1 | Le caractère et les émotions
+c | He never shares anything. He’s so ___. | selfish | sensible ; shellfish | Il ne partage jamais rien. Il est tellement égoïste. | never shares | Égoïste : selfish. Shellfish, ce sont les fruits de mer. | ad26
+c | She cries at every film. She’s very ___. | sensitive | sensible ; sensational | Elle pleure à chaque film. Elle est très sensible. | cries | Sensible, en français : sensitive. En anglais, sensible veut dire raisonnable. | fa1
+c | I was ___ when my own son forgot my birthday. | upset | upstairs ; uphill | J’ai été peiné que mon propre fils oublie mon anniversaire. | forgot | Peiné, contrarié : upset. | ad8
+c | He’s so ___: he always says thank you. | polite | politic ; policy | Il est si poli : il dit toujours merci. | thank you | Poli : polite. Policy, c’est une politique ou une règle. | fa1
+w | Don’t be ___. The dog won’t bite. | scared ; afraid ; frightened | scared | N’aie pas peur. Le chien ne mord pas. | bite | Avoir peur : be scared. | pr1
+w | She’s very ___. She wants to be the best at everything. | ambitious ; competitive | ambitious | Elle est très ambitieuse. Elle veut être la meilleure en tout. | the best | Ambitious, avec -tious. | ad26
+e | I’m [exciting] about the trip! | excited | J’ai hâte de partir en voyage ! | I’m | Ce qu’on ressent : -ed. Exciting décrit le voyage. | ad8
+e | She’s a very [sympathetic] person: always cheerful and fun. | nice ; friendly ; likeable | C’est une personne très sympathique : toujours gaie et drôle. | fun | Sympathetic veut dire compatissant. Sympathique : nice, friendly. | fa1
+o | he/looks/really/proud of/himself | . | | Il a l’air vraiment fier de lui. | looks | Look + adjectif : avoir l’air. | no9
+f | Elle est en colère contre moi. | she’s/angry/with/me | against ; in anger | . | | angry | Angry with someone. | pr1
+t | Dis le contraire avec dishonest. | They are honest. | They are dishonest. ; They’re dishonest. | dishonest | Le préfixe dis- change honest en son contraire. | ad26
+d | He gets on well with everyone. | Il s’entend bien avec tout le monde. | gets on well | Get on well with : bien s’entendre avec. | pr17
+a | shy = doesn’t like talking to strangers ; lazy = doesn’t like working ; brave = isn’t afraid ; stubborn = never changes his mind | Stubborn : têtu. | ad1
+g | A: How was the exam? // B: Terrible. I’m really ___. | disappointed | deceived ; disappointing | Catastrophique. Je suis vraiment déçu. | Terrible | Déçu : disappointed. Deceived veut dire trompé. | fa1
+c | I’m ___ of this rain. | tired | boring ; tiring | J’en ai assez de cette pluie. | of | Tired of : en avoir assez de. | pr1
+S | B2 | L’argent et le logement
+c | The ___ must give two months’ notice before selling. | landlord | tenant ; host | Le propriétaire doit donner un préavis de deux mois avant de vendre. | selling | Celui qui possède et loue : landlord. Le locataire : tenant. | dl9
+c | Can we ___ to buy this house? | afford | allow ; spend | Avons-nous les moyens d’acheter cette maison ? | buy | Avoir les moyens de : afford to. | ig3
+c | We took out a ___ to buy the flat. | mortgage | rent ; receipt | Nous avons pris un crédit immobilier pour acheter l’appartement. | buy the flat | Un crédit immobilier : mortgage. Receipt, c’est un reçu. | pr14
+c | He’s up to his ears in ___. | debt | doubt ; date | Il est criblé de dettes. | ears | Une dette : debt. Le b ne se prononce pas. | dl10
+w | The rent has gone up, so we have to cut our ___. | expenses ; spending ; costs | expenses, incomes | Le loyer a augmenté, alors on doit réduire nos dépenses. | cut | Les dépenses : expenses. Income, c’est le revenu. | fa2
+w | Keep the ___ in case you want to return it. | receipt | receipt, recipe | Gardez le ticket au cas où vous voudriez le rendre. | return it | Le ticket de caisse : receipt. Recipe, c’est une recette. | fa1
+e | I [won] two hundred pounds by walking to work this year. | saved | J’ai économisé deux cents livres cette année en allant au travail à pied. | walking to work | Économiser : save. Win, c’est gagner à un jeu. | ve5
+e | The flat is completely [furniture]. | furnished | L’appartement est entièrement meublé. | completely | Meublé : furnished. Furniture, ce sont les meubles. | ad26
+o | the deposit/will be/returned/within a month | . | | La caution sera rendue sous un mois. | deposit | Deposit : dépôt de garantie. | pa2
+f | Le loyer comprend les charges. | the rent/includes/the bills | understands ; the charges are | . | | includes | Comprendre, au sens de contenir : include. | fa2
+t | Dis-le avec owe. | I must give her fifty pounds back. | I owe her fifty pounds. | owe | Owe + une personne + une somme : devoir de l’argent. | ve10
+d | House prices have doubled since we moved in. | Les prix de l’immobilier ont doublé depuis notre arrivée. | moved in | Emménager : move in. Déménager : move out. | pr14
+a | a bargain = a very good price ; a fee = what you pay a lawyer ; a fine = what you pay for speeding ; a wage = what you earn each week | Fine : une amende. | co14
+g | A: Is the flat in good condition? // B: Not really, it needs ___. | redecorating | redecorate ; to redecorating | Pas vraiment, il a besoin d’être rafraîchi. | it needs | Need + -ing : le logement subit. | pa6
+c | I can’t ___ the boiler. Can you call a plumber? | fix | build ; arrange | Je n’arrive pas à réparer la chaudière. Peux-tu appeler un plombier ? | plumber | Réparer : fix, repair ou mend. | pa3
+S | B2 | Make, do, take, have : les mots qui vont ensemble
+c | Let’s ___ a break. | take | do ; pass | Faisons une pause. | break | Take a break, ou have a break. | ve2
+c | I need you to ___ me a favour. | do | make ; give | J’ai besoin que tu me rendes un service. | favour | Do someone a favour. | ve2
+c | She ___ a decision in five minutes. | made | did ; gave | Elle a pris une décision en cinq minutes. | decision | Make a decision. | ve2
+c | We must ___ attention to the details. | pay | make ; do | Nous devons faire attention aux détails. | attention | Pay attention to. | ve2
+w | He ___ a joke, but nobody laughed. | made ; told ; cracked | make | Il a fait une blague, mais personne n’a ri. | joke | Make a joke, ou tell a joke. | ve2
+w | I’m going to ___ a shower. | have ; take | have | Je vais prendre une douche. | shower | Have a shower au Royaume-Uni, take a shower aux États-Unis. | pn6
+e | It [does] no difference to me. | makes | Ça ne change rien pour moi. | difference | Make a difference. | ve2
+e | We [made] a party for her birthday. | had ; threw ; gave ; held | Nous avons fait une fête pour son anniversaire. | party | Have, throw ou give a party. | ve2
+o | the storm/did/a lot of/damage | . | | La tempête a fait beaucoup de dégâts. | damage | Do damage. Damage ne prend pas de -s dans ce sens. | ve2
+f | Je ne fais pas assez d’exercice. | I don’t/do/enough exercise | make ; practise of | . | | exercise | Do exercise, ou take exercise. | ve2
+t | Remplace decide par make a decision. | They must decide today. | They must make a decision today. | make a decision | Un verbe devient make + nom. | ve2
+d | They made a formal complaint. | Ils ont déposé une plainte officielle. | complaint | Make a complaint. | ve2
+a | tell = the truth ; catch = fire ; keep = a promise ; waste = time ; run = a risk | Des couples de mots fixes. | ve1
+g | A: Can I ask you something? // B: Sure, ___ ahead. | go | come ; do | Bien sûr, vas-y. | Sure | Go ahead : vas-y. | pr17
+c | It’s time to ___ the most of the sunshine. | make | do ; take | C’est le moment de profiter du soleil. | the most of | Make the most of : profiter au maximum de. | ve2
+S | C1 | Trouver le mot juste
+c | The witness gave a ___ account: every detail was there. | thorough | through ; rough | Le témoin a donné un récit complet : tous les détails y étaient. | every detail | Complet, minutieux : thorough. Rough veut dire approximatif. | ad20
+c | His argument is ___: nobody could disagree. | compelling | complying ; compelled | Son argument est convaincant : personne ne pourrait dire le contraire. | nobody could disagree | Très convaincant : compelling. | ad8
+c | She’s ___ to change her mind now. She’s already signed. | unlikely | improbable ; hardly | Il est peu probable qu’elle change d’avis maintenant. Elle a déjà signé. | to change | Be unlikely to + verbe. | fu9
+c | The new law will ___ thousands of tenants. | affect | effect ; infect | La nouvelle loi va toucher des milliers de locataires. | will | Le verbe est affect. Effect est surtout un nom : l’effet. | fa4
+w | He gave a brief ___ of the case. | summary ; outline ; overview | summary | Il a fait un bref résumé de l’affaire. | brief | Un résumé : summary. Resume existe aussi, mais c’est un CV aux États-Unis. | fa1
+w | We need to ___ the gap between rich and poor. | bridge ; close ; narrow ; reduce | bridge | Il faut réduire l’écart entre riches et pauvres. | gap | Bridge the gap : combler l’écart. | pr17
+e | [Actually], there are ten of us, but there used to be fifty. | Currently ; At present ; Now ; At the moment | Actuellement, nous sommes dix, mais nous étions cinquante. | there used to be | Actually veut dire « en fait ». Actuellement : currently. | fa1
+e | [Eventually], we could sell the car, if we really had to. | Possibly ; Perhaps ; Maybe ; If need be | Éventuellement, on pourrait vendre la voiture, si on y était vraiment obligés. | if we really had to | Eventually veut dire « finalement ». | fa4
+o | the figures/speak/for/themselves | . | | Les chiffres parlent d’eux-mêmes. | themselves | Une expression proche du français. | no9
+f | Elle a démissionné pour des raisons de santé. | she resigned/on health/grounds | demissioned ; reasons of | . | on health/grounds/she resigned | resigned | Démissionner : resign. On… grounds : pour des raisons de. | fa2
+t | Remplace very tired par exhausted. | We were very tired. | We were exhausted. | exhausted | Un adjectif fort se passe de very. | ad14
+d | The findings are inconclusive. | Les résultats ne permettent pas de conclure. | inconclusive | Findings : les résultats d’une étude. | ad26
+a | reluctant = pas très disposé ; keen = très motivé ; aware = au courant ; prone = sujet à | Reluctant to, keen on, aware of, prone to. | pr1
+g | A: Is the offer final? // B: No, there’s still ___ for negotiation. | room | place ; piece | Non, il y a encore une marge de négociation. | negotiation | Une marge : room for. | no14
+c | He’s ___ of lying, but he won’t this time. | capable | able ; susceptible | Il est capable de mentir, mais il ne le fera pas cette fois. | of lying | Capable of + -ing. Able demande to + verbe. | mo16
+S | C1 | Expressions imagées
+c | That test was a piece of ___. | cake | bread ; pie | Ce test était très facile. | piece | A piece of cake : très facile. | pr17
+c | It’s raining cats and ___. | dogs | mice ; birds | Il pleut des cordes. | cats and | Une expression connue, un peu vieillie. | pr17
+c | She let the cat out of the ___. | bag | box ; house | Elle a vendu la mèche. | cat | Let the cat out of the bag : révéler un secret. | pr17
+c | I’m feeling a bit under the ___. | weather | rain ; ground | Je ne me sens pas très bien. | feeling | Under the weather : pas en forme. | pr17
+w | Once in a blue ___, he pays for the drinks. | moon | moon, sun | Il paie une tournée tous les trente-six du mois. | blue | Once in a blue moon : très rarement. | pn7
+w | Don’t beat about the ___. Just tell me. | bush | bush, tree | Ne tourne pas autour du pot. Dis-moi. | Just tell me | Beat about the bush : tourner autour du pot. | pr17
+e | It cost me an arm and a [foot]. | leg | Ça m’a coûté les yeux de la tête. | arm | L’expression est an arm and a leg. | pr17
+e | You’ve hit the [hammer] on the head. | nail | Tu as mis le doigt dessus. | on the head | Hit the nail on the head : tomber juste. | pr17
+o | we’re/all/in/the same boat | . | | Nous sommes tous dans le même bateau. | the same boat | La même image qu’en français. | pr17
+f | Autant chercher une aiguille dans une botte de foin. | it’s like/looking for/a needle/in a haystack | searching a ; a pin of | . | | needle | Needle : aiguille. Haystack : meule de foin. | ad15
+t | Remplace very rarely par once in a blue moon. | We eat out very rarely. | We eat out once in a blue moon. | blue moon | L’expression se place en fin de phrase. | pn7
+d | Let’s call it a day. | On s’arrête là pour aujourd’hui. | call it a day | Call it a day : arrêter de travailler. | pr17
+a | cost a fortune = coûter très cher ; break the bank = ruiner quelqu’un ; tighten your belt = se serrer la ceinture ; make ends meet = joindre les deux bouts | Quatre expressions sur l’argent. | pr17
+g | A: Will the plan work? // B: I’ll keep my fingers ___. | crossed | closed ; crossing | Je croise les doigts. | fingers | Keep your fingers crossed. | ig14
+c | He’s always ___ his nose into other people’s business. | poking | picking ; blowing | Il fourre toujours son nez dans les affaires des autres. | nose | Poke your nose into, ou stick your nose into. | pr17

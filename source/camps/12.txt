@@ -1,0 +1,164 @@
+# Camp 12, Singapour : l'anglais juridique et immobilier (droit anglais)
+S | Bases | Le logement : les mots de base
+c | The person who rents a flat from the owner is the ___. | tenant | landlord ; neighbour | La personne qui loue un appartement au propriétaire est le locataire. | rents | Le locataire : tenant. Le propriétaire bailleur : landlord. | dl9
+c | You pay the ___ every month. | rent | deposit ; key | Tu paies le loyer tous les mois. | every month | Le loyer : rent. Le dépôt, deposit, se paie une fois. | co14
+c | This flat has two ___ and a living room. | bedrooms | bathroom ; bedroom | Cet appartement a deux chambres et un salon. | two | Une chambre : bedroom. | no1
+w | The house is for ___. We want to buy it. | sale | sale, rent | La maison est à vendre. Nous voulons l’acheter. | buy | À vendre : for sale. À louer : to let, ou for rent. | no21
+w | Here is the ___ to the front door. | key | key, lock | Voici la clé de la porte d’entrée. | front door | Clé : key. Lock : serrure. | pr12
+e | The kitchen is [at] the ground floor. | on | La cuisine est au rez-de-chaussée. | floor | Un étage : on the ground floor, on the first floor. | pr4
+e | This flat [have] a balcony. | has | Cet appartement a un balcon. | flat | Un seul appartement : has. | pn6
+o | the rent/includes/water/and heating | . | | Le loyer comprend l’eau et le chauffage. | includes | Include : comprendre, inclure. | pn2
+o | is/there/a lift/or/only stairs | ? | | Y a-t-il un ascenseur ou seulement un escalier ? | lift | Lift, au Royaume-Uni. Elevator, aux États-Unis. | pn5
+f | L’appartement est meublé. | the flat/is/furnished | furniture ; has | . | | is | Meublé : furnished. Furniture : les meubles. | pa2
+t | Pose la question. | The flat is near the station. | Is the flat near the station? | Is | Is passe devant le sujet. | ba8
+d | We would like to visit the flat. | Nous voudrions visiter l’appartement. | would like | Would like to : une demande polie. | ig3
+a | ground floor = rez-de-chaussée ; first floor = premier étage ; basement = sous-sol ; attic = grenier ; roof = toit | Au Royaume-Uni, first floor est l’étage au-dessus du rez-de-chaussée. | pr4
+g | A: How much is the rent? // B: Nine hundred pounds ___ month. | a | the ; in | Neuf cents livres par mois. | Nine hundred pounds | Par mois : a month, ou per month. | co14
+c | The flat is ___, without any furniture. | empty | full ; busy | L’appartement est vide, sans aucun meuble. | without | Vide : empty. | ad1
+S | Bases | Visiter, louer, signaler
+c | Please ___ here at the bottom of the page. | sign | sing ; signature | Signez ici, en bas de la page, s’il vous plaît. | bottom of the page | Le verbe : sign. Le nom : signature. Sing, c’est chanter. | pn8
+c | The heating doesn’t ___. It’s freezing in here. | work | walk ; works | Le chauffage ne marche pas. On gèle ici. | doesn’t | Marcher, pour un appareil : work. Doesn’t porte déjà le -s. | pn3
+c | There’s a ___ in the bathroom. The floor is wet. | leak | lake ; leaf | Il y a une fuite dans la salle de bains. Le sol est mouillé. | wet | Une fuite : leak. | pn5
+c | We ___ in on Monday with all our boxes. | move | walk ; push | Nous emménageons lundi avec tous nos cartons. | boxes | Emménager : move in. | pr14
+w | How ___ is the deposit? | much | much, many | De combien est la caution ? | deposit | Une somme : how much. | co1
+w | Can we ___ the flat on Saturday? | see ; view ; visit | see | Pouvons-nous voir l’appartement samedi ? | flat | Voir ou visiter un logement : see, ou view. | ba10
+e | The neighbours are very [noise]. | noisy | Les voisins sont très bruyants. | very | Après very, un adjectif : noisy. | ad1
+e | I want [rent] a small house. | to rent | Je veux louer une petite maison. | want | Want + to + verbe. | ig3
+o | when/can/we/collect/the keys | ? | | Quand pouvons-nous récupérer les clés ? | when | Mot de question, can, sujet, verbe. | ba10
+o | the landlord/lives/in/the same street | . | | Le propriétaire habite dans la même rue. | landlord | Un seul propriétaire : lives. | pn2
+f | La douche ne marche pas bien. | the shower/doesn’t/work/properly | works ; good | . | | properly | Properly : correctement. | pn3
+t | Mets à la forme négative. | The contract is ready. | The contract isn’t ready. ; The contract is not ready. | is | Is + not. | ba7
+d | The kitchen window is broken. | La fenêtre de la cuisine est cassée. | is broken | Broken décrit l’état. | fo12
+a | rent = louer, pour le locataire ; let = louer, pour le propriétaire ; buy = acheter ; sell = vendre ; share = partager | Let ne change pas : let, let, let. | wa2
+g | A: Is the flat still available? // B: Sorry, it’s already ___. | taken | taking ; take | Désolé, il est déjà pris. | already | Il a été pris : is + 3e forme. | fo12
+S | A2 | Le bail et les obligations du quotidien
+c | You ___ pay the rent on the first of the month. It’s in the contract. | must | can ; mustn’t | Vous devez payer le loyer le premier du mois. C’est dans le contrat. | in the contract | Une obligation : must. | mo1
+c | Tenants ___ keep pets in this building. It’s forbidden. | mustn’t | must ; don’t have to | Les locataires ne doivent pas avoir d’animaux dans cet immeuble. C’est interdit. | forbidden | Une interdiction : mustn’t. | mo1
+c | The ___ lasts for one year. | lease | least ; leash | Le bail dure un an. | one year | Le bail : lease. Leash, c’est une laisse. | dl9
+c | The landlord has to ___ the boiler. | repair | prepare ; repeat | Le propriétaire doit réparer la chaudière. | boiler | Réparer : repair, ou fix. | mo1
+w | You’ll get your deposit ___ when you leave. | back | back, out | Vous récupérerez votre caution en partant. | get | Récupérer : get back. | pr10
+w | The rent hasn’t been ___ for two months. | paid | pay | Le loyer n’a pas été payé depuis deux mois. | hasn’t been | Passif : has been + 3e forme. | pa2
+e | The tenant must [to give] one month’s notice. | give | Le locataire doit donner un préavis d’un mois. | must | Après must : forme de base. | mo1
+e | We signed the lease [the] last week. | Ø | Nous avons signé le bail la semaine dernière. | last week | Last week, sans the. | fo4
+o | who/is/responsible/for/the repairs | ? | | Qui est responsable des réparations ? | responsible | Responsible for. | pr1
+f | Le locataire a le droit de rester. | the tenant/has/the right/to stay | is right ; staying | . | | the right | Avoir le droit de : have the right to. | no21
+t | Mets au passé. | The tenant pays the rent late. | The tenant paid the rent late. | paid | Pay devient paid. | pp5
+d | The landlord wants to put the rent up. | Le propriétaire veut augmenter le loyer. | put the rent up | Put up the rent : augmenter le loyer. | pr10
+a | a deposit = given at the start ; a receipt = proof of payment ; a notice = says you are leaving ; an inventory = list of what is in the flat | Inventory : état des lieux, avec la liste du mobilier. | dl9
+g | A: Can I paint the walls? // B: You need to ___ the landlord first. | ask | ask to ; demand to | Il faut d’abord demander au propriétaire. | the landlord | Ask + une personne, sans to. Demand veut dire exiger. | fa3
+c | The flat is in good ___. | condition | statement ; position | L’appartement est en bon état. | good | En bon état : in good condition. | pr16
+S | A2 | Acheter et vendre
+c | They ___ their house last year for a good price. | sold | selled ; sell | Ils ont vendu leur maison l’an dernier à un bon prix. | last year | Sell, sold, sold. | pp5
+c | The house is ___ the flat, but it has a garden. | more expensive than | expensiver than ; more expensive as | La maison est plus chère que l’appartement, mais elle a un jardin. | but | Un adjectif long : more… than. | ad2
+c | An estate ___ showed us the house. | agent | guide ; servant | Un agent immobilier nous a fait visiter la maison. | showed us | Agent immobilier : estate agent. | no15
+c | We made an ___ yesterday, and they accepted it. | offer | order ; office | Nous avons fait une offre hier, et ils l’ont acceptée. | accepted | Faire une offre : make an offer. | ve2
+w | These flats were ___ for railway workers. | built | build | Ces appartements ont été construits pour des cheminots. | were | Passif : were + 3e forme. | fo12
+w | It’s the ___ house in the street: it has ten rooms. | biggest ; largest | big | C’est la plus grande maison de la rue : elle a dix pièces. | in the street | Superlatif : the + -est. Big double son g. | ad3
+e | We [have bought] this flat in 2015. | bought | Nous avons acheté cet appartement en 2015. | in 2015 | Une date finie : bought, sans have. | fo8
+e | The garden isn’t [enough big]. | big enough | Le jardin n’est pas assez grand. | garden | Enough se met après l’adjectif. | ad6
+o | how long/has/the house/been/for sale | ? | | Depuis combien de temps la maison est-elle à vendre ? | how long | How long + has + sujet + been. | fs2
+f | Ils cherchent une maison avec un garage. | they’re/looking for/a house/with a garage | searching ; which garage | . | | looking for | Chercher : look for. | pr11
+t | Dis-le avec too small. | The flat isn’t big enough. | The flat is too small. | too small | Not big enough = too small. | ad6
+d | The seller agreed to lower the price. | Le vendeur a accepté de baisser le prix. | agreed to | Agree to + verbe. | ig3
+a | a buyer = acheteur ; a seller = vendeur ; a loan = prêt ; an owner = propriétaire ; a surveyor = expert du bâtiment | Surveyor : il contrôle l’état du bien avant l’achat. | no21
+g | A: Why didn’t they buy it? // B: The bank ___ to lend them the money. | refused | denied ; prevented | La banque a refusé de leur prêter l’argent. | to lend | Refuser de : refuse to + verbe. | ig3
+c | The house needs a new ___. Water comes in when it rains. | roof | room ; root | La maison a besoin d’un nouveau toit. L’eau entre quand il pleut. | rains | Le toit : roof. | pn6
+S | B1 | Problèmes entre propriétaire et locataire
+c | The tenant is three months behind ___ the rent. | with | of ; from | Le locataire a trois mois de retard de loyer. | behind | Behind with the rent, ou in arrears. | pr1
+c | If the tenant doesn’t pay, the landlord ___ go to court. | can | would ; could have | Si le locataire ne paie pas, le propriétaire peut aller en justice. | doesn’t pay | If + présent, puis can. | if1
+c | The court ___ the tenant to leave by June. | ordered | said ; suggested | Le tribunal a ordonné au locataire de partir avant juin. | to leave | Order quelqu’un to + verbe. | wa1
+c | Rent ___ are money the tenant still owes. | arrears | errors ; areas | Les arriérés de loyer sont l’argent que le locataire doit encore. | owes | Arriérés : arrears, au pluriel. | dl9
+w | The letter must be ___ by registered post. | sent | send | La lettre doit être envoyée en recommandé. | must be | Must be + 3e forme. | pa2
+w | They were ___ from their home last winter. | evicted | evict | Ils ont été expulsés de leur logement l’hiver dernier. | were | Expulser : evict. Expel se dit pour une école ou un pays. | pa2
+e | The landlord can’t [entering] without permission. | enter | Le propriétaire ne peut pas entrer sans permission. | can’t | Après can’t : forme de base. | ba10
+e | He threatened [calling] the police. | to call | Il a menacé d’appeler la police. | threatened | Threaten to + verbe. | ig3
+o | the tenant/complained about/the damp/in the bedroom | . | | Le locataire s’est plaint de l’humidité dans la chambre. | complained about | Complain about. Damp : l’humidité. | pr2
+f | Vous avez le droit de contester la décision. | you/have/the right/to challenge/the decision | contest of ; right to | . | | challenge | Contester une décision : challenge. | no21
+t | Mets au passif. Commence par The lease. | They ended the lease. | The lease was ended. ; The lease was ended by them. | was ended | Was + 3e forme. | pa2
+d | She refused to sign the inventory. | Elle a refusé de signer l’état des lieux. | refused to | Refuse to + verbe. | ig3
+a | eviction = expulsion ; arrears = arriérés ; notice = préavis ; hearing = audience ; claim = demande en justice | Cinq mots clés du contentieux locatif. | dl6
+g | A: What happens if I leave early? // B: You may ___ part of your deposit. | lose | loose ; miss | Vous pourriez perdre une partie de votre caution. | deposit | Perdre : lose, avec un seul o. Loose veut dire desserré. | ve6
+c | The parties reached an ___ before the hearing. | agreement | argument ; accordance | Les parties ont trouvé un accord avant l’audience. | reached | Trouver un accord : reach an agreement. | no21
+S | B1 | Lire et écrire une lettre simple
+T | l1 | Dear Ms Field, I am writing about the flat at 12 Mill Road. The boiler stopped working on 3 January. I called your office twice, but nobody came. My children are cold, and I had to buy two heaters. Please send an engineer this week. I would also like you to pay for the heaters.
+x | l1 | What is the main problem? | There is no heating. | The rent is too high. ; The flat is too small. | The boiler stopped working | Boiler : la chaudière. | pp1
+x | l1 | How did the landlord’s office react? | It did nothing. | It sent an engineer. ; It bought heaters. | nobody came | Nobody came : personne n’est venu. | no8
+x | l1 | What money does the tenant ask for? | the price of the heaters | the deposit ; two months’ rent | pay for the heaters | Pay for : payer quelque chose. | pr2
+x | l1 | What does the tenant want this week? | a repair | a new lease ; a meeting | send an engineer | Engineer, ici : un technicien, pas un ingénieur. | fa2
+c | I am writing to ___ about the noise. | complain | complaint ; plain | Je vous écris pour me plaindre du bruit. | to | Le verbe : complain. Le nom : complaint. | ig6
+c | Please ___ me know when you receive this letter. | let | make ; do | Merci de m’informer dès réception de cette lettre. | know | Let me know : informez-moi. | wa2
+w | I would be ___ if you could send me the receipts. | grateful | grateful, thanks | Je vous serais reconnaissant de m’envoyer les reçus. | I would be | Grateful : reconnaissant. Une formule très polie. | if2
+w | I ___ a copy of the receipt with this letter. | enclose ; am enclosing ; have enclosed ; ’m enclosing | enclose | Je joins une copie du reçu à cette lettre. | with this letter | Joindre à une lettre : enclose. À un courriel : attach. | em5
+e | I am still [wait] for your answer. | waiting | J’attends toujours votre réponse. | am | Am + -ing. | pn4
+o | as/agreed/I am sending you/the keys | . | I am sending you/the keys/as/agreed | Comme convenu, je vous envoie les clés. | as agreed | As agreed : comme convenu. | li5
+f | Je vous rappelle que le loyer est dû le premier. | I would like to/remind you/that/the rent is due/on the first | remember you ; owed of | . | | remind you | Rappeler à quelqu’un : remind. | ve9
+t | Rends la demande polie avec Could you please. | Send me a copy of the lease. | Could you please send me a copy of the lease? | Could you please | Could you please + forme de base. | mo4
+d | Please find enclosed a copy of the contract. | Veuillez trouver ci-joint une copie du contrat. | enclosed | Une formule figée des lettres formelles. | em5
+g | A: How do I start if I don’t know the name? // B: Write Dear Sir ___ Madam. | or | and ; nor | Écrivez : Madame, Monsieur. | Sir | Dear Sir or Madam, quand on ne connaît pas le nom. | em5
+e | I have not [receive] any reply. | received | Je n’ai reçu aucune réponse. | have not | Have + 3e forme : received. | fo7
+S | B2 | Le contrat
+c | The contract is legally ___ once both parties have signed. | binding | bound ; blinding | Le contrat a force obligatoire dès que les deux parties ont signé. | both parties | Qui oblige : binding. | dl1
+c | The tenant is in ___ of the lease. | breach | break ; broken | Le locataire a violé le bail. | of the lease | In breach of : en violation de. | dl9
+c | This clause is not ___. A court would ignore it. | enforceable | enforce ; forced | Cette clause ne peut pas être appliquée. Un tribunal l’écarterait. | court | Qui peut être appliqué : enforceable. | dl5
+c | Either party may ___ the contract by giving notice. | terminate | exterminate ; finalise | Chaque partie peut mettre fin au contrat en donnant un préavis. | giving notice | Mettre fin à : terminate. Finalise veut dire conclure. | dl1
+w | The agreement comes into ___ on 1 March. | force ; effect | force | L’accord entre en vigueur le 1er mars. | comes into | Entrer en vigueur : come into force, ou into effect. | pr16
+w | The tenant ___ keep the garden tidy, says the lease. | shall ; must ; should | shall | Le locataire entretient le jardin, dit le bail. | lease | Shall, dans un contrat : une obligation. | dl1
+e | The parties [agrees] as follows. | agree | Les parties conviennent de ce qui suit. | parties | Un pluriel : agree, sans -s. | pn2
+e | The deposit shall be [return] within ten days. | returned | Le dépôt de garantie sera restitué sous dix jours. | shall be | Shall be + 3e forme. | pa2
+o | the lease/may be/renewed/for/another year | . | | Le bail peut être renouvelé pour un an. | renewed | May be + 3e forme. | pa2
+f | Sauf accord écrit, la sous-location est interdite. | without/written consent/subletting/is prohibited | writing ; prohibit | . | subletting/is prohibited/without/written consent | prohibited | Sous-louer : sublet. | pa2
+t | Dis-le avec be liable for. | The owner must pay for the repairs. | The owner is liable for the repairs. | liable for | Liable for : responsable de, au sens juridique. | dl10
+d | Neither party may assign this agreement. | Aucune des parties ne peut céder ce contrat. | Neither party | Neither + singulier. Assign : céder. | co4
+a | a clause = une partie numérotée du contrat ; a party = une partie au contrat ; a term = une condition ; a breach = un manquement ; a schedule = une annexe | Party et part sont deux mots différents. | dl1
+g | A: Can they change the price? // B: Not ___ our consent. | without | except ; unless | Pas sans notre accord. | consent | Without + nom. Unless demanderait une phrase. | ig1
+c | ___ to clause five, the rent may be reviewed each year. | Subject | Object ; Submit | Sous réserve de la clause cinq, le loyer peut être révisé chaque année. | clause five | Subject to : sous réserve de. | dl3
+S | B2 | L’achat immobilier en Angleterre
+T | l2 | In England, the buyer’s offer is usually made “subject to contract”. This means that, even after it has been accepted, either side can still pull out. The sale only becomes binding when contracts are exchanged. At that point, the buyer pays a deposit, often ten per cent. If the buyer then changes their mind, the deposit is normally lost. Completion, when the keys are handed over, often follows some weeks later.
+x | l2 | When does the sale become binding? | when contracts are exchanged | when the offer is accepted ; when the keys are handed over | when contracts are exchanged | Avant l’échange, chacun peut encore se retirer. | dl1
+x | l2 | What does “pull out” mean here? | withdraw | pay more ; sign | either side can still pull out | Pull out : se retirer. | pr15
+x | l2 | What happens to a buyer who withdraws after exchange? | They normally lose the deposit. | They get the deposit back. ; They keep the keys. | the deposit is normally lost | Normally : en principe, avec des exceptions possibles. | pa2
+x | l2 | What is “completion”? | the moment the buyer gets the keys | the moment the offer is made ; the building work | when the keys are handed over | Completion : la remise des clés et du prix. | dl9
+c | The ___ carries out the legal work for the buyer. | solicitor | surveyor ; plumber | Le solicitor s’occupe du travail juridique pour l’acheteur. | legal work | Solicitor : un juriste anglais, proche de l’avocat et, pour une vente, du notaire. | fa3
+c | Buyers often ask for a ___ before they commit. It shows any defects. | survey | service ; surface | Les acheteurs demandent souvent une expertise avant de s’engager. Elle révèle les défauts. | defects | Survey, ici : l’expertise du bien. | fa2
+w | We are still ___ for the mortgage to be approved. | waiting | wait | Nous attendons toujours l’accord du prêt. | are still | Be + -ing. Wait for + une personne ou une chose + to. | pn4
+w | The sale fell ___ when the buyer lost his job. | through | through, over, off | La vente a échoué quand l’acheteur a perdu son emploi. | lost his job | Échouer, pour une vente : fall through. | pr15
+e | The seller had [accept] our offer before the other one came in. | accepted | Le vendeur avait accepté notre offre avant que l’autre n’arrive. | had | Had + 3e forme. | pp8
+o | the property/is/being sold/with/vacant possession | . | | Le bien est vendu libre de toute occupation. | vacant possession | Vacant possession : libre d’occupation. | pa2
+f | L’acheteur s’est retiré à la dernière minute. | the buyer/pulled/out/at the last minute | retired ; of out | . | at the last minute/the buyer/pulled/out | pulled | Se retirer : pull out. | pr15
+t | Dis-le avec unless. Commence par The sale. | The sale will fail if the bank does not agree. | The sale will fail unless the bank agrees. | unless | Unless remplace if… not. | ti2
+d | The solicitor will check the title. | Le solicitor vérifiera le titre de propriété. | title | Title : le titre de propriété. | fu1
+g | A: When do we get the keys? // B: On the day of ___. | completion | complete ; completing it | Le jour de la remise des clés. | keys | Completion : la dernière étape de la vente. | no21
+a | exchange = les contrats sont signés et échangés ; completion = le prix est payé et les clés remises ; survey = un expert examine le bien ; mortgage = la banque prête l’argent | Les étapes d’un achat en Angleterre. | dl9
+S | C1 | Au tribunal
+c | The claimant ___ a claim against her former landlord. | brought | did ; pulled | La demanderesse a engagé une action contre son ancien propriétaire. | claim | Engager une action : bring a claim. | dl6
+c | The judge ruled in ___ of the tenant. | favour | benefit ; side | Le juge a tranché en faveur du locataire. | ruled | Rule in favour of : donner raison à. | dl10
+c | The burden of ___ lies with the claimant. | proof | prove ; prooving | La charge de la preuve pèse sur le demandeur. | burden | The burden of proof : une expression fixe. | fa3
+c | The defendant was ___ to pay the costs. | ordered | condemned ; commanded | Le défendeur a été condamné aux dépens. | to pay | Ordered to pay : condamné à payer. Condemned se dit pour une peine de mort ou un bâtiment dangereux. | dl10
+w | The court dismissed the ___ for lack of evidence. | claim ; case ; action ; appeal | claim | Le tribunal a rejeté la demande, faute de preuves. | dismissed | Dismiss a claim : rejeter une demande. | dl6
+w | The tenant has twenty-one days in which to ___. | appeal | appeal | Le locataire a vingt et un jours pour faire appel. | days | Faire appel : appeal. | dl6
+e | The case was settled [off] court. | out of | L’affaire a été réglée à l’amiable. | settled | Settle out of court : transiger. | dl6
+e | He was sued [of] breach of contract. | for | Il a été poursuivi pour rupture de contrat. | sued | Sue someone for something. | dl6
+o | the hearing/has been/adjourned/until further notice | . | | L’audience est ajournée jusqu’à nouvel ordre. | until further notice | Until further notice : jusqu’à nouvel ordre. | pa2
+f | Le jugement a été infirmé en appel. | the judgment/was/overturned/on appeal | reversed of ; in appeal | . | | overturned | Infirmer : overturn, ou reverse. | pa2
+t | Remplace give evidence par testify. | Two neighbours gave evidence. | Two neighbours testified. | testified | Testify : témoigner. | fa3
+d | The witness changed her story twice. | Le témoin a changé de version deux fois. | twice | Story, ici : la version des faits. | co14
+a | claimant = celui qui demande ; defendant = celui qui se défend ; witness = celui qui a vu ; judge = celui qui tranche ; jury = douze citoyens, en général | Au civil, en Angleterre, on dit claimant depuis 1999. | dl6
+g | A: Did they go to trial? // B: No, they reached a ___. | settlement | settle ; settler | Non, ils sont parvenus à une transaction. | reached | Une transaction : a settlement. | dl6
+c | The judge granted the landlord ___ of the flat. | possession | position ; possess | Le juge a accordé au propriétaire la reprise de l’appartement. | granted | Possession order : la décision qui permet de reprendre le logement. | dl10
+S | C1 | Clauses et formules
+T | l3 | The Tenant shall pay the Rent on the first day of each month. Should any sum remain unpaid for more than fourteen days, interest shall accrue at the rate set out in Schedule 2. Notwithstanding the above, no interest shall be payable where the delay is caused by the Landlord. Any notice under this clause must be given in writing.
+x | l3 | When does interest start to run? | after fourteen days without payment | on the first day of the month ; after two months | remain unpaid for more than fourteen days | Accrue : courir, pour des intérêts. | if7
+x | l3 | When is no interest due? | when the landlord caused the delay | when the tenant is ill ; when the sum is small | where the delay is caused by the Landlord | Where, dans un contrat : dans le cas où. | dl3
+x | l3 | Where can you find the rate? | in Schedule 2 | in the first clause ; in a letter | set out in Schedule 2 | Set out : énoncé, exposé. | dl2
+x | l3 | Is a phone call enough to give notice? | No, it must be written. | Yes, if it is recorded. ; Yes, always. | must be given in writing | In writing : par écrit. | pr16
+c | The tenant ___ indemnify the landlord against any loss. | shall | is ; ought | Le locataire garantit le propriétaire contre toute perte. | indemnify | Shall + forme de base : une obligation contractuelle. | dl1
+c | ___ to clause nine, the landlord gave written notice. | Pursuant | Pursuing ; Accordance | En application de la clause neuf, le propriétaire a notifié sa décision par écrit. | clause | Pursuant to : en application de. | dl9
+w | Any clause to the contrary is null and ___. | void | void | Toute clause contraire est nulle et non avenue. | null and | Null and void : une formule double, typique du droit anglais. | dl5
+w | The offer was made without ___ to our rights. | prejudice | prejudice | L’offre a été faite sans préjudice de nos droits. | without | Without prejudice to : sans préjudice de. | dl8
+e | The goods are deemed [be] accepted. | to be ; to have been ; Ø | Les marchandises sont réputées acceptées. | deemed | Deemed to be : réputé. | dl4
+o | save as/otherwise agreed/in writing/this lease/shall not be varied | . | this lease/shall not be varied/save as/otherwise agreed/in writing | Sauf accord écrit contraire, ce bail ne sera pas modifié. | save as | Save as : sauf, dans un style juridique. | dl4
+f | Le preneur s’engage à assurer le bien. | the tenant/undertakes/to insure/the property | engages ; the good | . | | undertakes | S’engager à : undertake to. | dl1
+t | Mets if à la place de should. Commence par If the tenant. | Should the tenant fail to reply, the offer ends. | If the tenant fails to reply, the offer ends. ; If the tenant fails to reply the offer ends. | If the tenant | Avec if, le verbe reprend son -s : fails. | if7
+g | A: Is this wording clear? // B: Not really. “Hereinafter” just means “from now on in this ___”. | document | place ; hour | Pas vraiment. « Hereinafter » veut seulement dire « dans la suite de ce document ». | Hereinafter | Here, dans ces mots, renvoie au document lui-même. | dl2
+a | hereby = par la présente ; thereafter = par la suite ; herein = dans le présent document ; whereas = attendu que | Whereas ouvre souvent le préambule d’un contrat. | dl2
+d | Time is of the essence. | Les délais sont impératifs. | of the essence | Dans un contrat : tout retard a des conséquences juridiques. | dl1
