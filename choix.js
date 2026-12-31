@@ -109,7 +109,7 @@ let ditComplet = ''; const journee = () => { if (ditComplet === jour() || !jourC
 
 // ---- cycle de vie : une carte s'anime seulement quand elle est à l'écran
 const vue = new IntersectionObserver(l => l.forEach(q => { const e = q.target; if (q.intersectionRatio > .6 && active !== e) { const av = active; chut(); fermeBulle(); av && av.classList.remove('la'); av && av.sort && av.sort(); active = e; e.classList.add('la'); e.t0 = e.t0 || performance.now(); const aide = e.c.x && e.c.x.o !== undefined || e.c.m && /^(fo|vb)$/.test(e.c.m.ch); $('#aide').classList.toggle('vif', !!aide);
-  if (av && !av.fait && av.c.x && !av.passe && !av.c.test && av.compareDocumentPosition(e) & 4) { av.passe = 1; if (!retours.some(r => r.x === av.c.x)) retours.push({ x: av.c.x, a: n + 6 }); } e.entre && e.entre(); if (!e.nextElementSibling && !(e.c.fin && !e.fait)) pose(); repere();
+  if (av && !av.fait && av.c.x && !av.passe && !av.c.test && av.compareDocumentPosition(e) & 4) { av.passe = 1; if (!retours.some(r => r.x === av.c.x)) retours.push({ x: av.c.x, a: n + 6 }); } e.entre && e.entre(); if (!e.nextElementSibling && !(e.c.fin && !e.fait)) pose(); repere(); montreFetes();
   // on vide les cartes lointaines pour rester léger
   const k = [...fil.children], i = k.indexOf(e); if (i > 10 && !k[i - 10].vide) { const z = k[i - 10]; z.vide = 1; z.className = 'carte passee'; z.innerHTML = `<p>${esc(notion(z.c).k)}</p>`; z.entre = z.sort = z.fige = z.reprend = null; } } }), { root: fil, threshold: [.61] });
 document.addEventListener('visibilitychange', () => { if (document.hidden) { chut(); save(); } }); addEventListener('pagehide', save);

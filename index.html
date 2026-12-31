@@ -7,7 +7,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
 <link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="fil.css">
+<link rel="stylesheet" href="fil.css"><link rel="stylesheet" href="plus.css">
 </head><body>
 <div id="scene">
 <main id="fil" aria-label="Fil de cartes"></main>
@@ -15,6 +15,7 @@
 <section class="vue" id="v-verbes" aria-label="Verbes irréguliers" hidden></section>
 <section class="vue" id="v-suivi" aria-label="Suivi" hidden></section>
 <button id="son" aria-label="Couper le son" aria-pressed="false"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500Z" fill="currentColor"/><path class="on" d="M15.500 9a4 4 0 0 1 0 6M18.500 6.500a8 8 0 0 1 0 11"/><path class="off" d="M16 9.500l5 5M21 9.500l-5 5"/></svg></button>
+<button id="rond" aria-label="Le temps du jour"></button>
 <div id="mot" role="status" aria-live="polite"></div>
 <div id="bulle" role="dialog" aria-label="Définition" hidden></div>
 </div>
@@ -26,6 +27,7 @@
 <button data-v="suivi"><svg viewBox="0 0 24 24"><rect x="4" y="12" width="4" height="8" rx="1"/><rect x="10" y="7" width="4" height="13" rx="1"/><rect x="16" y="3" width="4" height="17" rx="1"/></svg>Suivi</button>
 </nav>
 <dialog id="feuille" aria-label="Détail"></dialog>
+<div id="visite" hidden></div>
 <form id="accueil" hidden><div class="acc-d"></div><div class="acc-b"><label for="prenom">Comment tu t’appelles&nbsp;?</label><input id="prenom" name="prenom" maxlength="20" autocomplete="given-name" enterkeyhint="go" required><button class="grand">Commencer</button><p class="acc-p">Des cartes à balayer pour apprendre l’anglais.</p><p class="acc-v">Ton prénom et tes réponses restent sur ce téléphone. Rien n’est envoyé ailleurs.</p></div></form>
-<script src="content.js"></script><script src="formes.js"></script><script src="mots.js"></script><script src="voix.js"></script><script src="dessins.js"></script><script src="socle.js"></script><script src="choix.js"></script><script src="termes.js"></script><script src="cartes.js"></script><script src="exercices.js"></script><script src="ecrans.js"></script><script src="depart.js"></script>
+<script src="content.js"></script><script src="formes.js"></script><script src="mots.js"></script><script src="voix.js"></script><script src="dessins.js"></script><script src="socle.js"></script><script src="choix.js"></script><script src="termes.js"></script><script src="cartes.js"></script><script src="exercices.js"></script><script src="ecrans.js"></script><script src="jours.js"></script><script src="gants.js"></script><script src="suivi.js"></script><script src="guide.js"></script><script src="depart.js"></script>
 </body></html>

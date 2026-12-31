@@ -30,7 +30,8 @@ const dire = (x, w) => { if (x.o !== undefined || w[3]) return raison(x, w); con
 // Ajouts de la version 4, sans rien renommer : S.nom prénom ; S.v[verbe] = { h: [derniers résultats par forme], c: exercices faits, j: [jours réussis] }
 // S.w[mot]=[niveau, échéance, vues, bonnes, dernier passage] ; S.wj[mot]=[jours où il est revenu sans aide] ; S.wd[jour]=[mots du jour] ; S.wu[jour]=[mots utilisés]
 // S.h[notion]=derniers résultats ; S.sec[jour]=secondes ; S.j[jour]=[réponses, premières fois, réussies du premier coup] ; S.tp[jour]=vitesse médiane ; S.o=réglages
-let S = { i: {}, n: {}, e: {}, g: {}, d: {}, m: 0, k: '', v: {}, w: {}, wj: {}, wd: {}, wu: {}, h: {}, sec: {}, j: {}, tp: {}, o: { mots: 8 } };
+const VIDE = () => ({ i: {}, n: {}, e: {}, g: {}, d: {}, m: 0, k: '', v: {}, w: {}, wj: {}, wd: {}, wu: {}, h: {}, sec: {}, j: {}, tp: {}, o: { mots: 8 } });
+let S = VIDE();
 try { const b = localStorage.getItem(KEY); if (b) { S = { ...S, ...JSON.parse(b) }; if (!localStorage.getItem(KEY + '-avant')) localStorage.setItem(KEY + '-avant', b); } } catch {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} };
 const jour = (t = Date.now()) => { const d = new Date(t); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
@@ -65,12 +66,12 @@ const dis = (x, e, qui) => parle(x.n.id, x.k, e, qui);
 // Un navigateur n'autorise le son qu'après un premier contact du doigt.
 for (const t of ['pointerup', 'touchend', 'click']) addEventListener(t, () => { if (ctx && ctx.state !== 'running') ctx.resume().then(() => { const f = attente; attente = null; f && f(); }).catch(() => {}); }, { passive: true });
 const etatSon = () => { const b = $('#son'); b.setAttribute('aria-pressed', !!S.m); b.setAttribute('aria-label', S.m ? 'Remettre le son' : 'Couper le son'); };
-$('#son').onclick = () => { S.m = S.m ? 0 : 1; etatSon(); if (S.m) chut(); save(); }; etatSon();
+const bouleSon = () => { S.m = S.m ? 0 : 1; etatSon(); if (S.m) chut(); save(); }; $('#son').onclick = bouleSon; etatSon();
 
 // ---- repère discret toutes les 3 minutes d'usage réel
 let appris = new Set(), revus = new Set(), secs = 0, tMot, du = false;
 const mot = (h, ms = 7000) => { $('#mot').innerHTML = h; $('#mot').classList.add('vu'); clearTimeout(tMot); tMot = setTimeout(() => $('#mot').classList.remove('vu'), ms); };
-setInterval(() => { if (!document.hidden && vueActive === 'fil' && $('#accueil').hidden && (S.sec[jour()] = (S.sec[jour()] || 0) + 1) && ++secs % 180 === 0) { du = true; S.d[jour()] = (S.d[jour()] || 0) + 1; save(); } }, 1000);
+setInterval(() => { if (tic() && ++secs % 180 === 0) { du = true; S.d[jour()] = (S.d[jour()] || 0) + 1; save(); } }, 1000); // tic, dans jours.js, compte les secondes vraiment travaillées
 const repere = () => { if (!du) return; const l = [...(appris.size ? appris : revus)].slice(-2); if (!l.length) return; du = false; mot(`<b>${secs / 60 | 0} min. ${appris.size ? 'Tu viens d’apprendre' : 'Tu viens de consolider'} :</b> ${l.map(i => esc(D[i].k)).join('. ')}.`); appris.clear(); revus.clear(); };
 
 // ---- formes possibles d'une phrase
