@@ -1,0 +1,106 @@
+@qu4
+n: Quel, lequel : what, which
+d: nora^q house house > « Quel est ton nom ? » Toutes les réponses sont possibles. « Quelle clé est la tienne ? » Il y en a deux devant toi. L'anglais fait la différence.
+m: sam.think^q bag bag > Which=quel, parmi ceux-ci:t ; bag=sac:q ; is=est:v ; yours?=le tien:c > Quel sac est le tien ?
+c: what : choix ouvert ; which : choix limité
+p: Lequel : which one. Lequel de : which of. À quelle heure : what time.
+i: Vois-tu une liste (two cars, left or right, tea or coffee) ? Which. Pas de liste ? What.
+x: How is your job? > What is your job? > Quel est ton métier ? > « Quel » ne se dit pas how.
+a: door door > Which, c'est un menu : tu choisis dedans. What, c'est une page blanche : tu écris ce que tu veux. > What=quel:t ; music=musique:c ; do you like?=aimes-tu:v > Quelle musique aimes-tu ?
+e: 9 > left or right > Left or right : gauche ou droite. Deux choix seulement. > Donc Which.
+q: 0/2=the big one or the small one ; 6=Tea or coffee ; 1=your name ; 4=for a living ; 2=two cars ; 7=happened ; 10=this word ; 3=these flats
+
+@qu5
+n: Qui, à qui : who, whose
+d: nora^q car > « C'est qui ? » « C'est à qui ? » Dans le premier cas, tu cherches une personne. Dans le second, tu cherches le propriétaire.
+m: bag q > Whose=à qui:t ; bag=sac:c ; is it?=est-ce:v > À qui est ce sac ?
+c: who : qui ; whose + chose : à qui
+p: Who's veut dire who is, « qui est ». Ça se prononce comme whose.
+i: Une chose suit (car, gloves, idea) ? Whose. Sinon, who. « À, pour » passent à la fin : talk to.
+x: Who's phone is it? > Whose phone is it? > À qui est ce téléphone ? > Who's veut dire « qui est ».
+a: sam^q > Essaie « qui est » à la place. Ça marche ? Who's. Ça ne marche pas ? Whose. > Who=qui:q ; lives=habite:v ; here?=ici:c > Qui habite ici ?
+e: 4 > gloves > Gloves : des gants. On cherche leur propriétaire. > Donc Whose, collé à gloves.
+q: 3=wrote ; 0=at the door ; 2=for ; 9=lives ; 6=the owner ; 1=this ; 8/2=Who ; 5=Who
+
+@qu6
+n: Combien de temps, à quelle distance
+d: sam map clock(2:00) > « Combien de temps ? » « C'est loin ? » « Tous les combien ? » L'anglais prend how, puis le mot qui dit ce qu'on mesure.
+m: sam.point city > How far=à quelle distance:t ; is=est:v ; the beach?=la plage:c > À quelle distance est la plage ?
+c: how + long (temps), far (distance), often (fréquence), old (âge)
+p: How many : ça se compte. How much : un prix, du temps.
+i: Que mesures-tu ? Une durée, une distance, un nombre de fois, un âge ? Prends how et ce mot-là.
+x: What age are you? > How old are you? > Quel âge as-tu ? > L'âge se demande avec how old.
+a: clock(2:00) map > How est un mètre ruban. Le mot d'après dit ce que tu mesures : long, far, old, tall, big. > How long=combien de temps:t ; did you wait?=as-tu attendu:v > Combien de temps as-tu attendu ?
+e: 2 > Twice a year > Twice a year : deux fois par an. C'est une fréquence. > Donc How often.
+q: 0=the flight ; 1=from here ; 6=Ten minutes ; 5/2=your coach ; 4=rooms ; 3=pay ; 7=the garden ; 10/2=Max
+
+@qu8
+n: C'est comment ? What is it like?
+d: nora.phone house > Une amie a un nouvel appartement : « Il est comment ? » Tu veux une description. L'anglais dit : à quoi est-il comme ?
+m: sam^q max > What is=quoi est:v ; he=il:q ; like?=comme:c > Il est comment ?
+c: what is … like : description ; how is : la santé
+p: What does he look like : à quoi il ressemble. Après does, look sans -s.
+i: Like est à la fin ? Il faut what. On prend des nouvelles de quelqu'un ? How is, sans like.
+x: How is he like? > What is he like? > Il est comment ? > Like va avec what.
+a: nora.think^q house > What et like sont deux aimants : l'un au début, l'autre à la fin. How marche seul. > How=comment:t ; is=va:v ; your mother?=ta mère:q > Comment va ta mère ?
+e: 0 > like > Like est à la fin : on veut une description. > Donc what au début : What's.
+q: 1=Better ; 6=like ; 4=They're fine ; 5/2=What's ; 9=What's ; 2=does ; 8=did ; 10=Great
+
+@ve1
+n: Dire : say ou tell
+d: max sam > « Il m'a dit oui. » « Il a dit oui. » En français, un seul verbe : dire. L'anglais en a deux. Tout dépend si tu dis à qui.
+m: nora ravi > She=elle:q ; told=a dit:v ; me=à moi:c ; her name=son nom:t > Elle m'a dit son nom.
+c: tell + personne ; say + ce qui est dit
+p: Tell, told. Say, said. Dire la vérité : tell the truth.
+i: Regarde juste après. Une personne (me, us, the kids) ? Tell, sans to. Pas de personne ? Say.
+x: He said me yes. > He told me yes. > Il m'a dit oui. > Me est une personne : told.
+a: max.phone > Tell vise quelqu'un, comme une flèche. Say lance des mots en l'air. > They=ils:q ; said=ont dit:v ; no=non:c > Ils ont dit non.
+e: 1 > she was busy > Après le trou, on a ce qu'elle a dit. Pas de personne. > Donc said.
+q: 3=did ; 10=nothing ; 8=Come in ; 4=the truth ; 0=He ; 7=Don't ; 5=a story ; 2=the way ; 9=Who
+
+@ve2
+n: Faire : make ou do
+d: webb cake() > « Faire un gâteau. » « Faire les courses. » Le français dit « faire » partout. L'anglais sépare : créer quelque chose, ou s'occuper d'une tâche.
+m: nora.cup coffee > I=je:q ; made=ai fait:v ; coffee=du café:c > J'ai fait du café.
+c: make : créer, fabriquer ; do : une tâche, une activité
+p: Passé : made, did. Make a decision, a mistake, money. Do your best, a favour.
+i: Quelque chose de nouveau existe à la fin (gâteau, bruit, erreur) ? Make. Un travail à faire ? Do.
+x: I made my homework. > I did my homework. > J'ai fait mes devoirs. > Les devoirs sont une tâche : do.
+a: ravi.hammer house > Make laisse un objet derrière lui. Do laisse une case cochée sur ta liste. > We=nous:q ; did=avons fait:v ; the dishes=la vaisselle:c > Nous avons fait la vaisselle.
+e: 0 > a cake > A cake : un gâteau. Il n'existait pas, elle l'a créé. > Donc made.
+q: 1=the housework ; 3=noise ; 2=a mistake ; 5=exercise ; 6=a decision ; 8=your best ; 10=me a favour ; 7=business
+
+@nb1
+n: Écrire les grands nombres
+d: nora.paper money > « Deux cents personnes. » « 1 250 livres. » « 2,5 %. » Les nombres se ressemblent, mais l'anglais écrit la virgule et le point à l'inverse.
+m: dog dog > Two hundred=deux cents, sans -s:t ; dogs=chiens:q ; were there=étaient là:v > Deux cents chiens étaient là.
+c: 1,000 : mille ; 1.5 : un et demi
+p: On dit : a hundred and ten, two point five.
+i: Un nombre précis devant (two, five) : hundred, thousand, million sans -s. « Des centaines de » : hundreds of.
+x: three thousands euros > three thousand euros > trois mille euros > Three est précis : pas de -s.
+a: money > Le point anglais est notre virgule. La virgule anglaise est notre espace. Il suffit d'échanger. > It costs=ça coûte:v ; five thousand=cinq mille:t ; pounds=livres:c > Ça coûte cinq mille livres.
+e: 6 > Five > Five : cinq. C'est un nombre précis. > Donc million, sans -s.
+q: 10=pounds ; 1=pounds ; 3=fans ; 2=One and a half ; 8=documents ; 4=twelve hundred and fifty ; 7=2.5 ; 5=a hundred
+
+@nb2
+n: L'heure et la date
+d: clock(2:30) cal(3_MAY) > « Deux heures et demie. » « Trois heures moins le quart. » « Le 3 mai. » L'anglais donne les minutes d'abord, l'heure ensuite.
+m: clock(2:10) > It's=il est:v ; ten past=et dix:t ; two=deux heures:c > Il est deux heures dix.
+c: minutes + past : et ; minutes + to : moins
+p: On 3 May : le 3 mai. À l'oral : the third, the second, the twenty-first.
+i: « Et » : past. « Moins » : to. La demie : half past. Une date : on. Le jour du mois finit souvent en -th.
+x: It's three less ten. > It's ten to three. > Il est trois heures moins dix. > « Moins » se dit to.
+a: clock(2:45) > Regarde l'aiguille. À droite, tu as passé l'heure : past. À gauche, tu vas vers la suivante : to. > See you=à plus tard:v ; at=à:t ; quarter past six=six heures et quart:c > Rendez-vous à six heures et quart.
+e: 5 > ten > Neuf heures dix : dix minutes après neuf heures. > Donc past.
+q: 3=a quarter ; 0=two ; 1/2=3 May ; 9=at ; 4=June ; 7=March ; 8=seven ; 10=1990
+
+@li1
+n: Parce que, à cause de, alors
+d: max^rain house > « Parce qu'il pleuvait. » « À cause de la pluie. » « Alors, nous sommes rentrés. » Tu donnes la raison, ou le résultat.
+m: sam.worry bus > I'm late=je suis en retard:q ; because of=à cause de:t ; the bus=du bus:c > Je suis en retard à cause du bus.
+c: because + phrase ; because of + nom ; so + résultat
+i: Après le trou, y a-t-il un verbe ? Because. Juste une chose ? Because of. C'est le résultat ? So.
+x: because the rain > because of the rain > à cause de la pluie > The rain est une chose, sans verbe.
+a: sam.sleep > Because ouvre une petite histoire : quelqu'un fait quelque chose. Because of montre juste le coupable. > She slept=elle a dormi:v ; because=parce que:t ; she was ill=elle était malade:c > Elle a dormi parce qu'elle était malade.
+e: 0 > the rain > The rain : la pluie. C'est une chose, sans verbe. > Donc because of.
+q: 2=she was tired ; 4=the storm ; 1=the train broke down ; 8=the noise ; 6=they're repairing it ; 3=It was cold ; 7=There were no seats left ; 5=one mistake ; 11=I didn't agree

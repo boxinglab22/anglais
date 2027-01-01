@@ -1,0 +1,106 @@
+@co1
+n: Ce qui ne se compte pas : some advice
+d: nora.paper sam > « Un conseil, des informations, des meubles. » En français, on les compte. En anglais, ce sont des matières, comme l'eau ou le sable.
+m: nora table chair > We=nous:q ; need=avons besoin de:v ; some=des:t ; furniture=meubles:c > Nous avons besoin de meubles.
+c: some, much + mot sans -s ; a piece of : un
+p: Advice, information, news, furniture, luggage (bagages), money, work, traffic.
+i: Un de ces mots ? Ni -s, ni a. Et le verbe reste au singulier : is.
+x: The news are bad. > The news is bad. > Les nouvelles sont mauvaises. > News a un -s, mais c'est un singulier.
+a: sam water > On ne dit pas « deux eaux », mais « de l'eau ». Pour l'anglais, conseil et information coulent comme l'eau. > This=ce:t ; information=renseignement:q ; is=est:v ; old=ancien:c > Ce renseignement est ancien.
+e: 0 > gave > Il a donné quoi ? Des conseils : advice. Ce mot ne se compte pas. > Donc some advice, sans -s.
+q: 2=The news ; 3=bought ; 5=Your luggage ; 4=isn't ; 7=give you ; 8=too ; 6=is new ; 10=good
+
+@ad1
+n: Une voiture rouge : a red car
+d: car(red) > « Une voiture rouge. » Le français met la couleur après. L'anglais la met avant. Et ce mot qui décrit ne change jamais.
+m: nora shop > It's=c'est:v ; a=une:t ; small=petite:c ; shop=boutique:q > C'est une petite boutique.
+c: a + mot qui décrit + chose
+p: Le mot qui décrit ne prend pas de -s : two red cars.
+i: Repère la chose et le mot qui la décrit. Celui qui décrit passe devant, sans -s.
+x: two cars reds > two red cars > deux voitures rouges > Red passe devant, et sans -s.
+a: dog dog > L'anglais peint d'abord, il nomme ensuite : petit, noir… chien. La couleur arrive avant l'objet. > They have=ils ont:v ; two=deux:t ; black=noirs:c ; dogs=chiens:q > Ils ont deux chiens noirs.
+e: 0 > drives > Elle conduit quoi ? Une voiture. Comment ? Rouge. > Donc red devant car : a red car.
+q: 5=need ; 1=two ; 3=like ; 6=It's ; 2=has ; 10=There's ; 4=The rooms ; 8=Your shoes ; 7=three
+
+@ad2
+n: Plus grand, plus cher
+d: house- house+ > « Plus grand que. » « Plus cher que. » Tu compares deux choses. Le français dit « plus » à chaque fois. L'anglais regarde la longueur du mot.
+m: nora kid > Nora=qui:q ; is=est:v ; older than=plus âgée que:c ; me=moi:t > Nora est plus âgée que moi.
+c: mot court + -er + than ; more + mot long + than
+p: Good : better. Bad : worse. Happy : happier.
+i: Le mot est court (cheap, big) ? Ajoute -er. Long (expensive) ? Mets more devant. « Que » : than.
+x: It's more small. > It's smaller. > C'est plus petit. > Small est court : -er, sans more.
+a: max sam > Un petit mot porte bien un petit bout en plus : -er. Un long mot est déjà lourd : more le précède. > It's=c'est:v ; more=plus:t ; difficult=difficile:c > C'est plus difficile.
+e: 1 > Sam > On compare Max et Sam. Strong est un mot court. > Donc -er, puis than : stronger than.
+q: 0=the other one ; 2=than the bus ; 6=than the old one ; 3=Leeds ; 7=older ; 4=than last year ; 5=by train ; 9=than I thought ; 8=today
+
+@ad3
+n: Le plus grand, le moins cher
+d: house- house house+ > « La plus grande maison de la rue. » Tu ne compares plus deux choses. Tu en choisis une dans tout un groupe.
+m: max.grin trophy > He's=il est:v ; the tallest=le plus grand:c ; in the class=de la classe:t > Il est le plus grand de la classe.
+c: the + mot court + -est ; the most + mot long
+p: Good : the best. Bad : the worst. Dans un lieu : in.
+i: Un groupe entier est cité : la rue, le pays, les trois, l'année. Il faut the, puis -est ou most.
+x: the best of the world > the best in the world > le meilleur du monde > Pour un lieu, « de » se dit in.
+a: flag trophy > Imagine un podium. -er, c'est « plus que l'autre ». -est, c'est la première marche. > This is=voici:v ; the cheapest=le moins cher:c ; car=voiture:q > Voici la voiture la moins chère.
+e: 0 > in the street > Dans toute la rue : c'est un groupe. Big est un mot court. > Donc the + -est : the biggest.
+q: 7=of the three ; 2=clause ; 1=the country ; 10=of the year ; 5=I know ; 8=so far ; 6=London ; 4=of my life ; 3=Which flat
+
+@ad4
+n: Aussi grand que : as… as
+d: max nora > « Nora est aussi grande que Max. » Les deux sont au même niveau. Le français dit « aussi… que ». L'anglais dit deux fois le même mot.
+m: kid max > He=il:q ; isn't=n'est pas:v ; as old as=aussi âgé que:c ; me=moi:t > Il n'est pas aussi âgé que moi.
+c: as + mot + as
+p: Autant de : as many… as (ça se compte), as much… as (ça ne se compte pas).
+i: « Aussi… que » : as avant, as après. Au milieu, le mot tel quel : ni -er, ni more.
+x: as tall than me > as tall as me > aussi grand que moi > Than va avec -er. Ici, as deux fois.
+a: house house > As… as, ce sont les deux plateaux d'une balance. Il en faut un de chaque côté. > It's=c'est:v ; as cold as=aussi froid que:c ; yesterday=hier:t > Il fait aussi froid qu'hier.
+e: 0 > Max > Nora et Max sont au même niveau. > Donc as devant et as derrière : as tall as.
+q: 2/2=the other one ; 1=before ; 3=your father ; 4/2=it looks ; 7=you can ; 10/2=he thinks ; 5=rooms ; 6=earn ; 9/2=I expected
+
+@ad5
+n: Bon ou bien : good, well
+d: max.gloves bag > « C'est un bon boxeur. » « Il boxe bien. » Bon décrit la personne. Bien décrit l'action. L'anglais fait la même différence.
+m: nora car > She=elle:q ; drives=conduit:v ; slowly=lentement:c > Elle conduit lentement.
+c: good + chose ; action + well ; slow : lent ; slowly : lentement
+p: Fast et hard ne changent pas.
+i: Que décrit le mot ? Une personne ou une chose : good, careful. Une action : well, carefully.
+x: He sings good. > He sings well. > Il chante bien. > Chanter est une action : well.
+a: sam.run > Le -ly anglais est notre « -ment ». Lent, lentement : slow, slowly. Il colle au verbe, pas à la personne. > It=ça:q ; smells=sent:v ; good=bon:c > Ça sent bon.
+e: 0 > boxes > Boxes, c'est une action. > Donc well : il boxe bien.
+q: 3=fighter ; 4=Read ; 5=stopped ; 1=speaks ; 10=decision ; 2=drive ; 6=trains ; 7=sounds
+
+@ad6
+n: Trop, assez : too, enough
+d: sam house- > « C'est trop petit. » « C'est assez grand. » « J'ai assez d'argent. » Deux mots simples, mais leur place change.
+m: kid bike > He's=il est:q ; tall=grand:c ; enough=assez, derrière:v > Il est assez grand.
+c: too + mot qui décrit ; mot qui décrit + enough ; enough + chose
+p: Trop de : too many (ça se compte), too much (ça ne se compte pas).
+i: « Trop » + petit, tard : too, devant. « Assez » + grand, fort : enough, derrière. « Assez de » : enough, devant.
+x: It's enough big. > It's big enough. > C'est assez grand. > Enough passe après big.
+a: sam.sad money > Too court devant : too small. Enough traîne derrière : big enough. Mais devant une chose, enough repasse en tête. > We have=nous avons:q ; enough=assez de:v ; time=temps:c > Nous avons assez de temps.
+e: 1 > isn't > « Pas assez fort » : fort décrit la personne. > Donc enough passe derrière : strong enough.
+q: 0=This flat ; 3=The garage ; 2=haven't got ; 6=to call ; 10=She's ; 5=rules ; 7=train ; 8=Do you have ; 9=The rent
+
+@ad7
+n: J'aime beaucoup ce quartier
+d: sam city > « J'aime beaucoup ce quartier. » Le français glisse « beaucoup » au milieu. L'anglais garde l'action et la chose collées.
+m: nora.cup coffee > I=qui:q ; like coffee=aime le café, collés:v ; very much=beaucoup:c > J'aime beaucoup le café.
+c: qui + action + chose + comment + où, quand
+i: Trouve l'action et la chose qui suit : elles restent ensemble. Very much, well, yesterday vont derrière.
+x: I like very much tea. > I like tea very much. > J'aime beaucoup le thé. > Rien entre like et tea.
+a: train > L'action et la chose sont deux wagons accrochés. On n'en met pas un troisième entre les deux. > He=il:q ; speaks English=parle anglais:v ; badly=mal:c > Il parle mal anglais.
+e: 0 > like > Aimer quoi ? Ce quartier. Les deux restent collés. > Donc very much passe à la fin.
+q: 1=She ; 3=We ; 9=I ; 7=She ; 4=Read ; 8=He ; 2=He ; 6=They ; 10=He
+
+@ad8
+n: Ennuyé ou ennuyeux : bored, boring
+d: sam.sleep tv > « Je m'ennuie. » « Ce film est ennuyeux. » D'un côté, ce que tu ressens. De l'autre, ce qui le provoque.
+m: nora.sad tv > The film=le film:q ; is=est:v ; boring=ennuyeux:c > Le film est ennuyeux.
+c: -ed : ce que je ressens ; -ing : ce qui le provoque
+p: Tired : fatigué. Tiring : fatigant.
+i: Demande-toi : est-ce ce que la personne ressent ? -ed. Est-ce la cause ? -ing.
+x: I am boring. > I am bored. > Je m'ennuie. > I am boring veut dire « je suis ennuyeux » !
+a: sam.wow cake > Le -ing envoie. Le -ed reçoit. Un match surprising envoie la surprise. Toi, tu la reçois : surprised. > We=nous:q ; were=étions:v ; surprised=surpris:c > Nous étions surpris.
+e: 0 > there's nothing to do > « Il n'y a rien à faire » : tu ressens l'ennui. > Donc -ed : bored.
+q: 3=film ; 2=after training ; 1=The news ; 8=He ; 9=match ; 6=Are you ; 5=Training twice a day ; 4=We ; 7=The instructions

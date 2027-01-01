@@ -1,0 +1,166 @@
+@pp1
+n: Raconter ce qui est fini
+d: nora.sign paper cal(HIER) > « J'ai signé hier. » « Elle a vécu à Londres en 2019. » Le moment est passé, et tu le donnes. L'anglais ne met pas have.
+m: sam.box house > We=nous:q ; moved=avons déménagé:v ; in May=en mai:t > Nous avons déménagé en mai.
+c: 2e forme + moment fini
+p: Non : didn't + forme de base. Question : did + forme de base. Beaucoup de verbes prennent -ed.
+i: Cherche un moment fini : yesterday, last night, in 2019, an hour ago (il y a une heure).
+x: I have called him yesterday. > I called him yesterday. > Je l'ai appelé hier. > Hier est fini : pas de have.
+a: nora cal(2019) > Tu peux répondre à « quand ? » par une date passée ? Prends la 2e forme. C'est la forme des histoires. > They=ils:q ; arrived=sont arrivés:v ; on Friday=vendredi:t > Ils sont arrivés vendredi.
+e: 0 > yesterday > Yesterday, c'est hier. Le moment est fini. > Donc signed, sans have.
+q: 1=in 2019 ; 8=an hour ago ; 2=two months ago ; 6=in 2015 ; 7/2=last night ; 10/2=on Monday ; 9=last summer ; 3=When ; 4=at the last meeting ; 5=when we were thirty
+
+@pp2
+n: Faire le point : have + 3e forme
+d: sam.worry door > Tu es devant ta porte : « J'ai perdu mes clés. » L'heure importe peu. Ce qui compte, c'est maintenant : tu es coincé.
+m: nora.grin house > We=nous:q ; have sold=avons vendu:v ; the house=la maison:c > Nous avons vendu la maison.
+c: have ou has + 3e forme
+p: Le résultat compte aujourd'hui. On ne donne pas de date passée.
+i: Cherche un lien avec maintenant : so far (jusqu'ici), this week (cette semaine), ou une suite visible aujourd'hui.
+x: I have saw him. > I have seen him. > Je l'ai vu. > Après have, la 3e forme, pas la 2e.
+a: nora.paper desk > C'est un bilan : voilà où on en est. Trois visites faites, un dossier trouvé. On compte ce qui est acquis aujourd'hui. > She=elle:q ; has found=a trouvé:v ; a job=un travail:c > Elle a trouvé un travail.
+e: 7 > I can't get in > « Je ne peux pas entrer » : c'est le résultat, maintenant. > Donc have + 3e forme : have lost.
+q: 0=so far ; 8=this week ; 9=so far ; 6=can't fight ; 10=so we must start again ; 3=You can stop looking ; 2=The price is lower ; 5=best ; 1=the first time
+
+@pp3
+n: Venir de, déjà, pas encore
+d: sam.run train > Le train « vient de partir ». Tu as « déjà » payé. Elle n'a « pas encore » signé. Ce sont des petits mots, avec have.
+m: nora.grin phone > She=elle:q ; has just called=vient d'appeler:v ; me=m':c > Elle vient de m'appeler.
+c: have + just, already, never + 3e forme ; yet à la fin
+p: Just : venir de. Already : déjà. Never : jamais. Ever : déjà, en question.
+i: Repère just, already, never, ever ou yet. Ils vont avec have + 3e forme. « Pas encore » : yet.
+x: I come to arrive. > I have just arrived. > Je viens d'arriver. > « Venir de » ne se traduit pas mot à mot.
+a: sam clock(11:00) > Just, c'est tout frais. Already, c'est plus tôt que prévu. Yet, on attend encore. Never, c'est zéro fois. > They=ils:q ; haven't paid=n'ont pas payé:v ; yet=encore:t > Ils n'ont pas encore payé.
+e: 10 > haven't > Haven't contient not : « ne… pas ». > Donc « encore » se dit yet, à la fin.
+q: 6/2=You're too late ; 1/2=yet ; 4/2=so we can go ahead ; 8/2=check your inbox ; 3/2=a case like this ; 5=Has ; 9/2=Max
+
+@pp4
+n: Était, étaient : was, were
+d: nora.sad chair cal(HIER) > « J'étais fatigué. » « Ils étaient là. » Pour dire comment c'était, ou où on était, être passe au passé. Deux mots : was et were.
+m: shop shop cal(HIER) > The shops=les boutiques:q ; were=étaient:v ; closed=fermées:c ; yesterday=hier:t > Les boutiques étaient fermées hier.
+c: I, he, she, it : was ; you, we, they : were
+p: Il y avait : there was, there were.
+i: Regarde de qui on parle. Un seul : was. Plusieurs, ou you : were. Jamais de did avec eux.
+x: Did you were there? > Were you there? > Tu étais là ? > Was et were font la question tout seuls.
+a: sam cal(HIER) > Tu connais is et are. Recule d'un jour : is devient was, are devient were. C'est tout. > It=il:q ; was=était:v ; late=tard:c > Il était tard.
+e: 0 > The tenants > The tenants : les locataires. Ils sont plusieurs. > Donc were.
+q: 1=I ; 6=My parents ; 7=She ; 5=two shops ; 4=The meeting ; 8=We ; 2=a cinema ; 10=lifts ; 9/2=Where
+
+@pp5
+n: Les verbes qui n'ajoutent pas -ed
+d: ravi.hammer box > Work donne worked. Mais buy donne bought, et send donne sent. Beaucoup de verbes courants changent à leur façon. Ils vont souvent par familles.
+m: nora letter cal(HIER) > She=elle:q ; sent=a envoyé:v ; it=l':c ; yesterday=hier:t > Elle l'a envoyé hier.
+c: send, sent, sent ; buy, bought, bought ; sing, sang, sung ; cut, cut, cut
+p: La 2e forme va seule. La 3e suit have.
+i: Un verbe courant ? Méfie-toi de -ed. Have ou has devant : 3e forme. Un moment passé, sans have : 2e forme.
+x: I buyed it. > I bought it. > Je l'ai acheté. > Buy n'accepte pas -ed.
+a: sam.grin music > Ces verbes sont très anciens, et ils ont gardé leur forme à eux. Apprends-les comme une chanson : sing, sang, sung. > We=nous:q ; spent=avons dépensé:v ; it all=tout:c > Nous avons tout dépensé.
+e: 2 > yesterday > Yesterday : c'est fini. Et send ne prend pas -ed. > Donc sent, pas sended.
+q: 1=in March ; 5/2=last night ; 4=last year ; 0=at nine ; 3/2=has ; 9/2=has ; 6=for ten rounds ; 8=She
+
+@pp6
+n: J'étais en train de… quand
+d: max.gloves bag > « Je m'entraînais quand tu as appelé. » L'entraînement était en cours. L'appel arrive d'un coup. Deux actions, deux formes.
+m: ravi.cup sam.wave > He=il:q ; was cooking=cuisinait:v ; when I arrived=quand je suis arrivé:t > Il cuisinait quand je suis arrivé.
+c: en cours : was, were + -ing ; d'un coup : 2e forme
+p: « Je cuisinais » donne souvent was + -ing.
+i: While (pendant que) annonce l'action en cours. When annonce souvent celle qui arrive d'un coup.
+x: I ate when he called. > I was eating when he called. > Je mangeais quand il a appelé. > C'était en cours : was + -ing.
+a: tv sam.sleep > Une longue ligne, et un point dessus. La ligne, c'est was + -ing. Le point, c'est la 2e forme. > They=ils:q ; were sleeping=dormaient:v ; when it started=quand ça a commencé:t > Ils dormaient quand ça a commencé.
+e: 0/2 > when you called > L'appel arrive d'un coup. L'entraînement était déjà en cours. > Donc was + -ing : was training.
+q: 7/2=While ; 6/2=when they saw ; 8/2=while ; 1=It was raining ; 2=She was writing ; 10=We were having lunch ; 5/2=when I came in ; 4=while he was boxing
+
+@pp7
+n: Il y a deux ans : two years ago
+d: sam.box house > « Il y a une maison. » « Il y a deux ans. » Le français ne change pas. L'anglais, si : une chose existe, ou on compte le temps.
+m: nora.phone clock(11:00) > She=elle:q ; called=a appelé:v ; two hours ago=il y a deux heures:t > Elle a appelé il y a deux heures.
+c: 2e forme + durée + ago
+p: Pour une chose : there is, there are.
+i: « Il y a » + une durée : la durée, puis ago. « Il y a » + une chose : there is.
+x: I started ago two years. > I started two years ago. > J'ai commencé il y a deux ans. > Ago vient après la durée.
+a: sam.walk cal(HIER) > Ago, c'est marcher en arrière depuis maintenant. Tu dis combien, puis ago. > We=nous:q ; finished=avons fini:v ; a month ago=il y a un mois:t > Nous avons fini il y a un mois.
+e: 3 > ten minutes ago > Ten minutes ago : il y a dix minutes. Le moment est fini. > Donc la 2e forme, sans have : left.
+q: 1=an hour ago ; 0=moved ; 7=five minutes ago ; 4=sent ; 9/2=a school ; 2=won ; 10=five years ago ; 8/2=met
+
+@fs1
+n: Depuis : for ou since
+d: sam.worry clock(11:00) > Tu attends depuis deux heures. Tu attends depuis lundi. Le français dit « depuis » deux fois. L'anglais a deux mots.
+m: nora.worry clock(11:00) > I=je:q ; have waited=attends:v ; for two days=depuis deux jours:t > J'attends depuis deux jours.
+c: for + combien de temps ; since + à partir de quand
+p: For va aussi avec une durée finie : for ten years, pendant dix ans.
+i: Regarde ce qui suit. Ça se compte (deux heures, six mois) ? For. C'est un point de départ ? Since.
+x: since ten minutes > for ten minutes > depuis dix minutes > Dix minutes, ça se compte : for.
+a: nora cal(MAI) > For tient un chronomètre : il mesure. Since tient un calendrier : il montre le premier jour. > She=elle:q ; has worked=travaille:v ; since May=depuis mai:t > Elle travaille depuis mai.
+e: 1 > six months > Six months : six mois. C'est une durée, on la compte. > Donc for.
+q: 0=nine o'clock ; 6=five years ; 9=2018 ; 8=an hour ; 7=Monday ; 5=a long time ; 3=Christmas ; 2=ten years ; 4=we moved here
+
+@pn1
+n: J'ai froid, j'ai trente ans
+d: sam.worry snow > « J'ai froid. » « J'ai faim. » « J'ai trente ans. » Le français dit avoir. L'anglais dit être : je suis froid, je suis trente.
+m: max.sad^pizza > I=je:q ; am=suis:v ; hungry=affamé:c > J'ai faim.
+c: am, is, are + cold, hungry, ou un âge
+p: Cold : froid. Hungry : faim. Thirsty : soif. Right : raison. Afraid : peur.
+i: Froid, faim, soif, peur, raison, sommeil, âge : pense am, is ou are, pas have.
+x: I have thirty years. > I am thirty. > J'ai trente ans. > L'âge se dit avec be.
+a: webb cake(70) > L'anglais décrit la personne : elle est gelée, elle est affamée. C'est un état, pas un objet qu'on possède. > He=il:q ; is=est:v ; twenty=âgé de vingt ans:c > Il a vingt ans.
+e: 1 > seventy years old > Seventy years old : soixante-dix ans. C'est un âge. > Donc is, du verbe être. Pas has.
+q: 0=cold ; 7=a hundred years old ; 10=sixty ; 4=How old ; 6=You ; 8=I ; 5=He ; 3=of the dark
+
+@pn2
+n: He works : le -s à ne pas oublier
+d: ravi.hammer > Tu parles de quelqu'un d'autre : « Il travaille. » « Elle habite ici. » Avec il, elle ou une chose, le verbe anglais prend un -s.
+m: nora desk > She=elle:q ; works=travaille, avec -s:v ; here=ici:c > Elle travaille ici.
+c: he, she, it + verbe en -s ; I, you, we, they : rien
+p: Go, goes. Have, has. Try, tries. Can ne prend rien.
+i: Peux-tu dire he, she ou it à la place ? Une seule personne ou chose : -s. Plusieurs : rien.
+x: She live here. > She lives here. > Elle habite ici. > She demande un -s, et il s'entend.
+a: ravi nora > Le -s est une ceinture. He, she et it la bouclent. I, you, we et they n'en ont pas besoin. > It=ça:q ; works=marche:v ; well=bien:c > Ça marche bien.
+e: 0 > Ravi > Ravi, c'est un seul homme. On peut dire he. > Donc un -s : works.
+q: 1=She ; 2=They ; 6=This key ; 3=The boiler ; 9=My tenants ; 11=The gym ; 5=My brother ; 8=Max ; 7=The judge
+
+@pn3
+n: Question et négation : do, does
+d: sam.think^q nora > « Tu travailles ici ? » « Ça ne marche pas. » Pour poser une question ou dire non, le verbe anglais se fait aider : do ou does.
+m: ravi.point max.gloves > Do=question:v ; you=tu:q ; train=t'entraînes:c ; here?=ici:c > Tu t'entraînes ici ?
+c: do, does + qui + verbe ; qui + don't, doesn't + verbe
+p: Does et doesn't avec he, she, it.
+i: Pas de am, is ou are ? Il faut do ou don't. Avec he, she, it : does, doesn't. Le verbe ne bouge pas.
+x: Does she works? > Does she work? > Elle travaille ? > Does a déjà pris le -s.
+a: nora.point ravi > Do est un assistant. Il pose la question, ou dit non, à la place du verbe. Le verbe, lui, ne bouge plus. > He=il:q ; doesn't=ne… pas:v ; smoke=fume:c > Il ne fume pas.
+e: 7 > your sister > Your sister : ta sœur. Une seule personne, on peut dire she. > Donc Does. Do irait avec you, we ou they.
+q: 4/2=It ; 8=She ; 2/2=They ; 10/2=We ; 5/2=I ; 3/2=What time ; 9/2=How much ; 6=Where
+
+@pn4
+n: En général, ou en ce moment
+d: nora desk > « Je travaille le lundi. » « Chut, je travaille ! » En français, même verbe. En anglais, l'habitude et le moment présent se disent autrement.
+m: nora.phone desk clock(NOW) > She=elle:q ; is working=travaille, là:v ; now=maintenant:t > Elle travaille en ce moment.
+c: habitude : work, works ; en ce moment : am, is, are + -ing
+i: Every day, usually (d'habitude), on Fridays : l'habitude. Now, look, listen : en ce moment.
+x: Look, it snows. > Look, it is snowing. > Regarde, il neige. > Ça se passe sous tes yeux : be + -ing.
+a: tv sam > L'habitude est une photo de ta semaine. Le -ing est une caméra allumée : ça tourne en ce moment. > I=je:q ; train=m'entraîne:v ; every day=tous les jours:t > Je m'entraîne tous les jours.
+e: 1 > on Fridays > On Fridays : le vendredi, chaque semaine. C'est une habitude. > Donc work, tout simplement.
+q: 4=right now ; 6=every Sunday ; 2=Look ; 9=every morning ; 8=Listen ; 5=usually ; 0=Don't disturb her ; 7=Shh ; 10=I can't talk
+
+@pn5
+n: Il y a : there is, there are
+d: sam table chair chair > Tu décris une pièce : « Il y a une table. Il y a trois chaises. » L'anglais compte d'abord : une chose, ou plusieurs ?
+m: nora.point key > There is=il y a:v ; a key=une seule clé:c ; here=ici:c > Il y a une clé ici.
+c: there is + une chose ; there are + plusieurs
+p: Question : is there, are there. Non : there isn't, there aren't.
+i: Regarde ce qui vient après. Une seule chose : is. Plusieurs : are.
+x: It has a letter for you. > There is a letter for you. > Il y a une lettre pour toi. > Pas de it, ni de have.
+a: sam.point door door > There is, c'est montrer du doigt ce qui se trouve là. Une chose : is. Des choses : are. > There are=il y a:v ; two doors=deux portes:c > Il y a deux portes.
+e: 0 > six chairs > Six chairs : six chaises. Il y en a plusieurs. > Donc There are.
+q: 1=a lamp ; 8=two cars ; 5=shops ; 4/2=someone ; 3=tenants ; 7=milk ; 9=people ; 10/2=a problem ; 2=lift
+
+@pn6
+n: Avoir : have, have got
+d: sam.key car > « J'ai une voiture. » « Tu as un stylo ? » Pour dire ce qu'on possède, l'anglais dit have. À l'oral, on entend aussi have got.
+m: sam.sad bike > I=je:q ; don't have=n'ai pas:v ; a bike=de vélo:c > Je n'ai pas de vélo.
+c: don't have, do you have ; ou haven't got, have you got
+p: Avec he, she, it : has. Après does, on garde have.
+i: Do, don't ou does est là ? Alors have, sans got. Have got se passe de do.
+x: I don't got time. > I don't have time. > Je n'ai pas le temps. > Don't et got ne vont pas ensemble.
+a: key key > Deux modèles du même outil. Have se fait aider par do. Have got se débrouille seul. Choisis l'un ou l'autre. > She=elle:q ; has got=a:v ; a car=une voiture:c > Elle a une voiture.
+e: 0/2 > I > Je n'ai pas : il y a don't dans les deux réponses. > Avec don't, c'est have : don't have.
+q: 2=She ; 7/2=The flat ; 5=Mrs Webb ; 10/2=They ; 3=He ; 6=We ; 9=I

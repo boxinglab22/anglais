@@ -1,0 +1,94 @@
+@no1
+n: Les gens, les enfants : people, children
+d: sam nora webb > « Les gens attendent. » « Elle a trois enfants. » La plupart des mots prennent un -s au pluriel. Quelques mots très courants changent autrement.
+m: kid kid > The children=les enfants:q ; are=sont:v ; tired=fatigués:c > Les enfants sont fatigués.
+c: child, children ; man, men ; woman, women ; foot, feet ; tooth, teeth
+p: People, les gens : toujours avec are.
+i: Un nombre ou « plusieurs » avant ? Mets le pluriel spécial, sans -s. One ou every ? Le singulier.
+x: People is nice. > People are nice. > Les gens sont gentils. > En anglais, people est un pluriel.
+a: max.sad > Ces mots changent de l'intérieur : foot devient feet. Comme « œil » devient « yeux » en français, ça s'apprend. > Two=deux:t ; men=hommes:q ; are here=sont ici:v > Deux hommes sont ici.
+e: 1 > three > Three : trois. Il y en a plusieurs. > Donc le pluriel de child : children, sans -s.
+q: 3=Two ; 0=People ; 4=Every ; 6=Several ; 5=two ; 2=My ; 8=six ; 9=Some people
+
+@no2
+n: La voiture de Nora : Nora's car
+d: car nora > « La voiture de Nora. » Le français commence par la chose. L'anglais commence par la personne, et colle 's derrière.
+m: sam phone > Sam's=de Sam:q ; phone=le téléphone:c ; is new=est neuf:v > Le téléphone de Sam est neuf.
+c: la personne + 's + la chose
+p: Pluriel en -s : l'apostrophe seule. My parents' car. Sinon 's : the men's room.
+i: Cherche à qui est la chose. Cette personne passe devant, avec 's. Et pas de the devant un prénom.
+x: the dog of Max > Max's dog > le chien de Max > La personne d'abord, puis 's.
+a: nora dog > Lis à l'envers. « Le chien de ma sœur » : ma sœur, 's, chien. Le « de » disparaît. > My sister's=de ma sœur:q ; dog=le chien:c ; is old=est vieux:v > Le chien de ma sœur est vieux.
+e: 7 > My > L'appartement de ma sœur : à qui est-il ? À ma sœur. > Donc elle passe devant, avec 's : sister's flat.
+q: 9=borrowed ; 8/2=cat ; 3/2=office ; 5=your ; 1/2=house ; 10=names ; 0/2=This is
+
+@no3
+n: Ce, cette, ces : this, that
+d: sam.key tree house- > « Cette clé », dans ta main. « Cette maison », là-bas. Le français dit pareil. L'anglais regarde si c'est près ou loin.
+m: nora.key > This=cette, tout près:t ; key=clé:q ; is=est:v ; mine=à moi:c > Cette clé est à moi.
+c: près : this, these ; loin : that, those
+p: This et that : un seul. These et those : plusieurs.
+i: Deux questions. Un ou plusieurs ? Près (here, in my hand) ou loin (over there, là-bas) ?
+x: This shoes are new. > These shoes are new. > Ces chaussures sont neuves. > Shoes est un pluriel : these.
+a: sam.point house- > Tends le bras. Tu touches ? This, these. Tu montres du doigt ? That, those. > Those=ces, là-bas:t ; dogs=chiens:q ; are=sont:v ; big=gros:c > Ces chiens là-bas sont gros.
+e: 1 > over there > Over there : là-bas. C'est loin. Et house, c'est une seule maison. > Donc that.
+q: 0=keys ; 2=gloves ; 7/2=over there ; 10=buildings ; 6=marks ; 3=here ; 9=here ; 8=days
+
+@no4
+n: Son, sa, ses : his ou her
+d: max.phone nora.phone > « Il appelle sa mère. » « Elle appelle sa mère. » En français, « sa » ne change pas. En anglais, il change avec la personne.
+m: max.phone > He=il:q ; called=a appelé:v ; his=sa, à lui:t ; sister=sœur:c > Il a appelé sa sœur.
+c: à un homme : his ; à une femme : her ; à une chose : its ; à plusieurs : their
+i: Remonte dans la phrase : à qui est-ce ? Ce qui suit ne compte pas. Même règle pour le corps.
+x: She broke the leg. > She broke her leg. > Elle s'est cassé la jambe. > À qui est la jambe ? À elle : her.
+a: car q > Tire un fil de la chose vers son propriétaire. Un homme au bout du fil : his. Une femme : her. > Nora=Nora:q ; lost=a perdu:v ; her=son, à elle:t ; bag=sac:c > Nora a perdu son sac.
+e: 0 > Nora > À qui est ce frère ? À Nora, une femme. > Donc her, même si « frère » est masculin.
+q: 1=Max ; 4=Sam ; 6=My aunt ; 2=They ; 3=she ; 7=He ; 9=She ; 5/2=The dog ; 8/2=The company
+
+@no5
+n: Le mien, le tien : mine, yours
+d: sam car > « C'est ma voiture. » « C'est la mienne. » Dans la deuxième phrase, tu ne répètes pas « voiture ». L'anglais change de mot aussi.
+m: nora bag > This bag=ce sac:q ; is=est:v ; mine=le mien:c > Ce sac est le mien.
+c: my, your, her + chose ; mine, yours, hers : tout seul
+p: His ne change pas. Our donne ours. Their donne theirs.
+i: Regarde après le trou. Une chose suit : my, your. Rien ne suit : mine, yours.
+x: It's the mine. > It's mine. > C'est le mien. > Mine suffit, sans the.
+a: key key > Mine contient déjà la chose : « ma clé » en un seul mot. Inutile d'ajouter the, ou de répéter clé. > The house=la maison:q ; is=est:v ; theirs=la leur:c > La maison est la leur.
+e: 0 > That car > La voiture est déjà nommée. Rien ne suit le trou. > Donc le mot qui va seul : mine.
+q: 4=house ; 2=gloves ; 1=Their flat ; 8=fight ; 3=umbrella ; 10=garden ; 5=Your coach ; 9=My phone ; 7=The decision
+
+@no6
+n: Le, la, lui : me, him, them
+d: nora.point max > « Je le vois. » « Elle m'appelle. » En français, le petit mot passe avant le verbe. En anglais, il passe après.
+m: nora sam > Nora=qui:q ; helps=aide:v ; him=le:c > Nora l'aide.
+c: I, me ; he, him ; she, her ; we, us ; they, them
+p: You et it ne changent pas.
+i: Après le verbe, ou après with, for, at : me, him, her, us, them. Devant le verbe : I, he, she, we, they.
+x: I them see. > I see them. > Je les vois. > Them passe après le verbe.
+a: max.gloves bag > Celui qui agit est à gauche : he. Celui qui reçoit est à droite : him. Le verbe est entre les deux. > They=ils:q ; invited=ont invité:v ; us=nous:c > Ils nous ont invités.
+e: 1 > She > Elle agit : she est à gauche. > Donc called, puis moi à droite : called me.
+q: 9=Max ; 0=I ; 2=see ; 3=with ; 8=at ; 10=Tell ; 6=between ; 4=work together ; 7=I'll
+
+@no7
+n: Du, de, pas de : some, any, no
+d: sam milk > « Il y a du lait. » « Il n'y a pas de lait. » Tu parles d'une quantité, sans la compter. L'anglais choisit entre trois petits mots.
+m: nora bag > I=qui:q ; don't have=n'ai pas:v ; any=de:t ; money=argent:c > Je n'ai pas d'argent.
+c: il y en a : some ; not + any ; no, sans not
+p: Dans une question : souvent any.
+i: Cherche une négation : not, n't, never, without (sans). Si elle est là, any. Sinon : some, ou no pour zéro.
+x: I don't have no time. > I don't have any time. > Je n'ai pas le temps. > Une seule négation suffit.
+a: milk ~milk > Some : il y en a dans le frigo. No : le frigo est vide. Any attend not, ou une question. > We=nous:q ; have=avons:v ; no=pas de, zéro:t ; bread=pain:c > Nous n'avons pas de pain.
+e: 0 > haven't > Haven't contient déjà not. > Donc any. No ferait deux négations.
+q: 3=bought ; 4=aren't ; 1=need ; 7=never ; 8=good news ; 9=without ; 11=don't ; 5=Did
+
+@no8
+n: Personne, rien, quelqu'un
+d: ~sam chair > « Je ne vois personne. » « Personne ne parle. » « Il n'y a rien. » Le français met « ne » partout. L'anglais ne dit non qu'une fois.
+m: max.flat ~box > I=qui:q ; didn't see=n'ai pas vu:v ; anybody=personne, quelqu'un:c > Je n'ai vu personne.
+c: verbe avec not + anybody, anything ; nobody, nothing + verbe sans not
+p: Somebody : quelqu'un. Everybody is : tout le monde est.
+i: Le verbe dit déjà non (don't, can't) ? Anybody, anything. Sinon : nobody, nothing.
+x: Nobody didn't come. > Nobody came. > Personne n'est venu. > Nobody dit déjà non.
+a: ~box box > Tu as un seul « non » à placer. Soit sur le verbe, soit dans le mot. Pas sur les deux. > Nothing=rien:q ; works=ne marche:v ; here=ici:c > Rien ne marche ici.
+e: 0 > didn't > Didn't dit déjà non. > Donc anything. Nothing ferait deux « non ».
+q: 1=works ; 5=can't ; 10=don't ; 2=There's ; 7=Nobody ; 9=Nothing ; 4=Everybody ; 3=nobody

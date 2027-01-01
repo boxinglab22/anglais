@@ -1,0 +1,93 @@
+@ba2
+n: Je, tu, il, elle : I, you, he, she
+d: nora key car > Tu as déjà nommé Nora, ou la clé. Tu ne veux pas répéter : tu dis « elle ». En anglais, le mot change si c'est une personne ou une chose.
+m: nora.grin key > She=elle, une femme:q ; has=a:v ; it=la clé, une chose:c > Elle l'a.
+c: he : un homme ; she : une femme ; it : une chose ; they : plusieurs
+p: I : je. We : nous. You : tu ou vous.
+i: De qui, ou de quoi, parle-t-on ? Un homme, une femme, une chose, ou plusieurs ?
+x: The key? She is here. > The key? It is here. > La clé ? Elle est ici. > Une chose n'est ni he ni she.
+a: table chair > Pour un Anglais, une table n'est pas « elle ». Les objets sont tous it. Garde he et she pour les gens. > We=nous:q ; love=aimons:v ; it=la maison, le film:c > Nous l'aimons.
+e: 0 > my key > « My key », c'est ma clé : une chose. > Donc It, même si le français dit « elle ».
+q: 1=Nora ; 6=The keys ; 7=Sam ; 3=this house ; 9=My parents ; 2=Ravi and Kid ; 8=The door ; 10=film ; 4=Sam
+
+@ba6
+n: Dire ce qu'on fait : I work
+d: sam.walk desk > Tu parles de ta vie : « Je travaille ici. Nous habitons tout près. » Pour dire ce que tu fais d'habitude, l'anglais prend le verbe tel quel.
+m: sam desk > I=qui:q ; work=l'action, telle quelle:v ; here=où:c > Je travaille ici.
+c: qui + action + le reste
+p: Pour le temps qu'il fait, « qui » se dit it : it rains, il pleut.
+i: Regarde si « qui » est bien là, juste avant l'action. Avec I, you, we, they, l'action ne change pas.
+x: I am live here. > I live here. > J'habite ici. > Pas de am devant une action simple.
+a: sam nora rain > En français, on entend « pleut beaucoup ». L'anglais veut un mot devant l'action : I, we, ou it pour la pluie. Ensuite, rien à ajouter. > We=nous:q ; train=nous entraînons:v ; together=ensemble:c > Nous nous entraînons ensemble.
+e: 2 > We > We veut dire « nous ». « Qui » est déjà là. > Donc juste l'action : train. Pas de are devant.
+q: 6=They ; 10=I ; 4=You ; 8/2=My parents ; 7=this job ; 3=late ; 0=a lot
+
+@ba7
+n: Dire non : not, don't
+d: max.stop tea > « Je n'aime pas le thé. » « Je ne suis pas fatigué. » L'anglais a deux façons de dire non : une avec être, une avec les autres verbes.
+m: sam.stop coffee > I=qui:q ; don't=ne… pas:v ; like coffee=aime le café:c > Je n'aime pas le café.
+c: I, you, we, they : don't ; he, she, it : doesn't ; am, is, are : + not
+i: Am, is ou are ? Ajoute not. Sinon, regarde qui : he, she, it, doesn't. Les autres : don't.
+x: She not works here. > She doesn't work here. > Elle ne travaille pas ici. > Doesn't prend le -s, work le perd.
+a: nora.stop car > Don't est une barrière : elle se pose devant l'action. Avec he ou she, elle devient doesn't. Être n'en a pas besoin : not suffit. > We=nous:q ; don't=ne… pas:v ; smoke=fumons:c > Nous ne fumons pas.
+e: 1 > I > I, c'est « je ». Aimer est une action, pas am, is ou are. > Donc don't devant l'action : don't like.
+q: 2=She ; 4=We ; 8/2=Nora ; 10=My parents ; 5=It ; 7/2=You ; 9=expensive ; 6=ready ; 0=I'm
+
+@ba8
+n: Poser une question avec be
+d: ravi.point door > « C'est ouvert ? Tu es prêt ? Où est Nora ? » Avec être (be), l'anglais pose la question en changeant l'ordre des mots.
+m: sam.think^q nora > Is=est:v ; she=elle:q ; here?=ici:c > Est-elle ici ?
+c: am, is, are + qui + le reste
+p: Where (où), who (qui), what (quoi) passent tout devant : Where is Max?
+i: Un point d'interrogation à la fin : am, is ou are passe devant la personne.
+x: She is at home? > Is she at home? > Elle est chez elle ? > À l'oral, le français garde l'ordre. L'anglais le retourne.
+a: nora sam > Prends « You are late ». Échange les deux premiers mots. Tu as ta question. Rien d'autre à ajouter. > Are=es:v ; you=tu:q ; late?=en retard:c > Es-tu en retard ?
+e: 1 > Where > Where veut dire « où ». C'est une question. > Donc is passe devant la personne : is she.
+q: 7=What ; 4=Who ; 8=How ; 0=ready ; 5=expensive ; 2=open ; 3=in the gym ; 6=late
+
+@ba4
+n: Un, une, le, la : a, an, the
+d: dog door > Un chien attend dehors. Tu ne le connais pas : « un chien ». C'est le tien ? « Le chien ». L'anglais fait la même différence.
+m: max dog > I=qui:q ; have=ai:v ; a=un:t ; dog=chien:c > J'ai un chien.
+c: a : un, une ; an : devant une voyelle ; the : le, la, les
+p: Compte ce que tu entends : an apple, mais aussi an hour, car le h est muet.
+i: Écoute le début du mot qui suit. Voyelle : an. Sinon : a. Si on sait de quoi on parle : the.
+x: I have a apple. > I have an apple. > J'ai une pomme. > Apple commence par une voyelle : an.
+a: key key > A, c'est « un, n'importe lequel ». The, c'est « celui qu'on connaît tous les deux ». An aide juste à prononcer. > The=la:t ; shop=boutique:c ; is=est:v ; open=ouverte:c > La boutique est ouverte.
+e: 3 > a dog > On a déjà parlé du chien : a dog. > Donc on sait lequel : The.
+q: 0=dog ; 7=old ; 2=umbrella ; 9=new ; 6=door ; 5=umbrella ; 10=meeting ; 8=sun
+
+@ba5
+n: Le pluriel : two keys
+d: key key > « Une clé, deux clés. » Dès qu'il y en a plusieurs, l'anglais ajoute un -s, comme le français. Mais en anglais, on l'entend.
+m: nora bag bag bag > I=qui:q ; have=ai:v ; three=trois:t ; bags=sacs, avec -s:c > J'ai trois sacs.
+c: plusieurs + mot en -s
+p: Box, boxes : -es après s, x, ch, sh. City, cities : y devient ies.
+i: Cherche un nombre ou « tous » : two, four, all. Avec one (un) ou every (chaque), pas de -s.
+x: two bigs bags > two big bags > deux grands sacs > Seul le nom prend un -s, pas le mot qui décrit.
+a: dog dog > Compte. Un seul : rien. Deux ou plus : un -s à la fin. The, lui, ne change pas : the dog, the dogs. > The=les:t ; shops=boutiques:c ; are=sont:v ; closed=fermées:c > Les boutiques sont fermées.
+e: 0 > two > Two, c'est deux. Il y en a plusieurs. > Donc un -s à la fin : keys.
+q: 1=three ; 4=one ; 2/2=four ; 9=Every ; 6=are ; 10=All ; 8/2=hundred ; 5=bags
+
+@ba9
+n: Mon, ton, son : my, your, his
+d: max car > « Sa voiture » : à lui, ou à elle ? Le français ne le dit pas. L'anglais, si. Il regarde à qui est la chose.
+m: max bag > He=il:q ; has=a:v ; his=son, à lui:t ; bag=sac:c > Il a son sac.
+c: my : mon ; your : ton, votre ; his : à lui ; her : à elle ; our : notre ; their : leur
+i: Cherche à qui est la chose. Un homme : his. Une femme : her. Plusieurs : their. Nous : our.
+x: Max and her car. > Max and his car. > Max et sa voiture. > « Voiture » est féminin, mais Max est un homme : his.
+a: nora dog > En français, « son » ou « sa » dépend de l'objet. En anglais, oublie l'objet. Pense au propriétaire. > She=elle:q ; loves=aime:v ; her=son, à elle:t ; dog=chien:c > Elle aime son chien.
+e: 1 > Nora > À qui est le chien ? À Nora, une femme. > Donc her.
+q: 0=Max ; 2=They ; 6=Max ; 4=Nora ; 8=The kids ; 10=She ; 9/2=He ; 3/2=I ; 5/2=We
+
+@ba10
+n: Savoir, pouvoir : can
+d: kid water > « Je sais nager. » « Tu peux m'aider ? » Pour ce qu'on sait faire ou ce qu'on peut faire, l'anglais a un seul mot : can.
+m: nora.grin car > She=qui:q ; can=sait, peut:v ; drive=conduire:c > Elle sait conduire.
+c: qui + can + action
+p: Non : can't. Question : can passe devant. Can ne change jamais.
+i: Repère can. Juste après, mets l'action telle quelle : sans to, sans -s, sans -ing.
+x: He cans to cook. > He can cook. > Il sait cuisiner. > Pas de -s sur can, pas de to après.
+a: kid ravi > Can est un interrupteur. Tu l'ajoutes devant l'action, et c'est tout. Rien d'autre ne bouge, même avec he ou she. > We=nous:q ; can=pouvons:v ; wait=attendre:c > Nous pouvons attendre.
+e: 0/2 > can > Can est là. Avec he, she ou I, c'est pareil. > Donc l'action telle quelle : swim, sans -s.
+q: 4=can ; 8=can ; 3=He ; 6=Max ; 9=My daughter ; 2=I ; 5=You

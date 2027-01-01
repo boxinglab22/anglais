@@ -92,3 +92,8 @@
 @media (max-height:700px){.f-t{gap:8px;padding-top:10px}.f-3{gap:9px}.f-i,.f-x{padding:8px 12px 9px}.f-x{gap:5px}.f-i{font-size:17px}.facile.repondu .op.bon{display:none}}
 @media (max-height:600px){.f-p>section{justify-content:center}.f-p>section:nth-child(2) .f-d,.f-a .f-d{display:none}.f-t h4{font-size:15.500px}.f-i{font-size:16.500px;line-height:1.3}.exemple .fr,.f-3 h4{display:none}.f-3{gap:6px;padding-top:6px}.f-x .hp{width:40px;min-height:40px}#feuille.ouverture .vig{height:116px}.f-x{gap:4px}}
 @media (max-width:389px){.nom .nb{font-size:22px}.nom .nb i{width:24px;height:24px;font-size:16px;margin-left:6px}}
+@media (max-height:900px){.facile.repondu .ch{display:none}}
+@media (max-height:700px){.pick.repondu .ch{display:none}.facile .aide{display:none}.f-l .hp{min-height:46px}}
+.f-p>section{overflow-y:auto}
+@media (max-height:700px){.f-i{font-size:16.5px;line-height:1.3}.f-3{gap:7px}.f-x{font-size:16.5px}}
+@media (max-height:600px){.f-t{font-size:15.5px;gap:6px}.f-i,.f-x{font-size:15px;padding:5px 11px 6px}.f-i>b,.f-x>b{font-size:17px;margin:0}.f-x .non,.f-x .oui{font-size:18px}.f-g{font-size:16.5px}.fiche>.nom{min-height:56px;padding-bottom:6px}}

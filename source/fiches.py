@@ -30,7 +30,8 @@ def parts(s,E):
         if m:o.append([typo(m[1]),typo(m[2]),m[3]])
         else:E('morceau illisible : '+z)
     return o
-phrase=lambda p:' '.join(z[0] for z in p)+'.'
+def phrase(p):
+    t=' '.join(z[0] for z in p);return t if t[-1] in '.?!' else t+'.'
 for f in sorted(glob.glob(ICI+'/fiches/*.txt')):
     for bloc in re.split(r'^@',open(f).read(),flags=re.M)[1:]:
         l=bloc.strip().split('\n');i=l[0].strip();E=lambda m:err.append(f'{i} : {m}');c={}

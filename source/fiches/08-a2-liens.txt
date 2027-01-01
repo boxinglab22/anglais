@@ -1,0 +1,71 @@
+@pr1
+n: Bon en, fier de : good at, proud of
+d: nora paper > « Bonne en maths. » « Mariée avec Sam. » « Fière de son fils. » Après ces mots, le français met un petit mot. L'anglais a les siens.
+m: max.grin > He=il:q ; is good=est bon:v ; at cooking=en cuisine:c > Il est bon en cuisine.
+c: good at ; married to ; proud of ; afraid of ; interested in ; famous for
+p: Responsible for. Angry with. Different from. Full of. Worried about.
+i: Regarde le mot juste avant le trou : good, proud, married. C'est lui qui choisit la suite.
+x: I'm good in tennis. > I'm good at tennis. > Je suis bon en tennis. > On apprend good at d'un bloc.
+a: key door > Chaque serrure a sa clé. Good ouvre avec at, married avec to. Apprends les deux mots ensemble. > I=je:q ; am afraid=ai peur:v ; of dogs=des chiens:c > J'ai peur des chiens.
+e: 2 > good > Good est juste avant. > Good va avec at. Donc good at maths.
+q: 3=married ; 6=proud ; 5=afraid ; 1=interested ; 7=famous ; 0=responsible ; 8=angry ; 9=full ; 4=different ; 11=worried
+
+@pr2
+n: Dépendre de, attendre : depend on, wait for
+d: sam.phone clock(11:00) > « J'attends le bus. » « Ça dépend de toi. » Certains verbes anglais veulent un petit mot derrière. D'autres n'en veulent pas.
+m: sam bus > We=nous:q ; are waiting=attendons:v ; for the bus=le bus:c > Nous attendons le bus.
+c: wait for ; look for ; listen to ; depend on ; pay for
+p: Rien après answer, discuss, enter, marry, phone.
+i: Regarde le verbe. Wait, look, listen, depend, pay : un petit mot suit. Answer, discuss, enter : rien.
+x: I listen music. > I listen to music. > J'écoute de la musique. > Listen veut to derrière lui.
+a: nora.phone > Oublie le français. Wait for, c'est un seul bloc qui veut dire « attendre ». Comme un mot en deux morceaux. > She=elle:q ; answered=a répondu à:v ; me=me:c > Elle m'a répondu.
+e: 0 > depends > Depends est juste avant : dépendre de. > Depend va avec on. Donc on the judge.
+q: 7=Listen ; 6=looking ; 2=an answer ; 1=for an hour ; 5=didn't ; 9=He ; 8=a boxer ; 10=the drinks
+
+@pr3
+n: À six heures, lundi, en mai
+d: clock(6:00) cal(MON) > « À six heures. » « Lundi. » « En mai. » Tu donnes un moment. L'anglais choisit le petit mot selon la taille du moment.
+m: nora cal(MAY) > The shop opens=la boutique ouvre:q ; at nine=à neuf heures:t ; on Monday=lundi:c > La boutique ouvre à neuf heures lundi.
+c: at + heure ; on + jour, date ; in + mois, année, saison
+p: In the morning, mais at night. Next Friday : rien.
+i: Quelle taille ? Une heure : at. Un jour : on. Plus long : in. Next, last, every : rien.
+x: in Monday > on Monday > lundi > Un jour demande on.
+a: clock(6:00) cal(MON) sun > Pense à une cible. At touche le centre : l'heure. On, c'est le jour. In, c'est le grand cercle : mois, année. > She was born=elle est née:q ; in July=en juillet:t > Elle est née en juillet.
+e: 1 > Monday > Monday : lundi. C'est un jour. > Donc on.
+q: 0=six ; 2=May ; 9=noon ; 5=1890 ; 4=12 June ; 7=Sundays ; 8=winter ; 3=the morning ; 6=night ; 10=fighting
+
+@pr4
+n: Dans, sur, à : in, on, at
+d: box^key table > « Dans la boîte. » « Sur la table. » « À la porte. » Tu dis où c'est. L'anglais a trois petits mots pour ça.
+m: table^key > The keys=les clés:q ; are=sont:v ; on the table=sur la table:c > Les clés sont sur la table.
+c: in : dedans ; on : sur une surface ; at : à un point précis
+p: In Leeds. On the bus, mais in the car.
+i: Dedans, ville ou pays : in. Une surface, un étage, un bus : on. Un point, une adresse : at.
+x: in the train > on the train > dans le train > Bus, train, avion : on.
+a: box table door > Ferme la main sur la clé : in. Pose-la dessus : on. Retrouve-moi à ce point : at. > He's=il est:q ; in the kitchen=dans la cuisine:c > Il est dans la cuisine.
+e: 1 > the box > The box : la boîte. Les clés sont dedans. > Donc in.
+q: 3=the wall ; 2=the door ; 4=Leeds ; 6=the third floor ; 5=the bus stop ; 9=the list ; 7=the car ; 10=the train ; 8=12 Mill Road
+
+@pr5
+n: Aller à, arriver à : go to, arrive at
+d: sam.case bus > « Je vais à Londres. » « J'arrive à Londres. » Le français dit « à » deux fois. L'anglais sépare le trajet et l'arrivée.
+m: sam.case city > We=nous:q ; are going=allons:v ; to Rome=à Rome:c > Nous allons à Rome.
+c: go to ; arrive at + lieu ; arrive in + ville, pays
+p: Get to : arriver à. Welcome to. Visit et enter : rien derrière.
+i: Regarde le verbe. Go, walk, move, come : to. Arrive : at pour un bâtiment, in pour une ville.
+x: We arrived to Rome. > We arrived in Rome. > Nous sommes arrivés à Rome. > Arrive ne va pas avec to.
+a: sam.walk flag > To est une flèche : on se déplace. Arrivé, tu n'as plus besoin de flèche : tu es at ou in. > He=il:q ; arrived=est arrivé:v ; at work=au travail:c > Il est arrivé au travail.
+e: 0 > going > Going : on se déplace vers un lieu. > Donc to.
+q: 1=arrived ; 3=Dublin ; 2=walked ; 7=the hotel ; 5=moved ; 4=get ; 10=Rome ; 9=Welcome ; 6=been
+
+@pr6
+n: Rentrer chez soi : go home
+d: max.case house > « Je rentre à la maison. » « Je vais à la salle. » Pour la salle, l'anglais met to. Pour home, rien du tout.
+m: nora.walk house > She=elle:q ; went=est rentrée:v ; home=chez elle:c ; early=tôt:t > Elle est rentrée tôt chez elle.
+c: go + home, abroad, here, there, upstairs ; go to + lieu
+p: Abroad : à l'étranger. Upstairs : à l'étage. Déjà chez soi : at home.
+i: Home, abroad, here, there, upstairs ? Pas de to. The gym, the hotel ? To. « Être chez soi » : at home.
+x: I go to home. > I go home. > Je rentre chez moi. > Home contient déjà « à ».
+a: sam.case plane > Home, here, abroad sont déjà des directions, comme « là-bas ». On ne dit pas « à là-bas ». > They=ils:q ; live=vivent:v ; abroad=à l'étranger:c > Ils vivent à l'étranger.
+e: 2 > goes > Elle va à la salle : un lieu ordinaire. > Donc to : to the gym.
+q: 0=going ; 4=went ; 3=Is ; 5=Come ; 9=go back ; 6=got ; 8=Go ; 7=sends ; 10=worked

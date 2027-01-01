@@ -1,0 +1,130 @@
+@fo1
+n: Un verbe, trois formes
+d: nora.walk bus > Le verbe change quand le moment change : « je vais, je suis allé ». Le français a des dizaines de formes. L'anglais en demande trois : go, went, gone.
+m: max house cal(HIER) > I=qui:q ; went=2e forme de go:v ; home=à la maison:c ; yesterday=hier:t > Je suis rentré hier.
+c: every day : go ; yesterday : went ; have : gone
+p: Souvent, c'est plus simple : work, worked, worked.
+i: Every day, on Mondays : 1re forme. Yesterday, last week : 2e forme. Have ou has juste avant : 3e forme.
+x: I have went home. > I have gone home. > Je suis rentré. > Après have, la 3e forme : gone.
+a: box box box > Pense à trois tiroirs. Le premier : d'habitude. Le deuxième : c'est fini, et on sait quand. Le troisième : pour aller avec have. > She=elle:q ; has=a:v ; worked=travaillé:c > Elle a travaillé.
+e: 2/2 > have > Have est juste devant. > Il faut la 3e forme. Prendre : take, took, taken. Donc taken.
+q: 26 ; 27 ; 29 ; 30 ; 28/2 ; 24/2 ; 25/2 ; 0/2 ; 33/2 ; 3/2
+
+@fo2
+n: Le verbe tel quel : la forme de base
+d: sam.phone nora > « Je veux partir. » « Tu dois manger. » Partir, manger : le verbe est comme dans le dictionnaire. C'est la forme de base.
+m: nora.point door > You=tu:q ; must=dois:v ; leave=partir, forme de base:c ; now=maintenant:t > Tu dois partir maintenant.
+c: will (futur), can, must, should, to + forme de base
+p: Au présent, he, she et it ajoutent un -s : he works.
+i: Cherche will, can, must, should ou to juste avant. Après eux, le verbe ne bouge pas.
+x: You must to wait. > You must wait. > Tu dois attendre. > Après must, can ou will, pas de to.
+a: nora.point ravi.box > Will dit « plus tard », can dit « possible », must dit « obligé ». Le petit mot fait le travail. Le verbe derrière se repose. > I=je:q ; will=futur:v ; help=aider:c ; you=te:c > Je t'aiderai.
+e: 0/2 > will > Will annonce le futur. C'est lui qui porte le temps. > Donc call, tel quel, sans to.
+q: 1/2 ; 7/2 ; 12/2 ; 16/2 ; 21/2 ; 29/2 ; 17/2 ; 8/2 ; 18/2
+
+@fo4
+n: Les mots qui disent « c'est fini »
+d: max cal(HIER) > « Hier. » « La semaine dernière. » « Il y a deux ans. » Ces mots disent quand, et que c'est fini. Ils appellent la 2e forme.
+m: ravi.box house > He=il:q ; moved=a déménagé:v ; two years ago=il y a deux ans:t > Il a déménagé il y a deux ans.
+c: in 2015 ; on Monday ; at five ; last week ; two years ago
+p: Ago se met après. Last week, sans the.
+i: Année ou mois : in. Jour : on. Heure : at. Une durée qui remonte le temps : ago.
+x: I saw him the last week. > I saw him last week. > Je l'ai vu la semaine dernière. > Last s'emploie sans the.
+a: nora.phone cal(HIER) > Ces mots sont des étiquettes collées sur un moment passé. Dès que tu en vois une, le verbe passe à la 2e forme. > I=je:q ; called=ai appelé:v ; last night=hier soir:t > J'ai appelé hier soir.
+e: 3 > 2015 > 2015, c'est une année. > Donc in. On irait avec un jour.
+q: 7 ; 11 ; 16 ; 35 ; 13/2 ; 34 ; 15 ; 23 ; 25
+
+@fo5
+n: Dire non au passé : didn't
+d: max.stop phone > « Je n'ai pas vu Max. » « Il n'a pas appelé. » Pour dire non au passé, l'anglais prend un seul mot, le même pour tous : didn't.
+m: sam.stop phone > He=il:q ; didn't=non, au passé:v ; call=appeler, tel quel:c ; yesterday=hier:t > Il n'a pas appelé hier.
+c: qui + didn't + forme de base
+p: Avec être : wasn't (un seul), weren't (plusieurs, ou you).
+i: Repère didn't. Le passé est déjà dedans. Le verbe qui suit reste donc tel quel.
+x: I didn't went there. > I didn't go there. > Je n'y suis pas allé. > Une seule marque du passé suffit : did.
+a: kid school > Did porte un sac à dos : c'est le passé. Le verbe, lui, voyage léger. Il reste go, see, call. > We=nous:q ; didn't=non, au passé:v ; eat=manger:c > Nous n'avons pas mangé.
+e: 1 > didn't > Didn't est là. Il porte déjà le passé. > Donc open, tel quel, sans -ed.
+q: 7 ; 9 ; 0 ; 12 ; 13 ; 15 ; 6=The film ; 2 ; 14
+
+@fo6
+n: Poser une question au passé : did
+d: sam.think^q nora > « Tu as vu le match ? » « Où es-tu allé ? » Pour demander ce qui s'est passé, l'anglais place did devant la personne.
+m: sam.point ravi.phone > Did=question au passé:v ; he=il:q ; call?=appeler, tel quel:c > A-t-il appelé ?
+c: did + qui + forme de base
+p: Where, when, why passent devant did. Avec être : was ou were devant.
+i: Repère did. Le verbe, plus loin, reste tel quel. Si who fait l'action, pas de did : who won?
+x: Did you saw him? > Did you see him? > L'as-tu vu ? > Did porte déjà le passé.
+a: sign(DID) sam > Did est un panneau planté au début : attention, question sur le passé. Une fois le panneau posé, le verbe ne change plus. > When=quand:t ; did=passé:v ; they=ils:q ; arrive?=arriver:c > Quand sont-ils arrivés ?
+e: 0 > Did > Did ouvre la phrase : c'est une question au passé. > Donc see, tel quel. Saw ferait deux fois le passé.
+q: 1 ; 7 ; 11 ; 9 ; 16 ; 4 ; 18 ; 5 ; 3/2
+
+@fo7
+n: La 3e forme, après have
+d: nora.worry bus > « J'ai raté le train. » Tu es encore sur le quai : le résultat est là. L'anglais prend have, comme « avoir », puis la 3e forme.
+m: sam.worry key > I=qui:q ; have=ai:v ; lost=perdu, 3e forme:c ; my keys=mes clés:c > J'ai perdu mes clés.
+c: have ou has + 3e forme
+p: Has avec he, she, it. Work donne worked. See donne seen.
+i: Repère have, has ou 've juste avant le trou. C'est le signal de la 3e forme.
+x: He is arrived. > He has arrived. > Il est arrivé. > Le français dit parfois « est ». Ici, l'anglais dit has.
+a: sam.worry door > Pense à une photo d'aujourd'hui : les clés sont perdues, la porte est fermée. Have montre ce qui reste maintenant. > She=elle:q ; has=a:v ; finished=fini:c > Elle a fini.
+e: 0 > have > Have est juste devant le trou. > Donc la 3e forme : missed. Miss prend -ed, comme work.
+q: 6 ; 17 ; 3/2=My brother ; 28 ; 4 ; 8/2=The guests ; 21/2 ; 32/2 ; 15
+
+@fo8
+n: Dire quand, ou montrer le résultat
+d: max.sad key > « J'ai perdu mes clés hier. » « J'ai perdu mes clés, je suis coincé. » En français, même verbe. En anglais, ça change si tu dis quand.
+m: nora.key car cal(2019) > She=elle:q ; bought=a acheté:v ; it=l':c ; in 2019=le moment est dit:t > Elle l'a acheté en 2019.
+c: moment fini : 2e forme ; résultat maintenant : have + 3e forme
+i: Last night, in 2019 : 2e forme seule. Now, look, so far (jusqu'ici), since : have + 3e forme.
+x: I have met him in May. > I met him in May. > Je l'ai rencontré en mai. > In May donne la date : pas de have.
+a: sam.box house > Have est un pont vers aujourd'hui. Si tu donnes une date passée, tu coupes le pont : have disparaît. > Look,=regarde:t ; we=nous:q ; have moved=avons déménagé:v > Regarde, nous avons déménagé.
+e: 1 > last night > Last night : hier soir. Le moment est dit, et il est fini. > Donc lost, sans have.
+q: 7 ; 0 ; 4 ; 5 ; 11 ; 10 ; 15 ; 6 ; 27 ; 19
+
+@fo9
+n: Depuis, déjà, jamais, pas encore
+d: nora.think clock(11:00) > « Depuis dix ans. » « Pas encore. » « Je viens de finir. » Ces petits mots font le point jusqu'à maintenant. Ils vont avec have.
+m: max.gloves gym > He=il:q ; has trained=s'entraîne:v ; for a year=depuis un an:t > Il s'entraîne depuis un an.
+c: for + durée ; since + début ; yet à la fin
+p: Just : venir de. Never : jamais. Already : déjà. Ever : déjà, dans une question.
+i: Une durée (ten years) : for. Un début (2015, Monday) : since. Phrase avec not : yet, à la fin.
+x: I live here since May. > I have lived here since May. > J'habite ici depuis mai. > L'anglais prend have.
+a: sam cal(MAI) > For compte les jours. Since montre le premier jour sur le calendrier. Les deux veulent dire « depuis ». > I=je:q ; have waited=attends:v ; since noon=depuis midi:t > J'attends depuis midi.
+e: 0 > ten years > Ten years : dix ans. C'est une durée. > Donc for. Since demande un début, comme 2015.
+q: 1 ; 3 ; 2 ; 10=haven't ; 13 ; 12 ; 17 ; 16 ; 18 ; 5
+
+@fo10
+n: L'action en cours dans le passé
+d: sam.sleep phone > « Je dormais quand le téléphone a sonné. » Une action était en cours. Une autre arrive et la coupe. L'anglais les distingue.
+m: nora.cup phone > She=elle:q ; was cooking=cuisinait:v ; when he called=quand il a appelé:t > Elle cuisinait quand il a appelé.
+c: was ou were + verbe en -ing
+p: Was : I, he, she, it. Were : you, we, they. L'action qui coupe : 2e forme.
+i: Cherche when suivi d'une action courte. L'autre action était en cours : was ou were + -ing.
+x: We was eating. > We were eating. > Nous mangions. > We, c'est plusieurs : were.
+a: tv sam > C'est un film. Le décor tourne déjà : was et -ing. Puis quelqu'un entre : 2e forme, d'un coup. > They=ils:q ; were talking=parlaient:v ; when I arrived=quand je suis arrivé:t > Ils parlaient quand je suis arrivé.
+e: 3 > when it started > La neige arrive d'un coup. Elle conduisait déjà : c'était en cours. > Donc was + -ing : was driving.
+q: 6 ; 16 ; 18 ; 9=The kids ; 2=They ; 24 ; 4 ; 33=Prices ; 31 ; 13
+
+@fo11
+n: Le passé avant le passé : had
+d: sam.run bus > Tu arrives à la gare, trop tard : « Le train était parti. » Deux choses passées. Tu veux dire laquelle est venue en premier.
+m: sam.sad shop > The shop=la boutique:q ; had closed=avait fermé, avant:v ; when I arrived=quand je suis arrivé:t > La boutique avait fermé quand je suis arrivé.
+c: première action : had + 3e forme
+p: L'autre action : 2e forme.
+i: Deux actions passées ? La plus ancienne prend had + 3e forme. Because (parce que) et before (avant) aident souvent.
+x: He was already left. > He had already left. > Il était déjà parti. > « Était » trompe : ici, c'est had.
+a: nora.walk cal(HIER) > Tu racontes hier. Puis tu recules encore d'un pas. Had, c'est ce pas en arrière. > She=elle:q ; had eaten=avait mangé:v ; before us=avant nous:t > Elle avait mangé avant nous.
+e: 1 > when I got to the station > Deux actions : j'arrive à la gare, et le train part. Le train, c'était avant. > Donc had + 3e forme : had left.
+q: 8 ; 2 ; 7 ; 12 ; 3 ; 11 ; 29 ; 19 ; 10
+
+@fo12
+n: Le passif : la chose d'abord
+d: bike thief > « On m'a volé mon vélo. » Tu ne sais pas qui. Tu parles du vélo, pas du voleur. L'anglais commence donc par le vélo.
+m: door paint > The door=la chose:q ; was=a été:v ; painted=peinte, 3e forme:c ; yesterday=hier:t > La porte a été peinte hier.
+c: chose + be + 3e forme ; by + celui qui agit
+p: Be change avec le moment : is, was, will be.
+i: La phrase commence par ce qui subit l'action. Il faut be (is, was, were…), puis la 3e forme.
+x: The letter was send. > The letter was sent. > La lettre a été envoyée. > Après be, la 3e forme : sent.
+a: window sam > « Sam a cassé la vitre » : on parle de Sam. « La vitre a été cassée » : on parle de la vitre. > The car=la voiture:q ; was washed=a été lavée:v ; by Sam=par Sam:c > La voiture a été lavée par Sam.
+e: 3 > be > Be est juste devant. Le contrat ne signe pas : il est signé. > Donc la 3e forme : signed.
+q: 7 ; 16 ; 20 ; 6=my uncle ; 13/2 ; 14 ; 22 ; 0

@@ -1,0 +1,166 @@
+@pn7
+n: Toujours, souvent, jamais : où les mettre
+d: sam.walk bus > « Je marche toujours. » « Il est souvent en retard. » Tu dis combien de fois. En français, le mot vient après le verbe. En anglais, il vient souvent avant.
+m: max.cup coffee > I=qui:q ; often=souvent:t ; drink=bois:v ; coffee=du café:c > Je bois souvent du café.
+c: qui + often + action ; am, is, are + often
+p: Always : toujours. Sometimes : parfois. Never : jamais.
+i: Cherche le verbe. Une action : le petit mot passe avant. Am, is ou are : il passe après.
+x: I go often there. > I often go there. > J'y vais souvent. > Go est une action : often passe avant.
+a: sam.run.worry clock(9:15) > Always, often et never se glissent devant l'action. Mais be passe toujours le premier : is always, are never. > She=elle:q ; is=est:v ; never=jamais:t ; late=en retard:c > Elle n'est jamais en retard.
+e: 1 > late > En retard : on dit « il est ». Le verbe, c'est is. > Donc often passe après is : is often.
+q: 3=the bus ; 2=alcohol ; 6=outside ; 4=on time ; 10=nervous ; 9=my emails ; 0=to work ; 7=tired
+
+@pn8
+n: Donner un ordre, proposer
+d: max.stop sam.walk > « Attends ! » « Ne bouge pas ! » « On y va ! » Tu parles à quelqu'un, et tu veux qu'il agisse. Trois phrases très courtes.
+m: max.stop dog > Don't=ne… pas:v ; touch=touche, verbe tel quel:v ; the dog=le chien:c > Ne touche pas le chien.
+c: ordre : Wait ; défense : Don't + verbe ; proposition : Let's + verbe
+i: Un ordre commence par le verbe, sans « qui ». « Ne… pas » : don't. « Allons, prenons » : let's.
+x: To wait here! > Wait here! > Attends ici ! > L'ordre, c'est le verbe seul, sans to.
+a: nora sam.walk > Tu commandes ? Le verbe seul. Tu interdis ? Don't devant. Tu entraînes l'autre avec toi ? Let's devant. > Let's=allons-y, nous deux:q ; eat=manger:v ; now=maintenant:t > Mangeons maintenant.
+e: 1 > wet > « Le mur est mouillé » : on interdit d'y toucher. > Donc don't + verbe : Don't touch.
+q: 0=the door ; 3=your hands up ; 2=outside ; 6=left ; 4=late ; 7=I'll call them ; 8=a taxi ; 9=to me
+
+@fu1
+n: Will : je décide, je promets
+d: nora desk phone > Le téléphone sonne. « J'y vais ! » Tu viens de le décider. L'anglais le dit au futur, avec will. Il sert aussi à promettre et à prévoir.
+m: max nora.case > I=je:q ; 'll=will, collé:v ; carry=porte:c ; your bag=ton sac:c > Je te porte ton sac.
+c: qui + will + forme de base
+p: Will se colle souvent : I'll, she'll. Non : won't.
+i: Une décision prise à l'instant, une promesse, une prévision : pense will, puis le verbe tel quel.
+x: I carry your bag. > I'll carry your bag. > Je te porte ton sac. > Tu le proposes à l'instant : will.
+a: sam.phone > Will, c'est un engagement pris maintenant pour après. Le français dit souvent « je t'aide ». L'anglais dit « je t'aiderai ». > She=elle:q ; will=futur:v ; come=venir:c ; tomorrow=demain:t > Elle viendra demain.
+e: 3 > looks heavy > « Il a l'air lourd » : tu décides d'aider, là, maintenant. > Donc will : I'll help.
+q: 0=ringing ; 4=tomorrow ; 6=No problem ; 5=I think ; 1=I promise ; 7=Don't worry ; 9=Wait ; 2=when you leave ; 8=next year
+
+@fu2
+n: Going to : c'est prévu
+d: sam.case^plane map > « Je vais apprendre l'espagnol. » Tu as déjà acheté le livre. « Il va pleuvoir. » Les nuages sont là. C'est prévu, ou ça se voit.
+m: nora house > I=je:q ; am going to=vais:v ; sell=vendre:c ; my car=ma voiture:c > Je vais vendre ma voiture.
+c: am, is, are + going to + forme de base
+p: Question : are you going to… ? Non : I'm not going to…
+i: C'est « aller » + verbe, avec un projet ou un signe visible. Vérifie qu'il y a am, is ou are.
+x: I going to sell it. > I am going to sell it. > Je vais le vendre. > Il manquait am.
+a: sam.wow cloud cloud > Trois pièces à emboîter : be, going to, le verbe. Si une pièce manque, ça ne tient pas. > It=il:q ; is going to=va:v ; snow=neiger:c > Il va neiger.
+e: 0 > They > Ils vont vendre : c'est un projet. They va avec are. > Donc are going to, puis sell tel quel.
+q: 1=I ; 6/2=We ; 5/2=you ; 10/2=I ; 2=Look at those clouds ; 9/2=the lease ; 4=She ; 8/2=He's exhausted
+
+@fu3
+n: Un rendez-vous déjà fixé
+d: nora.phone cal(FRI) > « Je vois le médecin demain. » C'est noté dans l'agenda. L'anglais prend be et le verbe en -ing, même si c'est pour demain.
+m: nora sam cal(FRI) > I=je:q ; am meeting=rencontre, c'est fixé:v ; Sam=Sam:c ; tonight=ce soir:t > Je vois Sam ce soir.
+c: am, is, are + verbe en -ing + jour ou heure
+p: Le mot de temps montre que c'est pour plus tard.
+i: Cherche un jour ou une heure à venir : tomorrow, tonight, on Friday. C'est un rendez-vous : be + -ing.
+x: I see him tomorrow. > I'm seeing him tomorrow. > Je le vois demain. > Un rendez-vous fixé : be + -ing.
+a: nora.paper cal(DEMAIN) > Ouvre ton agenda. Ce qui est écrit dedans se dit en -ing, comme si c'était déjà commencé. > She=elle:q ; is leaving=part:v ; on Monday=lundi:t > Elle part lundi.
+e: 0 > tomorrow at ten > Tomorrow at ten : demain à dix heures. C'est fixé. > Donc be + -ing : am seeing.
+q: 2=on Saturday ; 1/2=on Friday ; 4/2=in June ; 9/2=on Thursday ; 7/2=next week ; 3/2=tonight ; 10/2=tomorrow ; 5/2=tonight
+
+@if1
+n: Si c'est possible : if + présent
+d: max^rain cal(DEMAIN) > « S'il pleut, nous annulerons. » C'est possible, on ne sait pas encore. Une condition d'un côté, la conséquence de l'autre.
+m: sam.worry bus > If=si:t ; I am late=je suis en retard:c ; I will call=j'appellerai:v > Si je suis en retard, j'appellerai.
+c: if + présent ; l'autre moitié : will + verbe
+p: Les deux moitiés peuvent changer de place.
+i: Repère if. Dans ce morceau-là, mets le présent. Will va dans l'autre morceau.
+x: If it will rain, I'll stay. > If it rains, I'll stay. > S'il pleut, je resterai. > Juste après if, pas de will.
+a: max.sad sign(CANCELLED) > C'est comme en français : « s'il pleuvra » ne se dit pas. En anglais non plus. Le futur attend l'autre moitié. > We will win=nous gagnerons:v ; if=si:t ; you help us=tu nous aides:c > Nous gagnerons si tu nous aides.
+e: 1 > If > If est juste avant : on pose la condition. > Donc le présent, avec son -s : it rains.
+q: 0=If ; 6=If ; 5=if ; 8=if ; 10=If ; 2=if ; 7=If you help me ; 9=if he stays calm
+
+@ti1
+n: Quand j'arriverai : when I arrive
+d: sam.case^house > « Quand j'arriverai, je t'appellerai. » Le français met deux futurs. L'anglais n'en met qu'un seul, dans la deuxième moitié.
+m: sam.phone house > When=quand:t ; I get home=je serai rentré:c ; I will eat=je mangerai:v > Quand je serai rentré, je mangerai.
+c: when + présent ; l'autre moitié : will
+p: Pareil après as soon as (dès que), until (jusqu'à ce que), before (avant que).
+i: Cherche when, as soon as, until, before ou once (une fois que). Juste après : le présent, pas will.
+x: when I will see him > when I see him > quand je le verrai > Après when, pas de will.
+a: nora.phone clock(8:00) > When montre déjà que c'est pour plus tard. Will ferait double emploi. Garde-le pour l'autre moitié. > Call me=appelle-moi:v ; when=quand:t ; you finish=tu auras fini:c > Appelle-moi quand tu auras fini.
+e: 0 > when > When est juste avant : « quand ». > Donc le présent : arrive, même si le français dit « arriverai ».
+q: 1=As soon as ; 10=when ; 8=until ; 6=When ; 9=Before ; 2=until ; 7=as soon as ; 4=Once
+
+@mo1
+n: Interdit, ou pas obligé
+d: max.flat barrier museum > « Tu ne dois pas entrer » : c'est interdit. « Tu n'es pas obligé d'entrer » : tu choisis. L'anglais a un mot pour chaque cas.
+m: max museum > You=tu:q ; don't have to=n'es pas obligé de:v ; wait=attendre:c > Tu n'es pas obligé d'attendre.
+c: mustn't : interdit ; don't have to : pas obligé ; had to : il a fallu
+p: Must : devoir. Il n'a pas de passé : on prend have to.
+i: Danger, règle, secret : mustn't. Choix libre (optional, up to you) : don't have to. Passé : had to.
+x: I must leave yesterday. > I had to leave yesterday. > J'ai dû partir hier. > Must ne va pas au passé.
+a: max barrier > Mustn't ferme la porte. Don't have to la laisse ouverte : entre ou repars, personne ne dira rien. > You=tu:q ; mustn't=ne dois pas:v ; touch it=y toucher:c > Tu ne dois pas y toucher.
+e: 0 > it can wait > « Ça peut attendre » : rien ne t'oblige à payer. > Donc pas obligé : don't have to.
+q: 1=confidential ; 4=optional ; 7=a fire exit ; 6=It's up to you ; 2=yesterday ; 9=Sunday ; 8=last night ; 3=without permission ; 5=Did
+
+@mo4
+n: Demander : can, could, may
+d: sam chair > « Je peux m'asseoir ? » À un ami, à un inconnu, à un juge : la même question, avec plus ou moins de politesse.
+m: sam webb chair > Could=pourrais, poli:v ; I=je:q ; sit here?=m'asseoir ici:c > Pourrais-je m'asseoir ici ?
+c: can, could, may + qui + forme de base
+p: Can : entre amis. Could : poli. May : très poli.
+i: Can, could ou may passent devant la personne. Ensuite, le verbe tel quel : sans to, sans do.
+x: Do I can sit here? > Can I sit here? > Je peux m'asseoir ici ? > Can pose la question sans do.
+a: nora.point door > Trois clés pour la même porte. Can l'ouvre vite, could l'ouvre poliment, may l'ouvre avec cérémonie. > Can=peux:v ; you=tu:q ; wait?=attendre:c > Peux-tu attendre ?
+e: 0 > Could > Could est déjà là. Il suffit d'ajouter le verbe. > Donc use, tel quel, sans to.
+q: 6=by card ; 2=with this box ; 3=please ; 4=You ; 5=She ; 7=on Thursday ; 9=you ; 10=the original document
+
+@mo5
+n: Donner un conseil : should
+d: sam.sad nora > Un ami tousse depuis lundi. « Tu devrais voir un médecin. » Ce n'est pas un ordre, c'est un conseil. L'anglais dit should.
+m: nora.point sam.sad > You=tu:q ; should=devrais:v ; rest=te reposer:c > Tu devrais te reposer.
+c: qui + should + forme de base
+p: Non : shouldn't. Question : should I… ? Jamais de -s, même avec he ou she.
+i: Un conseil : « tu devrais ». Après should, le verbe reste tel quel : sans to, sans -s, sans -ing.
+x: He should to rest. > He should rest. > Il devrait se reposer. > Après should, pas de to.
+a: sam.sleep > Should est une main sur l'épaule : « à ta place, je le ferais ». Must serait un ordre. > She=elle:q ; shouldn't=ne devrait pas:v ; drive=conduire:c > Elle ne devrait pas conduire.
+e: 0 > You > « Tu devrais » : c'est un conseil, donc should. > Après should, le verbe tel quel : should see, sans to.
+q: 4=You ; 1/2=She ; 5/2=He ; 2/2=when you're ill ; 10=The landlord ; 8=Kids ; 6/2=It's only advice ; 3/2=an ambulance
+
+@ig2
+n: Les verbes suivis de -ing
+d: max.gloves.grin bag > « J'aime m'entraîner. » « Il a fini de peindre. » Deux verbes se suivent. Après certains, l'anglais ajoute -ing au deuxième.
+m: nora.grin book > I=je:q ; enjoy=aime:v ; reading=lire, avec -ing:c > J'aime lire.
+c: enjoy, finish, avoid, mind, keep + verbe en -ing
+p: Finish : finir de. Avoid : éviter de. Mind : être dérangé par. Keep : continuer de.
+i: Repère le premier verbe : enjoy, finish, avoid, keep, mind, give up. Après eux, le deuxième prend -ing.
+x: I enjoy to read. > I enjoy reading. > J'aime lire. > Après enjoy, pas de to.
+a: max bag > Le -ing transforme l'action en chose : « la lecture », « l'entraînement ». On aime une chose, on évite une chose. > He=il:q ; stopped=a arrêté:v ; eating=de manger:c ; meat=de la viande:c > Il a arrêté de manger de la viande.
+e: 5 > enjoy > Enjoy est juste avant. > Donc le deuxième verbe prend -ing : training.
+q: 0=avoided ; 6=finished ; 3=mind ; 4=keeps ; 7=mind ; 8=gave up ; 9=suggested ; 2=stopped
+
+@ig3
+n: Les verbes suivis de to
+d: sam.stop paper > « Il a refusé de signer. » « J'espère gagner. » Deux verbes se suivent. Après ceux-ci, l'anglais met to devant le deuxième.
+m: nora.point house > She=elle:q ; wants=veut:v ; to sell=vendre:c ; it=la:c > Elle veut la vendre.
+c: want, hope, decide, refuse, promise + to + verbe
+p: Agree : accepter de. Offer : proposer de. Manage : réussir à. Non : not to.
+i: Le premier verbe parle de la suite : vouloir, espérer, décider, promettre, refuser. Le deuxième prend to.
+x: I hope winning. > I hope to win. > J'espère gagner. > Après hope, il faut to.
+a: sam.walk flag > To est une flèche : elle montre ce qui vient après. On décide, on promet, on espère : tout cela vise plus tard. > We=nous:q ; decided=avons décidé:v ; to wait=d'attendre:c > Nous avons décidé d'attendre.
+e: 0 > refused > Refused : a refusé. Ce verbe vise la suite. > Donc to devant le deuxième : to sign.
+q: 5=promised ; 6=hopes ; 2=agreed ; 7=offered ; 3=managed ; 4/2=decided ; 1=afford ; 8=forgot ; 10=learning
+
+@ar1
+n: En général : pas de the
+d: sam.sad money > « La vie est chère. » « J'aime la musique. » Tu parles en général, pas d'une vie précise. Le français met « la ». L'anglais ne met rien.
+m: nora dog dog > I=je:q ; love=aime:v ; dogs=les chiens, en général:c > J'aime les chiens.
+c: en général : rien ; un cas précis : the
+p: Devant un titre et un nom, rien non plus : Doctor Smith.
+i: Parle-t-on de tout, en général ? Rien. Une précision suit (d'à côté, que nous avons signé) ? The.
+x: The life is short. > Life is short. > La vie est courte. > La vie en général : pas de the.
+a: max.point dog > The, c'est un doigt pointé. Si tu ne montres rien de précis, garde le doigt dans ta poche. > The music=la musique:c ; here=d'ici:t ; is loud=est forte:v > La musique d'ici est forte.
+e: 0 > is expensive in London > « La vie est chère » : on parle de la vie en général. > Donc pas de the : Life.
+q: 9=loves ; 3=we signed yesterday ; 8=happiness ; 5=the best medicine ; 7=next door ; 1=believes in ; 2=In general ; 10=they played ; 6=every day
+
+@ar2
+n: Dire son métier : a lawyer
+d: nora paper > « Elle est avocate. » Le français ne met rien devant le métier. L'anglais, si : elle est « une » avocate.
+m: doctor > He=il:q ; is=est:v ; a=un:t ; doctor=médecin:c > Il est médecin.
+c: be + a, an + métier
+p: An, devant une voyelle qu'on entend : an actor. A month : par mois.
+i: Une seule chose, ou un métier ? Il faut a ou an. Écoute le début du mot pour choisir.
+x: She is teacher. > She is a teacher. > Elle est professeur. > Un métier demande a ou an.
+a: ravi.hammer > En anglais, un nom seul se promène rarement sans petit mot devant. Un métier est un nom comme un autre. > I=je:q ; am=suis:v ; a=un:t ; boxer=boxeur:c > Je suis boxeur.
+e: 0 > She's > « Elle est avocate » : un métier, une seule personne. > Donc a devant : a lawyer.
+q: 6=My father ; 3=works as ; 7/2=Ravi ; 5=As ; 2/2=two thousand euros ; 4/2=waited for ; 1=What
