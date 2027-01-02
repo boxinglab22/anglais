@@ -1,0 +1,366 @@
+@ad9
+n: Beaucoup moins cher, un peu plus grand
+d: house- house+ > « Beaucoup moins cher. » « Un peu plus grand. » Tu compares, et tu dis si l'écart est petit ou énorme. L'anglais ajoute un mot devant.
+m: nora kid > She's=elle est:q ; much=beaucoup:t ; older=plus âgée:c > Elle est beaucoup plus âgée.
+c: much, far, a bit, even + cheaper, more expensive
+p: Much, far : beaucoup. A bit, slightly : un peu. Even : encore.
+i: Repère le mot qui compare : -er ou more. Juste devant, mets l'écart. Jamais very à cet endroit.
+x: It's very cheaper. > It's much cheaper. > C'est beaucoup moins cher. > Very ne va pas avec -er.
+a: max sam > Un curseur de volume : a bit, c'est un cran. Much, c'est à fond. Even, c'est « encore un cran de plus ». > This bag=ce sac:q ; is=est:v ; even=encore:t ; bigger=plus grand:c > Ce sac est encore plus grand.
+e: 0 > This flat > « Beaucoup moins cher » : on compare. > Donc much, puis le mot en -er : much cheaper.
+q: 1=than Sam ; 4=today ; 3/2=The new one ; 2=than mine ; 6=The train ; 7=The second fight ; 5=this year ; 8=speak
+
+@ad10
+n: Plus… plus… : the more, the better
+d: max.gloves trophy > « Plus je m'entraîne, plus je gagne. » Deux choses montent ensemble. Le français répète « plus ». L'anglais répète the.
+m: sam.sleep clock(11:00) > The more=plus:t ; I sleep,=je dors:q ; the better=mieux:t ; I feel=je me sens:v > Plus je dors, mieux je me sens.
+c: the + -er ou more…, the + -er ou more…
+p: Moins : the less. Mieux : the better. Pire : the worse.
+i: Il y a deux moitiés, séparées par une virgule. Chaque moitié commence par the.
+x: More I read, more I learn. > The more I read, the more I learn. > Plus je lis, plus j'apprends. > Il faut the, deux fois.
+a: arrow-up arrow-up > Deux ascenseurs reliés par une corde : quand l'un monte, l'autre suit. The marque chaque cabine. > The older=plus vieux:t ; the better=mieux c'est:c > Plus c'est vieux, mieux c'est.
+e: 0 > The more I train > La première moitié commence par the. > La seconde aussi : the more.
+q: 3=The sooner ; 6=The harder the fight ; 1=The older the house ; 4=the higher the rent ; 9=the sooner ; 7=the less I want it ; 2=the worse I feel ; 5=The more you worry
+
+@ad11
+n: De plus en plus
+d: sam.worry snow > « Il fait de plus en plus froid. » Ça change petit à petit, toujours dans le même sens. L'anglais répète le mot qui compare.
+m: kid max > He's getting=il devient:v ; taller and taller=de plus en plus grand:c > Il devient de plus en plus grand.
+c: mot court : -er and -er ; long : more and more
+p: De moins en moins : less and less, fewer and fewer.
+i: « De plus en plus » + un mot court (cold, hard) ? Répète-le en -er. Un mot long ? More and more devant.
+x: more and more cold > colder and colder > de plus en plus froid > Cold est court : on le répète.
+a: arrow-up arrow-up arrow-up > C'est un escalier. Chaque marche est le même mot : colder, and colder, and colder. > It's=c'est:v ; more and more difficult=de plus en plus difficile:c > C'est de plus en plus difficile.
+e: 0 > It's getting > Le froid augmente peu à peu. Cold est un mot court. > Donc on le répète : colder and colder.
+q: 3=The days ; 1=Flats ; 6=running ; 8=to find a home ; 2=shops ; 5=time ; 4=I'm ; 9=My English ; 10=trains
+
+@ad12
+n: Une belle vieille maison : quel ordre ?
+d: house tree > « Une belle vieille maison en pierre. » Le français répartit les mots autour. L'anglais les aligne tous devant, dans un ordre précis.
+m: nora bag > a=un:t ; nice=joli, mon avis:v ; big=grand, la taille:c ; red=rouge, la couleur:c ; bag=sac:q > un joli grand sac rouge
+c: avis + taille + âge + couleur + origine + matière + chose
+i: Commence par ce que tu penses (nice, beautiful). Finis par ce qui ne change pas : la couleur, la matière.
+x: a red big bag > a big red bag > un grand sac rouge > La taille passe avant la couleur.
+a: train > Plus un mot est collé à la chose, plus il est solide. L'avis est loin, la matière est tout près. > an old=vieille:c ; wooden=en bois:c ; table=une table:q > une vieille table en bois
+e: 1 > a > Petite, c'est la taille. Rouge, c'est la couleur. > La taille d'abord : small red car.
+q: 0=live ; 3=There's ; 4=It's ; 2=wears ; 7=drives ; 9=It's ; 6=some ; 8=has ; 10=this
+
+@ad13
+n: Encore, toujours, ne… plus
+d: sam.sleep clock(11:00) > « Il dort encore. » « Il est encore en retard. » « Il ne travaille plus. » Le même « encore » a deux sens. L'anglais les sépare.
+m: nora.phone clock(11:00) > She's=elle est:q ; still=encore, ça continue:t ; on the phone=au téléphone:c > Elle est encore au téléphone.
+c: still : ça continue ; again : une fois de plus ; not… anymore : ne… plus
+p: Encore un café : another coffee.
+i: « Encore » : ça dure ? Still. Ça recommence ? Again. « Ne… plus » : not, et anymore à la fin.
+x: I don't work more here. > I don't work here anymore. > Je ne travaille plus ici. > « Ne… plus » : anymore, à la fin.
+a: sam.run clock(9:20) > Still est une ligne qui continue. Again est un point qui revient. Anymore est une ligne coupée. > It's raining=il pleut:v ; again=encore, de nouveau:t > Il pleut encore.
+e: 0 > asleep > Il dormait déjà, et ça continue. > Donc still.
+q: 1=late ; 3=in Leeds ; 4=say that ; 9=The shop ; 7=try ; 2=He ; 5=I ; 10=coffee ; 8=We
+
+@ad14
+n: Assez froid, assez chaud
+d: sam.flat snow > « Il fait assez froid. » « L'eau est assez chaude pour nager. » Le premier veut dire « plutôt ». Le second, « suffisamment ».
+m: sam.sad book > The film=le film:q ; was=était:v ; quite=assez, plutôt:t ; long=long:c > Le film était assez long.
+c: quite, rather, pretty + mot qui décrit ; mot qui décrit + enough
+p: Quite se place avant a : quite a good film.
+i: « Assez » = plutôt ? Quite, rather, pretty, devant. « Assez » = ce qu'il faut ? Enough, derrière.
+x: It's enough small. > It's quite small. > C'est assez petit. > Ici, « assez » veut dire « plutôt ».
+a: sam water > Quite décrit : c'est un peu fort. Enough mesure : la barre est atteinte, ou non. > It isn't=ce n'est pas:v ; big=grand:c ; enough=assez:t > Ce n'est pas assez grand.
+e: 6 > I'm > « Je suis assez fatigué » : plutôt fatigué. > Donc quite, devant : quite tired.
+q: 3=The flat ; 5=runs ; 7/2=The water ; 9=speaks ; 10=The hearing ; 2/2=win ; 1=It was ; 8=way
+
+@ad15
+n: Comme : like ou as
+d: max.gloves^lion > « Il se bat comme un lion. » « Elle travaille comme avocate. » Lui n'est pas un lion. Elle est vraiment avocate. L'anglais fait la différence.
+m: nora.paper > I work=je travaille:v ; as=comme, en tant que:t ; a teacher=professeur:c > Je travaille comme professeur.
+c: as : il l'est vraiment ; like : il ressemble ; as + phrase
+p: Des villes comme Leeds : such as, ou like.
+i: Est-ce vrai (métier, rôle, usage) ? As. Est-ce une image, une ressemblance ? Like. Une phrase suit ? As.
+x: I work like a cook. > I work as a cook. > Je travaille comme cuisinier. > C'est ton vrai métier : as.
+a: max mirror > Like est un masque : on fait semblant. As est un badge : c'est ta fonction. > She sings=elle chante:v ; like=comme:t ; a bird=un oiseau:c > Elle chante comme un oiseau.
+e: 1 > a lion > Il n'est pas un lion : c'est une image. > Donc like.
+q: 0=a lawyer ; 4=your brother ; 3/2=a hammer ; 7=sounds ; 2=you know ; 9=your lawyer ; 8=I tell you ; 6=a judge ; 10=yours
+
+@ad16
+n: Aussi, non plus : too, either
+d: sam max heart > « Moi, j'aime, et Sam aussi. » « Je n'aime pas, et Sam non plus. » L'anglais change de mot quand la phrase dit non.
+m: nora.cup sam.cup > She=elle:q ; drinks=boit:v ; tea=du thé:c ; too=aussi:t > Elle boit du thé aussi.
+c: too, as well : à la fin ; also : avant l'action ; either : non plus
+i: La phrase contient not ? Either, à la fin. Sinon : too à la fin, ou also au milieu.
+x: I don't smoke too. > I don't smoke either. > Je ne fume pas non plus. > Don't dit non : either.
+a: sam ~sam > Too applaudit, either hausse les épaules. Also, lui, se glisse discrètement devant l'action. > He can't swim=il ne sait pas nager:v ; either=non plus:t > Il ne sait pas nager non plus.
+e: 0/2 > likes > Sam aime ça : la phrase dit oui. > Donc too, à la fin.
+q: 1=doesn't ; 4=haven't ; 6=I'm tired ; 7=can't ; 5/2=Can I come ; 10=isn't ; 2=German ; 3/2=he's ; 8=The flat
+
+@pr7
+n: Pendant : for, during, while
+d: max.gloves ring clock(2:00) > « Pendant deux heures. » « Pendant le combat. » « Pendant que je dormais. » Un seul mot français, trois mots anglais.
+m: nora.sleep tv > She slept=elle a dormi:v ; during=pendant:t ; the film=le film:c > Elle a dormi pendant le film.
+c: for + durée ; during + chose ; while + phrase
+i: Ce qui suit, c'est un nombre (two hours) ? For. Un évènement (the fight) ? During. Quelqu'un qui agit ? While.
+x: during ten minutes > for ten minutes > pendant dix minutes > « Combien de temps ? » : for.
+a: clock(2:00) ring sam > For mesure avec un chronomètre. During montre un évènement. While raconte une deuxième action. > I read=je lis:v ; while=pendant que:t ; he cooks=il cuisine:c > Je lis pendant qu'il cuisine.
+e: 1 > the fight > The fight : le combat. C'est un évènement. > Donc during.
+q: 0=two hours ; 2=I was sleeping ; 4=the hearing ; 3=six months ; 8=you were out ; 6=ten seconds ; 7=the night ; 5=I lay the table ; 9=two days ; 10=the summer
+
+@pr8
+n: Jusqu'à, d'ici : until, by
+d: nora desk cal(FRI) > « Je travaille jusqu'à vendredi. » « Tu dois payer d'ici vendredi. » Dans un cas, ça dure. Dans l'autre, il y a une limite.
+m: sam.sleep clock(9:00) > I slept=j'ai dormi:v ; until=jusqu'à:t ; nine=neuf heures:c > J'ai dormi jusqu'à neuf heures.
+c: until : ça dure jusqu'à ; by : au plus tard
+p: Jusqu'à un lieu : as far as.
+i: L'action dure sans arrêt ? Until. Elle se fait une fois, avant la limite ? By.
+x: Finish it until Monday. > Finish it by Monday. > Finis-le pour lundi. > Finir se fait une seule fois : by.
+a: sam.walk cal(FRI) > Until est une route : tu avances jusqu'au bout. By est un mur : il faut avoir fini avant. > Call me=appelle-moi:v ; by=d'ici:t ; noon=midi:c > Appelle-moi d'ici midi.
+e: 0 > pay > Payer se fait une seule fois, avant la limite. > Donc by.
+q: 2=slept ; 1=on holiday ; 3=ready ; 4=open ; 5=Wait here ; 9=finish it ; 8=back ; 10=change ; 7=the bridge
+
+@pr9
+n: En voiture, à pied : by car, on foot
+d: car train sam.walk > « Je viens en voiture. » « J'y vais à pied. » Tu dis ton moyen de transport. L'anglais a une formule toute faite.
+m: nora bike > She came=elle est venue:v ; by=en, à:t ; bike=vélo:c > Elle est venue à vélo.
+c: by + transport, sans the ni my ; on foot
+p: Avec the, a ou my : in my car, on the bus.
+i: Le transport est tout seul (car, train) ? By. Il y a my, a ou the devant ? In ou on.
+x: by foot > on foot > à pied > Le pied est une exception : on.
+a: bus sam > By parle du moyen, en général : aucune voiture précise. In my car montre une voiture précise, la mienne. > I read=je lis:v ; on the train=dans le train:c > Je lis dans le train.
+e: 3 > train > Train est tout seul : ni a, ni the, ni my. > Donc by.
+q: 4=foot ; 0=go to work ; 6=plane ; 1=went there ; 2=came ; 8=met him ; 5=arrived ; 7=horses ; 10=you can walk
+
+@pr10
+n: Ramasse-la : pick it up
+d: sam.kneel key > « Ta clé est tombée. Ramasse-la. » En anglais, « ramasser » tient en deux morceaux : pick et up. La clé peut se glisser au milieu.
+m: sam lamp > Turn=tourne, allume:v ; it=la:c ; on=morceau 2:v > Allume-la.
+c: verbe + it, them + up, on, off, in
+p: Avec le nom, deux ordres possibles : pick up the key, pick the key up.
+i: It, them, you ? Toujours au milieu, entre les deux morceaux. Et le petit mot de la fin compte : on, off, up.
+x: Put on it. > Put it on. > Mets-le. > It passe au milieu.
+a: box box key > Les deux morceaux sont deux tranches de pain. It est le jambon : sa place est entre les deux. > Throw=jette:v ; them=les:c ; away=au loin:v > Jette-les.
+e: 0 > your key > « Ramasse-la » : la clé devient it. > Donc it au milieu : Pick it up.
+q: 1=The light ; 4=The music ; 5=These shoes ; 7=The rubbish ; 3=this word ; 9=this bag ; 8=the form ; 11=at eight ; 6=a job
+
+@pr11
+n: Regarder, chercher, s'occuper de
+d: sam.worry ~dog > « Regarde le chien. » « Cherche le chien. » « Occupe-toi du chien. » En français, trois verbes. En anglais, un seul, look, et un petit mot qui change.
+m: nora.worry ~key > I'm looking=je cherche:v ; for=(but):t ; my bag=mon sac:c > Je cherche mon sac.
+c: look at : regarder ; look for : chercher ; look after : s'occuper de
+p: Look up : chercher un mot. Look forward to : avoir hâte de.
+i: L'as-tu sous les yeux ? At. Est-ce perdu, ou voulu ? For. Faut-il en prendre soin ? After.
+x: Look this! > Look at this! > Regarde ça ! > Sans at, look ne touche rien.
+a: dog heart > At est une flèche du regard. For est une loupe. After est une main qui veille. > She looks after=elle s'occupe de:v ; her dad=son père:c > Elle s'occupe de son père.
+e: 1 > my glasses > Je ne les vois pas : je les cherche. > Donc for.
+q: 0=this photo ; 2=the kids ; 7=I've lost my keys ; 5=when I travel ; 3=like that ; 4=a bigger flat ; 8=your hands ; 6=the evidence ; 9=the holidays
+
+@ve3
+n: Apporter, emporter : bring, take
+d: nora.box sam > « Apporte-moi le dossier. » « Emporte-le à la banque. » Tout dépend du sens : vers moi, ou vers ailleurs.
+m: sam.cup nora > Bring=apporte:v ; me=à moi:q ; some water=de l'eau:c > Apporte-moi de l'eau.
+c: bring : vers ici ; take : vers là-bas
+p: Passé : brought, took. Carry : porter un poids. Wear : porter un vêtement.
+i: Ça vient vers celui qui parle (here, me) ? Bring. Ça s'éloigne (to school, out) ? Take.
+x: Take me my bag. > Bring me my bag. > Apporte-moi mon sac. > Le sac vient vers moi : bring.
+a: arrow-left sam arrow > Bring est une vague qui arrive sur toi. Take est une vague qui repart. > Take=emporte:v ; this=ça:c ; with you=avec toi:q > Emporte ça avec toi.
+e: 0 > Come here > « Viens ici » : le téléphone vient vers moi. > Donc bring.
+q: 1=to school ; 3/2=us ; 8=to the post office ; 9=you ; 4/2=to the airport ; 7=go out ; 6=Come over ; 5=a black suit ; 2=heavy
+
+@ve4
+n: Prêter, emprunter : lend, borrow
+d: nora car sam > Nora a une voiture, Sam en a besoin. Nora prête, Sam emprunte. C'est la même voiture, vue de deux côtés.
+m: max.money sam > He=il:q ; lent=a prêté:v ; me=à moi:c ; ten pounds=dix livres:t > Il m'a prêté dix livres.
+c: lend to : prêter à ; borrow from : emprunter à
+p: Lend, lent. Owe : devoir de l'argent.
+i: La personne donne pour un temps ? Lend. Elle prend pour un temps ? Borrow. Lend me : prête-moi.
+x: Borrow me a pen. > Lend me a pen. > Prête-moi un stylo. > Tu me le donnes : lend.
+a: arrow nora > Lend sort de ma main. Borrow entre dans ma main. Regarde d'où part l'objet. > I borrowed=j'ai emprunté:v ; his bike=son vélo:c > J'ai emprunté son vélo.
+e: 1 > Can I > C'est moi qui prends ton stylo, pour un temps. > Donc borrow.
+q: 0=me ; 4=lost it ; 3=him ; 2=borrowed ; 6=The bank ; 7=aren't mine ; 10=up to ten books ; 8=lend ; 5=ten pounds
+
+@ve5
+n: Get, le verbe à tout faire
+d: nora letter > « Il commence à faire nuit. » « J'ai reçu ton message. » « Nous sommes arrivés. » Trois idées, et un seul verbe en anglais : get.
+m: max.sad > I=je:q ; got=suis devenu:v ; angry=en colère:c > Je me suis mis en colère.
+c: get + mot qui décrit : devenir ; get + chose : obtenir ; get to + lieu : arriver
+p: Passé : got. Get home, get there : sans to.
+i: Qu'est-ce qui suit ? Un mot comme dark ou ready : ça change. Une chose : on la reçoit. Un lieu : to.
+x: I got to home late. > I got home late. > Je suis rentré tard. > Home se passe de to.
+a: arrow flag > Get, c'est passer d'un état à l'autre : pas de lettre, puis une lettre. Pas fâché, puis fâché. > We got=nous avons reçu:v ; a gift=un cadeau:c > Nous avons reçu un cadeau.
+e: 0 > dark > Dark : sombre. Le ciel change, il devient sombre. > Donc getting.
+q: 1/2=your message ; 3/2=He ; 2=the office ; 5=We ; 7=those shoes ; 8/2=the airport ; 10=a glass of water ; 4=in Dublin
+
+@ve6
+n: Tu me manques : I miss you
+d: sam.sad^nora > « Nora me manque. » En français, la phrase commence par Nora. En anglais, elle commence par toi, car c'est toi qui es triste.
+m: max.sad^house > I=celui qui est triste:q ; miss=ressens l'absence de:v ; my dog=mon chien:c > Mon chien me manque.
+c: celui qui est triste + miss + ce qui manque
+p: Miss the bus : rater le bus. Il manque une page : a page is missing.
+i: « Me manque » : qui est triste ? Mets-le en premier, sans to après miss. « Il manque » : missing.
+x: My sister misses me. > I miss my sister. > Ma sœur me manque. > C'est moi qui suis triste : I.
+a: sam.sad ~nora > Traduis plutôt par « je regrette l'absence de ». La phrase se met toute seule à l'endroit. > He missed=il a raté:v ; the train=le train:c > Il a raté le train.
+e: 0/2 > I > « Tu me manques » : celui qui est triste, c'est moi. Il est en premier. > Donc I, puis miss you.
+q: 1=the bus ; 2/2=There's a page ; 7=this film ; 6=He ; 5=Two chairs ; 10=your call ; 9=a lot ; 8=in this contract ; 4=just
+
+@ve7
+n: Voler : steal ou rob
+d: thief bank > « Ils ont volé l'argent. » « Ils ont dévalisé la banque. » On vole une chose, ou on vole quelqu'un. L'anglais a deux verbes.
+m: thief bike > He stole=il a volé:v ; my watch=ma montre:c > Il a volé ma montre.
+c: steal + chose volée ; rob + personne ou lieu
+p: Steal, stole, stolen. Rob, robbed.
+i: Qu'est-ce qui suit ? L'objet emporté (bike, phone) ? Steal. La victime ou le lieu (bank, shop) ? Rob.
+x: They stole a bank. > They robbed a bank. > Ils ont braqué une banque. > La banque est toujours là : rob.
+a: thief.money sam.wow > L'objet disparaît avec le voleur : stolen. La victime reste là, et appelle la police : robbed. > I was robbed=on m'a volé:v ; in Rome=à Rome:c > On m'a volé à Rome.
+e: 0 > my bike > Mon vélo, c'est l'objet emporté. > Donc stole, le passé de steal.
+q: 1=the bank ; 5=her phone ; 4=a shop ; 3=My wallet ; 2=in the street ; 8=The paintings ; 6=the car ; 10=The old lady ; 9=my idea
+
+@ve8
+n: Augmenter : raise ou rise
+d: webb arrow-up money > « Elle augmente le loyer. » « Le loyer augmente. » Dans le premier cas, quelqu'un agit. Dans le second, ça monte tout seul.
+m: sun > The sun=le soleil:q ; is rising=se lève:v > Le soleil se lève.
+c: quelqu'un + raise + chose ; chose + rise
+p: Raise, raised. Rise, rose, risen.
+i: Une chose suit le verbe (the rent, your hand) ? Raise. Rien ne suit, ça monte tout seul ? Rise.
+x: My rent raised. > My rent rose. > Mon loyer a augmenté. > Il monte tout seul : rise.
+a: arrow-up > Raise a besoin d'un bras qui pousse. Rise monte comme un ballon. > He raised=il a levé:v ; his arm=le bras:c > Il a levé le bras.
+e: 0 > the rent > La propriétaire agit sur le loyer : une chose suit. > Donc raise, au passé : raised.
+q: 2=The sun ; 3=your hand ; 1=Prices ; 5=taxes ; 8=The sun ; 6=her voice ; 7=Rents ; 9=a lot of money ; 10=The water level
+
+@ve9
+n: Se souvenir, rappeler
+d: nora sam^phone > « Je me souviens d'elle. » « Rappelle-moi d'appeler. » Dans un cas, ta mémoire travaille seule. Dans l'autre, quelqu'un l'aide.
+m: nora.think^sam > I remember=je me souviens de:v ; him=lui:c > Je me souviens de lui.
+c: remember + chose ; remind + personne + to ou of
+p: Remind me of : me faire penser à.
+i: Une personne suit, et on l'aide à se rappeler ? Remind. Le souvenir est dans sa propre tête ? Remember, sans of.
+x: Remember me to pay. > Remind me to pay. > Rappelle-moi de payer. > Tu aides ma mémoire : remind.
+a: nora.paper sam.think > Remember est dans ta tête. Remind est un petit papier collé sur ton frigo par quelqu'un d'autre. > He reminds me of=il me fait penser à:v ; my son=mon fils:c > Il me fait penser à mon fils.
+e: 1 > to call the bank > « Rappelle-moi » : j'ai besoin de ton aide. > Donc remind, puis me : Remind me.
+q: 0=his surname ; 3=our first fight ; 2=me ; 4=about the meeting ; 6=this day ; 7=Can you ; 5=reminds me ; 9=to lock the door ; 10=to pay on time
+
+@ve10
+n: Donne-moi la clé, donne-la-moi
+d: nora.key sam > « Donne-moi la clé. » « Donne la clé à Nora. » Deux choses suivent le verbe : l'objet et la personne. L'ordre décide de to.
+m: sam nora > Show=montre:v ; me=à moi:q ; the photo=la photo:c > Montre-moi la photo.
+c: verbe + personne + chose ; verbe + chose + to + personne
+p: Avec it ou them : toujours give it to me. Acheter, faire : for.
+i: La personne vient juste après ? Pas de to. La chose vient d'abord ? To devant la personne.
+x: Explain me the rule. > Explain the rule to me. > Explique-moi la règle. > Explain veut la chose d'abord.
+a: arrow sam > To est une flèche vers la personne. Si la personne touche déjà le verbe, la flèche ne sert à rien. > She told=elle a raconté:v ; us=à nous:q ; a joke=une blague:c > Elle nous a raconté une blague.
+e: 0 > Give > Je suis la personne, et je peux toucher le verbe. > Donc pas de to : me the key.
+q: 3=showed ; 9=told ; 4=Send ; 1=I need the key ; 6=lend ; 7=Max's gloves ; 2=explained ; 5=bought ; 8=describe
+
+@li2
+n: Bien que, malgré : although, despite
+d: sam.umbrella rain > « Bien qu'il pleuve, on sort. » « Malgré la pluie, on sort. » Même idée, deux constructions. L'anglais fait pareil.
+m: max rain > Despite=malgré:t ; the cold=le froid:c ; he runs=il court:v > Malgré le froid, il court.
+c: although + phrase ; despite + chose, ou verbe en -ing
+p: Even though : alors que. In spite of : malgré.
+i: Après le trou, y a-t-il quelqu'un et un verbe ? Although. Juste une chose, ou un -ing ? Despite.
+x: despite of the cold > despite the cold > malgré le froid > Despite ne prend pas of.
+a: max.cast ring > Although ouvre une petite histoire. Despite montre juste l'obstacle du doigt. > Although=bien que:t ; he is old=il soit vieux:c ; he runs=il court:v > Bien qu'il soit vieux, il court.
+e: 0 > it was raining > It was raining : il y a un verbe. C'est une phrase. > Donc Although.
+q: 1=his injury ; 4=he was tired ; 3=the weather ; 6=it's small ; 2/2=the late hour ; 9=it was freezing ; 7=losing ; 5=Despite ; 8=Although
+
+@li3
+n: Pour que : so that
+d: nora.walk max.sleep > « Ferme la porte pour qu'il puisse dormir. » Tu agis, mais pour quelqu'un d'autre. L'anglais ne dit pas « for that ».
+m: nora.phone sam > Speak up=parle plus fort:v ; so that=pour que:t ; I can hear=je puisse entendre:c > Parle plus fort pour que je puisse entendre.
+c: so that + qui + can, will ; au passé : could, would
+p: Si c'est la même personne : to suffit.
+i: « Pour que » + quelqu'un ? So that, puis can ou will. « Pour » + verbe, même personne ? To.
+x: for that he knows > so that he knows > pour qu'il sache > « Pour que » n'est pas for that.
+a: lamp sam > So that est un pont entre ton geste et son résultat : je fais ceci, et ainsi il peut cela. > I whisper=je chuchote:v ; so that=pour que:t ; she can sleep=elle puisse dormir:c > Je chuchote pour qu'elle puisse dormir.
+e: 0 > Close the door > Tu fermes, et c'est lui qui dort : deux personnes. > Donc so that : so that he can.
+q: 1=everyone understands ; 4=Give me your number ; 9=the light ; 2=spoke ; 8=moved ; 10=two keys ; 3=the music ; 7=Write it down ; 6=the train
+
+@fa1
+n: Les faux amis de tous les jours
+d: nora sam.wow > « Actually » ressemble à « actuellement ». Mais ça veut dire « en fait ». Ces mots ont l'air français, et ils te trompent.
+m: max trophy > Actually,=en fait:t ; I=je:q ; won=ai gagné:v > En fait, j'ai gagné.
+c: actually : en fait ; currently : actuellement ; eventually : finalement
+p: Library : bibliothèque. Sensitive : sensible. Sensible : raisonnable. Attend : assister à.
+i: Le mot ressemble trop au français ? Méfie-toi. Remplace-le par son vrai sens et relis la phrase.
+x: I assisted a wedding. > I attended a wedding. > J'ai assisté à un mariage. > Assist veut dire « aider ».
+a: book mirror > Ce sont des cousins éloignés : même visage, autre caractère. Apprends-les avec une petite phrase. > She eventually=elle a fini par:t ; called=appeler:v > Elle a fini par appeler.
+e: 0 > I'm fifty > « En fait, j'ai cinquante ans. » > « En fait » se dit actually.
+q: 1=in Rome ; 2=After twelve rounds ; 3=this book ; 5=decision ; 4=she cries easily ; 6=the meeting
+
+@ve11
+n: Voir, regarder : see, look at, watch
+d: sam.wow lion > « Je vois un lion. » « Regarde ce lion ! » « Je regarde le match. » Le français a deux verbes. L'anglais en a trois.
+m: nora tv > We=nous:q ; are watching=regardons:v ; a film=un film:c > Nous regardons un film.
+c: see : voir ; look at : tourner les yeux vers ; watch : suivre ce qui bouge
+p: See, saw. Look sans at n'a rien derrière lui.
+i: Sans effort, ça apparaît ? See. Exprès, sur une chose immobile ? Look at. Ça bouge, ça dure ? Watch.
+x: Look the sky! > Look at the sky! > Regarde le ciel ! > Une chose suit : look at.
+a: lamp sam > See, c'est la lumière qui entre. Look at, c'est la lampe que tu diriges. Watch, c'est la caméra qui filme. > He saw=il a vu:v ; a bear=un ours:c > Il a vu un ours.
+e: 2 > the match > Un match bouge, et on le suit du début à la fin. > Donc watched.
+q: 0=a lion ; 1=this photo ; 6=It's dark ; 8=TV ; 7=the sun ; 5=every fight ; 3=at the party ; 4=me ; 10=his watch
+
+@ve12
+n: Attendre, espérer, s'attendre à
+d: sam bus > « J'attends le bus. » « J'espère qu'il viendra. » « Je m'attends à du retard. » Trois idées proches, et trois verbes anglais.
+m: nora clock(6:00) > I'm expecting=j'attends, c'est prévu:v ; a call=un appel:c ; at six=à six heures:t > J'attends un appel à six heures.
+c: wait for : patienter ; hope : espérer ; expect : s'y attendre
+i: Le temps passe, tu patientes ? Wait for. C'est un souhait ? Hope. C'est prévu ou probable ? Expect.
+x: I wait you. > I'm waiting for you. > Je t'attends. > Wait veut for avant la personne.
+a: clock(6:00) heart cal(FRI) > Wait regarde l'horloge. Hope croise les doigts. Expect regarde l'agenda. > He hopes=il espère:v ; to come=venir:c > Il espère venir.
+e: 0 > the bus > Tu patientes, et le bus arrivera. Wait veut for. > Donc waiting for.
+q: 3=me ; 1=soon ; 2/2=tonight ; 4/2=She ; 9=start eating ; 6=waited ; 10=so ; 5=such a big bill ; 8=he was late
+
+@ve13
+n: Ça me va : fit, suit, match
+d: sam.grin coat mirror > « Ça me va. » La taille est bonne ? La couleur te rend beau ? C'est assorti à tes chaussures ? L'anglais précise.
+m: nora coat > This coat=ce manteau:q ; fits=va, la taille:v ; me=à moi:c > Ce manteau me va.
+c: fit : la taille ; suit : le style, ce qui convient ; match : assorti
+p: Pas de to derrière.
+i: On parle de taille (too small) ? Fit. De couleur, de style, d'un jour ? Suit. De deux choses ensemble ? Match.
+x: It suits to you. > It suits you. > Ça te va bien. > Suit ne prend pas to.
+a: key door > Fit : la clé entre. Suit : le miroir sourit. Match : deux chaussettes font la paire. > Green=le vert:q ; suits=va bien à:v ; you=toi:c > Le vert te va bien.
+e: 0 > too small > « Trop petites » : on parle de la taille. > Donc fit.
+q: 3=through the door ; 1/2=That colour ; 2=your shoes ; 9=I've grown ; 7=Short hair ; 5=These two gloves ; 4/2=Monday ; 8/2=the walls ; 6=the lock
+
+@pr18
+n: Au-dessus, au-dessous
+d: plane cloud water > « L'avion passe au-dessus de la mer. » « J'habite au-dessus d'une boutique. » L'un bouge ou couvre, l'autre reste plus haut. L'anglais distingue.
+m: dog table > The dog=le chien:q ; is=est:v ; under=sous:t ; the bed=le lit:c > Le chien est sous le lit.
+c: over : par-dessus ; above : plus haut ; under : sous ; below : plus bas
+p: Plus de douze ans : over twelve. Pas de of derrière.
+i: Ça passe par-dessus, ou ça couvre ? Over. Juste plus haut ? Above. Un niveau, un chiffre, plus bas ? Below.
+x: under of the bed > under the bed > sous le lit > Pas de of après under.
+a: cloud house box > Over et under touchent, ou presque. Above et below comparent des hauteurs, comme sur un thermomètre. > He climbed=il est passé:v ; over=par-dessus:t ; the gate=le portail:c > Il est passé par-dessus le portail.
+e: 2 > the table > Le chat est caché sous la table. > Donc under, sans of.
+q: 3=jumped ; 0=flew ; 4=zero ; 5=the bed ; 1=a shop ; 8=a tree ; 7=average ; 6=twelve ; 9=a coat
+
+@pr19
+n: Devant, derrière, en face, à côté
+d: car bank > « Devant la banque. » « En face de la banque. » Devant, tu es sur le même trottoir. En face, il faut traverser la rue.
+m: nora dog > The dog=le chien:q ; is=est:v ; next to=à côté de:t ; me=moi:c > Le chien est à côté de moi.
+c: in front of : devant ; behind : derrière ; next to : à côté ; between… and : entre
+p: Opposite : en face, sans of.
+i: Of ou rien ? In front of, oui. Behind et opposite, rien. Next veut to.
+x: behind of the house > behind the house > derrière la maison > Behind n'a pas besoin de of.
+a: house car tree > In front of : tu caches la porte. Opposite : tu regardes la porte depuis l'autre trottoir. > The park=le parc:q ; is=est:v ; opposite=en face de:t ; my flat=mon appartement:c > Le parc est en face de mon appartement.
+e: 2 > the door > « Derrière la porte » : behind. > Il va seul, sans of.
+q: 0=the bank ; 6=the shop ; 5/2=the house ; 7/2=and ; 8=Come and sit ; 4=the school ; 9=the TV ; 1=the station ; 3/2=at the cinema
+
+@ad24
+n: Comment, où, quand : l'ordre à la fin
+d: max.gloves ring > « Il s'est bien battu à Paris hier soir. » Trois précisions à la fin de la phrase. Le français les mélange. L'anglais a un ordre.
+m: nora kid > They played=ils ont joué:v ; quietly=sans bruit:c ; outside=dehors:q ; today=aujourd'hui:t > Ils ont joué dehors sans bruit aujourd'hui.
+c: action + chose + comment + où + quand
+i: Classe les morceaux. Well, slowly : comment. At school, in Paris : où. At six, yesterday : quand, en dernier.
+x: I'll be at six here. > I'll be here at six. > Je serai ici à six heures. > Le lieu, puis l'heure.
+a: train > Trois wagons, toujours dans le même ordre : manière, lieu, temps. L'heure ferme le train. > He works=il travaille:v ; here=ici:q ; every day=tous les jours:t > Il travaille ici tous les jours.
+e: 3 > I'll meet you > Here, c'est où. At six, c'est quand. > Le lieu d'abord : here at six.
+q: 5=going ; 8=born ; 0=fought ; 6=sang ; 2=worked ; 7=They ; 9=Please ; 4=He ; 10/2=slept
+
+@nb3
+n: La moitié, un tiers, les années 90
+d: pizza cal(1990) > « La moitié de l'argent. » « Un tiers des élèves. » « Les années 90. » Trois petites formules à connaître par cœur.
+m: nora pizza > She ate=elle a mangé:v ; half=la moitié:t ; the cake=du gâteau:c > Elle a mangé la moitié du gâteau.
+c: half the ; two thirds of ; in the 1990s
+p: Half an hour : une demi-heure.
+i: Half passe avant the, my, an. Deux tiers : un -s à thirds. Une décennie : the, et un -s à la fin.
+x: the half of the cake > half the cake > la moitié du gâteau > Half passe devant the.
+a: pizza > Coupe d'abord : half. Montre ensuite ce que tu as coupé : the cake. Le couteau passe avant le gâteau. > One third of=un tiers de:t ; the shops=boutiques:c ; are closed=sont fermées:v > Un tiers des boutiques sont fermées.
+e: 0 > money > « La moitié de l'argent. » > Half passe devant the : half the.
+q: 6=friends ; 1=of the tenants ; 3/2=hour ; 2=a star ; 4=ten ; 5=The house ; 10=of the class ; 8=He is

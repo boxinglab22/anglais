@@ -1,0 +1,130 @@
+@dl1
+n: Dans un contrat : shall, may
+d: nora.paper door > « Le locataire paie le loyer. » Dans un contrat, c'est une obligation. Shall n'y veut pas dire « demain ». Il veut dire « doit ».
+m: paper key > The buyer=l'acheteur:q ; shall=doit:v ; pay=payer:c ; today=aujourd'hui:t > L'acheteur doit payer aujourd'hui.
+c: shall : doit ; may : a le droit de ; shall not : ne doit pas
+p: Le verbe suit, tel quel. Passif : shall be + 3e forme.
+i: Obligation, compulsory ? Shall. Un droit, a right ? May. Une interdiction, forbidden ? Shall not.
+x: The tenant shall to pay. > The tenant shall pay. > Le locataire doit payer. > Comme must : pas de to.
+a: judge paper > Shall est un tampon rouge. May est une porte ouverte. Shall not est une porte murée. > You may=vous pouvez:v ; stay=rester:c ; until May=jusqu'en mai:t > Vous avez le droit de rester jusqu'en mai.
+e: 0 > the rent > Payer le loyer : une obligation. > Donc shall, puis pay tel quel.
+q: 1=one small pet ; 3=It's compulsory ; 4=It's a right, not a duty ; 5=It's forbidden ; 7=at any time ; 2=the property ; 9=The deposit ; 6=by English law ; 10=with 24 hours' notice ; 8=Neither party
+
+@dl2
+n: Par la présente, ci-après : hereby, thereof
+d: paper sign(HEREBY) > « Par la présente. » « Ci-joint. » Les vieux contrats anglais collent here ou there à un petit mot. Ça fait peur, mais ça se décode.
+m: nora.paper > I hereby=par la présente, je:q ; resign=démissionne:v > Je démissionne par la présente.
+c: here- : ce document ; there- : la chose déjà citée ; + by, of, in, to
+p: Hereinafter : ci-après. Thereafter : par la suite.
+i: Here : ce papier. There : la chose d'avant. Puis by (par), of (de), in (dans), to (à).
+x: the house and the keys hereof > the house and the keys thereof > la maison et ses clés > La maison est déjà citée : there.
+a: key box > C'est un jeu de construction. There + in : dans cela. Here + to : à ceci. Traduis brique par brique. > the box=la boîte:q ; and the key=et la clé:c ; thereof=de celle-ci:t > la boîte et sa clé
+e: 0 > agree to end the lease > Ils s'engagent par ce document. > Here + by : hereby.
+q: 3=certify ; 2=The terms contained ; 1=The house ; 10=The box ; 6=The parties ; 4=the schedule attached ; 5=John Clark ; 9=The lease ends in May ; 7=lost his deposit ; 8=The meaning given
+
+@dl3
+n: Sous réserve de, nonobstant
+d: paper key^q > « Sous réserve d'une expertise. » « Nonobstant la clause 4. » Ces mots disent quelle règle passe avant l'autre.
+m: house paper > Subject to=sous réserve de:t ; weather,=la météo:c ; we sail=nous partons en mer:v > Sous réserve de la météo, nous partons en mer.
+c: subject to : sous réserve de ; notwithstanding : malgré ; without prejudice to : sans préjudice de
+p: In accordance with : selon.
+i: Ça dépend d'une condition ? Subject to. La règle s'applique quand même ? Notwithstanding, sans of. Des droits protégés ? Without prejudice to.
+x: notwithstanding of the rain > notwithstanding the rain > malgré la pluie > Pas de of.
+a: key wall > Subject to : la clé dépend d'un oui. Notwithstanding : on passe par-dessus le mur. Without prejudice : on ne touche pas à tes droits. > This is=ceci est:v ; subject to=soumis à:t ; tax=l'impôt:c > Ceci est soumis à l'impôt.
+e: 0 > a survey > L'expertise est une condition : la vente en dépend. > Donc subject to.
+q: 3=payment ; 1=clause 4 ; 9=the following conditions ; 2=our rights ; 6=The price ; 10=his absence ; 5=clause 9 ; 7=he must pay ; 4=his age ; 8=you owe £500
+
+@dl4
+n: Réputé reçu, sauf, à défaut de
+d: letter door > « Le courrier est réputé reçu. » Même si personne ne l'a ouvert. Le droit fait comme si. L'anglais dit deemed.
+m: letter kid > He is deemed=il est réputé:v ; to know=savoir:c > Il est réputé le savoir.
+c: be deemed to : être réputé ; save as, save for : sauf ; fail to : ne pas faire
+p: Failure to pay : le défaut de paiement.
+i: « Réputé » ? Be, puis deemed. « Sauf » en tête ? Save as. « S'il ne fait pas » ? Fails to, puis le verbe.
+x: If he fails paying > If he fails to pay > S'il ne paie pas > Fail veut to.
+a: mirror letter > Deemed met un masque officiel : on traite la chose comme si c'était vrai. > She failed=elle a omis:v ; to reply=de répondre:c > Elle n'a pas répondu.
+e: 0 > received > « Réputé avoir été reçu. » > Is deemed, puis to have been : is deemed to have been.
+q: 6=the owner ; 2=the lease ends ; 1=provided below ; 3=acceptance ; 9=unsafe ; 4=No one may enter ; 8=the leak ; 5=cost him the flat ; 7=he informs us ; 10=prices exclude VAT
+
+@dl5
+n: Nul et non avenu : les mots en double
+d: paper paper > « Nul et non avenu. » Deux mots pour une idée : les juristes aiment être sûrs. Les juristes anglais aussi, et l'ordre ne bouge jamais.
+m: paper max.stop > This sale=cette vente:q ; is=est:v ; null and void=nulle et non avenue:c > Cette vente est nulle et non avenue.
+c: null and void ; terms and conditions ; cease and desist ; wear and tear
+p: Full force and effect : pleine vigueur.
+i: Tu vois la moitié d'un couple, et and ? Cherche son partenaire habituel. N'inverse jamais les deux.
+x: conditions and terms > terms and conditions > conditions générales > L'ordre est fixe.
+a: max sam > C'est comme « sain et sauf » ou « us et coutumes » : personne ne dit « coutumes et us ». > normal=normale:c ; wear and tear=l'usure:q > l'usure normale
+e: 0 > The contract > « Nul et non avenu » : null vient d'abord. > Donc null and void.
+q: 1=Read ; 2=letter ; 4=fair ; 3=testament ; 10=in full force ; 8=Each ; 7=any ; 6=of any debt ; 9=the thief ; 5=sign
+
+@dl6
+n: Aller en justice : sue, settle, appeal
+d: court judge > « Il poursuit son propriétaire. » « Ils ont trouvé un accord. » « Elle fait appel. » Les verbes du procès ont leurs couples, en anglais aussi.
+m: judge nora > They sued=ils ont poursuivi:v ; the bank=la banque:c > Ils ont poursuivi la banque en justice.
+c: sue someone ; bring a claim ; settle ; reach a settlement ; appeal against
+p: Trial : procès. Drop the charges : retirer la plainte.
+i: Le mot d'après te guide : a claim va avec bring, a settlement avec reach, a case avec win.
+x: He made a process. > He brought a claim. > Il a intenté une action. > Process n'est pas « procès ».
+a: map flag > Suis le chemin : bring a claim, go to trial, puis win, lose, ou settle. Enfin, appeal. > She took=elle a emmené:v ; me=moi:q ; to court=au tribunal:c > Elle m'a traîné en justice.
+e: 0 > his landlord > Une personne suit directement. « Poursuivre. » > Donc sue, sans against.
+q: 3=a claim ; 1=out of court ; 2=lasted three weeks ; 9=the case ; 4=a settlement ; 8=the decision ; 5=her judgment ; 7=the charges ; 6=court ; 10=to pay costs
+
+@dl7
+n: La lettre officielle
+d: letter desk > « Madame, Monsieur, … Veuillez agréer… » L'anglais a aussi ses formules. Elles dépendent d'une seule question : connais-tu le nom ?
+m: letter nora > Dear Ms Smith,=chère Madame Smith:c ; I write to=j'écris pour:v ; complain=me plaindre:q > Je vous écris pour me plaindre.
+c: nom inconnu : Yours faithfully ; nom connu : Yours sincerely
+p: Act for : représenter. Further to : suite à. Enclosed : ci-joint.
+i: Regarde le début. Sir or Madam : faithfully. Un nom : sincerely. Without prejudice protège une offre.
+x: I look forward to meet you. > I look forward to meeting you. > J'ai hâte de vous rencontrer. > To, puis -ing.
+a: nora^q > Sincère avec ceux que tu connais : sincerely. Fidèle à l'inconnu : faithfully. > Further to=suite à:t ; our call,=notre appel:c ; I agree=je suis d'accord:v > Suite à notre appel, je suis d'accord.
+e: 0 > Dear Sir or Madam > Aucun nom : tu ne sais pas qui va lire. > Donc Yours faithfully.
+q: 1=Dear Ms Clark ; 4=from you ; 5=your letter of 3 May ; 6=a copy of the lease ; 2=This offer ; 3=Mrs Webb ; 7=reply by Friday ; 9=to claim damages ; 10=the offer is refused ; 8=within seven days
+
+@dl8
+n: De bonne foi, sous toutes réserves
+d: nora.paper max > « Il a agi de bonne foi. » « À ma connaissance. » « Sous toutes réserves. » Des blocs à apprendre entiers, pour négocier par écrit.
+m: nora.paper > She wrote=elle a écrit:v ; in good faith=de bonne foi:c > Elle a écrit de bonne foi.
+c: in good faith ; without prejudice ; to the best of my knowledge ; at your earliest convenience
+p: Bad faith : mauvaise foi.
+i: Good faith, bad faith : in devant, sans the ni a. Earliest, best : ce sont les plus hauts degrés.
+x: of good faith > in good faith > de bonne foi > « De » devient in.
+a: box key > Chaque formule est un objet d'une seule pièce. Si tu changes un mot, elle casse. > To the best of my knowledge,=à ma connaissance:t ; it's true=c'est vrai:v > À ma connaissance, c'est vrai.
+e: 0 > acted > « Agir de bonne foi. » > In, sans article : in good faith.
+q: 6=acted in ; 3=negotiate ; 9=signed in ; 1=This offer ; 4=Please reply ; 2=of my knowledge ; 7=We reserve ; 5=the lease is valid ; 8=my belief ; 10=We will pay
+
+@dl9
+n: Aux termes du bail, en violation de
+d: paper house > « Aux termes du bail, il doit payer. » Qui le dit ? Le document. L'anglais voit la personne sous le contrat : under.
+m: paper nora > Under=en vertu de:t ; this rule,=cette règle:c ; you can=tu peux:v > En vertu de cette règle, tu peux.
+c: under : aux termes de ; in breach of : en violation de ; pursuant to : en application de ; within + durée : sous
+i: Le texte donne un droit, un devoir ? Under. On ne le respecte pas ? In breach of. Une durée maximum ? Within.
+x: in the delay of a month > within a month > dans un délai d'un mois > Delay veut dire « retard ».
+a: umbrella paper > Le contrat est un parapluie : tu es dessous, under. Breach est un trou dans la toile. > within=dans un délai de:t ; two days=deux jours:c > sous deux jours
+e: 0 > the lease > Le bail dit qui paie. On est « sous » le bail. > Donc Under.
+q: 5=ten days ; 1=the contract ; 2=clause four ; 6=the law ; 9=the new rules ; 4=the agreement ; 7=his duties ; 3=this clause is void ; 8=Notice was given ; 10=Late payment
+
+@dl10
+n: Condamné à payer, débouté
+d: judge gavel > Le juge a tranché. « Il est condamné à payer. » « Sa demande est rejetée. » « Elle obtient des dommages-intérêts. » Au civil, l'anglais dit ordered, dismissed, awarded.
+m: judge house > He was=il a été:q ; ordered=condamné:v ; to leave=à partir:c > Il a été condamné à partir.
+c: ordered to + verbe ; held liable for ; awarded + somme ; dismissed : rejeté
+p: Found negligent : jugé négligent. In favour of : en faveur de.
+i: Un verbe suit ? Ordered to. Une somme suit ? Awarded, sans with. Une demande échoue ? Dismissed.
+x: He was condemned to pay. > He was ordered to pay. > Il a été condamné à payer. > Condemned : la peine de mort.
+a: gavel money > Trois tiroirs : ordered pour celui qui paie, awarded pour celle qui reçoit, dismissed pour la demande à la corbeille. > His case=son affaire:q ; was dismissed=a été rejetée:v > Sa demande a été rejetée.
+e: 0 > a thousand pounds > Le propriétaire doit verser mille livres. > Ordered to, puis pay : ordered to pay.
+q: 2=His claim ; 4=was awarded ; 6=was ordered ; 1=She was ; 3=the leak ; 7=negligent ; 9=for the error ; 8=the tenant ; 5=she won ; 10=the roof
+
+@fa3
+n: Les faux amis du droit
+d: judge clock(5:00) > « Délai », en anglais, ce n'est pas delay : delay veut dire « retard ». « Prescription », non plus : c'est l'ordonnance du médecin.
+m: clock(11:00) > There's=il y a:v ; a short=court:c ; delay=un retard:q > Il y a un court retard.
+c: délai : time limit ; prescription : limitation period ; compétence : jurisdiction ; preuves : evidence
+p: Witness : témoin. Solicitor : avocat. Damages : dommages-intérêts. Adjourn : renvoyer.
+i: Un mot français presque parfait parmi les choix (prescription, majority) ? C'est le piège.
+x: The delay is one week. > The time limit is one week. > Le délai est d'une semaine. > Delay : un retard.
+a: mirror judge > Range-les dans deux colonnes : à gauche le sosie, à droite le vrai mot. Relis la droite seulement. > The court=le tribunal:q ; has jurisdiction=est compétent:v > Le tribunal est compétent.
+e: 0 > for appeals > « Le délai d'appel » : une limite de temps. > Limite de temps : time limit.
+q: 1=six years ; 2=This court ; 8=is weak ; 5=at the trial ; 3=We apologise ; 6=They were awarded ; 7=She's my ; 9=The hearing ; 4=certified the copy ; 10=of full

@@ -1,0 +1,273 @@
+@pp8
+n: Ce qui était déjà passé : had left
+d: sam.run train > « Quand je suis arrivé, le train était parti. » Deux choses passées. Le train d'abord, toi ensuite. L'anglais marque celle qui vient en premier.
+m: nora.worry bag > She=elle:q ; had forgotten=avait oublié:v ; her bag=son sac:c > Elle avait oublié son sac.
+c: le plus ancien : had + 3e forme
+p: L'autre action : 2e forme. Si on dit before ou after, had devient souvent facultatif.
+i: Cherche l'action la plus ancienne. Because, already, when I arrived t'aident à remettre l'ordre.
+x: He was already left. > He had already left. > Il était déjà parti. > « Était parti » : had, pas was.
+a: nora cal(HIER) > Le récit est à hier. Had t'emmène à avant-hier. C'est un retour en arrière, comme au cinéma. > We=nous:q ; had met=nous étions rencontrés:v ; before=avant:t > Nous nous étions déjà rencontrés.
+e: 0 > When I got to the station > J'arrive à la gare : c'est l'action suivante. Le train, c'était avant. > Donc had + 3e forme : had left.
+q: 1=because ; 3=when we arrived ; 4=realised ; 9=The house was empty ; 7=because ; 6=before the wedding ; 2=before ; 10=so I stayed at home
+
+@pp9
+n: Parti ou déjà revenu : gone, been
+d: ~sam plane > « Il est allé à Rome. » Est-il encore là-bas, ou déjà rentré ? Le français ne le dit pas. L'anglais, si, avec gone ou been.
+m: nora.grin map > I've=j'ai:q ; been=été, et revenu:v ; to Spain=en Espagne:c > Je suis déjà allé en Espagne.
+c: gone : encore là-bas ; been : allé et revenu
+p: Les deux suivent have ou has.
+i: La personne est-elle là pour en parler ? Been. Est-elle absente en ce moment ? Gone.
+x: I have gone to Spain twice. > I have been to Spain twice. > Je suis allé deux fois en Espagne. > Tu en es revenu : been.
+a: sam.case plane > Gone est un aller simple. Been est un aller-retour, avec un tampon sur le passeport. > He's=il est:q ; gone=parti:v ; to work=au travail:c > Il est parti au travail.
+e: 0 > isn't here > Sam n'est pas là : il est encore à la banque. > Donc gone.
+q: 1=twice ; 3=Where's Nora ; 6=The office is empty ; 2=ever ; 5=never ; 7=here's your milk ; 9=I don't know where ; 4=You're brown
+
+@pp10
+n: S'habituer à : get used to
+d: sam.worry clock(5:00) > Tu viens de changer d'horaires. Se lever à cinq heures, c'est dur. Peu à peu, tu t'y habitues. L'anglais dit get used to.
+m: sam.flat snow > I'm getting used to=je m'habitue à:v ; the cold=le froid:c > Je m'habitue au froid.
+c: get used to : s'habituer ; be used to : être habitué
+p: Used to + verbe, sans be ni get, veut dire « avant » : I used to smoke.
+i: Be ou get devant used to ? La suite est une chose, ou un verbe en -ing.
+x: I'm used to drive. > I'm used to driving. > J'ai l'habitude de conduire. > Après be used to : -ing.
+a: sam.grin clock(5:00) > Used se comprend comme « habitué ». Get : je le deviens. Be : je le suis. To veut dire « à ». > She=elle:q ; is used to=est habituée à:v ; waiting=attendre:c > Elle a l'habitude d'attendre.
+e: 0 > get used to > Get used to : s'habituer à. To veut dire « à ». > Donc le verbe prend -ing : getting.
+q: 2=getting used to ; 5=used to ; 8=used to ; 1=soon ; 4=She ; 3=a year ; 9/2=the new house ; 6/2=Did
+
+@fs2
+n: Je la connais depuis dix ans
+d: sam nora > « Je la connais depuis dix ans. » Le français reste au présent. L'anglais relie le passé à aujourd'hui, avec have.
+m: nora house > We=nous:q ; have lived=habitons:v ; here=ici:c ; for years=depuis des années:t > Nous habitons ici depuis des années.
+c: have ou has + 3e forme + for, since
+p: Know, be, have, own, want : ces verbes évitent -ing.
+i: « Depuis » (for, since) ou how long ? C'est encore vrai aujourd'hui ? Have + 3e forme.
+x: I am here since May. > I have been here since May. > Je suis ici depuis mai. > « Depuis mai » : have been.
+a: sam nora heart > Tends un fil entre le début et aujourd'hui. Le fil, c'est have. Le présent seul oublierait le début. > She=elle:q ; has had=a:v ; this cat=ce chat:c ; since 2020=depuis 2020:t > Elle a ce chat depuis 2020.
+e: 0 > since school > Since school : depuis l'école. Et c'est encore vrai. > Donc have + 3e forme : have known.
+q: 1=for a week ; 3=since 2020 ; 4=for twelve years ; 6=since 1998 ; 2=How long ; 5=since he was ten ; 8=for a month ; 9=for twenty years ; 7=since the start
+
+@fs3
+n: Je travaille ici depuis quatre ans
+d: rain house > « Il pleut depuis ce matin. » L'action a commencé, et elle continue. Le français met le présent. L'anglais a une forme spéciale.
+m: sam clock(11:00) > I=je:q ; have been waiting=attends:v ; for an hour=depuis une heure:t > J'attends depuis une heure.
+c: have ou has + been + verbe en -ing
+p: Surtout pour une action qui dure : rain, work, learn, train.
+i: « Depuis », et une action qui dure encore ? Have been + -ing. Regarde for, since, how long.
+x: I wait since noon. > I have been waiting since noon. > J'attends depuis midi. > Le présent seul ne suffit pas.
+a: max.gloves bag clock(8:00) > Trois pièces : have relie au passé, been fait le pont, -ing montre que ça tourne encore. > He=il:q ; has been sleeping=dort:v ; since nine=depuis neuf heures:t > Il dort depuis neuf heures.
+e: 2 > for four years > For four years : depuis quatre ans. Je travaille encore ici. > Donc have been + -ing : have been working.
+q: 1=since this morning ; 3=for an hour ; 4=since September ; 6=since eight o'clock ; 5=since he was eight ; 8=for days ; 10=for twenty minutes ; 0=How long ; 9=all morning
+
+@pn9
+n: Je sais, je veux : sans -ing
+d: nora.think > « Je sais. » « Je veux une nouvelle voiture. » Savoir, vouloir, aimer : ce ne sont pas des actions. L'anglais les garde simples.
+m: max.sad^pizza > He=il:q ; needs=a besoin de:v ; help=aide:c ; now=maintenant:t > Il a besoin d'aide maintenant.
+c: qui + know, want, need, like
+p: Aussi : believe, understand, belong, think (penser que).
+i: Ce verbe se voit-il de l'extérieur ? Travailler, oui. Savoir ou vouloir, non : pas de -ing.
+x: I'm wanting a coffee. > I want a coffee. > Je veux un café. > Vouloir n'est pas une action.
+a: nora.phone desk > Filme la personne. Tu la vois travailler : is working. Tu ne la vois pas savoir : she knows. > I=je:q ; like=aime:v ; this song=cette chanson:c > J'aime cette chanson.
+e: 1 > He > Il veut une voiture : vouloir, c'est un état. > Donc pas de -ing : wants, avec le -s de he.
+q: 2=right now ; 0=this clause ; 4=This house ; 6=you're right ; 5=This pizza ; 8=We ; 11=his name ; 3=the answer ; 9=on the phone
+
+@fu4
+n: Être sur le point de : about to
+d: nora.case door > Elle a la main sur la poignée. « Elle est sur le point de partir. » C'est dans quelques secondes. L'anglais dit about to.
+m: sam.phone > I=je:q ; am about to=suis sur le point de:v ; leave=partir:c > Je suis sur le point de partir.
+c: be + about to + forme de base
+p: Au passé : was about to, « j'allais juste ».
+i: « Sur le point de » : vérifie les trois pièces. Be, about to, puis le verbe tel quel.
+x: I'm about leaving. > I'm about to leave. > Je suis sur le point de partir. > About to, puis le verbe tel quel.
+a: sam.run train clock(8:00) > Un plongeur au bord de la planche. C'est pour tout de suite : about to. > The bus=le bus:q ; is about to=est sur le point de:v ; stop=s'arrêter:c > Le bus est sur le point de s'arrêter.
+e: 0/2 > the train > Le train va partir : c'est pour tout de suite. Il faut is devant about to. > Donc is about to leave.
+q: 2/2=the fight ; 8=The referee ; 9=it's ; 3=We ; 5=He's ; 7/2=They ; 6/2=out ; 1/2=I
+
+@fu5
+n: Le train part à huit heures
+d: train clock(8:00) > « Le train part à huit heures demain. » C'est écrit sur un horaire. Même pour demain, l'anglais garde le présent.
+m: bus clock(6:00) > The bus=le bus:q ; leaves=part:v ; at six=à six heures:c ; tomorrow=demain:t > Le bus part à six heures demain.
+c: horaire : présent, avec -s pour he, she, it
+p: Ton projet à toi : be + -ing. I'm leaving tomorrow.
+i: Train, film, magasin, cours, match : un programme fixé. Mets le présent simple, même avec tomorrow.
+x: My train leave at six. > My train leaves at six. > Mon train part à six heures. > Un seul train : -s.
+a: shop clock(9:00) > C'est imprimé sur une affiche, et ça ne dépend pas de toi. L'affiche parle au présent. > The gym=la salle:q ; closes=ferme:v ; at ten=à dix heures:t > La salle ferme à dix heures.
+e: 0 > Our train > C'est un horaire : présent simple. Our train, c'est un seul train. > Donc avec un -s : leaves.
+q: 1=The shop ; 2=The hearing ; 5=The course ; 8=The trial ; 9=The last train ; 4/2=The film ; 3/2=What time ; 7=The match ; 6=When
+
+@if2
+n: Si j'étais toi, j'attendrais
+d: sam.think^house > « Si j'avais plus de temps… » Mais tu n'en as pas. Tu imagines. L'anglais prend le passé pour dire que ce n'est pas réel.
+m: sam.think^car > If=si:t ; I had a car=j'avais une voiture:c ; I would drive=je conduirais:v > Si j'avais une voiture, je conduirais.
+c: if + 2e forme ; l'autre moitié : would + forme de base
+p: Avec être : were. If I were you : à ta place.
+i: Repère if. Dans ce morceau, le passé. Dans l'autre, would. Ce n'est pas réel, on imagine.
+x: If I would be rich, I'd travel. > If I were rich, I'd travel. > Si j'étais riche, je voyagerais. > Pas de would juste après if.
+a: nora.think^plane > Le français fait pareil : « si j'avais », pas « si j'aurais ». Le rêve se met au passé, la suite avec would. > I would help=j'aiderais:v ; if=si:t ; I could=je pouvais:c > J'aiderais si je pouvais.
+e: 0 > If > If est juste avant. Je ne suis pas vous : on imagine. > Donc were, et pas would be.
+q: 1=If ; 2=if ; 6=If ; 8=if ; 5=If ; 3=If I had more time ; 7=If I knew his number ; 10=If he were honest ; 4=if
+
+@ti2
+n: Sauf si, à condition que, au cas où
+d: sam.umbrella cloud > « Prends un parapluie, au cas où. » « Je viens, sauf s'il pleut. » Tu poses une condition. L'anglais garde le présent derrière.
+m: max rain > I'll come=je viendrai:v ; unless=sauf si:t ; it rains=il pleut:c > Je viendrai, sauf s'il pleut.
+c: unless, provided, as long as, in case + présent
+p: Provided : à condition que. As long as : tant que.
+i: Après ces mots, pas de will. Et unless contient déjà « ne pas » : pas de don't derrière.
+x: unless you don't pay > unless you pay > sauf si tu paies > Unless dit déjà « ne pas ».
+a: nora.paper barrier > Unless est une barrière fermée, avec une seule clé. Ce qui suit, c'est la clé : unless you pay. > You can stay=tu peux rester:v ; as long as=tant que:t ; you work=tu travailles:c > Tu peux rester tant que tu travailles.
+e: 1 > provided > Provided : à condition que. C'est une condition. > Donc le présent : comes, sans will.
+q: 0=Unless ; 2=As long as ; 3=in case ; 4=unless ; 7=provided ; 8=in case ; 9=unless ; 5=unless ; 11=unless
+
+@mo3
+n: Avant, il vaut mieux, il se peut bien
+d: sam ~fire > « Avant, je fumais. » « Tu ferais mieux de partir. » « Elle a peut-être raison. » Trois petites formules très courantes, à apprendre en bloc.
+m: nora house > She=elle:q ; used to live=habitait avant:v ; here=ici:c > Avant, elle habitait ici.
+c: used to, had better, may well + forme de base
+p: Used to : avant, plus maintenant. Had better : il vaut mieux. May well : il se peut bien.
+i: Après ces trois formules, le verbe reste tel quel. Had better refuse to. Used to garde son -d.
+x: You had better to go. > You had better go. > Tu ferais mieux de partir. > Après had better, pas de to.
+a: sam.run clock(5:55) > Used to ferme une porte sur le passé. Had better est un avertissement. May well dit « c'est bien possible ». > We=nous:q ; had better=ferions mieux de:v ; wait=attendre:c > Nous ferions mieux d'attendre.
+e: 1 > You > « Vous feriez mieux de » : had better. > Puis le verbe tel quel : had better call, sans to.
+q: 0=but I moved ; 4=We ; 7=You ; 6=He ; 2=right ; 8=the offer ; 3=There ; 5/2=when I was five
+
+@mo6
+n: Peut-être : may, might, could
+d: nora^q door > « Il viendra ? » « Peut-être. » Tu n'es pas sûr. L'anglais glisse un petit mot devant le verbe : may, might ou could.
+m: sam.worry cloud > It=il:q ; might=se peut que:v ; snow=neiger:c ; tonight=ce soir:t > Il va peut-être neiger ce soir.
+c: may, might, could + forme de base
+p: Peut-être pas : may not, might not.
+i: « Peut-être » avec un verbe : might, puis le verbe tel quel, sans -s ni to. En tête de phrase : maybe.
+x: She maybe is ill. > She may be ill. > Elle est peut-être malade. > May devant, be derrière, en deux mots.
+a: nora^sam > Tu lances une pièce : pile, il vient ; face, il ne vient pas. Tant qu'elle tourne, c'est might. > He=il:q ; may not=peut-être pas:v ; know=savoir:c > Il ne le sait peut-être pas.
+e: 0 > at home > « Elle est peut-être chez elle » : tu n'es pas sûr. > Donc might + forme de base : might be.
+q: 1=Take an umbrella ; 4=The price ; 8=a lawyer ; 7=in spring ; 9/2=There ; 3=late ; 6=she forgot ; 10/2=enough time
+
+@mo7
+n: Ça doit être, ça ne peut pas être
+d: sam.point house lamp > La lumière est allumée. « Il doit être chez lui. » Tu ne l'as pas vu, tu le déduis. L'anglais prend must.
+m: nora.wow phone > It=ce:q ; must be=doit être:v ; Max=Max:c > Ce doit être Max.
+c: must + forme de base : sûrement oui ; can't + forme de base : sûrement non
+i: Cherche la preuve dans la phrase. Elle dit oui ? Must. Elle dit non ? Can't, et pas mustn't.
+x: It mustn't be true. > It can't be true. > Ça ne peut pas être vrai. > Mustn't interdit. Ici, on déduit.
+a: nora.point sam.sad > Tu es détective. L'indice pointe vers oui : must be. L'indice l'exclut : can't be. > He=il:q ; can't be=ne peut pas être:v ; the thief=le voleur:c > Ça ne peut pas être lui, le voleur.
+e: 0/2 > The lights are on > La lumière est allumée : c'est une preuve. > Elle dit oui. Donc must be.
+q: 3/2=he's in Spain ; 2=You trained all day ; 8/2=you've just eaten ; 7/2=her name is on them ; 4/2=She drives a sports car ; 10/2=he works there ; 6/2=I've already paid
+
+@mo8
+n: Pouvoir, réussir à : be able to
+d: sam.grin door key > « Je pourrai t'aider. » « Nous avons réussi à entrer. » Can n'existe qu'au présent et au passé. Pour le reste, l'anglais a un remplaçant.
+m: nora.box > I=je:q ; will be able to=pourrai:v ; help=aider:c ; tomorrow=demain:t > Je pourrai aider demain.
+c: will, have, to + be able to ; réussi une fois : managed to
+p: Savoir faire, au passé : could. Ne pas pouvoir : couldn't.
+i: Will, have ou to devant ? Be able to. Un exploit précis, ce jour-là ? Managed to. Un talent ? Could.
+x: I will can come. > I will be able to come. > Je pourrai venir. > Will et can ne se suivent pas.
+a: door key > Can est un outil sans rallonge. Be able to est le même outil, avec rallonge : il va partout. > He=il:q ; managed to=a réussi à:v ; open it=l'ouvrir:c > Il a réussi à l'ouvrir.
+e: 1 > tomorrow > « Je pourrai », demain : il faut will. > Will refuse can. Donc will be able to help.
+q: 7=Friday ; 0=The door was locked ; 10=need to ; 4=haven't ; 3=After an hour ; 2=when she was four ; 8=I'd like ; 9=Did
+
+@mo9
+n: Être censé : be supposed to
+d: sam clock(9:30) chair > « Il est censé être là à neuf heures. » C'était prévu comme ça. La réalité peut être différente. L'anglais dit supposed to.
+m: nora clock(9:00) > You=tu:q ; are supposed to=es censé:v ; wait=attendre:c ; here=ici:c > Tu es censé attendre ici.
+c: be + supposed to + forme de base
+p: Au passé : was supposed to, « devait, mais… ».
+i: « Censé » : vérifie trois pièces. Be, supposed avec son -d, puis to et le verbe tel quel.
+x: I'm suppose to work. > I'm supposed to work. > Je suis censé travailler. > N'oublie pas le -d.
+a: cal(MON) nora > Le programme est affiché au mur. Ce qui est écrit, c'est supposed to. Ce qui arrive, c'est autre chose. > She=elle:q ; was supposed to=devait:v ; call=appeler:c > Elle devait appeler.
+e: 1 > yesterday > Yesterday : c'était prévu hier. > Donc au passé : was supposed to call.
+q: 0=at nine ; 4/2=Tenants ; 6=an hour ago ; 5=You ; 2=You're ; 9/2=This contract ; 7=It's ; 3=What
+
+@ig1
+n: Sans lire, avant de signer
+d: sam.sign paper > « Sans lire. » « Avant de signer. » « Merci d'avoir répondu. » Après un petit mot comme sans ou avant, le verbe anglais prend -ing.
+m: nora.paper > He=il:q ; left=est parti:v ; without=sans:t ; paying=payer:c > Il est parti sans payer.
+c: without, before, after, for, at, by, in + verbe en -ing
+p: By cooking : en cuisinant. Look forward to : avoir hâte de.
+i: Regarde le mot juste avant le trou : without, before, for, at, by… Le verbe qui suit prend -ing.
+x: before to leave > before leaving > avant de partir > Après before, pas de to.
+a: sam paper > Ces petits mots veulent une chose derrière eux. Le -ing transforme l'action en chose : « avant le départ ». > Thank you=merci:v ; for=de:t ; coming=être venu:c > Merci d'être venu.
+e: 3/2 > before > Before : avant de. C'est un petit mot de ce genre. > Donc le verbe prend -ing : signing.
+q: 1=Without ; 5=for ; 4=at ; 8=After ; 9=by ; 7=in ; 10=for ; 0=look forward to ; 2=used to
+
+@ig4
+n: S'arrêter pour, arrêter de
+d: sam.phone tree > « Il s'est arrêté pour téléphoner. » « Il a arrêté de téléphoner. » En anglais, une seule chose change : la forme du deuxième verbe.
+m: nora.cup coffee > She=elle:q ; stopped=s'est arrêtée:v ; to drink=pour boire:c > Elle s'est arrêtée pour boire.
+c: stop + to + verbe : pour ; stop + -ing : arrêter de
+i: L'action commence après l'arrêt ? To. L'action s'arrête ? -ing. Traduis : « pour » ou « de » ?
+x: He stopped to smoke last year. > He stopped smoking last year. > Il a arrêté de fumer. > L'action cesse : -ing.
+a: sam.walk shop > To est une flèche vers la suite : je m'arrête, puis je bois. -ing, c'est ce qu'on abandonne. > We=nous:q ; stopped=avons arrêté:v ; arguing=de nous disputer:c > Nous avons arrêté de nous disputer.
+e: 5 > let's go > « Allons-y » : la pluie a cessé. > L'action s'arrête, donc -ing : raining.
+q: 2=I can hear you ; 1=I'm late ; 4=last year ; 8=for five minutes ; 7=in May ; 3=some water ; 6=the sign ; 9=the way ; 10=Can you
+
+@ig5
+n: Penser à, se souvenir de
+d: sam.think^door key > « Pense à fermer la porte. » « Je me souviens de l'avoir fermée. » Avant, ou après l'action ? L'anglais change la forme du verbe.
+m: sam door > Remember=pense à:v ; to close=fermer:c ; the window=la fenêtre:c > Pense à fermer la fenêtre.
+c: pas encore fait : to + verbe ; souvenir : -ing
+p: Forget : pareil. Try to : s'efforcer de. Try -ing : essayer pour voir.
+i: L'action est-elle encore à faire ? To. Est-elle déjà faite, dans ta mémoire ? -ing.
+x: I remember to meet her. > I remember meeting her. > Je me souviens de l'avoir rencontrée. > C'est un souvenir : -ing.
+a: nora.think^house > To regarde devant : une liste de choses à faire. -ing regarde derrière : un album de photos. > Don't forget=n'oublie pas:v ; to eat=de manger:c > N'oublie pas de manger.
+e: 0 > when you leave > « En partant » : la porte n'est pas encore fermée. > C'est à faire, donc to : to lock.
+q: 1=in 2015 ; 9=tomorrow ; 4=for the first time ; 3=Don't forget ; 10=as a child ; 6=Did ; 7=doesn't remember ; 2=Can't sleep
+
+@ig6
+n: Pour faire quelque chose : to
+d: webb house sign(FOR_SALE) > « Elle appelle pour vendre sa maison. » Tu dis dans quel but. Le français met « pour ». L'anglais met simplement to.
+m: sam.run bus > I=je:q ; ran=ai couru:v ; to catch=pour attraper:c ; the bus=le bus:c > J'ai couru pour attraper le bus.
+c: to + verbe : pour faire ; for + chose : pour une chose
+p: Pour ne pas : so as not to, in order not to.
+i: « Pour » + un verbe ? To. « Pour » + une chose ? For. « Pour ne pas » ? So as not to.
+x: I came for help you. > I came to help you. > Je suis venu pour t'aider. > Devant un verbe : to.
+a: sam.walk flag > To est une flèche vers le but. Inutile d'ajouter for : la flèche suffit. > He works=il travaille:v ; to pay=pour payer:c ; the rent=le loyer:c > Il travaille pour payer le loyer.
+e: 2 > a client > Voir un client : c'est le but, avec un verbe. > Donc to see, sans for.
+q: 0=her house ; 5=my trip ; 3=a permit ; 6=the lease ; 8=you must keep your hands up ; 1=whispered ; 4/2=left early
+
+@ig7
+n: Facile à dire, important de lire
+d: nora.paper > « C'est facile à dire. » « Il est important de lire. » Le français hésite entre à et de. L'anglais met to partout.
+m: sam.sad clock(5:00) > It's hard=c'est dur:v ; to get up=de se lever:c ; early=tôt:t > C'est dur de se lever tôt.
+c: it's + mot qui décrit + to + verbe
+p: Pour quelqu'un : for me, for him, avant to.
+i: It's easy, hard, important, nice, possible : mets to devant le verbe. N'oublie pas it au début.
+x: It's easy of learn. > It's easy to learn. > C'est facile à apprendre. > À ou de : toujours to ici.
+a: max.sleep > It ne désigne rien. Il tient la place, en attendant la vraie information derrière to. > It's good=c'est bon:v ; for you=pour toi:q ; to walk=de marcher:c > C'est bon pour toi de marcher.
+e: 0 > important > « Important de lire » : un mot qui décrit, puis un verbe. > Donc to devant le verbe : to read.
+q: 1=easy ; 5=possible ; 6=nice ; 7=cheaper ; 2=hard for me ; 9=difficult ; 3=impossible ; 4=dangerous
+
+@ig8
+n: Trop fatigué pour, assez grand pour
+d: max.sleep ring > « Trop fatigué pour combattre. » « Assez grand pour conduire. » Tu dis si c'est possible. Devant le verbe, l'anglais met to.
+m: kid car > He's=il est:q ; too young=trop jeune:c ; to drive=pour conduire:v > Il est trop jeune pour conduire.
+c: too + mot + to + verbe ; mot + enough + to + verbe
+p: Pour une personne : for me. Too heavy for me to lift.
+i: Un verbe suit « pour » ? To. Trop : too, devant. Assez : enough, derrière.
+x: too tired for work > too tired to work > trop fatigué pour travailler > Devant un verbe : to, pas for.
+a: kid house > Too bloque la porte : ça dépasse. Enough ouvre la porte : ça suffit. To montre ce qu'il y a derrière. > She's=elle est:q ; strong enough=assez forte:c ; to win=pour gagner:v > Elle est assez forte pour gagner.
+e: 0 > too tired > Too tired : trop fatigué. Un verbe suit. > Donc to : to go, sans for.
+q: 5=too late ; 1=drive ; 9=too young ; 8=too hot ; 3/2=Max ; 10=Was he ; 6/2=speak ; 2=too heavy
+
+@ig9
+n: Fumer, boxer : le verbe en tête
+d: max.gloves > « Boxer demande du courage. » « Fumer tue. » La phrase commence par un verbe. En français, il reste à l'infinitif. En anglais, il prend -ing.
+m: sam.walk tree > Walking=marcher:q ; is=est:v ; good for you=bon pour toi:c > Marcher est bon pour toi.
+c: verbe en -ing + is + le reste
+p: Ne pas dormir : not sleeping. Le verbe d'après reste au singulier.
+i: Le trou est au début, et c'est un verbe ? -ing. Le trou vient après un verbe en -ing ? Is.
+x: Learn is fun. > Learning is fun. > Apprendre est amusant. > En tête de phrase : -ing.
+a: book sam > Le -ing fabrique une chose avec une action : « la marche », « la boxe ». Une chose peut commencer la phrase. > Cooking=cuisiner:q ; takes=prend:v ; time=du temps:c > Cuisiner prend du temps.
+e: 0 > takes courage > « Demande du courage » : qui ? Le fait de boxer. > Donc -ing : Boxing.
+q: 6=is part of the game ; 9=is good for your back ; 1=is boring ; 4=takes months ; 3=Training twice a day ; 7=costs a fortune ; 2=is bad for you ; 8=is also an answer
+
+@mo18
+n: Ça vous dérangerait de… ?
+d: webb.wave sam > Tu demandes un service, très poliment : « Ça vous dérangerait d'attendre ? » Mind veut dire « être dérangé ». C'est la clé.
+m: sam.point door > Would you mind=ça vous dérangerait:v ; helping=d'aider:c ; me?=moi:q > Ça vous dérangerait de m'aider ?
+c: mind + verbe en -ing ; mind + if I…
+p: Pour accepter, on répond non : Not at all, « pas du tout ».
+i: La même personne agit ? -ing. Une autre personne agit ? If I, if we. Pour dire oui : not at all.
+x: Would you mind to help? > Would you mind helping? > Ça vous dérangerait d'aider ? > Après mind : -ing.
+a: nora chair > On te demande si ça te gêne. Si ça ne te gêne pas, tu réponds non. C'est logique, mais surprenant. > I don't mind=ça ne me gêne pas:v ; driving=de conduire:c > Ça ne me gêne pas de conduire.
+e: 0 > mind > Mind est juste avant, et c'est « vous » qui attendez. > Donc -ing : waiting.
+q: 6=mind ; 4=mind ; 9=mind ; 8=mind ; 3=the door ; 2=Do you mind if I sit here ; 1=the window ; 10=start without him

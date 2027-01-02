@@ -1,0 +1,363 @@
+@re10
+n: Dont trois sont cassées : three of which
+d: nora key key key > « Dix clés, dont trois sont cassées. » « Trois sœurs, toutes avocates. » Le français a « dont ». L'anglais compte, puis ajoute of which ou of whom.
+m: house house > two cars,=deux voitures:q ; one of which=dont une:t ; is red=est rouge:v > deux voitures, dont une est rouge
+c: personnes : all, some, two + of whom ; choses : + of which
+p: Aussi : most of, none of, both of, neither of.
+i: Après la virgule, qui compte-t-on ? Des gens : whom. Des choses : which. Jamais them.
+x: ten cups, two of them are blue > ten cups, two of which are blue > dix tasses, dont deux sont bleues > Une seule phrase : which.
+a: box key > Of them ouvre une nouvelle phrase. Of which reste dans la même : il fait la colle après la virgule. > my sons,=mes fils:q ; one of whom=dont l'un:t ; is ill=est malade:v > mes fils, dont l'un est malade
+e: 0 > sisters > Des sœurs : des personnes. > Donc whom : all of whom.
+q: 1=ten keys ; 2=six flats ; 3=the tenants ; 6=The boxers ; 9=two sons ; 10=the clauses ; 7=ten days ; 4=two books ; 5=five offers ; 8=a street
+
+@re11
+n: Celui qui, tout ce qui : whoever, whatever
+d: max^paper > « Celui qui signe doit payer. » Peu importe son nom. « Fais tout ce qui est nécessaire. » Peu importe quoi.
+m: nora trophy > Whoever=celui qui:q ; wins=gagne:v ; gets this=reçoit ça:c > Celui qui gagne reçoit ça.
+c: whoever : n'importe qui ; whatever : n'importe quoi ; whichever : l'un de ceux-là
+p: Le verbe reste au singulier.
+i: Une personne ? Whoever. Une chose, sans limite ? Whatever. Un choix parmi deux ou trois ? Whichever.
+x: Whoever want it can have it. > Whoever wants it can have it. > Celui qui le veut peut l'avoir. > Whoever, comme he : un -s.
+a: box^q > Whoever est un badge sans nom : on l'accroche à la personne qui viendra. > Eat=mange:v ; whatever=tout ce que:t ; you find=tu trouves:q > Mange tout ce que tu trouves.
+e: 0 > signs > Signer : c'est une personne qui le fait. > Donc Whoever.
+q: 1=happens ; 7=you decide ; 9=opens the door ; 2=room ; 5=of the two ; 8=Monday or Tuesday ; 3=whoever ; 10=whatever ; 6=was lying ; 4=necessary
+
+@re12
+n: La mesure dans laquelle, la façon dont
+d: nora.think arrow-up > « La mesure dans laquelle il est responsable. » « La vitesse à laquelle il apprend. » Un petit mot se glisse devant which. Lequel ?
+m: train > the speed=la vitesse:q ; at which=à laquelle:t ; I run=je cours:v > la vitesse à laquelle je cours
+c: extent, degree : to which ; way, manner : in which ; speed, rate, price, point : at which
+i: Le nom juste avant garde son petit mot habituel : to an extent, in a way, at a speed.
+x: the way at which he talks > the way in which he talks > la façon dont il parle > On dit in a way.
+a: key box > Fabrique d'abord la petite phrase : « he learns at this speed ». Le at voyage avec which. > the point=le moment:q ; at which=où:t ; I stopped=je me suis arrêté:v > le moment où je me suis arrêté
+e: 0 > the extent > On dit to some extent, « dans une certaine mesure ». > Donc to which.
+q: 1=the way ; 2=The speed ; 3=the extent ; 8=the price ; 4=The manner ; 5=a point ; 9=The degree ; 7=the way ; 6=The extent ; 10=cases
+
+@re13
+n: Le premier à, le seul à
+d: max.run flag > « Le premier à arriver. » « Le seul à savoir. » Le français met « à ». L'anglais met to. Pour une fois, c'est presque pareil.
+m: nora chair > You're=tu es:q ; the last=le dernier:c ; to eat=à manger:v > Tu es le dernier à manger.
+c: first, last, only, next + to + verbe ; déjà fait : to have + 3e forme
+i: First, second, last, next, only, youngest ? To, puis le verbe tel quel. « À avoir gagné » ? To have won.
+x: the first who arrives > the first to arrive > le premier à arriver > To suffit.
+a: flag arrow > Le podium est une file d'attente : first, second, last. To montre ce que chacun vient faire. > the only man=le seul homme:q ; to have tried=à avoir essayé:v > le seul homme à avoir essayé
+e: 0 > the first > Max est le premier. À faire quoi ? Arriver. > Donc to arrive.
+q: 2=the last person ; 3=the first ; 4=the only one ; 9=the next ; 8=the last ; 5=the second person ; 6=the youngest ; 1=twice ; 7=the fire
+
+@co11
+n: Pas mal de, à peine quelques
+d: max sam nora ravi > « Je connais pas mal de gens. » « Seuls quelques-uns sont venus. » Entre beaucoup et peu, il y a des nuances. L'anglais les construit autour de a few.
+m: nora book > I've read=j'ai lu:v ; quite a few=pas mal de:t ; books=livres:c > J'ai lu pas mal de livres.
+c: quite a few : pas mal ; only a few : quelques-uns ; very few : très peu
+p: Sinon : a great deal of, very little.
+i: Ça se compte (people, problems) ? Few, many, number. Ça ne se compte pas (time, money) ? Little, deal, amount.
+x: a quite few people > quite a few people > pas mal de gens > Quite passe devant a.
+a: coffee > Few, tout seul, est triste. Quite a few fait un clin d'œil : « quelques » veut dire « beaucoup ». > He has=il a:v ; very little=très peu de:t ; money=argent:c > Il a très peu d'argent.
+e: 0 > people > « Pas mal de gens. » Les gens se comptent. > Donc quite a few, dans cet ordre.
+q: 1=time ; 4=money ; 3=problems ; 5=boxers ; 10=difference ; 7=rain ; 9=tenants ; 2=tenants came ; 8=clients ; 6=She's been here
+
+@co12
+n: Peu de, sans a : little, few
+d: ~milk coffee > « Il y a peu d'espoir. » Presque pas. « Il y a un peu d'espoir. » Ouf. Un seul petit a fait basculer la phrase.
+m: sam.sad chair > Few=peu de:t ; friends=amis:q ; called=ont appelé:v > Peu d'amis ont appelé.
+c: little : ne se compte pas ; few : se compte ; avec a : un peu, quelques
+p: Little en tête : on inverse. Little did he know : il était loin de savoir.
+i: Ça se compte (people, minutes) ? Few. Sinon, little. La phrase est triste ? Sans a.
+x: There are little chairs left. > There are few chairs left. > Il reste peu de chaises. > Les chaises se comptent.
+a: milk ~milk > A few, a little : le verre à moitié plein. Few, little : le verre à moitié vide. > Little=peu de:t ; money=argent:q ; was left=restait:v > Il restait peu d'argent.
+e: 0 > hope > L'espoir ne se compte pas. Et il n'en reste presque plus. > Donc little, sans a.
+q: 1/2=people ; 4=friends ; 10=tenants ; 8=point ; 6=during dinner ; 7=minutes ; 9=we could do ; 3=time ; 2=what was coming ; 5=I would win
+
+@co13
+n: Énormément de, une foule de
+d: money max sam nora > « Énormément de temps. » « Un grand nombre de gens. » Pour varier, au lieu de dire toujours a lot of. L'anglais regarde si ça se compte.
+m: nora.worry clock(11:00) > It took=ça a pris:v ; a great deal of=énormément de:t ; work=travail:c > Ça a demandé beaucoup de travail.
+c: ça se compte : a number of, a host of ; sinon : a great deal of
+p: A wealth of : une mine de.
+i: Ce qui suit se compte-t-il ? People, books : number, many. Time, money, trouble : deal, amount.
+x: a great deal of people > a great number of people > un grand nombre de gens > Les gens se comptent.
+a: box bag > Number compte avec les doigts. Amount remplit un seau. Choisis selon ce que tu tiens. > a host of=une foule d':t ; ideas=idées:c > une foule d'idées
+e: 0 > time > Le temps ne se compte pas. > Donc a great deal of.
+q: 1=people came ; 6=trouble ; 3=money ; 9=water ; 8=books ; 10=of families ; 7=people agree ; 5=of problems ; 2=of experience ; 4=A number of tenants
+
+@no15
+n: Un service clients : empiler les noms
+d: house paper > « Un dispositif de protection des locataires. » Le français enchaîne les « de ». L'anglais empile les mots, sans rien entre eux.
+m: shop nora > a sports shoe=de chaussures de sport:c ; shop=un magasin:q > un magasin de chaussures de sport
+c: le mot principal en dernier ; les autres devant, au singulier
+i: Cherche la chose dont on parle : un contrat, un combat, une règle. Elle va à la fin. Devant, pas de -s.
+x: a books shop > a book shop > une librairie > Devant, book reste au singulier.
+a: train > Lis à l'envers, de droite à gauche, en ajoutant « de » : shop, shoe, sports. Magasin, de chaussures, de sport. > a milk bottle=une bouteille de lait:q ; factory=une usine de:c > une usine de bouteilles de lait
+e: 2 > won the > « Le combat pour le titre mondial. » Le principal : un combat, fight. > Donc fight à la fin : world title fight.
+q: 1=need ; 0=It's a ; 3=runs ; 4=Read ; 7=called ; 5=changed ; 6=is slow ; 9=resigned ; 8=programme ; 10=There are two
+
+@no16
+n: L'accusé, le soussigné, l'assuré
+d: court max.worry > « L'accusé », « le défunt », « je soussigné ». En français, ce sont des participes devenus des noms. L'anglais fait pareil, mais sans jamais ajouter de -s.
+m: car max.cast > The injured=le blessé:q ; was=était:v ; a child=un enfant:c > Le blessé était un enfant.
+c: the + 3e forme, sans -s ; le verbe montre le nombre : is, are
+p: Deceased : défunt. Undersigned : soussigné.
+i: The reste obligatoire, et jamais de -s. Un seul ? Is, has. Plusieurs (both, three) ? Are, have.
+x: the two accuseds > the two accused > les deux accusés > Le mot ne change pas.
+a: max nora > Il manque juste un mot, resté dans la tête : the accused (person), the accused (people). > The missing=les disparus:q ; were=étaient:v ; twins=des jumeaux:c > Les disparus étaient des jumeaux.
+e: 0 > is in court > « L'accusé est au tribunal. » > The est obligatoire, sans -s : The accused.
+q: 2=left a house ; 4=must keep all receipts ; 3=Both ; 6=three ; 10=The policy protects ; 1=agree to pay ; 8=still being looked for ; 9=he says ; 5=The family ; 7=declare
+
+@no17
+n: On, son, soi-même : one, one's, oneself
+d: webb.point > « On doit connaître ses droits. » Ce « on » veut dire : tout le monde, en général. L'anglais soigné dit one. L'anglais courant dit you.
+m: webb > One=on:q ; should rest=devrait se reposer:v > On devrait se reposer.
+c: one + verbe avec -s ; one's + chose ; oneself
+p: Au quotidien : you, your, yourself. On ne mélange pas les deux.
+i: « Son, ses » ? One's, avec l'apostrophe. « Soi » ? Oneself, en un mot. You est déjà dans la phrase ? Your, yourself.
+x: One must wash one hands. > One must wash one's hands. > On doit se laver les mains. > « Ses » : one's.
+a: crown max > One met un chapeau haut de forme. You est en baskets. Le sens est le même, l'ambiance change. > to talk to=parler à:v ; oneself=soi-même:q > se parler à soi-même
+e: 0 > One must > One ouvre la phrase. « Ses droits. » > Donc one's, avec l'apostrophe.
+q: 1=look after ; 2=laugh at ; 3=You ; 7=you ; 6=family ; 10=best ; 4=to rest ; 5=a strength ; 8=Living by ; 9=innocent
+
+@ad19
+n: D'autant plus, pas plus avancé
+d: max.grin.cast trophy > « C'est d'autant plus impressionnant. » « Je ne suis pas plus avancé. » Une raison de plus, ou aucun progrès. L'anglais a deux moules.
+m: nora sun > I'm=je suis:q ; all the=d'autant:t ; happier=plus heureux:c > Je suis d'autant plus heureux.
+c: all the + more, -er ; none the + -er, more
+p: Tant mieux : so much the better. Tant pis : so much the worse.
+i: « D'autant plus » ? All the. « Pas plus… pour autant » ? None the. The est toujours là.
+x: It's all more useful. > It's all the more useful. > C'est d'autant plus utile. > Il manque the.
+a: arrow-up box > All the remplit le verre à ras bord. None the le laisse exactement comme avant. > He's=il est:q ; none the=pas du tout:t ; richer=plus riche:c > Il n'est pas plus riche pour autant.
+e: 0 > impressive > « D'autant plus impressionnant. » > All the, puis more.
+q: 2=because he had warned me ; 9=after two defeats ; 1=I read it twice ; 10=He explained the rule ; 8=to sign now ; 6=Trains are cheap ; 4=We won ; 7=If he refuses ; 5=for her fall ; 3=he had trained alone
+
+@ad20
+n: Profondément désolé, hautement improbable
+d: sam.sad kid.sleep > « Très » marche partout, mais il est plat. « Profondément désolé », « grièvement blessé » : certains mots vont en couple. L'anglais aussi.
+m: nora.sad > I'm=je suis:q ; deeply=profondément:t ; hurt=blessé:c > Je suis profondément blessé.
+c: deeply : les sentiments ; highly : unlikely, recommended ; strongly : advise
+p: Wide awake : bien réveillé. Fast asleep : profondément endormi.
+i: Un sentiment (sorry, concerned) ? Deeply. Une estimation (unlikely, recommended) ? Highly. Le froid ? Bitterly.
+x: strongly unlikely > highly unlikely > très improbable > Unlikely va avec highly.
+a: heart arrow-up > Deeply descend dans le cœur. Highly monte sur une échelle. Strongly pousse avec les bras. > We=nous:q ; strongly=fortement:t ; disagree=sommes en désaccord:v > Nous sommes en total désaccord.
+e: 0 > sorry > Désolé : un sentiment, au fond du cœur. > Donc deeply.
+q: 9=concerned ; 1=unlikely ; 4=recommended ; 3=cold ; 5=asleep ; 2=awake ; 7=advise you to wait ; 6=injured ; 8=married ; 10=matched
+
+@ad21
+n: Tel qu'il est, j'ai beau l'aimer
+d: nora house- > « Voici ma maison, telle qu'elle est. » On s'excuse un peu. « J'ai beau l'aimer, il a tort. » Deux tournures élégantes, avec as.
+m: sam pizza > Here's lunch,=voici le déjeuner:c ; such as=tel que:t ; it is=il est:v > Voici le déjeuner, tel qu'il est.
+c: such as it is : tel quel, modeste ; as it is : déjà ; much as + phrase : avoir beau
+i: Une excuse entre virgules ? Such as it is. « Déjà » ? As it is. « J'ai beau » ? Much as.
+x: Much as I like it, but it's old. > Much as I like it, it's old. > J'ai beau l'aimer, il est vieux. > Pas de but.
+a: mirror house- > Such as hausse les épaules : ce n'est pas grand-chose. Much as soupire : pourtant, j'aimerais. > Much as=même si:t ; it hurts,=ça fait mal:c ; I'll go=j'irai:v > Même si ça fait mal, j'irai.
+e: 0 > This is my flat > « Voici mon appartement, tel qu'il est » : on s'excuse. > Donc such as it is.
+q: 3=You can use my car ; 1=I can't agree ; 10=I need this job ; 2=I'm late ; 5=We have enough problems ; 8=The rent is high ; 6=proves nothing ; 4=I must go ; 9=on the table ; 7=Much as she tried
+
+@ad22
+n: De loin, loin d'être
+d: max^trophy sam > « Max est de loin le meilleur. » « Je suis loin d'être aussi bon. » L'écart est énorme, vers le haut ou vers le bas.
+m: nora trophy > He's=il est:q ; by far=de loin:t ; the oldest=le plus vieux:c > Il est de loin le plus vieux.
+c: by far + the best ; nowhere near as, nothing like as + mot + as
+p: Devant better, bigger : far tout seul.
+i: The + -est suit ? By far. As suit, ou « loin d'être » ? Nowhere near, nothing like.
+x: from far the best > by far the best > de loin le meilleur > « De loin » : by far.
+a: map flag > By far : tu es seul en tête, les autres sont loin derrière. Nowhere near : c'est toi qui es loin derrière. > It's nowhere near=c'est loin d'être:v ; as=aussi:t ; cold=froid:c > C'est loin d'être aussi froid.
+e: 0 > the best > The best : le meilleur, « de loin ». > Donc by far.
+q: 3=the cheapest flat ; 9=the longest day ; 1=good as him ; 10=enough food ; 6=She is ; 7=ready ; 2=nothing ; 8=his brother ; 4=as I feared ; 5=better
+
+@ad23
+n: Avoir beau : however hard
+d: max.push box > « Il a beau pousser, rien ne bouge. » Beaucoup d'efforts, aucun résultat. L'anglais dit : si fort qu'il pousse.
+m: sam.run train > However fast=si vite que:t ; he runs,=il coure:v ; he's late=il est en retard:c > Il a beau courir vite, il est en retard.
+c: however, ou no matter how + mot qui décrit + qui + verbe
+p: Pas de but ensuite.
+i: Le mot qui décrit (hard, rich, late) se colle à however. Ensuite l'ordre normal : he is, pas is he.
+x: However he is rich > However rich he is > Si riche soit-il > Rich se colle à however.
+a: arrow-up wall > However est un aimant : il attire le mot qui décrit et le tire au début. Le reste ne bouge pas. > No matter how=peu importe combien:t ; old=vieux:c ; you are=tu es:q > peu importe ton âge
+e: 0 > the box won't move > « Il a beau essayer fort. » Le mot qui décrit : hard. > Collé à however : However hard, puis he tries.
+q: 7=it's mine ; 1=However rich ; 5=However late it ; 4=I'll pay ; 2=tired I am ; 6=I push ; 9=I'll wait ; 3=However heavy it is ; 8=However often I explain ; 10=However
+
+@ad27
+n: Soi-disant, présumé, on peut dire que
+d: thief^money > « Il aurait volé la voiture. » « Il est soi-disant malade. » Tu n'affirmes pas, tu prends tes distances. L'anglais le fait avec un seul mot.
+m: sam.think house > He's=il est:q ; supposedly=soi-disant:t ; rich=riche:c > Il est soi-disant riche.
+c: allegedly : accusé, sans preuve ; supposedly : soi-disant ; arguably : on peut le soutenir ; presumably : je suppose
+p: Devant un nom : the alleged thief.
+i: Un délit, sans preuve ? Allegedly. Tu en doutes ? Supposedly. Tu déduis ? Presumably. Une opinion ? Arguably.
+x: The alleged stole it. > He allegedly stole it. > Il l'aurait volé. > Devant un verbe : allegedly.
+a: q max > Quatre visages : allegedly pointe du doigt, supposedly lève un sourcil, presumably hoche la tête, arguably lance le débat. > You're=tu es:q ; presumably=je suppose:t ; hungry=affamé:c > Tu as faim, je suppose.
+e: 0 > nothing is proven > Un vol, et rien n'est prouvé. > Donc allegedly.
+q: 3=took the money ; 2=I saw him at the beach ; 1=the best boxer ; 5=The lights are on ; 4=his best film ; 6=thief ; 9=attacked ; 7=the clearest clause ; 8=took an hour ; 10=the main problem
+
+@pr15
+n: Tomber à l'eau, racheter, se retirer
+d: shop money paper > « L'affaire est tombée à l'eau. » « L'acheteur s'est retiré. » Le vocabulaire des affaires, fait de verbes tout simples.
+m: nora.sad house > Our plans=nos projets:q ; fell through=sont tombés à l'eau:v > Nos projets ont échoué.
+c: fall through : échouer ; back out : se retirer ; buy out : racheter ; write off : effacer
+p: Draw up : rédiger. Take on : embaucher. Weigh up : peser.
+i: Regarde qui agit et sur quoi. A deal tombe. A buyer se retire. A bank efface une dette.
+x: The sale fell out. > The sale fell through. > La vente est tombée à l'eau. > Through : à travers, perdu.
+a: box arrow-down > Vois l'image : fall through, passer à travers le plancher. Back out, sortir à reculons. > He backed out of=il s'est retiré de:v ; the sale=la vente:c > Il s'est retiré de la vente.
+e: 0 > The deal > Une affaire qui n'aboutit pas : elle passe à travers le plancher. > Donc fell through.
+q: 3=The buyer ; 2=the debt ; 1=her partner ; 4=a new contract ; 10=ten people ; 8=the risks ; 9=to their demands ; 6=for months ; 5=costs ; 7=a better price
+
+@pr16
+n: En cas de, au nom de, au vu de
+d: fire door paper > « En cas d'incendie. » « Au nom de mon client. » « Au vu de cette lettre. » Trois formules d'affiche et de courrier. Elles ne changent jamais.
+m: nora.paper > I speak=je parle:v ; on behalf of=au nom de:t ; my class=ma classe:c > Je parle au nom de ma classe.
+c: in the event of : en cas de ; on behalf of : au nom de ; in light of : au vu de
+i: Un accident possible (fire) ? In the event of. Une personne représentée ? On behalf of. Une info nouvelle ? In light of.
+x: at the name of my son > on behalf of my son > au nom de mon fils > D'un seul bloc.
+a: lamp nora > Light, la lumière : la lettre éclaire l'affaire. Event, l'évènement : s'il arrive. Behalf : à la place de. > In light of=au vu de:t ; this,=ceci:c ; I resign=je démissionne:v > Au vu de cela, je démissionne.
+e: 0 > fire > L'incendie : un accident possible. > Donc In the event of.
+q: 1=my client ; 3=rain ; 4=the whole team ; 2=this letter ; 8=recent events ; 10=the tenants ; 6=emergency ; 5=the law ; 9=In the event ; 7=her husband's
+
+@pr17
+n: Trouver, s'en tirer, supporter
+d: nora.think lamp > « Elle a trouvé une idée. » « Il s'en est tiré. » « Je ne supporte pas ce bruit. » Des verbes en trois morceaux, très courants.
+m: sam music > I put up with=je supporte:v ; my brother=mon frère:c > Je supporte mon frère.
+c: come up with : trouver ; get away with : s'en tirer ; put up with : supporter ; live up to : être à la hauteur
+p: Run out of : ne plus avoir.
+i: Repère le verbe : come, get, put, live. Ses deux petits mots suivent, et la chose vient toujours après.
+x: put it up with > put up with it > le supporter > Les trois mots restent collés.
+a: box box box > Trois wagons soudés. Personne ne monte entre eux, pas même it. On monte derrière. > He lives up to=il est à la hauteur de:v ; his promises=ses promesses:c > Il tient ses promesses.
+e: 0 > came > Came : trouver une idée. > Come up with, donc up with.
+q: 6=come ; 2=put ; 8=put up ; 1=He stole a car ; 4=You won't ; 5=its name ; 3=this plan ; 7=looking ; 9=money ; 10=He tried to cheat
+
+@li7
+n: Quoique, d'où, néanmoins
+d: house- paper > « Un appartement joli, quoique petit. » « Il était malade, d'où son absence. » Trois mots de l'écrit, courts et précis.
+m: nora car > a fast,=rapide:c ; albeit=quoique:t ; old,=vieille:v ; car=une voiture:q > une voiture rapide, quoique vieille
+c: albeit + mot qui décrit ; hence + chose ; nonetheless + phrase
+p: Thus : ainsi, donc.
+i: Un mot qui nuance (small, reluctantly) ? Albeit. Une chose seule (his absence) ? Hence. Une virgule, puis une phrase ? Nonetheless.
+x: It rained, so the delay. > It rained, hence the delay. > Il a plu, d'où le retard. > Une chose seule : hence.
+a: arrow arrow-left > Albeit met un bémol. Hence montre la cause du doigt. Nonetheless continue quand même. > I'm tired;=je suis fatigué:q ; nonetheless,=néanmoins:t ; I'll run=je courrai:v > Je suis fatigué ; néanmoins, je courrai.
+e: 0 > small > « Joli, quoique petit. » Small nuance pretty. > Donc albeit.
+q: 1=his absence ; 4=the delay ; 10=the new lock ; 3=reluctantly ; 9=by one point ; 2=It was risky ; 5=The offer is low ; 7=you must leave ; 8=void ; 6=I can't prove it
+
+@li8
+n: Dans la mesure où, étant donné que
+d: nora.think paper > « Étant donné qu'il est tard. » « Dans la mesure où je peux. » Des mots pour raisonner avec précision, comme un avocat.
+m: nora pizza > It's good=c'est bon:v ; in that=en ce sens que:t ; it's hot=c'est chaud:c > C'est bon, parce que c'est chaud.
+c: in that : en ce sens que ; insofar as : dans la mesure où ; given that : étant donné que
+p: Given + chose : vu.
+i: Tu précises en quoi ? In that. Tu mets une limite ? Insofar as. Tu pars d'un fait connu ? Given that.
+x: being given that it's hot > given that it's hot > étant donné qu'il fait chaud > Given suffit, sans being.
+a: map lamp > In that fait un zoom. Insofar as trace une frontière. Given that pose la première pierre. > Given=vu:t ; the price,=le prix:c ; I'll wait=j'attendrai:v > Vu le prix, j'attendrai.
+e: 0 > unfair > Injuste en quoi ? Elle ne protège qu'un côté. Tu précises. > Donc in that.
+q: 3=Boxing is like chess ; 2=let's stop ; 1=I can ; 5=his age ; 8=he looks well ; 4=he's innocent ; 7=both signed ; 6=The plan failed ; 9=Provided ; 10=the costs
+
+@li9
+n: De peur de, de peur que : lest, for fear of
+d: kid.sleep nora.walk > « Elle chuchotait de peur de réveiller le bébé. » Une précaution, et la peur derrière. Lest est littéraire. For fear of est plus courant.
+m: nora kid.sleep > Hush,=chut:v ; lest he=de peur qu'il:q ; wake=se réveille:c > Chut, de peur qu'il ne se réveille.
+c: lest + qui + verbe nu ; for fear of + verbe en -ing ; for fear that + phrase
+i: Lest ? Le verbe est nu : he forget, she be. Of ? -ing. That ? Une phrase.
+x: lest he falls > lest he fall > de peur qu'il tombe > Après lest : pas de -s.
+a: umbrella cloud > Lest contient déjà le « non » : de peur que ça arrive. N'ajoute jamais not. > for fear of=de peur de:t ; missing=rater:v ; the bus=le bus:c > de peur de rater le bus
+e: 0 > lest he > Lest est là : le verbe reste nu. > Donc forget, sans -s.
+q: 5=lest the police ; 7=lest she ; 2=lest he ; 9=Lest there ; 1=for fear of ; 6=for fear of ; 4=he might be angry ; 8=being recognised ; 10=for fear ; 3=Keep the receipt
+
+@li13
+n: Si oui, sinon, au besoin
+d: nora.paper^q > « Si oui, signez ici. » « Si possible. » « Dans le doute. » Des formules toutes faites, comme sur un formulaire. Le verbe a disparu.
+m: nora^q > Hungry?=faim ?:c ; If so,=si oui:t ; eat=mange:v > Tu as faim ? Si oui, mange.
+c: if so, if not ; if need be ; if possible ; when in doubt
+p: If any : voire aucun. If ever : voire jamais. If anything : au contraire.
+i: Une question juste avant ? If so (oui), if not (non). Sinon, cherche la formule exacte : rien à conjuguer.
+x: If yes, call me. > If so, call me. > Si oui, appelle-moi. > « Si oui » : if so.
+a: box > So est une valise : elle contient toute la question d'avant. Not aussi, mais avec la réponse non. > I'll drive,=je conduirai:v ; if need be=au besoin:t > Je conduirai, au besoin.
+e: 0 > Do you own the house > Une question, et la suite si c'est vrai. > « Si oui » : If so.
+q: 1=Are you ready ; 9=when ; 3=why ; 2=ask a lawyer ; 4=I'll stay all night ; 10=Come before noon ; 7=We'll sell the car ; 6=Few people ; 8=rarely ; 5=He isn't lazy
+
+@em3
+n: Jamais je n'ai vu : never have I
+d: nora.wow ~box > « Jamais je n'ai vu un tel désordre ! » Tu mets « jamais » au début, pour frapper fort. En anglais, l'ordre change, comme dans une question.
+m: sam.wow moon > Never=jamais:t ; have I=je n'ai:q ; laughed=ri:v ; so much=autant:c > Jamais je n'ai autant ri.
+c: never, rarely, not only + petit verbe + qui + verbe
+p: Pas de petit verbe ? Do, does, did, et le verbe redevient nu.
+i: Un mot négatif ouvre la phrase (never, hardly, no sooner, under no circumstances) ? Continue comme une question.
+x: Never I have seen that. > Never have I seen that. > Jamais je n'ai vu ça. > Have passe devant I.
+a: crown arrow-left > Never vole la première place. Le petit verbe se précipite derrière lui, avant la personne. > Rarely=rarement:t ; does he=est-ce qu'il:q ; smile=sourit:v > Il sourit rarement.
+e: 0 > Never > Never ouvre la phrase : on inverse. > Have devant I : have I seen.
+q: 2=Rarely ; 9=Nowhere ; 5=Hardly ; 8=No sooner ; 1=Not only ; 4=Under no circumstances ; 7=Little ; 3=Only then ; 6=Not until Monday ; 10=Only when he left
+
+@em4
+n: Il semblerait que : rester prudent
+d: judge nora.paper > « Le bail est nul. » C'est direct. « Il semblerait que le bail soit nul. » C'est prudent. L'anglais écrit adore cette prudence.
+m: sam.think cloud > It would seem=il semblerait:v ; that=que:t ; he's right=il ait raison:c > Il semblerait qu'il ait raison.
+c: it would appear that + phrase ; seem to, tend to + verbe
+p: Arguably : on peut le soutenir. Somewhat : quelque peu. May well : pourrait bien.
+i: Une phrase entière suit ? It would appear that. Un verbe suit seem ou tend ? To, et la forme nue.
+x: He tends forgetting. > He tends to forget. > Il a tendance à oublier. > Tend veut to.
+a: cloud paper > Ce sont des coussins. Tu poses ton idée dessus, pour qu'elle tombe moins fort. > They tend to=ils ont tendance à:v ; arrive late=arriver en retard:c > Ils ont tendance à arriver en retard.
+e: 0 > the lease is void > Une phrase entière suit. « Il semblerait que. » > Donc It would appear that.
+q: 1=details ; 2=minor ; 6=nobody read the clause ; 4=a mistake ; 5=that he's right ; 8=Rest ; 3=the best offer ; 7=unclear ; 10=rents will fall ; 9=extent
+
+@em5
+n: Le premier, le second : former, latter
+d: max sam > « Max et Sam boxent. Le premier est fort, le second est rapide. » Tu ne répètes pas les noms. L'anglais écrit dit the former, the latter.
+m: coffee milk > Tea or milk?=thé ou lait ?:c ; The former=le premier:t ; is hot=est chaud:v > Thé ou lait ? Le premier est chaud.
+c: the former : le premier nommé ; the latter : le second
+p: Trois ou plus : the last. Respectively : respectivement.
+i: Ils sont deux ? Compte dans l'ordre de la phrase : premier, former. Second, latter. Ils sont trois ? The last.
+x: the later of the two > the latter of the two > le second des deux > Latter prend deux t.
+a: arrow-left arrow > Former et first commencent par f : le premier. Latter et last commencent par la : le dernier. > I'd choose=je choisirais:v ; the latter=le second:c > Je choisirais le second.
+e: 0/2 > Max and Sam > Dans la phrase, Max est nommé en premier. Et le champion, c'est lui. > Donc the former.
+q: 1/2=buying ; 7=the flat doesn't ; 2=no coffee for me ; 6=in the south ; 3=three ; 8=vans for builders ; 4=£900 and £700 ; 5=milk or lemon ; 10=of my old flat ; 9=of the appeal
+
+@em6
+n: À tel point que, et encore moins
+d: max.sleep^trophy > « Il adore ça, à tel point qu'il en rêve. » « Il ne peut pas marcher, et encore moins courir. » Deux façons de monter d'un cran.
+m: nora.sad > I was sad,=j'étais triste:q ; so much so that=à tel point que:t ; I cried=j'ai pleuré:v > J'étais triste, à tel point que j'ai pleuré.
+c: so much so that + phrase ; not… let alone + plus difficile ; not to mention + chose
+i: Une conséquence ? So much so that. Non, puis pire ? Let alone. « Sans parler de » ? Not to mention.
+x: He can't read, let alone to write. > He can't read, let alone write. > Il ne sait pas lire, encore moins écrire. > Sans to.
+a: mountain arrow-up > Let alone veut dire « laisse tomber » : déjà, marcher, c'est non. Alors courir, n'en parlons pas. > I'm broke,=je suis fauché:q ; not to mention=sans parler d'être:t ; tired=fatigué:c > Je suis fauché, sans parler de la fatigue.
+e: 0 > he dreams of it > Il en rêve : c'est la conséquence. « À tel point que. » > Les quatre mots : so much so that.
+q: 1=He can't walk ; 7=They can't pay the rent ; 10=never left the town ; 2=the insurance ; 8=dangerous ; 3=the pipes froze ; 6=he fell asleep ; 9=she left ; 4=let alone ; 5=two kids
+
+@em7
+n: Si grand était le bruit : so great was
+d: music sam.worry door > « Si grand était le bruit que tout le monde est sorti. » Une phrase de récit, qui met la force tout devant.
+m: sun max > So hot=si chaud:c ; was it=faisait-il:v ; that=que:t ; he slept=il dormait:q > Il faisait si chaud qu'il dormait.
+c: so + mot qui décrit + was + qui + that ; such + was + qui + that
+i: Un mot qui décrit suit (tired, loud) ? So. Was suit directement ? Such. Et le verbe passe devant la personne.
+x: So tired he was that… > So tired was he that… > Il était si fatigué que… > Was passe devant he.
+a: crown arrow-left > Remets la phrase simple : « The noise was so great ». Prends « so great », jette-le au début : was suit. > Such was=telle était:v ; his joy=sa joie:q ; that=que:t ; he sang=il chantait:c > Sa joie était telle qu'il chantait.
+e: 0 > So great > So great ouvre la phrase. > Le verbe passe devant : was the noise.
+q: 1=So tired ; 8=So strong ; 2=was the storm ; 7=was her fear ; 9=popular ; 4=Such ; 10=So sure ; 6=So rare ; 3=was the music ; 5=So heavy was the rain
+
+@em8
+n: C'est alors seulement que : only then
+d: sam.wow letter > « C'est alors seulement que j'ai compris. » Tu mets le moment en lumière. L'anglais dit only then, et inverse comme dans une question.
+m: nora.think > Only now=c'est maintenant seulement:t ; do I=que je:q ; see=vois:v ; why=pourquoi:c > C'est maintenant seulement que je comprends.
+c: only then, only when… + did + qui + verbe nu
+p: Après only when, la petite phrase garde l'ordre normal. On inverse ensuite.
+i: Only + un moment ou un moyen ? Inverse. Only + la personne qui agit (only Nora) ? Ordre normal.
+x: Only then she smiled. > Only then did she smile. > C'est alors qu'elle a souri. > Did passe devant she.
+a: lamp sam > Only est un projecteur. S'il éclaire le moment, la phrase se retourne. S'il éclaire la personne, rien ne bouge. > Only Sam=seul Sam:q ; can cook=sait cuisiner:v > Seul Sam sait cuisiner.
+e: 0 > Only then > Then est un moment, et only l'éclaire. On inverse. > Did I, puis le verbe nu : understand.
+q: 3=Only later ; 9=Only yesterday ; 4=Only after the trial ; 5=Only once ; 2=Only by training ; 6=Only Nora ; 7=Only if you sign ; 10=Only when it's dark ; 1=did I see the letter ; 8=Only in this way
+
+@em9
+n: Le faire, ce faisant : do so
+d: nora.point max.stop > « Je lui ai demandé de payer, il a refusé de le faire. » Tu ne répètes pas « payer ». L'anglais soigné dit do so.
+m: nora.paper > I asked,=j'ai demandé:q ; and she did so=et elle l'a fait:v > J'ai demandé, et elle l'a fait.
+c: do so : le faire ; in so doing, by doing so : ce faisant
+p: Do change avec le temps : does, did, doing.
+i: Le trou remplace une action déjà dite ? Do so, sans it. Après in, by, before : doing.
+x: I can't do so it. > I can't do so. > Je ne peux pas le faire. > So remplace déjà tout.
+a: box > So est une boîte fermée qui contient toute l'action : payer, signer, partir. Pas besoin d'ajouter it. > By doing so,=en faisant ça:t ; he=il:q ; lost=a perdu:v > En faisant cela, il a perdu.
+e: 0 > refused > Refused to : refuser de. De quoi ? De payer, déjà dit. > Donc to do so, sans it.
+q: 5=later ; 2=within a month ; 6=He promised to call ; 8=Anyone who ; 9=able ; 4=By ; 3=If you wish to leave ; 1=broke the contract ; 7=lost the case ; 10=He lied
+
+@fa4
+n: Les faux amis difficiles
+d: max.gloves^book > « Versatile », en français, c'est un reproche. Versatile, en anglais, c'est un compliment : polyvalent. Le même mot dit presque l'inverse.
+m: nora.glasses > My dad=mon père:q ; is=est:v ; versatile=polyvalent:c > Mon père est polyvalent.
+c: versatile : polyvalent ; candid : franc ; comprehensive : complet ; understanding : compréhensif
+p: Issue : problème. Claim : prétendre. Current : actuel. Sensitive : sensible. Disappointment : déception.
+i: Si un choix ressemble à ta traduction, méfie-toi. Il est souvent là pour te tromper.
+x: He pretends to be rich, I believe him. > He claims to be rich, I believe him. > Il prétend être riche. > Pretend : faire semblant.
+a: mirror max > Un sosie a le visage de ton ami, pas son caractère. Apprends chaque sosie avec une petite scène. > a comprehensive=complet:c ; guide=un guide:q > un guide complet
+e: 0 > box, run and coach > Il sait tout faire : il est polyvalent. > Polyvalent, c'est versatile.
+q: 2=nothing is missing ; 1=your plan won't work ; 4=she lets me leave early ; 3=they change every month ; 8=not the old one ; 9=cries easily ; 7=it may be true ; 5=money ; 10=huge ; 6=train at six

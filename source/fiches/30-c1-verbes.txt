@@ -1,0 +1,331 @@
+@if7
+n: Si, sans dire if : had I known
+d: nora.paper > « Si j'avais su » a une version soignée, qu'on lit dans les lettres et les contrats. Le mot « si » disparaît. Le petit verbe passe devant.
+m: sam.sad > Had=si:v ; I slept,=j'avais dormi:q ; I'd be fine=j'irais bien:c > Si j'avais dormi, j'irais bien.
+c: had I + 3e forme ; should you + verbe ; were he to + verbe
+p: Should you : si jamais vous.
+i: Pas de if, et une virgule plus loin ? Le petit verbe ouvre la phrase : had (passé), should (si jamais), were (hypothèse).
+x: If had I known > Had I known > Si j'avais su > If, ou l'inversion : jamais les deux.
+a: arrow-left sam > Prends « if I had known ». Retire if, et mets had à sa place. C'est tout. > Should=si jamais:v ; he call,=il appelle:q ; wake me=réveille-moi:c > Si jamais il appelle, réveille-moi.
+e: 0 > I would have called > « J'aurais appelé » : on réécrit le passé. > Donc Had en tête, puis I known.
+q: 5=I'd have lost ; 8=he would still be champion ; 1=please call us ; 10=let me know ; 7=I'll be in my office ; 2=we'd go to court ; 6=I wouldn't sign ; 9=Had we left earlier ; 3=Had they asked ; 4=the lease will end
+
+@if8
+n: Sans toi, à supposer que
+d: ravi max > « Sans ton aide, j'aurais perdu. » « À supposer qu'il refuse ? » « À condition que tu répares. » D'autres façons de dire « si ».
+m: nora.grin > But for=sans:t ; the rain,=la pluie:c ; we'd be there=on y serait:v > Sans la pluie, on y serait.
+c: but for + chose ; supposing, assuming + phrase ; provided that, as long as + phrase
+p: Et si… ? : what if… ?
+i: Une chose seule après le trou ? But for, without. Une phrase ? Supposing (à supposer que), provided that (à condition que).
+x: at condition that you pay > on condition that you pay > à condition que tu paies > On condition, sans the.
+a: key door > But for retire une pièce du puzzle. Supposing en imagine une. Provided that pose une condition. > Assuming=en supposant que:t ; he comes,=il vienne:q ; we start=on commence:v > En supposant qu'il vienne, on commence.
+e: 0 > your help > Your help : une chose. « Sans ton aide. » > Donc But for.
+q: 1=he refuses ; 2=you repair the roof ; 6=my lawyer ; 7=the train is on time ; 5=you're quiet ; 3=But for the rain ; 10=nobody comes ; 8=you reply today ; 4=Supposing ; 9=Had it not been for him
+
+@if9
+n: Sans lui, sans toi : if it weren't for
+d: ravi max.gloves > « Sans Ravi, j'arrêterais. » « Sans toi, on se serait perdus. » L'anglais tourne autour de la personne : si ce n'était pour elle.
+m: sam music > If it weren't for=sans:t ; music,=la musique:c ; I'd cry=je pleurerais:v > Sans la musique, je pleurerais.
+c: maintenant : if it weren't for ; passé : if it hadn't been for
+p: Plus soigné : were it not for, had it not been for.
+i: Regarde l'autre moitié. Would seul ? Weren't for. Would have ? Hadn't been for.
+x: If it isn't for you, I would leave. > If it weren't for you, I would leave. > Sans toi, je partirais. > Would appelle weren't.
+a: wall house > Imagine un mur porteur. Si on l'enlève, tout tombe. For montre ce mur. > If it hadn't been for=sans:t ; him,=lui:c ; I'd have died=je serais mort:v > Sans lui, je serais mort.
+e: 0 > I would stop boxing > Would stop : on parle de maintenant. > Donc If it weren't for.
+q: 3=the flat would be perfect ; 2=If it weren't for the pain ; 1=we would have got lost ; 4=If it hadn't been for the rain ; 7=she would have signed ; 6=they would hire him ; 10=I would have lost ; 8=If it weren't for the kids
+
+@if10
+n: À condition que, tant que
+d: key money > « Tu peux rester, tant que tu paies. » Une porte ouverte, avec une condition. L'anglais a trois formules, de la plus courante à la plus officielle.
+m: kid tv > You can watch=tu peux regarder:v ; as long as=tant que:t ; you're quiet=tu es sage:c > Tu peux regarder, tant que tu es sage.
+c: as long as ; provided (that) ; on condition that + présent
+p: Providing existe aussi.
+i: Après ces formules, le verbe est au présent : pas de will, pas de would. Et l'ordre des mots est fixe.
+x: as long as you will stay > as long as you stay > tant que tu restes > Le présent suffit.
+a: key door > As long as se dit à un ami. Provided that s'écrit dans un mail. On condition that se lit dans un contrat. > Go out,=sors:v ; provided=pourvu que:t ; it's warm=il fasse bon:c > Sors, pourvu qu'il fasse bon.
+e: 0 > as long as > As long as est là : la condition est au présent. > Donc pay, sans will.
+q: 5=as long as ; 4=provided you ; 10=as long as ; 9=provided that the owner ; 2=you walk it ; 1=he left ; 6=the plan is clear ; 7=he stayed in town ; 3=you repair the roof
+
+@if11
+n: Si vous voulez bien : if you would
+d: nora.point door > « Si vous voulez bien me suivre. » « S'il refuse d'écouter. » Après if, pas de will, en principe. Sauf si will parle de volonté.
+m: webb.point chair > If=si:t ; you would=vous voulez bien:q ; sit down=vous asseoir:v > Si vous voulez bien vous asseoir.
+c: if you would : si vous voulez bien ; if he won't : s'il refuse ; if only you would : si seulement tu voulais
+i: Remplace par « vouloir bien » ou « refuser ». Ça marche ? Will, would, won't. Sinon, le présent.
+x: If it will be cold, stay in. > If it is cold, stay in. > S'il fait froid, reste à l'intérieur. > Le froid ne « veut » rien.
+a: heart door > Will a gardé son vieux sens : la volonté. On le retrouve ici, et dans « goodwill ». > If=si:t ; you won't=tu refuses de:q ; eat,=manger:v ; go to bed=va au lit:c > Si tu refuses de manger, va au lit.
+e: 0 > please > Please : c'est une invitation polie. « Si vous voulez bien. » > Donc would.
+q: 1=listen ; 7=pay ; 10=start ; 4=we'll stay in ; 2=If only ; 5=If only ; 8=tell him to call me ; 3=excuse me ; 6=by Friday
+
+@if12
+n: S'il venait à vendre : were to
+d: nora.think house > « S'il venait à vendre, j'achèterais. » C'est une pure hypothèse. Tu n'y crois pas trop. L'anglais ajoute were to pour la rendre plus lointaine.
+m: sam.think door > If he=s'il:q ; were to=venait à:t ; come back,=revenir:v ; I'd hide=je me cacherais:c > S'il venait à revenir, je me cacherais.
+c: if + qui + were to + forme de base, would + verbe
+p: Plus soigné : were he to, sans if.
+i: Une hypothèse, et would dans l'autre moitié ? Were to, puis le verbe tel quel. Sans if : were ouvre la phrase.
+x: If he was sell > If he were to sell > S'il venait à vendre > Were, et to.
+a: cloud house > If he sells : c'est possible. If he sold : c'est moins sûr. If he were to sell : imaginons, juste pour voir. > Were it to=si ça venait à:t ; fail,=échouer:v ; call me=appelle-moi:c > Si ça venait à échouer, appelle-moi.
+e: 0 > I would buy > Would buy : une hypothèse. « S'il venait à vendre. » > Donc were to sell.
+q: 3=we'd wait ; 10=the match would be moved ; 1=If you were to get hurt ; 6=If the owner were to die ; 4=If I were to ; 7=break ; 2=we would be lost ; 9=we would go to court ; 8=If they were to
+
+@mo13
+n: Oser : how dare you, I daren't
+d: nora.sad sam.worry > « Comment oses-tu ! » « Je n'ose pas demander. » Dare, « oser », et need, « avoir besoin », se passent parfois de do.
+m: max.worry doctor > I=je:q ; daren't=n'ose pas:v ; look=regarder:c > Je n'ose pas regarder.
+c: how dare you + verbe ; I daren't + verbe ; I don't dare to + verbe
+p: Inutile de : you needn't + verbe.
+i: Daren't ou needn't ? Le verbe suit tel quel, sans to. Don't, didn't devant ? To peut revenir.
+x: I daren't to move. > I daren't move. > Je n'ose pas bouger. > Daren't, comme can't : pas de to.
+a: mirror sam > Dare porte deux costumes. Habillé comme can : I daren't ask. Habillé comme want : I don't dare to ask. > Nobody=personne:q ; dared=n'a osé:v ; laugh=rire:c > Personne n'a osé rire.
+e: 0 > speak to me > « Comment osez-vous ! » La formule est figée. > How, puis dare, puis you.
+q: 1=him ; 2=You ; 8=anything ; 6=How dare he ; 4=Nobody ; 3=touch my car ; 7=open the letter ; 5=you of the rules ; 9=too scared
+
+@mo14
+n: C'est bizarre qu'il demande
+d: sam.think^q nora > « C'est bizarre qu'il demande ça. » « J'insiste pour qu'elle vienne. » Une émotion, une exigence. Le français met le subjonctif. L'anglais soigné met should.
+m: nora.worry > It's sad=c'est triste:c ; that he=qu'il:q ; should go=parte:v > C'est triste qu'il parte.
+c: it's odd that + qui + should + forme de base
+p: Should ne veut pas dire « devrait » ici. Après une exigence : verbe seul, aussi.
+i: Odd, strange, pity, insist, essential… puis that ? Should, et le verbe tel quel, sans -s ni to.
+x: I insist that she should comes. > I insist that she should come. > J'insiste pour qu'elle vienne. > Après should : tel quel.
+a: heart paper > Should est un emballage poli autour du verbe. Il dit : ceci est une réaction, pas une information. > I'm glad=je suis content:c ; you should=que tu:q ; ask=demandes:v > Je suis content que tu le demandes.
+e: 0 > odd > « C'est bizarre que » : une réaction. > Donc should, puis ask tel quel.
+q: 2=sorry ; 1=insisted ; 4=essential ; 8=surprised ; 7=proposed ; 6=ill now ; 3=strange ; 9=in case ; 10=It was right ; 5=Why
+
+@mo15
+n: Autant marcher : may as well
+d: sam.walk ~bus > Le bus est parti. « Autant marcher. » Il n'y a rien de mieux à faire. L'anglais a une formule toute prête.
+m: nora rain bed > We=nous:q ; may as well=autant:t ; stay=rester:v > Autant rester.
+c: may as well, might as well + forme de base
+p: Les deux se valent. Might est un peu plus léger.
+i: « Autant faire ça » ? May ou might as well, et le verbe juste après, tel quel, sans to.
+x: We may as well to go. > We may as well go. > Autant y aller. > Pas de to.
+a: arrow arrow > Mot à mot : « nous pouvons aussi bien ». Aussi bien ça qu'autre chose : ça ne change rien. > You=tu:q ; might as well=autant:t ; sleep=dormir:v > Autant que tu dormes.
+e: 1 > might as well > La formule est complète : might as well. > Donc le verbe tel quel : talk.
+q: 2=may as well ; 4=may as well ; 6=may as well ; 10=might as well ; 7=might as well ; 0=The bus is gone ; 9=sleep here ; 5=tell him now ; 3=wait inside ; 8=Since you're here
+
+@mo16
+n: Forcément, peut-être, souvent : bound, liable, apt
+d: cloud.rain house > « Ça va forcément arriver. » « Le toit risque de fuir. » « Il a tendance à oublier. » Trois degrés, du certain à l'habitude.
+m: kid water > He's bound to=il va forcément:v ; fall=tomber:c > Il va forcément tomber.
+c: be bound to : forcément ; be liable to : risquer de ; be apt to : avoir tendance à
+p: Liable for + chose : responsable de.
+i: Be devant, to derrière, puis le verbe tel quel. Une chose au lieu d'un verbe ? Liable for.
+x: He bounds to lose. > He is bound to lose. > Il va forcément perdre. > Il faut is.
+a: clock(8:00) cloud > Bound : tu paries ta maison. Liable : tu prends un parapluie. Apt : tu as déjà vu ça souvent. > She's apt to=elle a tendance à:v ; worry=s'inquiéter:c > Elle a tendance à s'inquiéter.
+e: 0 > He's bound > He's bound : il est « lié » à ce résultat. > Donc to, puis win tel quel.
+q: 2=is apt ; 4=are liable ; 9=is liable ; 1=leak in winter ; 3=be questions ; 8=happen ; 6=copy their parents ; 5=late now ; 7=any damage ; 10=Someone
+
+@mo17
+n: Un aspirant champion, un indispensable
+d: max^trophy > « Un aspirant champion. » « Un indispensable. » « Une ancienne gloire. » L'anglais colle deux petits verbes et en fait un seul mot.
+m: kid^crown > a would-be=qui voudrait l'être:c ; king=un roi:q > un aspirant roi
+c: would-be + nom : qui voudrait l'être ; a must-have : un indispensable ; a has-been : une ancienne gloire
+p: Must-see : à voir. Must-read : à lire. Can-do : volontaire.
+i: Un trait d'union entre deux petits verbes. Le mot ne change jamais : ni to, ni -ing.
+x: a must-to-see film > a must-see film > un film à voir absolument > Must n'a jamais de to.
+a: box crown > C'est une phrase entière rangée dans un mot : « il voudrait l'être » devient would-be. > This book=ce livre:q ; is a must-read=est à lire absolument:c > Ce livre est à lire absolument.
+e: 0 > champion > « Il voudrait être » champion : would be. > Donc would-be, avec un trait d'union.
+q: 3=buyer ; 6=thief ; 9=writer ; 1=This phone ; 4=The castle ; 10=for lawyers ; 2=They call him ; 5=at thirty ; 8=attitude ; 7=Good shoes
+
+@ig13
+n: Après avoir signé : having signed
+d: nora.paper door > « Ayant signé, il est parti. » Une action est finie, puis l'autre commence. Le français a « ayant ». L'anglais a having.
+m: max.sleep > Having eaten,=ayant mangé:t ; he=il:q ; slept=a dormi:v > Ayant mangé, il a dormi.
+c: having + 3e forme ; non : not having + 3e forme ; passif : having been + 3e forme
+i: La première action est finie avant l'autre ? Having, puis la 3e forme. Not passe devant having.
+x: Having not slept, I left. > Not having slept, I left. > N'ayant pas dormi, je suis parti. > Not se place devant.
+a: arrow box > Having ferme une boîte. Tout ce qui est dedans est terminé. Ensuite seulement, on raconte la suite. > Having lost,=ayant perdu:t ; she=elle:q ; cried=a pleuré:v > Ayant perdu, elle a pleuré.
+e: 0 > he moved in > Il a signé, puis il a emménagé. Signer est fini. > Donc Having signed.
+q: 2=he couldn't fight ; 1=the judge left ; 7=she celebrated ; 4=she speaks Italian ; 3=I can't comment ; 8=he lost ; 6=denied ; 9=regret ; 10=he stopped ; 5=he went home
+
+@ig14
+n: La fenêtre ouverte : with the window open
+d: sam.sleep window > « Il dort la fenêtre ouverte. » « Les bras croisés. » Un petit décor, ajouté à l'action. Le français ne met rien. L'anglais met with.
+m: nora.sleep lamp > I sleep=je dors:v ; with=avec:t ; the light=la lumière:q ; on=allumée:c > Je dors la lumière allumée.
+c: with + la chose + état (open, closed, running)
+p: Le corps : with my, his, her eyes closed.
+i: Commence par with. Puis : la chose agit-elle ? -ing. Quelqu'un l'a fermée, croisée ? 3e forme.
+x: He sat the eyes closed. > He sat with his eyes closed. > Il était assis, les yeux fermés. > With, et his.
+a: window tv > With accroche une photo à côté de la phrase. Sur la photo : une fenêtre, et son état. > He ate=il a mangé:v ; with the TV=avec la télé:q ; running=en marche:c > Il a mangé la télé allumée.
+e: 0 > He sleeps > Il dort, et voici le décor : la fenêtre ouverte. > Donc with : with the window open.
+q: 1=with the door ; 2=with the engine ; 3=lying there ; 4=with ; 6=He came in ; 5=with you ; 8=with the lights ; 10=She spoke ; 7=With the rent ; 9=With so many people
+
+@ig15
+n: Avoir perdu, être en train de : to have, to be
+d: sam.worry ~key nora > « Il semble avoir perdu ses clés. » « Elle semble attendre quelqu'un. » L'une des actions est finie. L'autre est en cours.
+m: kid.sleep > He seems=il semble:v ; to be sleeping=être en train de dormir:c > Il semble être en train de dormir.
+c: déjà fait : to have + 3e forme ; en cours : to be + verbe en -ing
+i: Seems, claims, pretended, sorry, lucky ? L'action est-elle finie ? To have. En ce moment ? To be, et -ing.
+x: She seems to forgot. > She seems to have forgotten. > Elle semble avoir oublié. > Déjà fait : to have.
+a: arrow-left clock(NOW) > To reste toujours. Derrière lui, have regarde en arrière, et be regarde maintenant. > I'm glad=je suis content:v ; to have met=d'avoir rencontré:c ; you=toi:q > Je suis content de t'avoir rencontré.
+e: 0 > his keys > Les clés ne sont plus là : c'est déjà arrivé. > Donc to have lost.
+q: 1=for someone ; 4=They appear ; 8=She claims ; 5=The thief ; 2=when I came in ; 3=you waiting ; 10=now ; 9=a flat ; 7=here again ; 6=her face
+
+@ig16
+n: Comme c'était dimanche : it being
+d: bank cal(SUN) > « Comme c'était dimanche, la banque était fermée. » L'anglais écrit peut resserrer la raison en deux mots, sans « comme ».
+m: nora.sleep clock(11:00) > It being=comme il était:t ; late,=tard:c ; I left=je suis parti:v > Comme il était tard, je suis parti.
+c: it is : it being ; there is : there being
+p: Formules : weather permitting, all things considered, God willing.
+i: Une virgule, et pas de because ? Remplace is ou was par being. Il y a : there being.
+x: Being it late, we stopped. > It being late, we stopped. > Comme il était tard, on a arrêté. > It passe devant.
+a: box cal(SUN) > Prends « it was Sunday ». Change was en being : la phrase devient une raison. > There being=comme il n'y avait:t ; no chairs,=pas de chaises:c ; we stood=nous sommes restés debout:v > Faute de chaises, nous sommes restés debout.
+e: 1 > Sunday > « Comme c'était dimanche » : it was Sunday. > Was devient being : It being.
+q: 0=no objection ; 4=too late to call ; 6=nothing to add ; 9=so few buyers ; 7=locked ; 10=ill ; 2=We'll sail tomorrow ; 8=we'll be home ; 3=no other witness ; 5=it was a good trip
+
+@ig17
+n: Loin d'être, à moins de
+d: ravi.hammer house > « Les travaux sont loin d'être finis. » « À moins de vendre, je ne vois pas de solution. » Des formules qui finissent par un petit mot.
+m: nora.worry sam.grin > He's=il est:q ; far from=loin de:t ; being=être:v ; sad=triste:c > Il est loin d'être triste.
+c: far from, short of, apart from, close to + verbe en -ing
+p: Short of : à moins de, sauf. Apart from : à part.
+i: From, of, to, without juste avant le verbe ? Il prend -ing. Jamais le verbe nu.
+x: far from be ready > far from being ready > loin d'être prêt > Après from : -ing.
+a: arrow flag > Après un petit mot comme from, of ou without, l'anglais veut toujours une chose. Le -ing transforme le verbe en chose. > Apart from=à part:t ; waiting,=attendre:v ; do nothing=ne fais rien:c > À part attendre, ne fais rien.
+e: 0 > far from > Far from finit par from, un petit mot. > Donc -ing : being.
+q: 1=Short of ; 2=Apart from ; 5=without ; 10=close to ; 6=Far from ; 9=far from ; 3=he made it worse ; 4=we'll lose ; 8=he was rude
+
+@pa9
+n: Qu'on me dise : being told, to be told
+d: sam.sad nora.point > « Je déteste qu'on me dise quoi faire. » Tu subis l'action, et elle suit un autre verbe. L'anglais met le passif derrière ce verbe.
+m: nora.sad > I hate=je déteste:v ; being=être:t ; ignored=ignoré:c > Je déteste qu'on m'ignore.
+c: hate, avoid, of, without : being + 3e forme ; want, hope, seem : to be + 3e forme
+p: Déjà arrivé : to have been + 3e forme.
+i: Le verbe d'avant veut -ing ? Being. Il veut to ? To be. C'est arrivé avant ? To have been.
+x: I want being paid. > I want to be paid. > Je veux qu'on me paie. > Want veut to.
+a: box box > Deux pièces à emboîter. Le premier verbe choisit : -ing ou to. Le second reste à la 3e forme. > She hopes=elle espère:v ; to be=être:t ; chosen=choisie:c > Elle espère être choisie.
+e: 0 > I hate > Hate va avec -ing. Et on me dit : je subis. > Donc being told.
+q: 3=afraid of ; 1=wants ; 9=without ; 7=needs ; 10=expect ; 6=to leave was a shock ; 2=seems ; 5=claim ; 4=waiting ; 8=must
+
+@pa10
+n: Le faire faire à quelqu'un : have, get
+d: nora.point ravi.hammer > « J'ai fait réparer le toit. » « J'ai fait réparer le toit à Ravi. » Dans le premier, la chose. Dans le second, la personne.
+m: nora ravi.paint > I had=j'ai fait:v ; Ravi=Ravi:q ; paint=peindre:c ; it=ça:t > J'ai fait peindre ça par Ravi.
+c: la chose : + 3e forme ; have + personne + verbe nu ; get + personne + to + verbe
+p: Get : souvent, il a fallu convaincre.
+i: Juste avant le trou : une chose ? 3e forme. Une personne ? Après have, verbe nu. Après get, to.
+x: I got him help me. > I got him to help me. > J'ai obtenu qu'il m'aide. > Get + personne : to.
+a: arrow ravi > Have donne un ordre : direct, sans to. Get fait le chemin jusqu'à oui : to. La chose, elle, subit. > I got=j'ai fait:v ; my watch=ma montre:q ; fixed=réparer:c > J'ai fait réparer ma montre.
+e: 0 > the roof > The roof : une chose, qu'on répare. > Donc la 3e forme : repaired.
+q: 1=my assistant ; 3=the boiler ; 6=his car ; 2=her son ; 4=had him ; 8=the kids ; 7=the tenant ; 10=had us ; 9=today ; 5=How did you
+
+@pa11
+n: On croit que, il y aurait
+d: nora.phone castle > « On croit qu'il est parti. » « Il y aurait un fantôme. » Une rumeur, sans nommer personne. Le journal aime ces tournures.
+m: castle moon > It is said=on dit:v ; that=que:t ; he cheats=il triche:c > On dit qu'il triche.
+c: it is + said, believed, hoped + that + phrase ; there is said + to be
+p: Fear : craindre. Expect : s'attendre à.
+i: Une phrase entière derrière, avec that ? It is believed that. « Il y aurait » ? There is said to be.
+x: It says that he left. > It is said that he left. > On dit qu'il est parti. > « On » : is said.
+a: q castle > It et there tiennent une place vide : personne ne veut signer la rumeur. > There is thought=on pense qu'il y a:v ; to be=être:t ; a risk=un risque:c > On pense qu'il y a un risque.
+e: 0 > that he left > « On croit que » + une phrase avec that. > Donc It is believed.
+q: 2=that rents will fall ; 6=that he lied ; 8=that taxes will rise ; 5=that the port will close ; 1=There is said ; 4=There are thought ; 10=There was believed ; 3=that the money was lost ; 9=who did it ; 7=gold
+
+@pp14
+n: J'avais espéré, j'avais voulu
+d: sam.sad train > « J'avais espéré te voir, mais j'ai raté le train. » Un projet tombé à l'eau. Le français et l'anglais reculent tous les deux d'un pas.
+m: nora.sad^sun > We had planned=nous avions prévu:v ; to walk=de marcher:c > Nous avions prévu de marcher.
+c: had hoped, had meant, had planned, had intended + to + verbe
+p: Mean to : avoir l'intention de.
+i: Un but suit (but I missed…) ? Le projet a raté : had. Ensuite : to, puis le verbe.
+x: I had hoped winning. > I had hoped to win. > J'avais espéré gagner. > Hope, mean, plan : to.
+a: flag ~arrow > I hope : la route est ouverte. I had hoped : la route est barrée, et tu le sais. > She had meant=elle avait voulu:v ; to ask=demander:c > Elle avait eu l'intention de demander.
+e: 0 > but I missed the train > L'espoir est tombé à l'eau. > Donc un pas en arrière : had hoped.
+q: 2=but prices fell ; 1=but she forgot ; 3=had hoped ; 7=had meant ; 5=had intended ; 10=had planned ; 4=last week ; 9=a better answer ; 6=as easy ; 8=We had
+
+@pp15
+n: C'est la première fois que je vois
+d: nora.wow water > « C'est la première fois que je vois la mer. » Le français met le présent. L'anglais compte depuis le début de ta vie jusqu'à maintenant.
+m: kid.wow snow > It's the first time=c'est la première fois:t ; I=que je:q ; have skied=skie:v > C'est la première fois que je skie.
+c: it is the first time : have + 3e forme ; it was : had + 3e forme
+p: Pareil avec second, third, only, last.
+i: First time, second time, only ? Is devant : have. Was devant : had.
+x: It's the first time I eat this. > It's the first time I have eaten this. > C'est la première fois que j'en mange. > Un bilan : have.
+a: clock(NOW) > Dans ta vie, combien de fois as-tu vu la mer ? Une. Tu fais un bilan, donc have seen. > It was=c'était:v ; my first win=ma première victoire:c > C'était ma première victoire.
+e: 0 > It's the first time > It's, c'est it is. On compte jusqu'à maintenant. > Donc have seen.
+q: 7=This is the second time ; 8=It's the first winter ; 1=It was the first time ; 6=That was the first time ; 2=his flight ; 5=together ; 3=Is it the first time ; 4=It was the only time ; 9=It was the first time ; 10=It's the only mistake
+
+@pp16
+n: À peine était-il parti que
+d: sam.walk phone > « À peine était-il parti que le téléphone a sonné. » En français, on inverse : était-il. En anglais aussi : had he.
+m: nora rain > No sooner had=à peine:v ; I sat=étais-je assis:q ; than=que:t ; it rained=il a plu:c > À peine étais-je assis qu'il a plu.
+c: no sooner had… than ; hardly had… when ; scarcely had… when
+i: No sooner ou hardly ouvre la phrase ? Had passe devant la personne. Puis la paire : no sooner, than. Hardly, when.
+x: No sooner he had left than… > No sooner had he left than… > À peine était-il parti que… > Had passe devant.
+a: key door > Deux paires de chaussures. No sooner marche avec than, comme tout mot en -er. Hardly marche avec when. > Hardly had=à peine:v ; we slept=avions-nous dormi:q ; when=que:t ; he called=il a appelé:c > À peine avions-nous dormi qu'il a appelé.
+e: 0 > No sooner > No sooner ouvre la phrase. > Had passe devant he : had he left.
+q: 6=No sooner ; 7=Hardly ; 3=Hardly ; 2=No sooner ; 1=Hardly ; 4=No sooner ; 5=Scarcely ; 10=No sooner ; 8=hardly ; 9=No sooner
+
+@fu10
+n: Doit se réunir, ne devez pas : be to
+d: court cal(3_MAY) > « Les parties doivent se réunir le 3 mai. » « Vous ne devez pas partir. » Un programme officiel, ou un ordre. L'anglais dit : elles sont à se réunir.
+m: judge > The king=le roi:q ; is to=doit:v ; speak=parler:c ; tonight=ce soir:t > Le roi doit parler ce soir.
+c: am, is, are, was, were + to + forme de base
+p: Au passé : ce qui allait arriver. He was to win.
+i: Une annonce officielle, un ordre, un destin ? Be, to, puis le verbe tel quel. Interdit : not to.
+x: The talks are start at six. > The talks are to start at six. > Les discussions doivent commencer à six heures. > Il manque to.
+a: paper cal(3_MAY) > Imagine une affiche au mur, signée. Ce qui est écrit dessus arrivera. > You=vous:q ; are not to=ne devez pas:v ; speak=parler:c > Vous ne devez pas parler.
+e: 0 > The parties > Un programme officiel, et plusieurs personnes. > Donc are, to, puis meet.
+q: 3=tomorrow ; 7=by Friday ; 6=into force ; 9=at nine ; 1=the building ; 4=No one ; 2=didn't know it yet ; 8=his life ; 5=but war came ; 10=do now
+
+@fu11
+n: Sur le point de, en passe de
+d: kid.sad arrow-up > « Elle est au bord des larmes. » « Les prix vont augmenter. » « Il allait partir. » Juste avant que ça arrive. L'anglais a trois formules.
+m: sam.walk door > He's=il est:q ; about to=sur le point de:t ; sneeze=éternuer:v > Il est sur le point d'éternuer.
+c: on the verge of + verbe en -ing ; set to, about to + verbe
+p: Verge : le bord. Set : tout est prêt.
+i: Of devant le verbe ? -ing. Set ou about devant ? To, puis le verbe tel quel.
+x: on the verge to lose > on the verge of losing > sur le point de perdre > Verge va avec of.
+a: mountain arrow > Verge est le bord d'une falaise : encore un pas. Set est un réveil déjà réglé. > It's set to=ça va:v ; rain=pleuvoir:c ; all week=toute la semaine:t > Il devrait pleuvoir toute la semaine.
+e: 0 > on the verge of > Of est un petit mot : il veut -ing. > Donc crying.
+q: 3=on the verge of ; 6=on the verge of ; 9=on the verge of ; 1=are set ; 10=is set ; 5=was about ; 2=bankruptcy ; 8=extinction ; 4=open in May ; 7=this year
+
+@wa6
+n: Je m'oppose à ce qu'il parte
+d: nora.stop sam.walk > « Je m'oppose à ce qu'il parte. » « J'en ai assez qu'il se plaigne. » Le français met « que » et une phrase. L'anglais préfère : son partir.
+m: sam nora.sleep > I hate=je déteste:v ; his=son, qu'il:q ; singing=chante:c > Je déteste qu'il chante.
+c: to, on, of, at + my, his, her, our, their + verbe en -ing
+p: À l'oral, him et them passent aussi.
+i: Object to, insist on, tired of, mind ? Pas de that. Mets his, my ou their, puis -ing.
+x: I'm tired of that he shouts. > I'm tired of his shouting. > J'en ai assez qu'il crie. > Of ne supporte pas that.
+a: box music > Le verbe en -ing est devenu une chose : his singing, comme his car. Et une chose a un propriétaire. > Thanks for=merci pour:v ; your=ton:q ; waiting=attente:c > Merci d'avoir attendu.
+e: 0 > object to > Object to finit par to : pas de that derrière. > Donc une chose : his leaving.
+q: 2=insisted on ; 8=tired of ; 5=counting on ; 1=Do you mind ; 6=no chance of ; 4=annoyed at ; 9=surprised at ; 3=appreciate ; 7=Forgive ; 10=surprised everyone
+
+@wa7
+n: Ils exigent qu'il soit entendu
+d: court nora.point > « Ils exigent qu'il soit entendu. » « Il est vital qu'elle vienne. » Une exigence. Le français met le subjonctif. L'anglais met le verbe tout nu.
+m: doctor max > I ask=je demande:v ; that he=qu'il:q ; stay=reste:c > Je demande qu'il reste.
+c: demand, insist, suggest, vital + that + qui + verbe nu
+p: Be reste be. Non : not + verbe nu.
+i: Une exigence, un conseil, puis that ? Le verbe n'a ni -s, ni to, ni -ing. Même avec he.
+x: I demand that he leaves. > I demand that he leave. > J'exige qu'il parte. > Verbe nu, sans -s.
+a: paper judge > Le verbe se fige, comme au garde-à-vous : he go, she be, it stop. > It's vital=il est vital:v ; that it=que ça:q ; not stop=ne s'arrête pas:c > Il est vital que ça ne s'arrête pas.
+e: 0 > demand that he > Une exigence, puis that he. Le verbe se fige. > Be reste be : be heard.
+q: 1=vital ; 3=ordered ; 4=recommended ; 6=essential ; 9=requires ; 5=requested ; 8=asked ; 2=insist ; 7=suggest ; 10=the King
+
+@wa8
+n: J'aimerais mieux, j'aimerais autant
+d: nora bed rain > « J'aimerais mieux rester. » « J'aimerais mieux que tu restes. » C'est le cousin de I'd rather. Même règle, autre mot : sooner.
+m: sam.walk bus > I'd sooner=j'aimerais mieux:v ; drive=conduire:c > J'aimerais mieux conduire.
+c: pour moi : I'd sooner + verbe nu ; pour un autre : I'd sooner you + passé
+p: I'd just as soon : j'aimerais autant. Plutôt que : than.
+i: Le verbe suit tout de suite ? Nu, sans to. Quelqu'un d'autre (you, he, we) ? Le verbe au passé.
+x: I'd sooner to walk. > I'd sooner walk. > J'aimerais mieux marcher. > Pas de to.
+a: arrow arrow-left > Sooner veut dire « plus tôt » : plus volontiers. Je ferais ça plus tôt que l'autre chose. > I'd sooner=j'aimerais mieux que:v ; she=elle:q ; drove=conduise:c > J'aimerais mieux qu'elle conduise.
+e: 0 > I'd sooner > Le verbe vient juste après : c'est moi qui reste. > Donc stay, nu, sans to.
+q: 3=just as soon ; 1=you ; 4=we ; 7=he ; 2=sooner ; 10=you ; 8=out in this rain ; 6=than apologise ; 9=than buy
+
+@wa9
+n: Veiller à ce que, s'assurer que
+d: nora.point door > « Assure-toi que la porte est fermée. » « Veille à ce qu'il signe. » Tu vérifies pour plus tard. L'anglais garde pourtant le présent.
+m: max.point kid > Make sure=assure-toi:v ; he=qu'il:q ; eats=mange:c > Assure-toi qu'il mange.
+c: make sure, ensure, see to it + that + présent
+p: See to it that : it est obligatoire. Avec une chose : make sure of.
+i: Après make sure ou ensure, pas de will ni de would. See to ? Ajoute it, puis that.
+x: Make sure it will work. > Make sure it works. > Assure-toi que ça marche. > Le présent suffit.
+a: key clock(8:00) > Tu regardes déjà le résultat, comme s'il était devant toi : la porte est fermée. Donc le présent. > See to it=veille:v ; that they=à ce qu'ils:q ; rest=se reposent:c > Veille à ce qu'ils se reposent.
+e: 0 > Make sure > Make sure : je regarde le résultat. > Donc le présent : is, sans will.
+q: 2=makes sure ; 3=ensure ; 6=Make sure ; 9=ensure ; 10=See to it ; 1=that he signs ; 4=you get paid ; 7=saw to ; 5=your gloves fit ; 8=the time
