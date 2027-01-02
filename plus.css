@@ -97,3 +97,14 @@
 .f-p>section{overflow-y:auto}
 @media (max-height:700px){.f-3 h4{display:none}.f-i{font-size:16.5px;line-height:1.3}.f-3{gap:7px}.f-x{font-size:16.5px}}
 @media (max-height:600px){.f-t{font-size:15.5px;gap:6px}.f-i,.f-x{font-size:15px;padding:5px 11px 6px}.f-i>b,.f-x>b{font-size:17px;margin:0}.f-x .non,.f-x .oui{font-size:18px}.f-g{font-size:16.5px}.fiche>.nom{min-height:56px;padding-bottom:6px}}
+/* séances : la petite fiche du début, la notion au-dessus de l'exercice ; Suivi : toutes les notions */
+.nbx{font-weight:750;font-size:19px;line-height:1.2;margin:0}.nbx .nb i{width:24px;height:24px;font-size:16px;margin-left:7px}
+.courte{border:4px solid var(--k);border-radius:16px;overflow:hidden;background:#fff}.courte .f-d{background:var(--bg);border-bottom:4px solid var(--k);height:150px;flex:none}.courte .f-t{padding:12px 14px 14px;display:grid;gap:10px}
+.debut{display:grid;gap:12px}.debut h2{margin:0}.debut h3{margin:6px 0 0}.motsX{margin:0;padding:0;list-style:none}.motsX li{border-top:2px solid #e3e3e3;padding:8px 0;font-size:18px;line-height:1.35}
+.aussi{display:flex;flex-wrap:wrap;gap:8px}.aussi button{background:#fff;border:3px solid var(--k);border-radius:12px;min-height:46px;padding:6px 12px;font-weight:700;font-size:17px;text-align:left}
+.debut+.suiv,.xq+.suiv{box-shadow:0 70px 0 #fff}.deux2{display:grid;grid-template-columns:1fr 1.6fr;gap:10px;align-items:stretch}.deux2 .tout,.deux2 .grand{margin:0;width:100%}
+.tetF{background:var(--bg);border:4px solid var(--k);border-radius:16px;padding:10px 14px;font-weight:800;font-size:24px;line-height:1.12;margin-bottom:12px}.tetF small{display:block;font-size:16px;font-weight:700;margin-bottom:3px}
+.dansX{border:4px solid var(--k);border-radius:16px;overflow:hidden;margin:0;height:min(62dvh,560px);background:#fff}.dansX .f-p{border-top:0}
+.ret-n{display:flex;align-items:center;margin:16px 0 8px}.etN{border-top:3px solid var(--k)}.etN>button{display:grid;grid-template-columns:auto 1fr auto;gap:4px 10px;align-items:baseline;width:100%;background:none;border:0;min-height:58px;padding:10px 0;text-align:left;font-size:17px}.etN>button b{font-size:21px}.etN>button small{font-size:16px;font-weight:700;white-space:nowrap}.lr span small{display:block;font-weight:500;font-size:16px;color:#3a3a3a}
+@media (max-height:820px){.tetF{padding:7px 12px;font-size:21px;margin-bottom:0}.tetF small{font-size:15px;margin:0}.dansX h4{display:none}}
+@media (max-height:700px){.tetF small{display:none}.tetF{font-size:20px}.dansX .f-p>section:nth-child(2) .f-d{display:none}.dansX .f-b .duo .op{min-height:48px;padding-block:4px}.dansX .f-b{padding:4px 12px 8px;gap:4px}}

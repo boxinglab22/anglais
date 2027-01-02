@@ -42,7 +42,7 @@ const ouvreFiche = m => { if (!ficheDe(m)) { geler(); feuilleN(m); feuille.addEv
   const deja = feuille.open; if (!deja) geler(); ouvreF(`<h2>${esc(nomF(m))}</h2><div class="f-dl" style="--bg:${m.pal[0]};--sol:${m.pal[1]}">${ficheH(m)}</div>`); brancheFiche($('.f-dl', feuille), m, fermeF); if (!deja) feuille.addEventListener('close', () => { chut(); degeler(); }, { once: true }); };
 const boutonN = (m, t) => `<button class="nb" data-nf="${m.id}">${esc(t || nomF(m))}<i aria-label="Voir la fiche">i</i></button>`;
 // en test ou en combat, l'aide attend la réponse
-document.addEventListener('click', v => { const b = v.target.closest('[data-nf]'); if (!b) return; if (active && active.contains(b) && active.c.test && !active.fait) return mot('La fiche s’ouvre après ta réponse.', 2500); ouvreFiche(D[b.dataset.nf]); });
+document.addEventListener('click', v => { const b = v.target.closest('[data-nf]'); if (!b) return; if (active && active.contains(b) && active.c.test && !active.fait) return mot('La fiche s’ouvre après ta réponse.', 2500); if (b.dataset.clos) return mot('Au grand camp, la fiche s’ouvre après ta réponse.', 2500); ouvreFiche(D[b.dataset.nf]); });
 const notionAide = x => { const s = sorte(x.n); return s === 'vo' ? null : s === 'vb' ? D[besoin(x) || { 2: 'fo3', 3: 'fo7' }[x.o] || 'fo1'] : x.n; };
 const revoir = (e, x) => queueMicrotask(() => { const m = notionAide(x), z = $$('.pq', e).pop(); if (m && z && !$('.rv', z)) z.insertAdjacentHTML('beforeend', `<button class="rv" data-nf="${m.id}">Revoir la notion</button>`); });
 

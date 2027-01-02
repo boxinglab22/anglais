@@ -23,6 +23,7 @@ Un fil de cartes à balayer, pour francophones : https://boxinglab22.github.io/a
 | `jours.js` | le temps : objectif du jour, rond, série, bilan du mois |
 | `gants.js` | les paires de gants, une par semaine de série |
 | `exos.js`, `villes.js` | l’espace Exercices : camps, séances, passeport, et les décors des villes |
+| `seances.js` | les fiches dans Exercices, et « Toutes les notions » de Suivi |
 | `campN.js` | les exercices d’un camp, chargés à la demande, produits par `source/camps.py` |
 | `suivi.js` | Suivi : Jour, Mois, Acquis, Réglages, et la feuille du rond |
 | `guide.js` | la carte « Aujourd’hui », la visite, le mode d’emploi |
@@ -49,6 +50,10 @@ Un fil de cartes à balayer, pour francophones : https://boxinglab22.github.io/a
 - `besoin(x)` dit quelle notion il faut avoir vue pour une phrase de verbe (did, had, be, -s).
 - `S.dep` = réponse à « Où en es-tu ? », `S.td` = réponses du test en cours. Le test : `NIVT`, trois questions par niveau, arrêt après trois erreurs de suite.
 - `ORDREB` (`carriere.js`) fixe l'ordre des Bases. `SOCLE` : ce qui passe avant les trois formes du verbe.
+
+- Dans Exercices (`seances.js`) : une petite fiche ouvre la séance, et une notion jamais vue passe par sa fiche avant sa première question. Elle est entière si la séance a au moins trois questions dessus, sinon en un seul écran. `S.fv[notion]` = jour où elle a été lue là ; le fil la présentera quand même, avec son entraînement.
+- `MOTX` liste les exercices qui portent sur un mot et pas sur une notion : ces mots sont montrés au début de la séance.
+- Le grand camp n'a pas de fiche au début ; chaque correction y renvoie.
 
 ## Le temps et la série
 

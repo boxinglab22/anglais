@@ -53,8 +53,8 @@ const verbesDuJour = () => VB.filter(m => S.n[m.id] && jour(S.n[m.id]) === jour(
 const verbesVus = () => VB.filter(apprise);
 let depuisX = 5, depuisVerbe = 9, dernVerbes = [], depuisDefi = 0, depuisMot = 2, depuisF3 = 0;
 const FAIT = {
-  R: () => { const xd = exosDus().map(i => [i, D[exoDe(i).n] || FO[0]]).filter(([, m]) => connue(m.id) || m.et <= etape()); // une erreur d'exercice sur une notion jamais vue : l'explication passe avant
-    if (xd.length && depuisX > 6) { const [id, m] = xd.find(([, m]) => connue(m.id)) || xd[0]; if (connue(m.id)) { depuisX = 0; return { t: 'exo', id, m }; } if (depuisRegle >= 6 && neufs.length < 7 && dernier !== 'rule') return regle(m); } const d = dues(Date.now()); return d.length ? parmi(d.sort((a, b) => S.i[a.id][1] - S.i[b.id][1])) : null; },
+  R: () => { const xd = exosDus().map(i => [i, D[exoDe(i).n] || FO[0]]).filter(([i, m]) => motX(i) || lueX(m.id) || m.et <= etape()); // une erreur d'exercice sur une notion jamais vue : l'explication passe avant
+    if (xd.length && depuisX > 6) { const libreX = ([i, m]) => motX(i) || lueX(m.id), z = xd.find(libreX) || xd[0], [id, m] = z; if (libreX(z)) { depuisX = 0; return { t: 'exo', id, m }; } if (depuisRegle >= 6 && neufs.length < 7 && dernier !== 'rule') return regle(m); } const d = dues(Date.now()); return d.length ? parmi(d.sort((a, b) => S.i[a.id][1] - S.i[b.id][1])) : null; },
   E: () => { const i = retours.findIndex(q => q.a <= n && q.x.n.id !== dernNot); if (i >= 0) { const r = retours[i], c = carte(r.x, { re: S.i[r.x.id] && !r.s ? 1 : 0 }); if (c) { retours.splice(i, 1); return c; } }
     if (retours.length) return null; const e = tenace(); if (!e.length) return null; const k = e[Math.random() * e.length | 0][0], c = parmi(shuf(avecErreur(k).filter(x => !attendue(x)))); if (c) S.e[k][2] = Date.now(); return c; },
   N: () => { neufs.sort((a, b) => a.a - b.a); const i = neufs.findIndex(q => q.a <= n && q.x.n.id !== dernNot); if (i >= 0) { const c = carte(neufs[i].x); if (c) { neufs.splice(i, 1); return c; } }
